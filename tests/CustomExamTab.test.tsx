@@ -320,3 +320,67 @@ describe("CustomExamTab — results review colors + jump tiles", () => {
     expect(screen.getByText("প্রশ্ন ১")).toBeInTheDocument();
   });
 });
+
+describe("CustomExamTab — build payload difficulty (regression)", () => {
+  const exam: Server.ExamBuildResultDTO = {
+    examId: "exam-difficulty",
+    questions: [
+      { id: 10, subject: "বাংলা ভাষা ও সাহিত্য", subjectId: 1, topic: "ভাষা", subtopic: "বানান ও শুদ্ধি", question: "প্রশ্ন ১", options: ["ক", "খ", "গ", "ঘ"], difficulty: "MEDIUM", sourceExam: "BCS", year: null },
+    ],
+    totalQuestions: 1,
+    requested: 10,
+    available: 10,
+    shortfall: 0,
+    durationSec: 300,
+    config: {
+      subjects: [{ subjectId: 1, paths: ["ভাষা"], count: 10 }],
+      questionCount: 10,
+      durationSec: 300,
+    },
+  };
+
+  beforeEach(() => {
+    stubFetch({
+      "/api/exam/config": { subjects },
+      "/api/exam/build": { exam },
+      "/api/exam/start": { attemptId: "z", status: "IN_PROGRESS" },
+      "/api/exam/register": { ok: true },
+      "/api/exam/submit": { result: {} },
+      "/api/exams": { result: {} },
+    });
+    localStorage.clear();
+  });
+
+  async function startAndReadBuildBody(band?: "সহজ" | "মাঝারি" | "কঠিন"): Promise<Server.ExamSelectionRequest> {
+    render(<EcosystemProvider><CustomExamTab /></EcosystemProvider>);
+    const subjectElements = await screen.findAllByText("বাংলা ভাষা ও সাহিত্য");
+    fireEvent.click(subjectElements[0]);
+
+    if (band) {
+      const group = await screen.findByTestId("exam-difficulty");
+      fireEvent.click(within(group).getByText(band).closest("button") as HTMLElement);
+    }
+
+    fireEvent.click(await screen.findByText(/কনফিগারেশন রিভিউ করে শুরু করুন/));
+    fireEvent.click(await screen.findByText("পরীক্ষা শুরু করুন"));
+    expect(await screen.findByText("প্রশ্ন ১")).toBeInTheDocument();
+
+    const fetchMock = vi.mocked(fetch);
+    const buildCall = fetchMock.mock.calls.find((c) => String(c[0]).startsWith("/api/exam/build"));
+    expect(buildCall).toBeDefined();
+    return JSON.parse(String(buildCall?.[1]?.body)) as Server.ExamSelectionRequest;
+  }
+
+  it("omits difficulty entirely for the default সব (ALL) band", async () => {
+    const body = await startAndReadBuildBody();
+    expect(body).not.toHaveProperty("difficulty");
+    expect(body.questionCount).toBe(10);
+    // Auto time: 10 MCQs × 30s = 300s.
+    expect(body.durationSec).toBe(300);
+  });
+
+  it("sends the chosen difficulty band when one is selected", async () => {
+    const body = await startAndReadBuildBody("সহজ");
+    expect(body.difficulty).toBe("EASY");
+  });
+});

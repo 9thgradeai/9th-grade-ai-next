@@ -75,7 +75,9 @@ export function buildExamSelectionRequest(
       })),
     questionCount: totalCount,
     durationSec,
-    ...(difficulty ? { difficulty } : {}),
+    // "ALL" (the difficulty picker's default "সব") means the mixed pool —
+    // serialize it as an absent filter, never as a band the API rejects.
+    ...(difficulty && difficulty !== "ALL" && difficulty.trim() !== "" ? { difficulty } : {}),
   };
 }
 

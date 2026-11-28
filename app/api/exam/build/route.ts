@@ -4,6 +4,7 @@ import { getUserIdFromRequest } from "~backend/services/user";
 import { assertSubmitAllowed } from "~backend/rate-limit";
 import type { ExamSelectionRequest } from "@/lib/types";
 import { AppError, toHttpResponse } from "~backend/errors";
+import { DIFFICULTIES } from "~backend/validation";
 import { getRequestId, startTiming, applySecurityHeaders, assertSameOrigin, readJsonBody } from "../../_middleware";
 
 /** Strict shape check before the DB-heavy builder runs. */
@@ -13,7 +14,7 @@ function validateBuildBody(body: unknown): ExamSelectionRequest {
   }
   const b = body as Record<string, unknown>;
   for (const key of Object.keys(b)) {
-    if (!["subjects", "questionCount", "durationSec", "shuffleQuestions", "seed"].includes(key)) {
+    if (!["subjects", "questionCount", "durationSec", "shuffleQuestions", "seed", "difficulty"].includes(key)) {
       throw new AppError(400, `Unknown field: ${key}.`, "VALIDATION_ERROR");
     }
   }
@@ -45,7 +46,24 @@ function validateBuildBody(body: unknown): ExamSelectionRequest {
   if (b.seed !== undefined && (!Number.isInteger(b.seed) || Math.abs(b.seed as number) > 2 ** 31)) {
     throw new AppError(400, "seed must be a 32-bit integer.", "VALIDATION_ERROR");
   }
-  return b as unknown as ExamSelectionRequest;
+  // Optional difficulty band (P-U1/P11). The dashboard ships an "ALL" option
+  // ("সব") for the mixed pool — normalize it to an absent filter instead of
+  // letting it fall through to the service's band check.
+  let difficulty: string | undefined;
+  if (b.difficulty !== undefined) {
+    if (typeof b.difficulty !== "string") {
+      throw new AppError(400, "difficulty must be a string.", "VALIDATION_ERROR");
+    }
+    const band = b.difficulty.trim().toUpperCase();
+    if (band !== "" && band !== "ALL" && !DIFFICULTIES.includes(band as (typeof DIFFICULTIES)[number])) {
+      throw new AppError(400, "difficulty must be one of: easy, medium, hard.", "VALIDATION_ERROR");
+    }
+    difficulty = band !== "" && band !== "ALL" ? band : undefined;
+  }
+  const parsed = b as unknown as ExamSelectionRequest;
+  if (difficulty) return { ...parsed, difficulty };
+  const { difficulty: _omitted, ...rest } = parsed;
+  return rest;
 }
 
 export async function POST(request: Request) {
