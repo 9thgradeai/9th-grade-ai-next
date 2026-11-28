@@ -1359,3 +1359,34 @@ Grammar **সমাস** folder file (`database/data/ques/বাংলা ভা
   requests, including for zero-priced models; until then the gateway returns
   `403 customer_verification_required` and the existing Groq/mock failover applies. Provider/model
   resolution is covered by `tests/unit/backend/ai-gateway.test.ts`.
+
+## ADR-079 — Streaming adaptive practice adapted into the V2 verified seam (2026-11-29)
+- **Status**: Accepted.
+- **Context**: A standalone 5-question generator spec was proposed with streaming JSONL,
+  adaptive difficulty, previous-question exclusion and BCS/Bank targeting. Taken verbatim it
+  conflicts with this project's contract: it sends `correctAnswer` to the browser, publishes
+  unverified AI answers, adds new top-level `lib/`/`hooks/` directories, emits AI-SDK frames
+  that the consuming hook cannot parse, and references undefined `timestamp`/`random` variables
+  for question ids. The user chose to adapt it safely rather than ship an isolated demo.
+- **Decision**:
+  1. Implement the flow inside Adaptive Exam V2, reusing its ports (`ai`, `verification`,
+     `duplicateGate`, `identity`, `registry`) instead of a bare AI SDK call. Every accepted
+     question passes independent verification and the duplicate gate; unverified items are
+     dropped and an empty set fails loud. No mock fallback can satisfy a verified answer.
+  2. Stream only candidate-safe fields as NDJSON (`progress` → `question`* → `meta` or
+     `error`) through `runAdaptiveStreamRoute`, a sibling of `runAdaptiveRoute` with the same
+     auth / same-origin / rate-limit / strict-body boundary. Correct options and explanations
+     live in a server-side practice record and are released **only** by the submit endpoint.
+  3. Store short-lived practice records in Redis via the existing shared client (30-minute
+     TTL, in-memory fallback for local/test), keyed by userId + setId. No Prisma schema change.
+  4. Keep client helpers in `frontend/lib/hooks/` and `frontend/components/dashboard/` per
+     the architecture rules — no new top-level directories.
+  5. Adapt difficulty server-side from a bounded performance signal, derive stable question
+     ids from the dedupe fingerprint, and record truthful provider/model/usage/mock provenance.
+- **Rationale**: This keeps the spirit of the spec (streaming, five questions, adaptive bands,
+  no repeats, BCS/Bank, free Nemotron) without weakening the verified-answer gate or the
+  architecture boundary. The answer-key release rule stays identical to the full V2 exam.
+- **Consequences**: Two new endpoints, a dashboard panel and four test files were added;
+  the route-invariant test now explicitly permits the streaming wrapper. Live generation
+  remains blocked until Vercel AI Gateway billing is enabled (see ADR-078); the mock path
+  is labelled and cannot produce verified answers.

@@ -34,6 +34,7 @@ import {
 } from "@/lib/services/adaptive-exam-submission";
 import { isAdaptiveExamV2Enabled } from "@/lib/flags";
 import type { AdaptiveExam } from "@/lib/types";
+import AdaptivePracticePanel from "./AdaptivePracticePanel";
 
 type Stage = "select" | "configure" | "preview" | "generating" | "runner" | "report" | "library";
 
@@ -627,6 +628,10 @@ export default function AdaptiveExamTab() {
             </button>
           </div>
         </section>
+      )}
+
+      {stage === "select" && !loadingMeta && (
+        <AdaptivePracticePanel profiles={profiles} selectedProfileId={profileId || undefined} />
       )}
 
       {stage === "configure" && (

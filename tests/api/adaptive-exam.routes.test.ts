@@ -56,8 +56,14 @@ describe("adaptive exam route invariants", () => {
     expect(files.length).toBeGreaterThan(15);
   });
 
-  it("every route delegates through runAdaptiveRoute", () => {
-    const offenders = files.filter((file) => !/runAdaptiveRoute\s*\(/.test(readFileSync(file, "utf8")));
+  it("every route delegates through runAdaptiveRoute or its streaming sibling", () => {
+    // runAdaptiveStreamRoute mirrors the same auth + same-origin + rate-limit +
+    // strict-body boundary as runAdaptiveRoute; it only differs in returning a
+    // streaming Response (NDJSON) rather than a JSON-serializable value.
+    const offenders = files.filter((file) => {
+      const src = readFileSync(file, "utf8");
+      return !/runAdaptive(?:Stream)?Route\s*\(/.test(src);
+    });
     expect(offenders.map((file) => relative(process.cwd(), file))).toEqual([]);
   });
 

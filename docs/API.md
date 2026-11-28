@@ -417,6 +417,8 @@ All routes require an authenticated session. They are thin delegations to
 | `GET /api/adaptive-exam/answer-key/[attemptId]` | Answer key after authorized release only |
 | `GET /api/adaptive-exam/library` | Published/upcoming/archived shared paper library |
 | `GET /api/adaptive-exam/library/[paperId]` | Published paper content (no private data) |
+| `POST /api/adaptive-exam/practice/generate` | NDJSON stream of up to 5 BCS/Bank practice questions (progress → question* → meta, or error); **no correct option or explanation** |
+| `POST /api/adaptive-exam/practice/[practiceSetId]/submit` | Post-submit scoring; releases reviews (correct option + explanation) only here |
 
 Admin-only endpoints (session role check, independent of the UI flag):
 
@@ -438,3 +440,16 @@ content and answer keys are stored separately; no candidate-facing response
 includes a correct option. The browser's submit seam
 (`frontend/lib/services/adaptive-exam-submission.ts`) persists a pending payload
 before the request and reconciles through `submission-status` after a timeout.
+
+The streaming practice generator uses `runAdaptiveStreamRoute`, a sibling of
+`runAdaptiveRoute` with the identical auth / same-origin / rate-limit / body
+validation boundary that returns a streaming `Response` instead of JSON. It
+emits newline-delimited JSON frames: `progress`, one `question` per verified
+item (candidate-safe fields only), then `meta` (practiceSetId, provider, model,
+mock flag, token usage and duration); failures surface as an in-stream `error`
+frame. Short-lived practice records (public questions **and** the server-owned
+answer key) live in Redis via `getSharedRedisClient()` with an in-process fallback
+for local/test runs, keyed by userId + setId so a guessed id cannot cross
+accounts. Correct options and explanations are released only by the submit
+endpoint. `useAdaptivePractice` (`frontend/lib/hooks/`) parses the NDJSON in the
+browser and holds submission state until the key arrives.

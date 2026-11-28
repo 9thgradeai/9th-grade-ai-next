@@ -638,6 +638,59 @@ export namespace AdaptiveExam {
   export type LibraryEntry = Publication & {
     paper?: Paper;
   };
+
+  // Short adaptive practice — candidate-safe stream (no answer key).
+  export type PracticeQuestion = {
+    type?: "question";
+    position: number;
+    questionId: string;
+    question: string;
+    options: Record<OptionKey, string>;
+    difficulty: DifficultyBand;
+    topicArea: string;
+    provider: string;
+    model: string;
+    mock: boolean;
+  };
+
+  export type PracticeMeta = {
+    type?: "meta";
+    practiceSetId: string;
+    profileId: string;
+    family: Family;
+    subjectId: string;
+    topicArea: string;
+    difficulty: DifficultyBand;
+    adaptationReason: string;
+    provider: string;
+    model: string;
+    mock: boolean;
+    count: number;
+    promptVersion: string;
+    usage: {
+      inputTokens: number;
+      outputTokens: number;
+      costUsd: number;
+      durationMs: number;
+    };
+  };
+
+  export type PracticeReview = {
+    position: number;
+    selected?: OptionKey;
+    correctOption: OptionKey;
+    explanation: string;
+    method: string;
+  };
+
+  export type PracticeResult = {
+    practiceSetId: string;
+    correct: number;
+    total: number;
+    percentage: number;
+    nextDifficulty: DifficultyBand;
+    reviews: PracticeReview[];
+  };
 }
 
 // ── Server-side DTOs ────────────────────────────────────────

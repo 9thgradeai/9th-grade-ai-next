@@ -263,3 +263,30 @@ agreement, after which `verifiedAnswer`, `verification="CROSS_CHECKED"` and PYQ
 eligibility are written together. Rejected rows become `DISPUTED` and ineligible.
 AI output is never used for authorization, validation of identity, or scoring
 authority.
+
+### Short adaptive practice stream
+
+`backend/services/adaptive-exam/adaptive-practice.ts` implements a 5-question
+practice generator on the **same ports** as the full V2 exam — the provider
+registry (gateway leads, `nvidia/nemotron-3.5-lightning-free`), the independent
+answer-verification engine, the global duplicate gate, the question-identity
+fingerprinter and the profile registry. It is not a separate AI seam: a
+candidate accepted into a practice set has passed both dedupe and independent
+verification, so no unverified or disputed answer is ever published. When no
+question passes, generation fails loud rather than padding the set.
+
+The route emits NDJSON as each question is accepted (`progress` → `question`*
+→ `meta`), so the UI shows questions as they clear the gates. Only
+candidate-safe fields are streamed — correct options and explanations stay in a
+server-side practice record and are released **only** by the submit endpoint,
+mirroring the V2 answer-key entitlement boundary. The stream's `meta` carries
+the real provider/model, a truthful `mock` flag and the actual token usage and
+duration from the generation port; nothing is fabricated.
+
+Difficulty adapts server-side: a supplied performance signal moves one band
+(`<50%` eases, `>80%` raises, otherwise unchanged), clamped at EASY/HARD. The
+client cannot request an easier band by lying about its score. Previous question
+texts are passed into the generator prompt and their fingerprints into the
+duplicate gate so a re-run does not repeat accepted items. Practice records are
+short-lived (30-minute TTL) in Redis via `getSharedRedisClient()` with an
+in-memory fallback for local/test runs; no Prisma schema change was needed.

@@ -8,6 +8,8 @@ import { AppError, toHttpResponse } from "~backend/errors";
 import { getUserIdFromRequest, requireRole } from "~backend/services/user";
 import type { AdaptiveExecutionContext } from "~backend/services/adaptive-exam/contracts";
 import { createDefaultAdaptiveServices } from "~backend/services/adaptive-exam/orchestrator-factory";
+import { createAdaptivePracticeService } from "~backend/services/adaptive-exam/adaptive-practice";
+import { createAdaptivePracticeStore } from "~backend/services/adaptive-exam/adaptive-practice-store";
 import {
   applySecurityHeaders,
   assertSameOrigin,
@@ -210,6 +212,67 @@ export async function runAdaptiveRoute<T>(
   } catch (error) {
     return finalize(toHttpResponse(error), requestId, getTime);
   }
+}
+
+type StreamRouteOptions = {
+  bucket: string;
+  handler: (input: {
+    request: Request;
+    userId: string;
+    requestId: string;
+    body: Record<string, unknown>;
+  }) => Promise<Response>;
+};
+
+/**
+ * Streaming sibling of runAdaptiveRoute: identical auth + same-origin + rate
+ * limit + strict body parsing, but the handler returns a streaming Response
+ * (NDJSON) instead of a JSON-serializable value. Validation/auth errors are
+ * still ordinary JSON responses with the same security headers.
+ */
+export async function runAdaptiveStreamRoute(
+  request: Request,
+  options: StreamRouteOptions,
+): Promise<Response> {
+  const requestId = getRequestId(request);
+  const getTime = startTiming();
+  try {
+    assertSameOrigin(request);
+    const userId = await getUserIdFromRequest(request);
+    if (!userId) {
+      throw new AppError(401, "Authentication required.", "ADAPTIVE_UNAUTHORIZED");
+    }
+    enforceRateLimit(userId, options.bucket);
+    const parsed = await request.json().catch(() => null);
+    const body = asRecord(parsed);
+    assertNoBodyUserId(body);
+
+    const response = await options.handler({ request, userId, requestId, body });
+    response.headers.set("X-Request-Id", requestId);
+    response.headers.set("X-Response-Time", `${getTime()}ms`);
+    applySecurityHeaders(response);
+    return response;
+  } catch (error) {
+    return finalize(toHttpResponse(error), requestId, getTime);
+  }
+}
+
+/** Production wiring for the short adaptive-practice flow (same ports as V2). */
+export async function adaptivePracticeService() {
+  const services = await createDefaultAdaptiveServices();
+  const { ai, verification, duplicateGate, identity } = services.ports;
+  if (!ai || !verification || !duplicateGate || !identity) {
+    throw new AppError(503, "Adaptive Exam services are unavailable.", "ADAPTIVE_DEPENDENCY_UNAVAILABLE");
+  }
+  return createAdaptivePracticeService({
+    ai,
+    verification,
+    duplicateGate,
+    identity,
+    registry: services.registry,
+    store: createAdaptivePracticeStore(),
+    clock: services.ports.clock,
+  });
 }
 
 export async function adaptiveContext(
