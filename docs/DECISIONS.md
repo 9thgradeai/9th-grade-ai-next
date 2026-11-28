@@ -1386,7 +1386,37 @@ Grammar **সমাস** folder file (`database/data/ques/বাংলা ভা
 - **Rationale**: This keeps the spirit of the spec (streaming, five questions, adaptive bands,
   no repeats, BCS/Bank, free Nemotron) without weakening the verified-answer gate or the
   architecture boundary. The answer-key release rule stays identical to the full V2 exam.
-- **Consequences**: Two new endpoints, a dashboard panel and four test files were added;
-  the route-invariant test now explicitly permits the streaming wrapper. Live generation
-  remains blocked until Vercel AI Gateway billing is enabled (see ADR-078); the mock path
-  is labelled and cannot produce verified answers.
+- **Consequences**: Two new endpoints, a dashboard panel and test coverage were added;
+  the route-invariant test now explicitly permits the streaming wrapper. Gateway billing
+  was subsequently configured and a live authenticated run produced verified questions
+  with `provider: "gateway"`, no answer-key leak in the stream and a successful submit —
+  see ADR-080. The mock path remains labelled and cannot produce verified answers.
+
+## ADR-080 — Disable Nemotron reasoning at the gateway fetch seam (2026-11-29)
+- **Status**: Accepted.
+- **Context**: With the gateway key configured, Adaptive Exam generation still failed over
+  to Groq. Raw REST probes showed Nemotron spending its entire 3.5k `maxTokens` budget on
+  reasoning (`finish_reason: "length"`, empty `content`), taking 60–145s per batch. The
+  `@ai-sdk/groq` client used for the OpenAI-compatible gateway only forwards
+  `reasoningFormat` from provider options, so the documented
+  `reasoning: { enabled: false }` toggle could not be set through `generateText`.
+- **Decision**:
+  1. Inject `reasoning: { enabled: false }` in `GatewayProvider` via the SDK's supported
+     custom `fetch` option, patching the JSON body on every gateway chat request. It is a
+     request-shape toggle only — no model, key or verification behaviour changes.
+  2. Treat a malformed/truncated or short batch as a transient generation failure and
+     retry it once with the same provider before failover; strip harmless unknown keys
+     (e.g. a stray `format`) but keep the strict four-option, exactly-one-answer shape.
+  3. Replace the long inline JSON example in the system prompt with an explicit field
+     list and a "stop after the closing brace" instruction, which removed the repetitive
+     key-loop degeneration observed in live batches.
+- **Rationale**: The user asked for the free Nemotron model to be integrated, not silently
+  replaced. Disabling reasoning is the gateway-supported way to make that model usable
+  within the existing token budget without weakening verification or dedupe gates.
+- **Consequences**: `tests/unit/backend/ai-gateway.test.ts` asserts the reasoning toggle;
+  `tests/unit/backend/adaptive-generation-adapter.test.ts` covers a five-question Nemotron
+  batch with a stray key, a truncated batch that retries, and a short batch that fails loud.
+  A live authenticated run confirmed `provider: "gateway"`,
+  `model: "nvidia/nemotron-3.5-lightning-free"`, no answer-key leak and submit 200.
+  Truthful provider/model/usage are reported from the generation port; Nemotron's
+  zero-priced model reports `costUsd: 0`.

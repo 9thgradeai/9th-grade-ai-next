@@ -22,6 +22,37 @@ import {
 const GATEWAY_BASE_URL = process.env.AI_GATEWAY_BASE_URL ?? "https://ai-gateway.vercel.sh/v1";
 export const DEFAULT_GATEWAY_MODEL = "nvidia/nemotron-3.5-lightning-free";
 
+/**
+ * The gateway's Nemotron model is a heavy reasoner: its reasoning tokens are
+ * counted against `maxTokens` BEFORE the JSON answer, so the adapter's 3.5k
+ * budget was consumed entirely by reasoning and `result.text` came back empty.
+ * The gateway accepts `reasoning: { enabled: false }`, which keeps the answer
+ * within budget and drops a 5-question batch from ~60–145s to ~14s. The Groq
+ * SDK only forwards `reasoningFormat` from provider options, so inject the
+ * field at the request seam via the SDK's supported custom `fetch`.
+ */
+const gatewayFetch: typeof fetch = async (input, init) => {
+  const request = input instanceof Request ? input : new Request(input, init);
+  const raw = await request.clone().text();
+  if (!raw) return fetch(request);
+  let payload: Record<string, unknown>;
+  try {
+    const parsed: unknown = JSON.parse(raw);
+    if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) return fetch(request);
+    payload = parsed as Record<string, unknown>;
+  } catch {
+    return fetch(request);
+  }
+  const headers = new Headers(request.headers);
+  headers.delete("content-length");
+  const patched = new Request(request.url, {
+    method: request.method,
+    headers,
+    body: JSON.stringify({ ...payload, reasoning: { enabled: false } }),
+  });
+  return fetch(patched);
+};
+
 // USD per 1K tokens from the AI Gateway model catalog. Unknown models report
 // zero rather than inventing a price; docs note this accounting limitation.
 const PRICING: Record<string, { input: number; output: number }> = {
@@ -53,7 +84,7 @@ export class GatewayProvider implements LLMProvider {
 
   constructor(apiKey: string, model: string = gatewayModel()) {
     this.model = model;
-    this.client = createGroq({ apiKey, baseURL: GATEWAY_BASE_URL });
+    this.client = createGroq({ apiKey, baseURL: GATEWAY_BASE_URL, fetch: gatewayFetch });
   }
 
   async generate(req: LLMRequest): Promise<LLMResult> {

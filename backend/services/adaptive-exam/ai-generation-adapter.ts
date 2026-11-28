@@ -41,18 +41,22 @@ const questionSchema = z.object({
   topicPath: z.string().min(1),
   subtopicPath: z.string().optional(),
   difficulty: z.enum(["EASY", "MEDIUM", "HARD"]),
-}).strict();
+  // Unknown keys (e.g. a stray top-level "format" from Nemotron) are stripped
+  // by Zod's default. Required fields — including the exactly-one
+  // correctOption and the strict A–D option object — are still enforced.
+});
 
 const responseSchema = z.object({
   questions: z.array(questionSchema).min(1).max(ADAPTIVE_GENERATION_BATCH_MAX),
-}).strict();
+});
 
 function systemPrompt(): string {
   return [
     "You write original multiple-choice questions for a Bangladeshi government exam preparation platform.",
     "The profile, subject, syllabus path, language, difficulty and evidence are authoritative. Never invent exam marks, dates, official authorship or answer authority.",
-    `Return strict JSON only: {"questions":[{"questionText":"...","options":{"A":"...","B":"...","C":"...","D":"..."},"correctOption":"A|B|C|D","explanation":"...","topicPath":"...","subtopicPath":"...","difficulty":"EASY|MEDIUM|HARD"}]}.`,
-    "Exactly four non-empty options and exactly one correctOption are required. Do not include markdown, comments, or extra fields.",
+    'Reply with ONE JSON object and nothing else. Its only key is "questions", an array containing exactly the requested number of question objects.',
+    "Each question object has exactly these keys: questionText (string), options (an object with exactly keys A, B, C, D — each a non-empty string), correctOption (exactly one of A, B, C, D), explanation (string), topicPath (string), subtopicPath (string), difficulty (one of EASY, MEDIUM, HARD).",
+    "Never add any other key at any level and never repeat a key name. Emit no markdown or commentary. Stop immediately after the closing brace.",
     "Evidence snippets are claims unless independently verified. Do not cite unsupported sources.",
   ].join("\n");
 }
@@ -96,34 +100,42 @@ export function createAiGenerationAdapter(): AiGenerationPort {
       const candidates = resolveCandidatesForModelTask("question_generation");
       for (const candidate of candidates) {
         try {
-          const { result, totalMs } = await withRetry(
-            () => candidate.provider.generate({
-              system: systemPrompt(),
-              messages: [{ role: "user", content: userPrompt(request) }],
-              maxTokens: Math.min(6000, 700 * request.count),
-              temperature: 0.7,
-              timeoutMs: 45_000,
-            }),
-            { maxAttempts: 2 },
+          // Validate inside the retry: reasoning models occasionally emit a
+          // truncated or repetitive JSON blob (or fewer than the requested
+          // questions). Treat that as a transient generation failure and ask
+          // the SAME provider for a fresh batch before failing over. The
+          // answer gates below (verification + dedupe) are untouched.
+          const { result: batch, totalMs } = await withRetry(
+            async () => {
+              const generated = await candidate.provider.generate({
+                system: systemPrompt(),
+                messages: [{ role: "user", content: userPrompt(request) }],
+                maxTokens: Math.min(6000, 700 * request.count),
+                temperature: 0.7,
+                timeoutMs: 45_000,
+              });
+              const parsed = responseSchema.safeParse(parseJsonObject(generated.text));
+              if (!parsed.success) {
+                throw new Error(
+                  `Invalid JSON shape from ${candidate.name}: ${parsed.error.issues[0]?.message ?? "unknown"}`,
+                );
+              }
+              if (parsed.data.questions.length !== request.count) {
+                throw new Error(
+                  `${candidate.name} returned ${parsed.data.questions.length} questions, expected ${request.count}.`,
+                );
+              }
+              return { generated, questions: parsed.data.questions };
+            },
+            { maxAttempts: 2, retryOn: () => true },
             { task: "question_generation", provider: candidate.name, profileId: request.profileId },
           );
-
-          const parsed = responseSchema.safeParse(parseJsonObject(result.text));
-          if (!parsed.success) {
-            lastError = `Invalid JSON shape from ${candidate.name}: ${parsed.error.issues[0]?.message ?? "unknown"}`;
-            reportProviderOutcome(candidate.name, false);
-            continue;
-          }
-          if (parsed.data.questions.length !== request.count) {
-            lastError = `${candidate.name} returned ${parsed.data.questions.length} questions, expected ${request.count}.`;
-            reportProviderOutcome(candidate.name, false);
-            continue;
-          }
+          const { generated: result, questions } = batch;
 
           reportProviderOutcome(candidate.name, true);
           const isMock = candidate.name === "mock";
           return {
-            questions: parsed.data.questions.map((question) => ({
+            questions: questions.map((question) => ({
               questionText: question.questionText,
               options: question.options as QuestionOptions,
               correctOption: question.correctOption as OptionKey,

@@ -5,6 +5,7 @@ import { GatewayProvider, gatewayModel, gatewaySolverModel } from "~backend/ai/p
 
 afterEach(() => {
   vi.unstubAllEnvs();
+  vi.unstubAllGlobals();
 });
 
 describe("Vercel AI Gateway routing", () => {
@@ -59,5 +60,36 @@ describe("Vercel AI Gateway routing", () => {
     expect(provider.name).toBe("gateway");
     expect(provider.model).toBe("nvidia/nemotron-3.5-lightning-free");
     expect(provider.supportsVision).toBe(false);
+  });
+
+  it("disables reasoning so Nemotron's answer fits the generation token budget", async () => {
+    let sent: Record<string, unknown> = {};
+    vi.stubGlobal("fetch", vi.fn(async (input: RequestInfo | URL, init?: RequestInit) => {
+      const request = input instanceof Request ? input : new Request(input, init);
+      sent = JSON.parse(await request.text()) as Record<string, unknown>;
+      return new Response(JSON.stringify({
+        id: "gen_test",
+        object: "chat.completion",
+        created: 1,
+        model: "nvidia/nemotron-3.5-lightning-free",
+        choices: [{
+          index: 0,
+          finish_reason: "stop",
+          message: { role: "assistant", content: '{"ok":true}' },
+        }],
+        usage: { prompt_tokens: 10, completion_tokens: 5, total_tokens: 15 },
+      }), { status: 200, headers: { "content-type": "application/json" } });
+    }));
+
+    const provider = new GatewayProvider("vck_test", "nvidia/nemotron-3.5-lightning-free");
+    const result = await provider.generate({
+      system: "Return JSON",
+      messages: [{ role: "user", content: "hi" }],
+      maxTokens: 100,
+    });
+
+    expect(result.text).toBe('{"ok":true}');
+    expect(sent.reasoning).toEqual({ enabled: false });
+    expect(sent.model).toBe("nvidia/nemotron-3.5-lightning-free");
   });
 });

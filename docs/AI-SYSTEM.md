@@ -28,7 +28,8 @@ Model resolution is task-driven via `resolveModel(task, { image })`:
   `AI_GATEWAY_API_KEY`. Used for Adaptive Exam generation/verification when the key
   is present. Vercel requires a valid payment method on the team before the gateway
   serves requests, even for models priced at zero; a `403 customer_verification_required`
-  response means billing setup is still pending, not a bad model ID.
+  response means billing setup is still pending, not a bad model ID. Billing is now
+  configured on this team and the configured models return real HTTP 200 responses.
 - **Anthropic** (`@ai-sdk/anthropic`) — reasoning + vision. Requires `ANTHROPIC_API_KEY`.
 - **Mock** — deterministic, clearly-labelled (`source: "mock"`) fallback when no key is set. Never fakes live data.
 - Model names are env-overridable: `AI_GROQ_MODEL`, `AI_ANTHROPIC_MODEL`,
@@ -225,6 +226,21 @@ their existing provider order). Generation uses `AI_GATEWAY_MODEL` — by defaul
 different `AI_GATEWAY_SOLVER_MODEL` so the generator's claimed answer is never
 verified by the same model. Both names are recorded verbatim in question
 provenance; no mock fallback can satisfy a verified answer.
+
+`nvidia/nemotron-3.5-lightning-free` is a reasoning model: its reasoning tokens
+are charged against `maxTokens` *before* the answer, so a 3.5k generation budget
+was previously consumed entirely by reasoning and the provider returned an empty
+answer (after three retries). `backend/ai/providers/gateway.ts` injects
+`reasoning: { enabled: false }` through the Groq SDK's supported custom `fetch`
+seam (the SDK only forwards `reasoningFormat` from provider options). This keeps
+the requested model, drops a five-question batch from ~60–145s to ~8–25s, and is
+covered by `tests/unit/backend/ai-gateway.test.ts`. The model is still occasionally
+flaky: it can emit a repetitive, unterminated JSON blob or add a stray key. The
+generation adapter retries a malformed or short batch **once with the same
+provider** before failing over, strips harmless unknown keys while keeping the
+required A–D options and exactly-one `correctOption`, and uses an explicit
+field-list prompt instead of a long inline JSON example. It never publishes an
+incomplete or unverified batch — a failed generation fails loud.
 
 `answer-verification-engine.ts` asks an independent solver without the generator
 answer, then applies deterministic structural/math/evidence checks. Current-affairs
