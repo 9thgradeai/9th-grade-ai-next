@@ -318,7 +318,13 @@ export function createAdaptiveBlueprintService(
         }
       }
 
-      const sourceAllocation: Record<string, number> = { PYQ: 0, GENERATED: 0 };
+      const sourceAllocation: Record<string, number> = {
+        PYQ: 0,
+        PYQ_DERIVED: 0,
+        ORIGINAL: 0,
+        CURRENT_AFFAIRS: 0,
+        DIAGNOSTIC: 0,
+      };
       for (const subject of allocations) {
         for (const topic of subject.topics) {
           for (const [source, count] of Object.entries(topic.sources)) {

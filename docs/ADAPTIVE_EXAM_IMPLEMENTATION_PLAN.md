@@ -3,7 +3,7 @@
 **Status:** Phases 0–6 implemented; Phase 7 unit/API/frontend coverage added. Environment-dependent exit checks still tracked separately below.
 **Based on:** `docs/audits/ADAPTIVE_EXAM_MASTER_AUDIT_REPORT.md`, `docs/audits/adaptive-exam-master-audit-summary.json`, and codebase research across backend, frontend, AI, DB, and test infrastructure.
 **Date:** 2026-11-27
-**Implementation status (2026-11-28):** catalog/profiles, live-bank bridge and verification, AI generation/verification/dedupe/job, durable session/scoring/reporting, full API seam, standalone dashboard tab, publication/library and crash-safe submission are implemented. `npm run typecheck`, `npm run lint`, `npm run test` and `npm run build` pass locally. `npm run db:push` succeeded against the configured Neon database, including the additive `AdaptiveGenerationJob.telemetry` column. The `adaptive-exam` row was added to the 20-tab Playwright baseline after its touch target was fixed; the shared `HeaderActions` `color-contrast` finding is baselined, not fixed globally. The real-provider 5×200 BCS / 5×100 SO / 3×100 AD exit runs and production/live Vercel verification remain environment-dependent and are not claimed as complete by this document.
+**Implementation status (2026-11-28):** catalog/profiles, live-bank bridge and verification, AI generation/verification/dedupe/job, durable session/scoring/reporting, full API seam, standalone dashboard tab, publication/library and crash-safe submission are implemented. `npm run typecheck`, `npm run lint`, `npm run test` and `npm run build` pass locally. `npm run db:push` succeeded against the configured Neon database, including the additive `AdaptiveGenerationJob.telemetry` column. The `adaptive-exam` row was added to the 20-tab Playwright baseline after its touch target was fixed; the shared `HeaderActions` `color-contrast` finding is baselined, not fixed globally. The real-provider exit runs are not green: the 2200ms-throttled stage 1 attempt generated 0 papers from 400 requested questions because the Groq free tier returned empty responses and verification rejected mock/unknown-provider answers; stage 2 was not started. Production/live Vercel verification also remains environment-dependent and is not claimed as complete by this document. A dashboard generation stall was fixed by resetting stale retry progress and driving `QUEUED` jobs from the generate/status routes (regression tests added).
 
 ---
 
@@ -422,6 +422,33 @@ Staged, as you required:
 3. Only then run 5 BCS + 5 SO + 3 AD.
 4. Subject/topic/difficulty/source-mix/cross-user/upcoming tests.
 5. Record provider/model/duration/usage; never fabricate results.
+
+**Verified result (2026-11-28): not green.** Stage 1 at `2200ms` per-call
+throttle, real Groq model `openai/gpt-oss-20b`, isolated harness users,
+`circuitResetBeforeEveryProviderCall=true` (intervention used to avoid
+sustained-load circuit trips): `caseCount=0`, `totalRequested=400`,
+`totalQuestions=0`, `solverCalls=17`, `verificationDecisions=16`. BCS 1 failed
+on 3 unresolved positions after empty provider responses; SO 1 and AD 1 failed
+on repeated `Invalid JSON shape from mock: Required`. Verification correctly
+refused mock/unknown-provider answers, so no paper was published. Stage 2 was
+not attempted. A clean exit requires a provider tier that reliably returns
+400+ fully verified questions; this document does not claim it.
+
+A second run with a fresh Groq key configured locally (gitignored `.env.local`,
+never committed) was also not green. Direct API smoke tests succeeded, but all
+adaptive runs hit `Rate limit reached ... tokens per day (TPD): Limit 200000,
+Used ~199800` across `openai/gpt-oss-20b`, `openai/gpt-oss-120b` and
+`qwen/qwen3.8-27b`. Full stage 1 (400 questions), a 20-question sample and a
+5-question sample all published 0 papers. The fallback solver was mock; the
+independent verifier refused it, as designed. Question relevance could not be
+rated from verified output because no verified paper was produced.
+
+**Generation-job recovery:** a retryable failure now resets `progress` and
+clears partial paper/telemetry state; the `generate-paper` route runs `QUEUED`
+jobs to a terminal state within the request, and the job-status route recovers
+a leftover `QUEUED` job once. Regression coverage lives in
+`tests/unit/backend/adaptive-generation-job-retry.test.ts` and
+`tests/api/adaptive-exam.generation-job-routes.test.ts`.
 
 ### 12.5 Gates
 

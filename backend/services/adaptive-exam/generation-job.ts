@@ -192,10 +192,16 @@ export function createGenerationJobService(
         const code = isAdaptiveExamError(error) ? error.adaptiveCode : "ADAPTIVE_GENERATION_FAILED";
         const attempts = current.attempts;
         if (attempts < maxAttempts) {
+          // A retryable failure must not expose stale stage progress, paper id,
+          // or telemetry from the failed attempt. Reset to the start so clients
+          // polling a QUEUED job see an honest "0/N" while the next run starts.
           return update(current, {
             status: "QUEUED",
             stage: "prepare",
-            error: { code, retryable: true },
+            progress: 0,
+            paperId: undefined,
+            telemetry: undefined,
+            error: { code, retryable: true, attempts },
           });
         }
         return update(current, {

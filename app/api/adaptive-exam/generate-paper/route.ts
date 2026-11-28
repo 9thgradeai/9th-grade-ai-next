@@ -18,9 +18,16 @@ export async function POST(request: Request) {
       const services = await createDefaultAdaptiveServices();
       const ctx = await adaptiveContext(userId, requestId);
       const job = await services.generationJobs.enqueue({ userId, blueprintId, idempotencyKey });
-      const completed = await services.generationJobs.run(job.id, ctx);
-      const paper = completed.paperId ? await services.orchestrator.getPaper(completed.paperId) : null;
-      return { job: completed, paper };
+      // A retryable generation failure leaves the job QUEUED. Drive those retries
+      // inside this request instead of returning a QUEUED job the client polls
+      // forever (the status endpoint is read-only). Bounded to the service's
+      // own attempt budget plus one safety iteration.
+      let current = job;
+      for (let attempt = 0; attempt < 3 && current.status === "QUEUED"; attempt += 1) {
+        current = await services.generationJobs.run(current.id, ctx);
+      }
+      const paper = current.paperId ? await services.orchestrator.getPaper(current.paperId) : null;
+      return { job: current, paper };
     },
   });
 }

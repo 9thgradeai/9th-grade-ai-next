@@ -54,7 +54,13 @@ export function createQuestionGenerationService(
   options: CreateQuestionGenerationServiceOptions,
 ): QuestionGenerationService {
   const batchSize = Math.min(10, Math.max(5, options.batchSize ?? 5));
-  const maxAttempts = options.maxRepairAttempts ?? 2;
+  // Each round generates a fresh, reliable 5-question batch (the provider is
+  // materially less likely to return an empty response at that token budget).
+  // Every pending position reads the candidate at its own index, so a rejected
+  // candidate never steals the next position's slot; the next round supplies
+  // genuinely new alternatives for every still-unresolved position.
+  const maxAttempts = options.maxRepairAttempts ?? 4;
+  const rounds = maxAttempts;
 
   function fail(message: string, metadata: Record<string, unknown> = {}): never {
     throw adaptiveError("ADAPTIVE_VALIDATION_FAILED", message, {
@@ -161,43 +167,48 @@ export function createQuestionGenerationService(
         const chunk = group.slice(offset, offset + batchSize);
         const first = chunk[0];
         const instructions = specialists.instructions(first.subjectId, first.language, first.difficulty, profile.id);
-        const result = await ctx.ports.ai.generate({
-          profileId: profile.id,
-          profileVersion: profile.version,
-          subjectId: first.subjectId,
-          topicPath: first.topicPath,
-          ...(first.subtopicPath ? { subtopicPath: first.subtopicPath } : {}),
-          language: first.language,
-          difficulty: first.difficulty,
-          // A short final chunk still uses a compliant batch; unused output is discarded.
-          count: Math.max(batchSize, chunk.length),
-          sourceType: "ORIGINAL",
-          instructions,
-          requestId: ctx.requestId,
-          userId: ctx.userId,
-        });
-        telemetry.push({
-          provider: result.provider,
-          model: result.model,
-          promptVersion: result.promptVersion,
-          mock: result.questions.some((question) => question.provenance.generation?.mock === true),
-          batches: 1,
-          questions: chunk.length,
-          inputTokens: result.usage.inputTokens,
-          outputTokens: result.usage.outputTokens,
-          costUsd: result.usage.costUsd,
-          durationMs: result.durationMs,
-        });
+        const pending = new Map<number, SelectedQuestion>(
+          chunk.map((item) => [item.position, item]),
+        );
+        const resolved: Array<{
+          item: SelectedQuestion;
+          chosen: GeneratedQuestion;
+          verifiedOption: OptionKey;
+        }> = [];
 
-        for (let index = 0; index < chunk.length; index += 1) {
-          const item = chunk[index];
-          const subjectName = profile.subjects.find((subject) => subject.subjectId === item.subjectId)?.nameEn ?? item.subjectId;
-          let chosen: GeneratedQuestion | null = null;
-          let verifiedOption: OptionKey | null = null;
+        for (let round = 0; round < rounds && pending.size > 0; round += 1) {
+          const result = await ctx.ports.ai.generate({
+            profileId: profile.id,
+            profileVersion: profile.version,
+            subjectId: first.subjectId,
+            topicPath: first.topicPath,
+            ...(first.subtopicPath ? { subtopicPath: first.subtopicPath } : {}),
+            language: first.language,
+            difficulty: first.difficulty,
+            // A fresh, reliable batch each round; index maps to its own position.
+            count: batchSize,
+            sourceType: "ORIGINAL",
+            instructions,
+            requestId: ctx.requestId,
+            userId: ctx.userId,
+          });
+          telemetry.push({
+            provider: result.provider,
+            model: result.model,
+            promptVersion: result.promptVersion,
+            mock: result.questions.some((question) => question.provenance.generation?.mock === true),
+            batches: 1,
+            questions: pending.size,
+            inputTokens: result.usage.inputTokens,
+            outputTokens: result.usage.outputTokens,
+            costUsd: result.usage.costUsd,
+            durationMs: result.durationMs,
+          });
 
-          for (let attempt = 0; attempt < maxAttempts && !chosen; attempt += 1) {
-            const candidate = result.questions[index + attempt];
-            if (!candidate) break;
+          for (const item of [...pending.values()]) {
+            const index = chunk.indexOf(item);
+            const candidate = result.questions[index];
+            if (!candidate) continue;
             const duplicate = await options.duplicateGate.check({
               questionText: candidate.questionText,
               options: candidate.options,
@@ -223,18 +234,23 @@ export function createQuestionGenerationService(
                 : undefined,
             });
             if (!verification.accepted || !verification.correctOption) continue;
-            chosen = candidate;
-            verifiedOption = verification.correctOption;
+            resolved.push({ item, chosen: candidate, verifiedOption: verification.correctOption });
+            pending.delete(item.position);
           }
+        }
 
-          if (!chosen || !verifiedOption) {
-            fail("Generated question failed independent verification or duplicate checks.", {
-              subjectId: item.subjectId,
-              topicPath: item.topicPath,
-              position: item.position,
-            });
-          }
+        if (pending.size > 0) {
+          fail("Generated question failed independent verification or duplicate checks.", {
+            subjectId: first.subjectId,
+            topicPath: first.topicPath,
+            positions: [...pending.keys()].sort((a, b) => a - b),
+          });
+        }
 
+        for (const { item, chosen, verifiedOption } of resolved.sort(
+          (a, b) => a.item.position - b.item.position,
+        )) {
+          const subjectName = profile.subjects.find((subject) => subject.subjectId === item.subjectId)?.nameEn ?? item.subjectId;
           const questionFp = options.identity.fingerprint(chosen.questionText, chosen.options);
           remember(chosen.questionText, chosen.options, item.subjectId, item.topicPath);
           candidateQuestions.push({

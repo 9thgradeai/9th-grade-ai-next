@@ -1,5 +1,5 @@
 import { createDefaultAdaptiveServices } from "~backend/services/adaptive-exam/orchestrator-factory";
-import { runAdaptiveRoute } from "../../_shared";
+import { adaptiveContext, runAdaptiveRoute } from "../../_shared";
 
 export async function GET(
   request: Request,
@@ -8,10 +8,16 @@ export async function GET(
   const { jobId } = await params;
   return runAdaptiveRoute(request, {
     bucket: "adaptive-job-status",
-    handler: async ({ userId }) => {
+    handler: async ({ userId, requestId }) => {
       const services = await createDefaultAdaptiveServices();
-      const job = await services.generationJobs.get(jobId, userId);
+      let job = await services.generationJobs.get(jobId, userId);
       if (!job) return { job: null };
+      // Recover jobs left QUEUED by a previous request that timed out before its
+      // retry ran. Without this, the status poll can wait forever on a job no
+      // running request is driving.
+      if (job.status === "QUEUED") {
+        job = await services.generationJobs.run(job.id, await adaptiveContext(userId, requestId));
+      }
       return { job };
     },
   });

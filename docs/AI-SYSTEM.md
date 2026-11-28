@@ -216,6 +216,14 @@ agreed answers enter `SecureAnswerKey`; disagreements produce `DISPUTED` questio
 that are replaced or cause the paper job to fail. Mock-provider output is always
 labelled `source: "mock"` and cannot satisfy verified answer requirements.
 
+When a generated candidate is disputed (or rejected by the duplicate gate), the
+repair loop issues a **fresh 5-question batch** and retries only the unresolved
+positions, each reading the candidate at its own index. A rejected candidate
+never consumes the next position's slot, and a disagreement cannot cascade into
+a failed paper. The loop is bounded (4 rounds per position) and fails loud with
+the unresolved positions when no candidate passes. Keeping each call at five
+questions also stays within the provider's reliable output-token budget.
+
 `generation-job.ts` persists the `prepare → select → generate → verify → dedupe →
 assemble → persist` stages as real counts/state so a serverless timeout can resume
 without reissuing a completed batch. Provider, model, prompt version, token
@@ -225,7 +233,13 @@ question's provenance; `adaptive-generation-telemetry.ts` appends one shared
 and the orchestrator writes a redacted `QUESTIONS_GENERATED` audit event. The job
 stores a telemetry rollup derived only from immutable paper provenance, alongside
 stage/progress/attempt/error state; no prompt, answer or secret is sent to the
-browser. The
+browser. A retryable failure resets `progress` to `0` and clears any partially
+recorded `paperId`/telemetry, so a `QUEUED` job never shows a stale
+`prepare — 2/7` marker from the failed attempt. The `generate-paper` route runs
+`QUEUED` jobs again inside the request up to the service's bounded attempt
+budget, and the job-status route also drives a still-`QUEUED` job once; a client
+poll can therefore never wait forever on a job no request is executing. Terminal
+`FAILED` jobs surface their error to the UI instead of hanging. The
 admin live-import flow reuses the same verification port: live-bank rows stay
 `SOURCE_CLAIMED`/`UNVERIFIED` and `eligibleForPyq=false` until independent
 agreement, after which `verifiedAnswer`, `verification="CROSS_CHECKED"` and PYQ
