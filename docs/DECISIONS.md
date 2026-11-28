@@ -1334,3 +1334,28 @@ Grammar **সমাস** folder file (`database/data/ques/বাংলা ভা
   telemetry column, and the `adaptive-exam` tab was added to the 20-tab Playwright baseline; the
   staged real-provider exit runs and production/live Vercel verification are still required before
   claiming full production readiness.
+
+## ADR-078 — Vercel AI Gateway for Adaptive Exam generation (2026-11-29)
+- **Status**: Accepted.
+- **Context**: Groq's free key hit its daily token cap during staged Adaptive Exam runs, blocking
+  verified paper generation. Vercel AI Gateway exposes a flat, OpenAI-compatible REST endpoint and
+  lists `nvidia/nemotron-3.5-lightning-free` at zero token cost. The project already depends on
+  `@ai-sdk/groq`, which talks OpenAI-compatible chat completions, so no new package is needed.
+- **Decision**:
+  1. Add a `gateway` provider (`backend/ai/providers/gateway.ts`) built on the existing
+     `@ai-sdk/groq` client with `AI_GATEWAY_BASE_URL` (default `https://ai-gateway.vercel.sh/v1`)
+     and `AI_GATEWAY_API_KEY`. It records the real provider/model names and per-model catalog pricing
+     (zero for the free Nemotron model).
+  2. Scope it to the two Adaptive Exam tasks only: when the key is present, `question_generation`
+     and `exam_generation` lead with `gateway`; every other AI surface keeps its prior provider
+     order. This avoids silently changing Tutor/Solver/default behavior.
+  3. Keep verification independent at the model level: generation uses `AI_GATEWAY_MODEL`
+     (`nvidia/nemotron-3.5-lightning-free`), the solver uses `AI_GATEWAY_SOLVER_MODEL`
+     (`openai/gpt-oss-20b`). Both are recorded on provenance; mock output still cannot verify answers.
+  4. Store the key only in gitignored `.env.local` and Vercel environment variables — never in git.
+- **Rationale**: A configuration-only model swap preserves the provider seam, the verification gate,
+  and honest provenance. No dependency, schema, or API change was needed.
+- **Consequences**: Vercel requires a valid credit card on the team before the gateway will serve
+  requests, including for zero-priced models; until then the gateway returns
+  `403 customer_verification_required` and the existing Groq/mock failover applies. Provider/model
+  resolution is covered by `tests/unit/backend/ai-gateway.test.ts`.

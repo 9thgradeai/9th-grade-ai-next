@@ -3,7 +3,7 @@
 
 import type { AIMessageInput } from "../types";
 
-export type LLMProviderName = "groq" | "anthropic" | "mock";
+export type LLMProviderName = "groq" | "anthropic" | "gateway" | "mock";
 
 export type LLMImageInput = {
   type: "image";

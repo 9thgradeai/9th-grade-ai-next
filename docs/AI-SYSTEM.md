@@ -23,9 +23,18 @@ Model resolution is task-driven via `resolveModel(task, { image })`:
 | Solver (image/vision) | Anthropic | — | Mock |
 
 - **Groq** (`@ai-sdk/groq`) — fast, free-tier, open-source models. Requires `GROQ_API_KEY`.
+- **Vercel AI Gateway** (`gateway`) — OpenAI-compatible gateway at
+  `https://ai-gateway.vercel.sh/v1` (override with `AI_GATEWAY_BASE_URL`). Requires
+  `AI_GATEWAY_API_KEY`. Used for Adaptive Exam generation/verification when the key
+  is present. Vercel requires a valid payment method on the team before the gateway
+  serves requests, even for models priced at zero; a `403 customer_verification_required`
+  response means billing setup is still pending, not a bad model ID.
 - **Anthropic** (`@ai-sdk/anthropic`) — reasoning + vision. Requires `ANTHROPIC_API_KEY`.
 - **Mock** — deterministic, clearly-labelled (`source: "mock"`) fallback when no key is set. Never fakes live data.
-- Model names are env-overridable: `AI_GROQ_MODEL`, `AI_ANTHROPIC_MODEL`.
+- Model names are env-overridable: `AI_GROQ_MODEL`, `AI_ANTHROPIC_MODEL`,
+  `AI_GATEWAY_MODEL` (default `nvidia/nemotron-3.5-lightning-free`),
+  `AI_GATEWAY_SOLVER_MODEL` (default `openai/gpt-oss-20b`, used only by the
+  independent answer solver).
 
 ## Endpoints
 
@@ -208,6 +217,14 @@ task, failover, retry, circuit breaker, usage telemetry). Requests are batched
 difficulty, evidence snippets and forbidden duplicate fingerprints. Output is
 parsed with a strict schema; `provider`, `model`, `promptVersion` and token usage
 are recorded on every question's provenance.
+
+When `AI_GATEWAY_API_KEY` is configured, the `question_generation` and
+`exam_generation` tasks lead with the `gateway` provider (other AI surfaces keep
+their existing provider order). Generation uses `AI_GATEWAY_MODEL` — by default
+`nvidia/nemotron-3.5-lightning-free` — while the independent solver uses the
+different `AI_GATEWAY_SOLVER_MODEL` so the generator's claimed answer is never
+verified by the same model. Both names are recorded verbatim in question
+provenance; no mock fallback can satisfy a verified answer.
 
 `answer-verification-engine.ts` asks an independent solver without the generator
 answer, then applies deterministic structural/math/evidence checks. Current-affairs

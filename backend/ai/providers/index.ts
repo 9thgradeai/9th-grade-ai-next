@@ -9,6 +9,7 @@ export {
   reportProviderOutcome,
 } from "./registry";
 export type { ModelSelection } from "./registry";
+export { GatewayProvider, gatewayModel, gatewaySolverModel, isGatewayConfigured } from "./gateway";
 export {
   type LLMProvider,
   type LLMProviderName,

@@ -105,7 +105,7 @@ The product itself ships an agentic study coach. Architecture summary (details i
 | Agent loop | `backend/ai/agent/loop.ts` | Bounded multi-step loop (`MAX_AGENT_STEPS` = 8, `backend/ai/agent/prompt.ts`) |
 | Checkpointing / persistence | `backend/ai/agent/checkpoint.ts`, `persistence.ts` | Crash-safe resume of agent state |
 | Prompt | `backend/ai/agent/prompt.ts` | System prompt assembly |
-| Provider registry | `backend/ai/providers/` (groq, anthropic, mock) | Model swap point |
+| Provider registry | `backend/ai/providers/` (groq, gateway, anthropic, mock) | Model swap point |
 | Model router | `backend/ai/router/` | Tier routing (`AI_MODEL_PRIMARY`, `AI_MODEL_FAST`, task tiers) |
 | Orchestration | `backend/ai/orchestration/` | Task sequencing across AI services |
 | Endpoint | `app/api/ai/agent` | HTTP surface; mock fallback when unkeyed |

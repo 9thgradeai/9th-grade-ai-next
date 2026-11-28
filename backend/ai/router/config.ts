@@ -9,7 +9,7 @@
 
 import "server-only";
 
-export type AIProviderName = "groq" | "anthropic";
+export type AIProviderName = "groq" | "anthropic" | "gateway";
 export type AITier = "fast" | "primary";
 
 export const AI_CONFIG = {
@@ -35,6 +35,7 @@ export function resolveModelName(provider: AIProviderName, tier: AITier): string
   const global = tier === "primary" ? AI_CONFIG.modelPrimary : AI_CONFIG.modelFast;
   if (global) return global;
   if (provider === "groq") return process.env.AI_GROQ_MODEL ?? "openai/gpt-oss-120b";
+  if (provider === "gateway") return process.env.AI_GATEWAY_MODEL || "nvidia/nemotron-3.5-lightning-free";
   return process.env.AI_ANTHROPIC_MODEL ?? "claude-sonnet-4-6";
 }
 

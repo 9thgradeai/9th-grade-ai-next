@@ -44,7 +44,7 @@ export function candidateOrder(opts: {
   const forced = AI_CONFIG.provider;
 
   if (forced) {
-    if (image && forced === "groq") return ["anthropic", "mock"];
+    if (image && forced !== "anthropic") return ["anthropic", "mock"];
     const other: LLMProviderName = forced === "groq" ? "anthropic" : "groq";
     return [forced, other, "mock"];
   }

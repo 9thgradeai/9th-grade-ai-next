@@ -16,6 +16,7 @@ import type { AITask } from "../types";
 import { isCircuitClosed, recordSuccess, recordFailure, type CircuitBreakerConfig } from "../infrastructure/circuit-breaker";
 import { recordProviderFailover } from "../infrastructure/metrics";
 import { GroqProvider, isGroqConfigured, getExplainApiKey, isExplainGroqConfigured } from "./groq";
+import { GatewayProvider, isGatewayConfigured, gatewaySolverModel } from "./gateway";
 import { AnthropicProvider, isAnthropicConfigured } from "./anthropic";
 import { MockProvider } from "./mock";
 import type { LLMProvider, LLMProviderName } from "./types";
@@ -31,6 +32,9 @@ function getProvider(name: LLMProviderName, seed: string, apiKeyOverride?: strin
   switch (name) {
     case "groq":
       provider = new GroqProvider((apiKeyOverride ?? process.env.GROQ_API_KEY) as string, seed);
+      break;
+    case "gateway":
+      provider = new GatewayProvider(process.env.AI_GATEWAY_API_KEY as string, seed);
       break;
     case "anthropic":
       provider = new AnthropicProvider(process.env.ANTHROPIC_API_KEY as string, seed);
@@ -66,7 +70,8 @@ function buildSelections(
       out.push({ provider: getProvider("mock", mockTask), name: "mock" });
       break;
     }
-    const configured = name === "groq" ? isGroqConfigured() : isAnthropicConfigured();
+    const configured =
+      name === "groq" ? isGroqConfigured() : name === "gateway" ? isGatewayConfigured() : isAnthropicConfigured();
     if (!configured) continue;
     // Circuit breaker: skip providers whose circuit is OPEN
     if (!isCircuitClosed(name)) continue;
@@ -176,9 +181,20 @@ export function resolveCandidatesForModelTask(
   opts?: { image?: boolean },
 ): ModelSelection[] {
   const { image = false } = opts ?? {};
-  const order = candidateOrder({ image });
+  let order = candidateOrder({ image });
+  // Adaptive Exam only: when a gateway key is present, lead with the Vercel AI
+  // Gateway for generation and verification. Other AI surfaces keep their
+  // existing provider order.
+  if (!image && (task === "question_generation" || task === "exam_generation") && isGatewayConfigured()) {
+    order = ["gateway", ...order.filter((name) => name !== "gateway")];
+  }
   const tier = tierForTask(task);
-  return buildSelections(order, (provider) => resolveModelName(provider, tier), "agent");
+  const modelFor = (provider: Exclude<LLMProviderName, "mock">): string => {
+    // Independent solver must not reuse the generator's model.
+    if (provider === "gateway" && task === "exam_generation") return gatewaySolverModel();
+    return resolveModelName(provider, tier);
+  };
+  return buildSelections(order, modelFor, "agent");
 }
 
 /**
