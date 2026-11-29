@@ -29,6 +29,9 @@ import { createPracticeSession, createMockExam } from "./session";
 import { recommendNextAction } from "./planner";
 import { analyzeMyMistakes } from "./mistakes";
 import { createStudyTaskTool } from "./study";
+import { getPracticeQuestionCounts as getPracticeCounts } from "./practice-counts";
+import { getExamBlueprint as getExamBp } from "./exam-blueprint";
+import { getSyllabusWithCounts as getSyllaEnhanced } from "./syllabus-enhanced";
 import { log } from "~backend/infrastructure/observability/logger";
 
 const REGISTRY: ToolDefinition[] = [
@@ -50,6 +53,9 @@ const REGISTRY: ToolDefinition[] = [
   createMockExam,
   analyzeMyMistakes,
   createStudyTaskTool,
+  getPracticeCounts,
+  getExamBp,
+  getSyllaEnhanced,
 ];
 
 const BY_NAME = new Map(REGISTRY.map((t) => [t.name, t]));
