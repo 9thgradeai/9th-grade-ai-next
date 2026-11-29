@@ -997,7 +997,7 @@ export default function PracticeTab() {
             >
               {/* Sticky session bar, progress rail + palette + timer stay pinned
                   while the stem/options scroll (overscroll-contain stops chain). */}
-              <div className="sticky top-0 z-[var(--z-sticky)] border-b backdrop-blur-md" style={{ borderColor: "var(--dashboard-border-muted)", background: "color-mix(in srgb, var(--dashboard-surface-muted) 88%, transparent)" }}>
+              <div className="border-b backdrop-blur-md" style={{ borderColor: "var(--dashboard-border-muted)", background: "color-mix(in srgb, var(--dashboard-surface-muted) 88%, transparent)" }}>
                 <div className="px-4 sm:px-5 pt-3 pb-2 flex items-center justify-between gap-2">
                   <div className="flex items-center gap-2 min-w-0">
                     <BookOpen className="w-4 h-4 flex-shrink-0" style={{ color: "var(--dashboard-primary)" }} aria-hidden="true" />

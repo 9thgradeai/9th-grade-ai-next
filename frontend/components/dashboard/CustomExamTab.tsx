@@ -945,7 +945,7 @@ export default function CustomExamTab() {
         {/* Question palette (jump navigation), shared pattern with quick
             practice: current/answered/unanswered distinguishable by label +
             legend, never color alone. */}
-        <div className="glass-card rounded-2xl border border-terminal-border p-3 lg:sticky lg:top-24">
+        <div className="glass-card rounded-2xl border border-terminal-border p-3">
           <div className="flex items-center justify-between gap-2 mb-2 flex-wrap">
             <div className="flex items-center gap-2">
               <CircleDashed className="w-3.5 h-3.5 text-[var(--dashboard-primary)]" aria-hidden="true" />
