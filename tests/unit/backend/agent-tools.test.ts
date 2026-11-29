@@ -5,9 +5,10 @@ import type { ToolDefinition, ToolContext } from "~backend/ai/tools/types";
 const ctx: ToolContext = { userId: "tool-test-user" };
 
 describe("agent tool registry", () => {
-  it("registers the 18 tools (read + coach write tools)", () => {
+  it("registers all tools (read + coach write tools)", () => {
     const tools = getTools();
-    expect(tools.length).toBe(18);
+    // 18 original tools + 3 new Stage 2 tools
+    expect(tools.length).toBe(21);
     const names = tools.map((t) => t.name);
     expect(names).toContain("get_my_profile");
     expect(names).toContain("get_my_mastery");
@@ -21,6 +22,10 @@ describe("agent tool registry", () => {
     expect(names).toContain("create_mock_exam");
     expect(names).toContain("analyze_my_mistakes");
     expect(names).toContain("create_study_task");
+    // 3 new Stage 2 tools
+    expect(names).toContain("get_practice_question_counts");
+    expect(names).toContain("get_exam_blueprint");
+    expect(names).toContain("get_syllabus_with_counts");
     for (const t of tools) {
       expect(t.execute).toBeInstanceOf(Function);
       expect(t.validateInput).toBeInstanceOf(Function);
