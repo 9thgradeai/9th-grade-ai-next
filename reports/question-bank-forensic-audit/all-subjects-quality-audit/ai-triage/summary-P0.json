@@ -1,0 +1,10 @@
+{
+  "queue": "P0",
+  "model": "openai/gpt-oss-20b",
+  "promptVersion": "all-subjects-v1.0.0",
+  "selectedRows": 1345,
+  "plannedBatches": 3,
+  "completedBatches": 3,
+  "failedBatches": 0,
+  "completedIdsScanned": 24
+}

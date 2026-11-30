@@ -7,6 +7,7 @@
 
 import type { SolverResult } from "../types";
 import { normalizeMathContent } from "@/lib/math/canonical-math";
+import { filterMcqQuality } from "../../../scripts/qb-forensics/question-quality";
 
 /** Normalize one AI text field through the canonical math pipeline. */
 function canonMath(s: string, field: string): string {
@@ -149,7 +150,7 @@ function asDifficulty(value: unknown): GeneratedMockQuestion["difficulty"] {
 /** Normalize a raw model response into a valid GeneratedMockTest. */
 export function validateMockTestOutput(raw: string, fallback: string, count = 10): GeneratedMockTest {
   const parsed = parseJsonObject(raw);
-  const questions: GeneratedMockQuestion[] = [];
+  const candidates: GeneratedMockQuestion[] = [];
   const rawQuestions = parsed && Array.isArray(parsed.questions) ? parsed.questions : [];
   for (const q of rawQuestions) {
     if (typeof q !== "object" || q === null) continue;
@@ -158,10 +159,12 @@ export function validateMockTestOutput(raw: string, fallback: string, count = 10
     if (!question) continue;
     const options = asStringArrayOfObjects(obj.options).slice(0, 4);
     if (options.length < 2) continue;
-    const answer = asString(obj.answer, options[0].id);
-    if (!options.some((o) => o.id === answer)) continue;
-    questions.push({
-      id: asString(obj.id, `q${questions.length + 1}`),
+    // Never invent an answer key. A model that omits or blanks `answer` must
+    // have that question dropped, not silently defaulted to the first option.
+    const answer = typeof obj.answer === "string" ? obj.answer.trim() : "";
+    if (!answer || !options.some((o) => o.id === answer)) continue;
+    candidates.push({
+      id: asString(obj.id, `q${candidates.length + 1}`),
       question: canonMath(question, "question"),
       options: options.map((o) => ({ id: o.id, text: canonMath(o.text, "option") })),
       answer,
@@ -170,6 +173,21 @@ export function validateMockTestOutput(raw: string, fallback: string, count = 10
       difficulty: asDifficulty(obj.difficulty),
     });
   }
+
+  // Generation quality gate: model output must satisfy the same MCQ policy as
+  // imported bank rows. Answer IDs are resolved to option text before gating so
+  // a bare "A" cannot pass; rejected items are dropped, never persisted.
+  const { accepted: questions } = filterMcqQuality(
+    candidates,
+    (q) => ({
+      question: q.question,
+      options: q.options.map((o) => o.text),
+      correctAnswer: q.options.find((o) => o.id === q.answer)?.text ?? "",
+      explanation: q.explanation,
+    }),
+    (q) => ({ source: "generation", id: q.id }),
+  );
+
   if (questions.length === 0) {
     return { title: "Mock Test", questions: [], source: "ai" };
   }

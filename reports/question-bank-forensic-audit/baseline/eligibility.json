@@ -1,0 +1,8 @@
+{
+  "excludedSubjectIds": [
+    602,
+    4959
+  ],
+  "rule": "Include a row only when Bengali Unicode U+0980-U+09FF appears in question, options, correctAnswer, correctAnswers, or explanation; exclude the separately audited English subject banks 602 and 4959.",
+  "regex": "[\\u0980-\\u09FF]"
+}

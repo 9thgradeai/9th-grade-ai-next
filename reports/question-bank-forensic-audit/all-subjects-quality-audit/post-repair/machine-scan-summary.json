@@ -1,0 +1,38 @@
+{
+  "generatedAt": "2026-11-30T13:26:29.414Z",
+  "rowsScanned": 51272,
+  "gateVerdicts": {
+    "ACCEPT": 49744,
+    "REJECT": 1528
+  },
+  "rowsWithGateFindings": 1808,
+  "gateIssueCounts": {
+    "ANSWER_MISMATCH": 1171,
+    "BARE_LETTER_ANSWER": 936,
+    "DUPLICATE_OPTION": 179,
+    "EMBEDDED_QA_BLOCK": 3209,
+    "EMPTY_OPTION": 195,
+    "EMPTY_QUESTION": 36,
+    "EXPLANATION_SCAFFOLD": 25,
+    "FOREIGN_SCRIPT": 3,
+    "MATH_KATEX_ERROR": 11,
+    "MATH_LITERAL_LATEX": 299,
+    "MATH_UNBALANCED_DOLLAR": 57,
+    "OPTION_MARKER_LEAK": 4,
+    "QUESTION_SCAFFOLD": 4,
+    "VISUAL_ORDER_BANGLA": 271,
+    "WRONG_OPTION_COUNT": 10
+  },
+  "findingRowsByReport": {
+    "answer": 2107,
+    "structural": 3662,
+    "math": 15567,
+    "english": 5527,
+    "bangla": 937,
+    "academic": 58421,
+    "factual": 0,
+    "unicode": 274,
+    "quality": 6739
+  },
+  "note": "Post-repair deterministic scan. Evidence-backed repairs were applied before this scan (REPAIR-APPLY-LOG.jsonl); deterministic findings remain evidence only, not academic verification."
+}

@@ -78,6 +78,12 @@ paths = [
     # (md5 hashes of question source text), not credentials. These artifacts
     # are checksum-manifested evidence and are never deployed or used for auth.
     '''(?:^|/)reports/english-question-bank-audit/''',
+    # 9th-grade-ai project allowlist ---- non-English/all-subjects forensic audit
+    # evidence: generated JSONL/SQL snapshots contain high-entropy sourceKey
+    # values (md5 hashes of question source text, not credentials) and the
+    # literal field name "correctAnswer" (matched by a LinkedIn rule). These
+    # are checksum-manifested, never deployed and never used for auth.
+    '''(?:^|/)reports/question-bank-forensic-audit/''',
 ]
 regexes = [
     '''(?i)^true|false|null$''',

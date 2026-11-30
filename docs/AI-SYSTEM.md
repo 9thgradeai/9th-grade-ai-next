@@ -138,6 +138,7 @@ Failures (missing `GROQ_API_KEY` → `CA_NO_PROVIDER`, both web-research paths e
 
 - **Input** (`backend/ai/schemas.ts`): dependency-free validators. Chat requests need ≥1 user message, valid roles (`user`/`assistant`/`system`), length caps (`MAX_AI_INPUT_CHARS`), solver needs `text` or `imageBase64` (image ≤ 5MB → `413`). The tutor route accepts an optional `imageBase64` too: an image-only question is still valid (placeholder `[Image question]` body), the payload is attached under `images[]` with `provider.supportsVision`, and the image flag forces a vision-capable provider via `withFailover(task, { image: true })`.
 - **Output** (`backend/ai/validation/outputs.ts`): model output is never trusted blindly. JSON is parsed + normalized (`parseJsonObject`, `validateSolverOutput`); assistant actions are validated against a whitelist; replies are sanitized and clamped.
+- **Generated MCQ quality gate** (`scripts/qb-forensics/question-quality.ts`): wraps the repository's canonical `scanMca` gate so AI-generated mock-test questions and daily current-affairs MCQs are filtered before publication. A generated question with a missing or blank answer key is dropped — never defaulted to the first option. `mock` results still label their source honestly. See `reports/question-bank-forensic-audit/reports/QUALITY-GATES.md`.
 - **AI Safety**: LLM output is never used for authorization, validation, or security decisions.
 
 ## Rate Limits (`backend/rate-limit.ts`)

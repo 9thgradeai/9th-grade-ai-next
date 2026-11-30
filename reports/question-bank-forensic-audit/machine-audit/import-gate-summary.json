@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-11-30T08:06:07.774Z",
+  "rows": 31135,
+  "accept": 30760,
+  "reject": 375,
+  "issueCounts": {
+    "WARN:MATH_UNBALANCED_DOLLAR": 14,
+    "FATAL:MATH_LITERAL_LATEX": 56,
+    "FATAL:DUPLICATE_OPTION": 53,
+    "FATAL:ANSWER_MISMATCH": 237,
+    "FATAL:MATH_KATEX_ERROR": 4,
+    "WARN:VISUAL_ORDER_BANGLA": 271,
+    "WARN:NON_NFC": 748,
+    "FATAL:EMBEDDED_QA_BLOCK": 1,
+    "FATAL:WRONG_OPTION_COUNT": 10,
+    "FATAL:FOREIGN_SCRIPT": 3,
+    "FATAL:EMPTY_OPTION": 195,
+    "FATAL:EMPTY_QUESTION": 30,
+    "FATAL:EXPLANATION_SCAFFOLD": 6,
+    "FATAL:QUESTION_SCAFFOLD": 1,
+    "FATAL:OPTION_MARKER_LEAK": 4
+  },
+  "note": "scanMca is the repository's deterministic import gate; it does not establish factual truth."
+}

@@ -1,0 +1,9 @@
+queue,batch,questionIds,error,attempts,lastFailedAt
+P0,4,"41655;41670;41674;41777;41805;41842;41992;42088","Error: HTTP 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details." "type":"invalid_request_error" "code":"json_validate_failed" "failed_generation":""}} ",6,"2026-11-30T12:34:33.173Z"
+P0,6,"49029;49030;49031;49032;49034;49047;49050;59025","Error: undefined",6,"2026-11-30T12:34:57.015Z"
+P0,16,"61782;61857;62061;62111;62671;83013;83014;83015","Error: undefined",6,"2026-11-30T12:39:27.610Z"
+P0,19,"41655;41670;41674;41777;41805;41842;41992;42088","Error: Expected 8 results  received 5",6,"2026-11-30T13:26:20.874Z"
+P0,22,"83056;83057;83058;83059;83060;83061;83062;83063","Error: undefined",6,"2026-11-30T13:27:19.960Z"
+P0,22,"41655;41670;41674;41777;41805;41842;41992;42088","Error: HTTP 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details." "type":"invalid_request_error" "code":"json_validate_failed" "failed_generation":""}} ",3,"2026-11-30T13:31:33.584Z"
+P0,29,"41805;41842;41992;42088","Error: HTTP 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details." "type":"invalid_request_error" "code":"json_validate_failed" "failed_generation":"max completion tokens reached before generating a valid document"}} ",4,"2026-11-30T14:03:33.004Z"
+P0,28,"41655;41670;41674;41777","Error: HTTP 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details." "type":"invalid_request_error" "code":"json_validate_failed" "failed_generation":""}} ",4,"2026-11-30T14:03:33.219Z"

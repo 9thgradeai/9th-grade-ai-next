@@ -41,6 +41,12 @@ tsconfig.tsbuildinfo
 .env*
 coverage/
 
+# All-subjects audit: full 51,272-row snapshots exceed GitHub's 100 MB
+# per-file limit. Deterministic gzip copies are committed instead; the raw
+# files remain available locally and are reproducible from the database.
+reports/question-bank-forensic-audit/all-subjects-quality-audit/inventory-full.json
+reports/question-bank-forensic-audit/all-subjects-quality-audit/post-repair/inventory-full.json
+
 # QB forensics generated artifacts (reproducible via the CLI)
 scripts/qb-forensics/artifacts/
 scripts/qb-audit/backups/

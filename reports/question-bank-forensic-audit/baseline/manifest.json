@@ -1,0 +1,31 @@
+{
+  "capturedAt": "2026-11-30T07:44:47.313Z",
+  "algorithm": "sha256",
+  "source": "Neon production database via DATABASE_URL",
+  "files": {
+    "questions.jsonl": {
+      "sha256": "16d47887f671000754c07c81d2d2d542190e7ba612bb6ff554f56df1f73ba097",
+      "bytes": 49256732
+    },
+    "counts.json": {
+      "sha256": "67da711800cbfb0882e53d713e85ab8876e42fdf37f2da05b22f6de91f0002f3",
+      "bytes": 9933
+    },
+    "ineligible-questions.csv": {
+      "sha256": "ba9aad834a5cf17789bb238f1c708b5b21dbad6a660d7ba1ada14708e98ae475",
+      "bytes": 1516614
+    },
+    "rollback.sql": {
+      "sha256": "651a879c175747adcb987d8e07822584d43dc798e231dcffd678e2cbfea2b7d3",
+      "bytes": 49265850
+    },
+    "eligibility.json": {
+      "sha256": "57d043dc328dcecba8440c87732f04d3f096c83d2d3bfa155acc95c1a17b5ee3",
+      "bytes": 295
+    }
+  },
+  "backup": {
+    "path": "reports/question-bank-forensic-audit/backup/pre-audit-full-db.dump",
+    "sha256": "9583e5bf2bc0b3e39f31b0fb0383a3369e5ac6752af18f05bcbec488dd15bd80"
+  }
+}

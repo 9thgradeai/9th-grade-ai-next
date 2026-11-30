@@ -16,6 +16,7 @@ import { createGroq } from "@ai-sdk/groq";
 import { z } from "zod";
 import { AppError } from "~backend/errors";
 import { log } from "~backend/infrastructure/observability/logger";
+import { filterMcqQuality } from "../../scripts/qb-forensics/question-quality";
 
 const TAVILY_URL = "https://api.tavily.com/search";
 const SEARCH_TIMEOUT_MS = 12_000;
@@ -309,7 +310,21 @@ export function enforceGrounding(
     }))
     .filter((s) => s.facts.length > 0);
 
-  return { ...output, sections, citations };
+  // Generation quality gate: MCQs are persisted by publishDailyNote, so they
+  // must satisfy the same policy as imported Question rows. Convert the stored
+  // correctOption index to option text before gating.
+  const { accepted: mcqs } = filterMcqQuality(
+    output.mcqs,
+    (m) => ({
+      question: m.question,
+      options: m.options,
+      correctAnswer: m.options[m.correctOption] ?? "",
+      explanation: m.explanation,
+    }),
+    (_m, index) => ({ source: "generation", id: `mcq-${index + 1}` }),
+  );
+
+  return { ...output, sections, citations, mcqs };
 }
 
 // ── Agent entry point ───────────────────────────────────

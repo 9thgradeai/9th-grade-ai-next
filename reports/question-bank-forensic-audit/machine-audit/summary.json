@@ -1,0 +1,37 @@
+{
+  "generatedAt": "2026-11-30T07:59:03.013Z",
+  "eligibleRows": 31135,
+  "rowsWithFindings": 19815,
+  "severityCounts": {
+    "CRITICAL": 263,
+    "HIGH": 1664,
+    "MEDIUM": 17862,
+    "LOW": 26,
+    "NONE": 11320
+  },
+  "labelCounts": {
+    "DUPLICATE_CANDIDATE": 15130,
+    "DUPLICATE_WITH_CONFLICTING_ANSWER": 1207,
+    "MULTIPLE_ANSWER_KEY": 508,
+    "BARE_LETTER_ANSWER": 18,
+    "THIN_EXPLANATION": 12,
+    "EMBEDDED_ANSWER_TEXT": 13,
+    "CORRECT_ANSWER_AMBIGUOUS": 53,
+    "DUPLICATE_OPTIONS": 61,
+    "CORRECT_ANSWER_NOT_IN_OPTIONS": 233,
+    "UNICODE_NOT_NFC": 1171,
+    "SINGLE_CHOICE_HAS_MULTI_ANSWERS": 3722,
+    "EMPTY_QUESTION": 30
+  },
+  "provisionalStatusCounts": {
+    "INVALID": 263,
+    "REPAIRABLE": 611,
+    "NEEDS_HUMAN_REVIEW": 30261
+  },
+  "duplicateGroupCount": 7730,
+  "semanticQueueCounts": {
+    "critical": 799,
+    "standard": 30336
+  },
+  "verificationLimit": "Deterministic checks only; no factual/answer-key truth is claimed without semantic verification."
+}

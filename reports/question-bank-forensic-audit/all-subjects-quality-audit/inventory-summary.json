@@ -1,0 +1,70 @@
+{
+  "generatedAt": "2026-11-30T11:56:35.947Z",
+  "database": "postgresql://***@ep-empty-mouse-avz32yjd-pooler.c-11.us-east-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require",
+  "totalQuestionRows": 51272,
+  "ecosystems": {
+    "BANGLADESH_BANK": 23391,
+    "BCS": 27881
+  },
+  "subjects": {
+    "3877:General Knowledge": 132,
+    "4958:Bangla Language & Literature": 7471,
+    "4959:English Language and Literature": 6783,
+    "4960:Mathematics": 3791,
+    "4961:Analytical Skills": 755,
+    "4962:ICT": 3586,
+    "4963:Financial & Banking Knowledge": 873,
+    "601:Bangla Language & Literature": 8295,
+    "602:English Language and Literature": 4967,
+    "603:Bangladesh Affairs": 1721,
+    "604:International Affairs": 5269,
+    "605:Geography, Environment & Disaster Management": 391,
+    "606:General Science": 524,
+    "607:Computer & IT": 1348,
+    "608:Mathematical Reasoning": 3065,
+    "609:Mental Ability": 1489,
+    "610:Ethics, Values & Good Governance": 812
+  },
+  "languages": {
+    "BANGLA": 19194,
+    "BILINGUAL": 13171,
+    "ENGLISH": 18907
+  },
+  "active": {
+    "false": 1440,
+    "true": 49832
+  },
+  "auditStatus": {
+    "DUPLICATE_CANDIDATE": 14194,
+    "INVALID": 1311,
+    "NEEDS_HUMAN_REVIEW": 6246,
+    "REPAIRED": 4428,
+    "UNREVIEWED": 8387,
+    "VERIFIED_VALID": 16706
+  },
+  "questionType": {
+    "SINGLE_CHOICE": 51272
+  },
+  "difficulty": {
+    "EASY": 195,
+    "HARD": 349,
+    "MEDIUM": 50728
+  },
+  "examCategory": {
+    "Bank": 1443,
+    "BCS": 5609,
+    "UNCATEGORIZED": 44220
+  },
+  "provenance": {
+    "CURATED": 6957,
+    "NO_PAPER": 44220,
+    "UNKNOWN": 95
+  },
+  "sourceExamPresent": {
+    "ABSENT": 4550,
+    "PRESENT": 46722
+  },
+  "rowsWithAttempts": 1443,
+  "totalAttempts": 1875,
+  "inventoryCsvSha256": "395a3537bab72644aa0c3fddf40678796397cbf4e9e61087c3dd98603e8f79d7"
+}

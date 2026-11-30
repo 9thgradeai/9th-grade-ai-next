@@ -1,0 +1,31 @@
+{
+  "generatedAt": "2026-11-30T08:51:45.166Z",
+  "baselineRows": 31135,
+  "currentRows": 31135,
+  "missingIds": [],
+  "addedIds": [],
+  "changedRows": 31135,
+  "changedFieldCounts": {
+    "auditStatus": 31135,
+    "updatedAt": 31135,
+    "active": 375,
+    "question": 417,
+    "explanation": 499,
+    "correctAnswer": 131
+  },
+  "active": 30760,
+  "inactive": 375,
+  "auditStatusCounts": {
+    "DUPLICATE_CANDIDATE": 14194,
+    "NEEDS_HUMAN_REVIEW": 4760,
+    "VERIFIED_VALID": 11296,
+    "INVALID": 375,
+    "REPAIRED": 510
+  },
+  "activeByStatus": {
+    "DUPLICATE_CANDIDATE": 14194,
+    "NEEDS_HUMAN_REVIEW": 4760,
+    "VERIFIED_VALID": 11296,
+    "REPAIRED": 510
+  }
+}

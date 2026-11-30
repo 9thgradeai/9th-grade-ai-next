@@ -1,0 +1,371 @@
+{
+  "capturedAt": "2026-11-30T07:44:47.313Z",
+  "serverVersion": "PostgreSQL 18.7 (3190d2f) on aarch64-unknown-linux-gnu, compiled by gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, 64-bit",
+  "databaseHost": {
+    "host": "ep-empty-mouse-avz32yjd-pooler.c-11.us-east-1.aws.neon.tech",
+    "database": "neondb",
+    "pooled": true
+  },
+  "eligibility": {
+    "excludedSubjectIds": [
+      602,
+      4959
+    ],
+    "rule": "Include a row only when Bengali Unicode U+0980-U+09FF appears in question, options, correctAnswer, correctAnswers, or explanation; exclude the separately audited English subject banks 602 and 4959.",
+    "regex": "[\\u0980-\\u09FF]"
+  },
+  "totals": {
+    "subjectsInDatabase": 17,
+    "subjectsInScope": 15,
+    "allQuestionRows": 51272,
+    "eligibleRows": 31135,
+    "excludedEnglishSubjectRows": 11750,
+    "excludedNonBengaliRowsInScopeSubjects": 8387,
+    "activeEligible": 31135,
+    "inactiveEligible": 0
+  },
+  "englishSubjectCounts": {
+    "602": {
+      "total": 4967,
+      "active": 4422,
+      "inactive": 545
+    },
+    "4959": {
+      "total": 6783,
+      "active": 6263,
+      "inactive": 520
+    }
+  },
+  "perSubject": [
+    {
+      "subjectId": 601,
+      "nameEn": "Bangla Language & Literature",
+      "nameBn": "01_বাংলা_ভাষা_ও_সাহিত্য",
+      "ecosystemId": 1,
+      "ecosystemName": "BCS",
+      "totalRows": 8295,
+      "eligibleRows": 8295,
+      "excludedEnglishRows": 0,
+      "activeEligible": 8295,
+      "inactiveEligible": 0,
+      "auditStatusCounts": {
+        "UNREVIEWED": 8295
+      },
+      "languageFlagCounts": {
+        "question": 8281,
+        "options": 8132,
+        "correctAnswer": 8249,
+        "correctAnswers": 852,
+        "explanation": 8017
+      }
+    },
+    {
+      "subjectId": 603,
+      "nameEn": "Bangladesh Affairs",
+      "nameBn": "বাংলাদেশ বিষয়াবলি",
+      "ecosystemId": 1,
+      "ecosystemName": "BCS",
+      "totalRows": 1721,
+      "eligibleRows": 1721,
+      "excludedEnglishRows": 0,
+      "activeEligible": 1721,
+      "inactiveEligible": 0,
+      "auditStatusCounts": {
+        "UNREVIEWED": 1721
+      },
+      "languageFlagCounts": {
+        "question": 1719,
+        "options": 1664,
+        "correctAnswer": 1657,
+        "correctAnswers": 713,
+        "explanation": 1686
+      }
+    },
+    {
+      "subjectId": 604,
+      "nameEn": "International Affairs",
+      "nameBn": "আন্তর্জাতিক বিষয়াবলী",
+      "ecosystemId": 1,
+      "ecosystemName": "BCS",
+      "totalRows": 5269,
+      "eligibleRows": 5268,
+      "excludedEnglishRows": 1,
+      "activeEligible": 5268,
+      "inactiveEligible": 0,
+      "auditStatusCounts": {
+        "UNREVIEWED": 5268
+      },
+      "languageFlagCounts": {
+        "question": 5228,
+        "options": 4646,
+        "correctAnswer": 4569,
+        "correctAnswers": 592,
+        "explanation": 5258
+      }
+    },
+    {
+      "subjectId": 605,
+      "nameEn": "Geography, Environment & Disaster Management",
+      "nameBn": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
+      "ecosystemId": 1,
+      "ecosystemName": "BCS",
+      "totalRows": 391,
+      "eligibleRows": 391,
+      "excludedEnglishRows": 0,
+      "activeEligible": 391,
+      "inactiveEligible": 0,
+      "auditStatusCounts": {
+        "UNREVIEWED": 391
+      },
+      "languageFlagCounts": {
+        "question": 391,
+        "options": 389,
+        "correctAnswer": 389,
+        "correctAnswers": 135,
+        "explanation": 379
+      }
+    },
+    {
+      "subjectId": 606,
+      "nameEn": "General Science",
+      "nameBn": "সাধারণ বিজ্ঞান",
+      "ecosystemId": 1,
+      "ecosystemName": "BCS",
+      "totalRows": 524,
+      "eligibleRows": 524,
+      "excludedEnglishRows": 0,
+      "activeEligible": 524,
+      "inactiveEligible": 0,
+      "auditStatusCounts": {
+        "UNREVIEWED": 524
+      },
+      "languageFlagCounts": {
+        "question": 518,
+        "options": 499,
+        "correctAnswer": 498,
+        "correctAnswers": 442,
+        "explanation": 500
+      }
+    },
+    {
+      "subjectId": 607,
+      "nameEn": "Computer & IT",
+      "nameBn": "কম্পিউটার ও তথ্য প্রযুক্তি",
+      "ecosystemId": 1,
+      "ecosystemName": "BCS",
+      "totalRows": 1348,
+      "eligibleRows": 1348,
+      "excludedEnglishRows": 0,
+      "activeEligible": 1348,
+      "inactiveEligible": 0,
+      "auditStatusCounts": {
+        "UNREVIEWED": 1348
+      },
+      "languageFlagCounts": {
+        "question": 1345,
+        "options": 839,
+        "correctAnswer": 810,
+        "correctAnswers": 55,
+        "explanation": 1333
+      }
+    },
+    {
+      "subjectId": 608,
+      "nameEn": "Mathematical Reasoning",
+      "nameBn": "গাণিতিক যুক্তি",
+      "ecosystemId": 1,
+      "ecosystemName": "BCS",
+      "totalRows": 3065,
+      "eligibleRows": 3043,
+      "excludedEnglishRows": 22,
+      "activeEligible": 3043,
+      "inactiveEligible": 0,
+      "auditStatusCounts": {
+        "UNREVIEWED": 3043
+      },
+      "languageFlagCounts": {
+        "question": 3019,
+        "options": 2358,
+        "correctAnswer": 2317,
+        "correctAnswers": 263,
+        "explanation": 2436
+      }
+    },
+    {
+      "subjectId": 609,
+      "nameEn": "Mental Ability",
+      "nameBn": "মানসিক দক্ষতা",
+      "ecosystemId": 1,
+      "ecosystemName": "BCS",
+      "totalRows": 1489,
+      "eligibleRows": 1423,
+      "excludedEnglishRows": 66,
+      "activeEligible": 1423,
+      "inactiveEligible": 0,
+      "auditStatusCounts": {
+        "UNREVIEWED": 1423
+      },
+      "languageFlagCounts": {
+        "question": 1098,
+        "options": 942,
+        "correctAnswer": 940,
+        "correctAnswers": 145,
+        "explanation": 1321
+      }
+    },
+    {
+      "subjectId": 610,
+      "nameEn": "Ethics, Values & Good Governance",
+      "nameBn": "নৈতিকতা, মূল্যবোধ ও সু-শাসন",
+      "ecosystemId": 1,
+      "ecosystemName": "BCS",
+      "totalRows": 812,
+      "eligibleRows": 812,
+      "excludedEnglishRows": 0,
+      "activeEligible": 812,
+      "inactiveEligible": 0,
+      "auditStatusCounts": {
+        "UNREVIEWED": 812
+      },
+      "languageFlagCounts": {
+        "question": 812,
+        "options": 808,
+        "correctAnswer": 808,
+        "correctAnswers": 97,
+        "explanation": 808
+      }
+    },
+    {
+      "subjectId": 3877,
+      "nameEn": "General Knowledge",
+      "nameBn": "সাধারণ জ্ঞান",
+      "ecosystemId": 2,
+      "ecosystemName": "Bangladesh Bank",
+      "totalRows": 132,
+      "eligibleRows": 117,
+      "excludedEnglishRows": 15,
+      "activeEligible": 117,
+      "inactiveEligible": 0,
+      "auditStatusCounts": {
+        "UNREVIEWED": 117
+      },
+      "languageFlagCounts": {
+        "question": 37,
+        "options": 35,
+        "correctAnswer": 38,
+        "correctAnswers": 0,
+        "explanation": 115
+      }
+    },
+    {
+      "subjectId": 4958,
+      "nameEn": "Bangla Language & Literature",
+      "nameBn": "01_বাংলা_ভাষা_ও_সাহিত্য",
+      "ecosystemId": 2,
+      "ecosystemName": "Bangladesh Bank",
+      "totalRows": 7471,
+      "eligibleRows": 7465,
+      "excludedEnglishRows": 6,
+      "activeEligible": 7465,
+      "inactiveEligible": 0,
+      "auditStatusCounts": {
+        "UNREVIEWED": 7465
+      },
+      "languageFlagCounts": {
+        "question": 7325,
+        "options": 7303,
+        "correctAnswer": 7296,
+        "correctAnswers": 0,
+        "explanation": 7464
+      }
+    },
+    {
+      "subjectId": 4960,
+      "nameEn": "Mathematics",
+      "nameBn": "03_Mathematics",
+      "ecosystemId": 2,
+      "ecosystemName": "Bangladesh Bank",
+      "totalRows": 3791,
+      "eligibleRows": 392,
+      "excludedEnglishRows": 3399,
+      "activeEligible": 392,
+      "inactiveEligible": 0,
+      "auditStatusCounts": {
+        "UNREVIEWED": 392
+      },
+      "languageFlagCounts": {
+        "question": 184,
+        "options": 145,
+        "correctAnswer": 143,
+        "correctAnswers": 0,
+        "explanation": 365
+      }
+    },
+    {
+      "subjectId": 4961,
+      "nameEn": "Analytical Skills",
+      "nameBn": "04_Analytical_Skills",
+      "ecosystemId": 2,
+      "ecosystemName": "Bangladesh Bank",
+      "totalRows": 755,
+      "eligibleRows": 245,
+      "excludedEnglishRows": 510,
+      "activeEligible": 245,
+      "inactiveEligible": 0,
+      "auditStatusCounts": {
+        "UNREVIEWED": 245
+      },
+      "languageFlagCounts": {
+        "question": 2,
+        "options": 0,
+        "correctAnswer": 0,
+        "correctAnswers": 0,
+        "explanation": 243
+      }
+    },
+    {
+      "subjectId": 4962,
+      "nameEn": "ICT",
+      "nameBn": "05_ICT",
+      "ecosystemId": 2,
+      "ecosystemName": "Bangladesh Bank",
+      "totalRows": 3586,
+      "eligibleRows": 71,
+      "excludedEnglishRows": 3515,
+      "activeEligible": 71,
+      "inactiveEligible": 0,
+      "auditStatusCounts": {
+        "UNREVIEWED": 71
+      },
+      "languageFlagCounts": {
+        "question": 0,
+        "options": 1,
+        "correctAnswer": 1,
+        "correctAnswers": 0,
+        "explanation": 70
+      }
+    },
+    {
+      "subjectId": 4963,
+      "nameEn": "Financial & Banking Knowledge",
+      "nameBn": "06_Financial & Banking Knowledge",
+      "ecosystemId": 2,
+      "ecosystemName": "Bangladesh Bank",
+      "totalRows": 873,
+      "eligibleRows": 20,
+      "excludedEnglishRows": 853,
+      "activeEligible": 20,
+      "inactiveEligible": 0,
+      "auditStatusCounts": {
+        "UNREVIEWED": 20
+      },
+      "languageFlagCounts": {
+        "question": 0,
+        "options": 0,
+        "correctAnswer": 0,
+        "correctAnswers": 0,
+        "explanation": 20
+      }
+    }
+  ]
+}

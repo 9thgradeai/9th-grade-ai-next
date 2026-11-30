@@ -74,6 +74,11 @@ const ALLOWLIST: Record<
       "generic field-migration engine; writes only classified AUTO fixes after invariant() passes, dry-run by default",
     markers: [/invariant\(/, /dryRun/],
   },
+  "scripts/all-subjects-audit/apply-repairs.ts": {
+    reason:
+      "evidence-backed audit repair applier: dry-run by default; only NFC canonical composition (canonical-equivalence asserted per field) plus two sources-verified item repairs; append-only per-item before/after log; never introduces new imported math text",
+    markers: [/canonicalEquivalent\(/, /REPAIR-APPLY-LOG\.jsonl/, /APPLY/],
+  },
   "scripts/import-raw-unicode-topic.ts": {
     reason:
       "verbatim book-Unicode importer (.docx → Question). Deliberately does NOT normalise: it sets rawMath=true so the read path bypasses the LaTeX normalizer, and aborts before any DB write unless every question has 4 options and a resolvable answer that is present in them.",

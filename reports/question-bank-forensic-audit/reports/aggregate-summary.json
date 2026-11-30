@@ -1,0 +1,331 @@
+{
+  "aggregate": {
+    "generatedAt": "2026-11-30T08:47:03.922Z",
+    "eligibleRows": 31135,
+    "statusCounts": {
+      "DUPLICATE_CANDIDATE": 14194,
+      "NEEDS_HUMAN_REVIEW": 4760,
+      "VERIFIED_VALID": 11296,
+      "INVALID": 375,
+      "REPAIRED": 510
+    },
+    "severityCounts": {
+      "CRITICAL": 375,
+      "HIGH": 1630,
+      "MEDIUM": 17823,
+      "LOW": 11307
+    },
+    "semanticCounts": {
+      "total": 492,
+      "agrees": 320,
+      "disagrees": 94,
+      "uncertain": 78,
+      "unchecked": 30643
+    },
+    "subjectCount": 15,
+    "deactivationProposed": 375,
+    "unresolvedRows": 19329,
+    "duplicateRows": 16337,
+    "appliedRepairs": 611,
+    "verifiedRepairs": 611,
+    "repairedRows": 510,
+    "verificationLimit": "Independent triage is an AI second opinion, not authoritative source verification. Rows without authoritative external confirmation remain unresolved where evidence is conflicting or confidence is low."
+  },
+  "bySubject": [
+    {
+      "subjectId": 601,
+      "nameEn": "Bangla Language & Literature",
+      "ecosystem": "BCS",
+      "eligible": 8295,
+      "statusCounts": {
+        "DUPLICATE_CANDIDATE": 6609,
+        "NEEDS_HUMAN_REVIEW": 1223,
+        "VERIFIED_VALID": 6,
+        "INVALID": 260,
+        "REPAIRED": 197
+      },
+      "severityCounts": {
+        "CRITICAL": 260,
+        "HIGH": 616,
+        "MEDIUM": 7413,
+        "LOW": 6
+      },
+      "activeProposed": 8035,
+      "deactivatedProposed": 260
+    },
+    {
+      "subjectId": 603,
+      "nameEn": "Bangladesh Affairs",
+      "ecosystem": "BCS",
+      "eligible": 1721,
+      "statusCounts": {
+        "VERIFIED_VALID": 970,
+        "NEEDS_HUMAN_REVIEW": 693,
+        "DUPLICATE_CANDIDATE": 48,
+        "INVALID": 10
+      },
+      "severityCounts": {
+        "CRITICAL": 10,
+        "HIGH": 36,
+        "MEDIUM": 704,
+        "LOW": 971
+      },
+      "activeProposed": 1711,
+      "deactivatedProposed": 10
+    },
+    {
+      "subjectId": 604,
+      "nameEn": "International Affairs",
+      "ecosystem": "BCS",
+      "eligible": 5268,
+      "statusCounts": {
+        "VERIFIED_VALID": 4348,
+        "NEEDS_HUMAN_REVIEW": 694,
+        "DUPLICATE_CANDIDATE": 226
+      },
+      "severityCounts": {
+        "CRITICAL": 0,
+        "HIGH": 126,
+        "MEDIUM": 794,
+        "LOW": 4348
+      },
+      "activeProposed": 5268,
+      "deactivatedProposed": 0
+    },
+    {
+      "subjectId": 605,
+      "nameEn": "Geography, Environment & Disaster Management",
+      "ecosystem": "BCS",
+      "eligible": 391,
+      "statusCounts": {
+        "VERIFIED_VALID": 247,
+        "DUPLICATE_CANDIDATE": 6,
+        "NEEDS_HUMAN_REVIEW": 138
+      },
+      "severityCounts": {
+        "CRITICAL": 0,
+        "HIGH": 7,
+        "MEDIUM": 137,
+        "LOW": 247
+      },
+      "activeProposed": 391,
+      "deactivatedProposed": 0
+    },
+    {
+      "subjectId": 606,
+      "nameEn": "General Science",
+      "ecosystem": "BCS",
+      "eligible": 524,
+      "statusCounts": {
+        "VERIFIED_VALID": 58,
+        "NEEDS_HUMAN_REVIEW": 411,
+        "DUPLICATE_CANDIDATE": 52,
+        "INVALID": 3
+      },
+      "severityCounts": {
+        "CRITICAL": 3,
+        "HIGH": 28,
+        "MEDIUM": 435,
+        "LOW": 58
+      },
+      "activeProposed": 521,
+      "deactivatedProposed": 3
+    },
+    {
+      "subjectId": 607,
+      "nameEn": "Computer & IT",
+      "ecosystem": "BCS",
+      "eligible": 1348,
+      "statusCounts": {
+        "VERIFIED_VALID": 1153,
+        "DUPLICATE_CANDIDATE": 11,
+        "NEEDS_HUMAN_REVIEW": 182,
+        "INVALID": 2
+      },
+      "severityCounts": {
+        "CRITICAL": 2,
+        "HIGH": 37,
+        "MEDIUM": 155,
+        "LOW": 1154
+      },
+      "activeProposed": 1346,
+      "deactivatedProposed": 2
+    },
+    {
+      "subjectId": 608,
+      "nameEn": "Mathematical Reasoning",
+      "ecosystem": "BCS",
+      "eligible": 3043,
+      "statusCounts": {
+        "VERIFIED_VALID": 2350,
+        "NEEDS_HUMAN_REVIEW": 541,
+        "DUPLICATE_CANDIDATE": 119,
+        "INVALID": 33
+      },
+      "severityCounts": {
+        "CRITICAL": 33,
+        "HIGH": 131,
+        "MEDIUM": 525,
+        "LOW": 2354
+      },
+      "activeProposed": 3010,
+      "deactivatedProposed": 33
+    },
+    {
+      "subjectId": 609,
+      "nameEn": "Mental Ability",
+      "ecosystem": "BCS",
+      "eligible": 1423,
+      "statusCounts": {
+        "VERIFIED_VALID": 948,
+        "NEEDS_HUMAN_REVIEW": 192,
+        "DUPLICATE_CANDIDATE": 254,
+        "INVALID": 29
+      },
+      "severityCounts": {
+        "CRITICAL": 29,
+        "HIGH": 59,
+        "MEDIUM": 386,
+        "LOW": 949
+      },
+      "activeProposed": 1394,
+      "deactivatedProposed": 29
+    },
+    {
+      "subjectId": 610,
+      "nameEn": "Ethics, Values & Good Governance",
+      "ecosystem": "BCS",
+      "eligible": 812,
+      "statusCounts": {
+        "VERIFIED_VALID": 704,
+        "DUPLICATE_CANDIDATE": 4,
+        "NEEDS_HUMAN_REVIEW": 104
+      },
+      "severityCounts": {
+        "CRITICAL": 0,
+        "HIGH": 11,
+        "MEDIUM": 97,
+        "LOW": 704
+      },
+      "activeProposed": 812,
+      "deactivatedProposed": 0
+    },
+    {
+      "subjectId": 3877,
+      "nameEn": "General Knowledge",
+      "ecosystem": "Bangladesh Bank",
+      "eligible": 117,
+      "statusCounts": {
+        "DUPLICATE_CANDIDATE": 54,
+        "NEEDS_HUMAN_REVIEW": 13,
+        "VERIFIED_VALID": 46,
+        "INVALID": 4
+      },
+      "severityCounts": {
+        "CRITICAL": 4,
+        "HIGH": 13,
+        "MEDIUM": 54,
+        "LOW": 46
+      },
+      "activeProposed": 113,
+      "deactivatedProposed": 4
+    },
+    {
+      "subjectId": 4958,
+      "nameEn": "Bangla Language & Literature",
+      "ecosystem": "Bangladesh Bank",
+      "eligible": 7465,
+      "statusCounts": {
+        "DUPLICATE_CANDIDATE": 6349,
+        "NEEDS_HUMAN_REVIEW": 535,
+        "INVALID": 24,
+        "VERIFIED_VALID": 244,
+        "REPAIRED": 313
+      },
+      "severityCounts": {
+        "CRITICAL": 24,
+        "HIGH": 535,
+        "MEDIUM": 6661,
+        "LOW": 245
+      },
+      "activeProposed": 7441,
+      "deactivatedProposed": 24
+    },
+    {
+      "subjectId": 4960,
+      "nameEn": "Mathematics",
+      "ecosystem": "Bangladesh Bank",
+      "eligible": 392,
+      "statusCounts": {
+        "DUPLICATE_CANDIDATE": 163,
+        "VERIFIED_VALID": 200,
+        "INVALID": 10,
+        "NEEDS_HUMAN_REVIEW": 19
+      },
+      "severityCounts": {
+        "CRITICAL": 10,
+        "HIGH": 16,
+        "MEDIUM": 163,
+        "LOW": 203
+      },
+      "activeProposed": 382,
+      "deactivatedProposed": 10
+    },
+    {
+      "subjectId": 4961,
+      "nameEn": "Analytical Skills",
+      "ecosystem": "Bangladesh Bank",
+      "eligible": 245,
+      "statusCounts": {
+        "DUPLICATE_CANDIDATE": 239,
+        "NEEDS_HUMAN_REVIEW": 6
+      },
+      "severityCounts": {
+        "CRITICAL": 0,
+        "HIGH": 6,
+        "MEDIUM": 239,
+        "LOW": 0
+      },
+      "activeProposed": 245,
+      "deactivatedProposed": 0
+    },
+    {
+      "subjectId": 4962,
+      "nameEn": "ICT",
+      "ecosystem": "Bangladesh Bank",
+      "eligible": 71,
+      "statusCounts": {
+        "VERIFIED_VALID": 19,
+        "NEEDS_HUMAN_REVIEW": 6,
+        "DUPLICATE_CANDIDATE": 46
+      },
+      "severityCounts": {
+        "CRITICAL": 0,
+        "HIGH": 6,
+        "MEDIUM": 46,
+        "LOW": 19
+      },
+      "activeProposed": 71,
+      "deactivatedProposed": 0
+    },
+    {
+      "subjectId": 4963,
+      "nameEn": "Financial & Banking Knowledge",
+      "ecosystem": "Bangladesh Bank",
+      "eligible": 20,
+      "statusCounts": {
+        "DUPLICATE_CANDIDATE": 14,
+        "NEEDS_HUMAN_REVIEW": 3,
+        "VERIFIED_VALID": 3
+      },
+      "severityCounts": {
+        "CRITICAL": 0,
+        "HIGH": 3,
+        "MEDIUM": 14,
+        "LOW": 3
+      },
+      "activeProposed": 20,
+      "deactivatedProposed": 0
+    }
+  ]
+}

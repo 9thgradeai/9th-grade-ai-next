@@ -1,0 +1,14 @@
+{
+  "batchIndex": 123,
+  "ids": [
+    21032,
+    21033,
+    21034,
+    21035,
+    21036,
+    21037,
+    21038,
+    21039
+  ],
+  "error": "Error: HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m00810dqe85aq1kqqz4zgf3j` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4035, Requested 4350. Please try again in 2.8875s. Need more tokens? Upgrade to Dev Tier today at https://cons"
+}

@@ -1,0 +1,47 @@
+{
+  "generatedAt": "2026-11-30T15:50:37.090Z",
+  "purpose": "All-subjects MCQ forensic audit evidence (read-only phase + authorized repairs + AI triage)",
+  "requiredReports": 20,
+  "files": 71,
+  "largeFiles": {
+    "COMPLETE-DATABASE-INVENTORY.csv": {
+      "onDiskSha256": "cb98ae613c75021cd7c501165ecb3b33af6a3b1164cd9fd651fad8f98d74a5f7",
+      "contentSha256": "395a3537bab72644aa0c3fddf40678796397cbf4e9e61087c3dd98603e8f79d7",
+      "note": "contentSha256 excludes trailing newline; onDiskSha256 includes it"
+    },
+    "inventory-full.json.gz": {
+      "onDiskSha256": "e42f7fa554d75cc50e4a299bc5f2d7a6e9e1cf8999f6eb54f18c1e32828d08e9",
+      "note": "frozen pre-repair rollback baseline; deterministic gzip of the 110 MB raw snapshot (GitHub 100 MB file limit)"
+    },
+    "post-repair/inventory-full.json.gz": {
+      "onDiskSha256": "8b603f6ab8fd9253ec04e32cbaee3e486291c50de81add638c21b77183102d9a",
+      "note": "post-repair verification snapshot; deterministic gzip of the 110 MB raw snapshot"
+    }
+  },
+  "inventoryCsvSha256": "395a3537bab72644aa0c3fddf40678796397cbf4e9e61087c3dd98603e8f79d7",
+  "repairsApplied": 440,
+  "repairClasses": {
+    "NFC": 491,
+    "VERIFIED_ANSWER_KEY": 1,
+    "VERIFIED_STRUCTURAL": 1
+  },
+  "commits": 0,
+  "checksumNote": "CHECKSUMS.sha256 hashes on-disk bytes of every committed evidence file except itself; raw 110 MB inventory snapshots are gitignored and represented by deterministic .json.gz copies. inventory-summary.json hashes CSV content without the trailing newline.",
+  "omittedFromChecksums": [
+    "inventory-full.json",
+    "post-repair/inventory-full.json"
+  ],
+  "triageCheckpoint": {
+    "status": "PAUSED_QUOTA_EXHAUSTED",
+    "queue": "P0",
+    "completedBatches": 24,
+    "failedBatches": 8,
+    "rows": 164,
+    "agreement": {
+      "AGREES": 100,
+      "DISAGREES": 50,
+      "UNCERTAIN": 14
+    },
+    "resumable": true
+  }
+}
