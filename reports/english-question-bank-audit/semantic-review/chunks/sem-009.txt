@@ -1,0 +1,2700 @@
+ID 45642 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Synonym
+Q: The synonym of the word **'dreamy'** is closest in meaning to:
+  A. faded
+  B. interesting
+  C. cheerful
+  D. strong
+STORED ANSWER: cheerful
+EXPLANATION: Dreamy refers to pleasant or soothing qualities; cheerful/delightful is closest.
+---
+ID 45643 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Synonym
+Q: The word **'prominence'** is closest in meaning to:
+  A. excellence
+  B. reputation
+  C. effort
+  D. permanence
+STORED ANSWER: reputation
+EXPLANATION: Prominence refers to the state of being famous or important; reputation is the synonym.
+---
+ID 45644 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Synonym
+Q: The synonym for **'indigenous'** is:
+  A. exotic
+  B. aboriginal
+  C. foreign
+  D. non-native
+STORED ANSWER: aboriginal
+EXPLANATION: Indigenous means native or original to a land; aboriginal is the synonym.
+---
+ID 45645 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Synonym
+Q: The word **hermit** is closest in meaning to:
+  A. heroic
+  B. scholar
+  C. recluse
+  D. heritage
+STORED ANSWER: recluse
+EXPLANATION: A hermit lives in solitude; recluse is the synonym.
+---
+ID 45646 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Synonym
+Q: **'Renaissance'** means:
+  A. regain
+  B. re-arrange
+  C. reborn
+  D. rebirth
+STORED ANSWER: rebirth
+EXPLANATION: Renaissance literally translates to rebirth or revival.
+---
+ID 45647 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Synonym
+Q: The synonym of **'Franchise'** is:
+  A. French
+  B. socialize
+  C. utility
+  D. suffrage
+STORED ANSWER: suffrage
+EXPLANATION: Franchise refers to the right to vote; suffrage is the synonym.
+---
+ID 45648 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Synonym
+Q: The synonym of **'inimical'** is:
+  A. victorious
+  B. fickle
+  C. friendly
+  D. hostile
+STORED ANSWER: hostile
+EXPLANATION: Inimical means tending to obstruct or harm; hostile is the synonym.
+---
+ID 45649 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Synonym
+Q: **Analogous** means:
+  A. difference
+  B. difficult
+  C. between
+  D. similar
+STORED ANSWER: similar
+EXPLANATION: Analogous means comparable or similar in certain respects.
+---
+ID 45650 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Synonym
+Q: What is the synonym of **'implicit'**?
+  A. explicit
+  B. introvert
+  C. spoken
+  D. tacit
+STORED ANSWER: tacit
+EXPLANATION: Implicit means implied though not plainly expressed; tacit is the synonym.
+---
+ID 45651 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Synonym
+Q: To **'Defy'** is to:
+  A. fight
+  B. agree
+  C. choose
+  D. refuse
+STORED ANSWER: refuse
+EXPLANATION: Defy means to openly resist or refuse to obey.
+---
+ID 45652 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Synonym
+Q: Mississippi river has **dramatically** altered its course:
+  A. unfortunately
+  B. radically
+  C. steadily
+  D. inevitably
+STORED ANSWER: radically
+EXPLANATION: Dramatically altered implies fundamentally or radically changed.
+---
+ID 45653 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Synonym
+Q: Granite crystals are large enough to be seen with the **naked eye**:
+  A. wary
+  B. candid
+  C. unaided
+  D. discerning
+STORED ANSWER: unaided
+EXPLANATION: Naked eye refers to viewing without assistance or unaided vision.
+---
+ID 45654 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Synonym
+Q: The word **'foes'** is closest in meaning to:
+  A. fears
+  B. needs
+  C. enemies
+  D. failures
+STORED ANSWER: enemies
+EXPLANATION: Foes refers to enemies or adversaries.
+---
+ID 45655 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Synonym
+Q: Which can replace the word **'rebuke'** with the least change in meaning?
+  A. prestige
+  B. criticism
+  C. reaction
+  D. acknowledgement
+STORED ANSWER: criticism
+EXPLANATION: Rebuke means express sharp disapproval or criticism.
+---
+ID 45656 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Synonym
+Q: What is the synonym for **"jovial"**?
+  A. Gay
+  B. Effigy
+  C. Gigantic
+  D. Devine
+STORED ANSWER: Gay
+EXPLANATION: Jovial means cheerful and friendly; gay (cheerful) is the synonym.
+---
+ID 45657 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Synonym
+Q: The **preeminence** of the newspapers as a daily source of information...
+  A. promotion
+  B. rank
+  C. utility
+  D. superiority
+STORED ANSWER: superiority
+EXPLANATION: Preeminence means the fact of surpassing all others; superiority is the synonym.
+---
+ID 45658 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Synonym
+Q: The synonym of **'trivial'** is:
+  A. intellectual
+  B. insignificant
+  C. unusual
+  D. tyrannical
+STORED ANSWER: insignificant
+EXPLANATION: Trivial means of little value or significance; insignificant is the synonym.
+---
+ID 45659 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Synonym
+Q: Which word is appropriate for the word **'Impeach'**?
+  A. speak
+  B. abuse
+  C. praise
+  D. charge
+STORED ANSWER: charge
+EXPLANATION: Impeach means to charge a holder of public office with misconduct.
+---
+ID 45660 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Synonym
+Q: The synonym of **"harsh"** is:
+  A. jarring
+  B. gentle
+  C. hurry
+  D. fermented
+STORED ANSWER: jarring
+EXPLANATION: Harsh means unpleasantly rough or striking; jarring is the synonym.
+---
+ID 45661 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Synonym
+Q: The synonym of **'adjourn'** is:
+  A. complete
+  B. opponent
+  C. obvious
+  D. postpone
+STORED ANSWER: postpone
+EXPLANATION: Adjourn means break off a meeting with the intention of resuming it later; postpone is the synonym.
+---
+ID 45662 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Synonym
+Q: The overwhelming majority are **dormant**:
+  A. refined
+  B. unpredictable
+  C. inactive
+  D. minor
+STORED ANSWER: inactive
+EXPLANATION: Dormant means temporarily inactive.
+---
+ID 45663 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Synonym
+Q: The **decadent** display left a great effect on the clients...
+  A. sweet
+  B. vegetarian
+  C. extravagant
+  D. confusing
+STORED ANSWER: extravagant
+EXPLANATION: Decadent implies self-indulgent luxuriance or extravagance.
+---
+ID 45664 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Synonym
+Q: The family feud was **exacerbated** by the intervention of the sisters:
+  A. aggravated
+  B. excommunicated
+  C. alleviated
+  D. solved
+STORED ANSWER: aggravated
+EXPLANATION: Exacerbate means to make a problem worse or aggravate.
+---
+ID 45665 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Synonym
+Q: At the end of the examination, students **'embraced'** each other:
+  A. Welcomed
+  B. Hugged
+  C. Greeted
+  D. Shook hands
+STORED ANSWER: Hugged
+EXPLANATION: Embraced means held closely in one's arms or hugged.
+---
+ID 45666 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Synonym
+Q: English is a **dominant** language:
+  A. Important
+  B. Essential
+  C. Powerful
+  D. Irrelevant
+STORED ANSWER: Powerful
+EXPLANATION: Dominant means commanding, influential, or powerful.
+---
+ID 45667 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Synonym
+Q: People soon became **disillusioned** with the corruption...
+  A. angry
+  B. disenchanted
+  C. disturbed
+  D. familiar
+STORED ANSWER: disenchanted
+EXPLANATION: Disillusioned means disappointed in someone/something after discovering it is less good than believed; disenchanted is the synonym.
+---
+ID 45668 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Synonym
+Q: The minister remained **ambivalent** about some of the current issues:
+  A. ambidextrous
+  B. amorphous
+  C. ambiguous
+  D. ambitious
+STORED ANSWER: ambiguous
+EXPLANATION: Ambivalent means having mixed or contradictory feelings; ambiguous is closely related in meaning.
+---
+ID 45669 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Synonym
+Q: Taking medicine more than twice a day could be a **potential** problem...
+  A. actual
+  B. realistic
+  C. possible
+  D. prevailing
+STORED ANSWER: possible
+EXPLANATION: Potential means having the capacity to develop into something in the future; possible.
+---
+ID 45670 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Synonym
+Q: **Hirsute**:
+  A. fashionable
+  B. hairy
+  C. baby-dress
+  D. fancy
+STORED ANSWER: hairy
+EXPLANATION: Hirsute means hairy or covered with coarse hair.
+---
+ID 45671 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Synonym
+Q: What is the synonym of the word **'indifferent'**?
+  A. Similar
+  B. Unhappy
+  C. Careless
+  D. Frank
+STORED ANSWER: Careless
+EXPLANATION: Indifferent implies unconcerned or careless.
+---
+ID 45672 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Synonym
+Q: Tagore is generally regarded as the **outstanding** creative artist...
+  A. Most distinguished
+  B. Ordinary
+  C. Quite good
+  D. Average
+STORED ANSWER: Most distinguished
+EXPLANATION: Outstanding means exceptionally good or distinguished.
+---
+ID 45673 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Synonym
+Q: **'Ailment'** is something that makes you feel:
+  A. unhappy
+  B. well
+  C. ill
+  D. overjoyed
+STORED ANSWER: ill
+EXPLANATION: An ailment is an illness, typically a minor one.
+---
+ID 45674 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Synonym
+Q: What is the synonym of the word **elevate**?
+  A. Lessen
+  B. Mention
+  C. Affix
+  D. Hoist
+STORED ANSWER: Hoist
+EXPLANATION: Elevate means raise or lift up; hoist is the synonym.
+---
+ID 45675 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Synonym
+Q: The synonym of **'Reticent'** is:
+  A. reserved
+  B. confident
+  C. unrestrained
+  D. communicative
+STORED ANSWER: reserved
+EXPLANATION: Reticent means not revealing one's thoughts or feelings readily; reserved is the synonym.
+---
+ID 45676 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Synonym
+Q: The synonym of **'regale'** is:
+  A. bore
+  B. tire
+  C. annoy
+  D. amuse
+STORED ANSWER: amuse
+EXPLANATION: Regale means to entertain or amuse lavishly.
+---
+ID 45677 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Synonym
+Q: The synonym of **'Zealous'** is:
+  A. envious
+  B. ardent
+  C. indifferent
+  D. apathy
+STORED ANSWER: ardent
+EXPLANATION: Zealous means having or showing zeal; ardent is the synonym.
+---
+ID 45678 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Synonym
+Q: What is the synonym of **'Condemn'**?
+  A. Criticize
+  B. Commend
+  C. Mention
+  D. Entrust
+STORED ANSWER: Criticize
+EXPLANATION: Condemn means to express complete disapproval of; criticize is the synonym.
+---
+ID 45679 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Synonym
+Q: Find out the synonym of **'economical'**:
+  A. Extravagant
+  B. arranged
+  C. organized
+  D. thrifty
+STORED ANSWER: thrifty
+EXPLANATION: Economical means giving good value or avoiding waste; thrifty is the synonym.
+---
+ID 45680 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: Choose the correct sentence.
+  A. To help others is a great deed.
+  B. To help
+  C. To helping
+  D. To have helped
+STORED ANSWER: To help others is a great deed.
+EXPLANATION: An infinitive phrase ("To help") functions correctly as the subject of the sentence.
+---
+ID 45681 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: I didn't follow who passed by me. It ________ Shajib.
+  A. Where have you born?
+  B. Where are you born?
+  C. Where were you born?
+  D. Where did you born?
+STORED ANSWER: Where were you born?
+EXPLANATION: "Be born" requires the past passive form ("Where were you born?").
+---
+ID 45682 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: You are ill. You ________ see a doctor.
+  A. would better see
+  B. had better seen
+  C. had better see
+  D. have better seen
+STORED ANSWER: had better see
+EXPLANATION: Specific strong advice uses *had better + V(base)*.
+---
+ID 45683 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: I couldn't mend the computer myself, so I ________ at a shop.
+  A. had it mended
+  B. had it mend
+  C. did it mend
+  D. had mended
+STORED ANSWER: had it mended
+EXPLANATION: Causative structure: *have + thing object + V3* (had it mended).
+---
+ID 45684 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: The teacher let the students ________ for five minutes.
+  A. to think
+  B. think
+  C. thinking
+  D. thought
+STORED ANSWER: think
+EXPLANATION: Causative verb *let* is followed by the base form of the verb (*V1*).
+---
+ID 45685 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: Choose the correct sentence.
+  A. Where have you born?
+  B. Where are you born?
+  C. Where were you born?
+  D. Where did you born?
+STORED ANSWER: Where were you born?
+EXPLANATION: "Be born" is a passive construction; use "Where were you born?".
+---
+ID 45686 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: Let the task ________ done as directed.
+  A. is
+  B. to be
+  C. was
+  D. be
+STORED ANSWER: be
+EXPLANATION: Passive voice structure for imperatives: *Let + object + be + V3*.
+---
+ID 45687 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: Tourists ________ their reservations well in advance if they want to fly to Cox's Bazar.
+  A. better to had
+  B. had better to get
+  C. had better go
+  D. had better get
+STORED ANSWER: had better get
+EXPLANATION: *Had better* acts as a modal verb followed by the base form of the verb.
+---
+ID 45688 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: He advised me ________ smoking.
+  A. giving up
+  B. to give up
+  C. in giving up
+  D. from giving up
+STORED ANSWER: to give up
+EXPLANATION: Structure: *advise + object + to + V1*.
+---
+ID 45689 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: The boy from the village said, "I ________ starve than beg".
+  A. better
+  B. rather
+  C. would rather
+  D. would better
+STORED ANSWER: would rather
+EXPLANATION: Conjunction *than* at the end of the clause dictates *would rather* (*would rather + V1 + than + V1*).
+---
+ID 45690 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: You had better ________ or you will miss the train.
+  A. hurry
+  B. hurried
+  C. hurrying
+  D. harries
+STORED ANSWER: hurry
+EXPLANATION: Modal phrase *had better* is followed by the base form of the verb (*hurry*).
+---
+ID 45691 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: Choose the appropriate modal verb for the sentence 'She ________ speak English fluently.'
+  A. can
+  B. could have
+  C. would
+  D. might have
+STORED ANSWER: can
+EXPLANATION: Ability or capability is expressed using 'can'.
+---
+ID 45692 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: She ________ wash the plates in the kitchen leaving her study.
+  A. needs not
+  B. need not
+  C. needs not to
+  D. need not to
+STORED ANSWER: need not
+EXPLANATION: When *need* is followed by *not*, it acts as a modal verb taking the base form directly without 's' or 'to'.
+---
+ID 45693 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: It may rain. You ________ an umbrella.
+  A. had better take
+  B. had taken
+  C. have taken
+  D. had better taken
+STORED ANSWER: had better take
+EXPLANATION: Specific strong advice calls for *had better + V(base)*.
+---
+ID 45694 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: Which one of the words is a verb?
+  A. democracy
+  B. democratize
+  C. democratic
+  D. democritically
+STORED ANSWER: democratize
+EXPLANATION: Suffix *-ize* forms verbs (*democratize*).
+---
+ID 45695 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: He raised his hand. Here 'raised' is a-
+  A. Copulative
+  B. Causative
+  C. Cognate
+  D. Factitive
+STORED ANSWER: Causative
+EXPLANATION: "Raised" is the causative form of the simple verb "rise".
+---
+ID 45696 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: Down with the tyrant! Here 'Down' is an-
+  A. noun
+  B. verb
+  C. adjective
+  D. preposition
+STORED ANSWER: verb
+EXPLANATION: In this imperative context, "Down" functions as a verb.
+---
+ID 45697 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: 'Huffing and Puffing', we arrived at the classroom door with only seven seconds to spare. In this sentence the verb 'arrived' is-
+  A. Intransitive
+  B. Transitive
+  C. Causative
+  D. Defective
+STORED ANSWER: Intransitive
+EXPLANATION: The verb takes no object, making it intransitive.
+---
+ID 45698 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: We want to take legal action against the hoodlum. In this sentence "to" is a/an-
+  A. adverb
+  B. conjunction
+  C. preposition
+  D. infinitive marker
+STORED ANSWER: infinitive marker
+EXPLANATION: *To* placed before a verb's base form forms an infinitive, acting as an infinitive marker.
+---
+ID 45699 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: Making a good result in the exam needs a lot of hard work. Here "making" is a-
+  A. Present participle
+  B. pronoun
+  C. adjective
+  D. gerund
+STORED ANSWER: gerund
+EXPLANATION: An *-ing* form functioning as the subject of a sentence acts as a noun (gerund).
+---
+ID 45700 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: I did the work. Here 'did' is-
+  A. Auxiliary verb
+  B. weak verb
+  C. strong verb
+  D. principal verb
+STORED ANSWER: principal verb
+EXPLANATION: When there is only one verb in a sentence, it functions as the principal verb.
+---
+ID 45701 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: There are several likely reasons why Asians are not prioritized in medical research in the West. The underlined word is used as a/an-
+  A. conjunction
+  B. noun
+  C. verb
+  D. adjective
+STORED ANSWER: adjective
+EXPLANATION: Following a be-verb in a passive construction, "prioritized" acts as a past participle adjective.
+---
+ID 45702 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: The door opened automatically. The verb in this sentence is-
+  A. Transitive
+  B. Linking
+  C. Strong
+  D. Intransitive
+STORED ANSWER: Intransitive
+EXPLANATION: The verb takes no object, making it intransitive.
+---
+ID 45703 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: I gave her an ice-cream.
+  A. Transitive
+  B. Linking
+  C. Intransitive
+  D. None
+STORED ANSWER: Transitive
+EXPLANATION: The verb takes explicit objects ("her" and "an ice-cream"), making it transitive.
+---
+ID 45704 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: They made him ________ the entire speech.
+  A. repeat
+  B. repeated
+  C. repeating
+  D. to repeat
+STORED ANSWER: repeat
+EXPLANATION: Causative verb *make* takes the base form of the verb (*V1*).
+---
+ID 45705 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: Which one is both auxiliary and principal verb?
+  A. can
+  B. would
+  C. might
+  D. am
+STORED ANSWER: am
+EXPLANATION: Be-verbs like *am* can stand alone as main verbs or assist as auxiliary verbs.
+---
+ID 45706 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: The teacher made the children ________ the book.
+  A. reading
+  B. to read
+  C. read
+  D. reads
+STORED ANSWER: read
+EXPLANATION: Causative *make* is followed by the base form (*V1*).
+---
+ID 45707 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: Which sentence uses inchoative verb?
+  A. It is dark.
+  B. It is growing dark.
+  C. He is weak.
+  D. He was king.
+STORED ANSWER: It is growing dark.
+EXPLANATION: An inchoative/inceptive verb denotes transition into a new state (e.g., *grow*).
+---
+ID 45708 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: He left the place feeling shocked at the news. The underlined word is-
+  A. a verb
+  B. a participle
+  C. a conjunction
+  D. a phrase
+STORED ANSWER: a participle
+EXPLANATION: "Feeling" acts as a participle describing the subject's state.
+---
+ID 45709 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: Father loves me. Here "loves" is an example of-
+  A. intransitive verb
+  B. simple verb
+  C. auxiliary verb
+  D. transitive verb
+STORED ANSWER: transitive verb
+EXPLANATION: Followed by an explicit direct object ("me"), making it transitive.
+---
+ID 45710 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: What type of verb is the underlined word: I play football.
+  A. Finite
+  B. Non-finite
+  C. Transitive
+  D. Intransitive
+STORED ANSWER: Transitive
+EXPLANATION: Takes an object ("football"), making it transitive.
+---
+ID 45711 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: Walking in the morning is good for health. Here "Walking" is a/an-
+  A. pronoun
+  B. present participle
+  C. gerund
+  D. adjective
+STORED ANSWER: gerund
+EXPLANATION: An *-ing* form functioning as the subject acts as a gerund.
+---
+ID 45712 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: Which of the following can be used as a "modal" as well as a "main" verb?
+  A. do
+  B. need
+  C. could
+  D. mind
+STORED ANSWER: need
+EXPLANATION: *Need* functions both as a modal auxiliary and a main verb.
+---
+ID 45713 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: You ________ on time, or we will leave without you.
+  A. had better be
+  B. are better
+  C. ought better
+  D. have better be
+STORED ANSWER: had better be
+EXPLANATION: *Had better* expresses strict recommendations equivalent to 'should'.
+---
+ID 45714 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: You ________ tomorrow if you have any work.
+  A. need not to come
+  B. need not come
+  C. need not coming
+  D. don't need coming
+STORED ANSWER: need not come
+EXPLANATION: Modal *need not* is followed directly by a base verb without 'to'.
+---
+ID 45715 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: We helped him ________ the work.
+  A. to finish
+  B. finishing
+  C. in finishing
+  D. finished
+STORED ANSWER: to finish
+EXPLANATION: Causative verb *help* can take a base verb or an infinitive (*to + V1*).
+---
+ID 45716 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: Choose the correct verb form: I got my leg ________ in an accident.
+  A. break
+  B. broke
+  C. was broken
+  D. broken
+STORED ANSWER: broken
+EXPLANATION: Causative *get* with a thing/receiver object ("my leg") takes *V3* (*broken*).
+---
+ID 45717 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: He ran a race. Here 'race' is a-
+  A. Causative
+  B. Copulative
+  C. Cognate
+  D. Factitive
+STORED ANSWER: Cognate
+EXPLANATION: The object shares a cognate/root relationship with the intransitive verb (*ran a race*).
+---
+ID 45718 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: She takes after her mother.
+  A. verbal idiom
+  B. phrasal verb
+  C. regular verb
+  D. intransitive verb
+STORED ANSWER: phrasal verb
+EXPLANATION: A verb combined with a preposition creating an idiomatic meaning is a phrasal verb (*take after* = resemble).
+---
+ID 45719 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: I got the work ________.
+  A. did
+  B. have done
+  C. done
+  D. none
+STORED ANSWER: done
+EXPLANATION: Causative *get + thing object + V3* (done).
+---
+ID 45720 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: Find out the correct form-
+  A. I got the work done by him
+  B. I got the work doing by him
+  C. I got the work been done by him
+  D. I got the work was doing by him
+STORED ANSWER: I got the work done by him
+EXPLANATION: Causative structure with *object + V3 by doer*.
+---
+ID 45721 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: My English is poor. I ________ work hard.
+  A. must
+  B. might
+  C. may
+  D. can
+STORED ANSWER: must
+EXPLANATION: Strong personal or logical obligation is expressed with *must*.
+---
+ID 45722 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: He made his children ________ their homework every afternoon.
+  A. doing
+  B. to do
+  C. do
+  D. worked
+STORED ANSWER: do
+EXPLANATION: Causative *make* takes a base verb (*V1*).
+---
+ID 45723 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: No sentence can be formed without the-
+  A. Transitive verb
+  B. Principal verb
+  C. Factitive verb
+  D. Intransitive verb
+STORED ANSWER: Principal verb
+EXPLANATION: Every complete English sentence requires a principal/main verb.
+---
+ID 45724 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: Nothing lasts forever. What type of verb is 'last' in this sentence?
+  A. Auxiliary verb
+  B. Participle
+  C. Main verb
+  D. Modal auxiliary
+STORED ANSWER: Main verb
+EXPLANATION: Acts as the sole main verb of the clause.
+---
+ID 45725 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: You had better ________ the place at once.
+  A. lived
+  B. live
+  C. left
+  D. leave
+STORED ANSWER: leave
+EXPLANATION: Modal phrase *had better* takes the base form (*leave*).
+---
+ID 45726 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: Which one is intransitive verb?
+  A. raise
+  B. lay
+  C. set
+  D. rise
+STORED ANSWER: rise
+EXPLANATION: "Rise" takes no object, making it intransitive.
+---
+ID 45727 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: Mother loves me. Here 'loves' is an example of the-
+  A. Transitive verb
+  B. Intransitive verb
+  C. Simple verb
+  D. Auxiliary verb
+STORED ANSWER: Transitive verb
+EXPLANATION: Followed by an explicit object ("me"), making it transitive.
+---
+ID 45728 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: He took shelter under a tree. Here the verb 'took' is-
+  A. Transitive
+  B. Intransitive
+  C. Both 'a' and 'b'
+  D. Neither 'a' nor 'b'
+STORED ANSWER: Transitive
+EXPLANATION: Followed by the object "shelter", making it transitive.
+---
+ID 45729 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: Which of the following is not a type of incomplete verb?
+  A. auxiliary verb
+  B. intransitive verb
+  C. semi-auxiliary
+  D. being verb
+STORED ANSWER: intransitive verb
+EXPLANATION: Intransitive verbs can stand completely on their own without requiring additional complements.
+---
+ID 45730 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: River flows. What kind of verb 'flows' is?
+  A. Intransitive
+  B. Transitive
+  C. Causative
+  D. Copulative
+STORED ANSWER: Intransitive
+EXPLANATION: Takes no object, making it intransitive.
+---
+ID 45731 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: She sleeps. Here the verb 'sleep' is a/an-
+  A. Intransitive verb
+  B. Transitive verb
+  C. Be verb
+  D. Linking verb
+STORED ANSWER: Intransitive verb
+EXPLANATION: Operates without an object.
+---
+ID 45732 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: He writes a letter. In this sentence 'write' is a/an-
+  A. Intransitive verb
+  B. Auxiliary verb
+  C. Principal verb
+  D. Transitive verb
+STORED ANSWER: Transitive verb
+EXPLANATION: Takes the direct object "a letter".
+---
+ID 45733 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: It is difficult to pass this admission test. Here 'difficult' is-
+  A. noun
+  B. adjective
+  C. adverb
+  D. complement
+STORED ANSWER: complement
+EXPLANATION: Follows a linking/be-verb to describe the subject, acting as a subject complement.
+---
+ID 45734 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: Which one is used both as auxiliary and principal verb?
+  A. can
+  B. would
+  C. might
+  D. am
+STORED ANSWER: am
+EXPLANATION: Be-verbs like *am* can stand alone as main verbs or assist as auxiliary verbs.
+---
+ID 45735 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: He dare not ________ touch me. Here 'dare' is-
+  A. Main verb
+  B. Semi-modal verb
+  C. Modal verb
+  D. Pure auxiliary verb
+STORED ANSWER: Modal verb
+EXPLANATION: Followed by a base verb without 'to' in a negative structure, acting as a modal.
+---
+ID 45736 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: The number of auxiliary verbs in English is-
+  A. Eleven
+  B. Twelve
+  C. Thirteen
+  D. Fifteen
+STORED ANSWER: Twelve
+EXPLANATION: Standard modal category count matches 12 primary modal auxiliaries.
+---
+ID 45737 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: Which one shows the correct use of causative verb?
+  A. Kathy had John fix her car.
+  B. Kathy had John fixed her car.
+  C. Kathy had John fixing her car.
+  D. Kathy had John to fix her car.
+STORED ANSWER: Kathy had John fix her car.
+EXPLANATION: Causative *have + doer (person) + V1* (fix).
+---
+ID 45738 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: He did it. Here 'did' is-
+  A. Common verb
+  B. Pro-verb
+  C. Causative verb
+  D. Reflexive verb
+STORED ANSWER: Pro-verb
+EXPLANATION: Acts as a replacement verb avoiding repetition.
+---
+ID 45739 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: I am in class twelve. Here 'am' is-
+  A. auxiliary verb
+  B. principal verb
+  C. modal verb
+  D. factitive verb
+STORED ANSWER: principal verb
+EXPLANATION: Stands alone as the main verb of the sentence.
+---
+ID 45740 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: He became a politician. Here 'became' is a/an-
+  A. linking verb
+  B. transitive verb
+  C. intransitive verb
+  D. action verb
+STORED ANSWER: linking verb
+EXPLANATION: Connects the subject to its nominal complement ("a politician").
+---
+ID 45741 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: Identify the underlined item in the sentence: "Whom do you like most?"
+  A. Subject
+  B. Relative pronoun
+  C. Direct object
+  D. Indirect object
+STORED ANSWER: Direct object
+EXPLANATION: Functions as the direct object of the verb "like".
+---
+ID 45742 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: Honey tastes sweet. Here 'taste' is a/an ________ verb.
+  A. linking
+  B. intransitive
+  C. non-finite
+  D. none
+STORED ANSWER: linking
+EXPLANATION: Connects the subject to its adjective complement ("sweet").
+---
+ID 45743 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: He has his hair ________.
+  A. cut
+  B. to be cut
+  C. to cut
+  D. cutting
+STORED ANSWER: cut
+EXPLANATION: Causative *have + thing object + V3* (cut, where V1, V2, and V3 are identical).
+---
+ID 45744 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: I loved to play chess when I was at college. Here 'to play' is a/an ________.
+  A. participle
+  B. noun
+  C. gerund
+  D. infinitive
+STORED ANSWER: infinitive
+EXPLANATION: Formed with *to + base verb*.
+---
+ID 45745 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: Right the wrong. Here 'right' is a/an-
+  A. noun
+  B. adjective
+  C. verb
+  D. adverb
+STORED ANSWER: verb
+EXPLANATION: Functions as an imperative action verb ("Correct/Fix").
+---
+ID 45746 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: I want to have it ________ within a week.
+  A. to do
+  B. do
+  C. done
+  D. to be done
+STORED ANSWER: done
+EXPLANATION: Causative *have + thing object + V3* (done).
+---
+ID 45747 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: Our teacher makes us ________ very hard.
+  A. to work
+  B. work
+  C. working
+  D. worked
+STORED ANSWER: work
+EXPLANATION: Causative *make* takes a base verb.
+---
+ID 45748 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: "To err is human." Here the subject is-
+  A. An infinitive
+  B. A noun
+  C. A clause
+  D. An adjective
+STORED ANSWER: An infinitive
+EXPLANATION: The subject starts with an infinitive phrase.
+---
+ID 45749 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: We have to help her ________ her keys.
+  A. find
+  B. in finding
+  C. to find
+  D. by finding
+STORED ANSWER: to find
+EXPLANATION: Causative *help* is followed by a base form or full infinitive (*to find*).
+---
+ID 45750 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: My mother let me ________ late when I was a child.
+  A. to stay out
+  B. stayed out
+  C. staying out
+  D. stay out
+STORED ANSWER: stay out
+EXPLANATION: Causative *let* takes a base verb (*stay out*).
+---
+ID 45751 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: He made me ________ the unpleasant thing.
+  A. to do
+  B. of doing
+  C. do
+  D. doing
+STORED ANSWER: do
+EXPLANATION: Causative *make* takes a base verb (*do*).
+---
+ID 45752 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: The speaker failed to make the audience ________ to him patiently.
+  A. to listen
+  B. listening
+  C. listened
+  D. listen
+STORED ANSWER: listen
+EXPLANATION: Causative *make* takes a base verb (*listen*).
+---
+ID 45753 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: They elected him captain. Here 'elected' is-
+  A. Transitive verb
+  B. Reflexive verb
+  C. Factitive verb
+  D. Causative verb
+STORED ANSWER: Factitive verb
+EXPLANATION: Takes an objective complement ("captain") following the direct object, making it a factitive verb.
+---
+ID 45754 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: What kind of verb is the word 'went' in the sentence: "The dog went mad?"
+  A. Transitive verb
+  B. Causative verb
+  C. Factitive verb
+  D. Copulative verb
+STORED ANSWER: Copulative verb
+EXPLANATION: Acts as a linking/copulative verb connecting subject to state.
+---
+ID 45755 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: Which of the following can be used both as a modal and a main verb?
+  A. Should
+  B. Would
+  C. May
+  D. Dare
+STORED ANSWER: Dare
+EXPLANATION: *Dare* functions both as a modal auxiliary and a full main verb.
+---
+ID 45756 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: An irritation in his throat made him ________.
+  A. to cough
+  B. to blink
+  C. cough
+  D. blink
+STORED ANSWER: cough
+EXPLANATION: Causative *make* takes a base verb (*cough*).
+---
+ID 45757 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: She presented me a book. The underlined word acts as-
+  A. Intransitive verb
+  B. Transitive verb
+  C. Be verb
+  D. Linking verb
+STORED ANSWER: Transitive verb
+EXPLANATION: Takes two objects ("me" and "a book"), making it transitive.
+---
+ID 45758 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: She presented me a book. The underlined word acts as- (Indirect object / Direct object context)
+  A. direct object
+  B. indirect object
+  C. noun complement
+  D. none
+STORED ANSWER: indirect object
+EXPLANATION: Person object ("me") acts as the indirect object.
+---
+ID 45759 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: Which one of the following is correct?
+  A. Every English sentence must have a verb.
+  B. Every English sentence should have a verb.
+  C. Every English sentence has a verb.
+  D. Every sentence has a verb.
+STORED ANSWER: Every English sentence must have a verb.
+EXPLANATION: Grammatically, every complete English sentence requires at least one verb.
+---
+ID 45760 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: Down with tyrant! Here 'down' is a/an-
+  A. verb
+  B. adjective
+  C. noun
+  D. preposition
+STORED ANSWER: preposition
+EXPLANATION: Functions as a prepositional/adverbial particle expressing down-direction in an exclamatory phrase.
+---
+ID 45761 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: "I did the work." Here 'did' is a/an-
+  A. Auxiliary verb
+  B. Weak verb
+  C. Strong verb
+  D. Principal verb
+STORED ANSWER: Principal verb
+EXPLANATION: Operating alone as the sole verb, it functions as the principal verb.
+---
+ID 45762 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: Mother laughs. Here "laughs" is-
+  A. Intransitive verb
+  B. Auxiliary verb
+  C. Transitive verb
+  D. Causative verb
+STORED ANSWER: Intransitive verb
+EXPLANATION: Takes no object, making it intransitive.
+---
+ID 45763 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: Fire burns. What kind of verb 'burns' in the sentence is?
+  A. Principal verb
+  B. Transitive verb
+  C. Causative verb
+  D. Copulative verb
+STORED ANSWER: Principal verb
+EXPLANATION: Operates as the main principal verb of the clause.
+---
+ID 45764 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: He need not help them. What kind of verb 'need' is?
+  A. Intransitive verb
+  B. Transitive verb
+  C. Modal verb
+  D. Copulative verb
+STORED ANSWER: Modal verb
+EXPLANATION: Followed by "not" and a base verb without 'to', it acts as a modal auxiliary.
+---
+ID 45765 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: The boy reads a book. What kind of verb 'reads' in the sentence is?
+  A. Principal verb
+  B. Auxiliary verb
+  C. Transitive verb
+  D. Intransitive verb
+STORED ANSWER: Transitive verb
+EXPLANATION: Takes the direct object "a book", making it transitive.
+---
+ID 45766 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: I found him guilty. Here 'guilty' is-
+  A. an object
+  B. complement
+  C. a subject
+  D. a predicate
+STORED ANSWER: complement
+EXPLANATION: Describes the object "him", acting as an objective complement.
+---
+ID 45767 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: Shakespeare is a playwright. Here playwright is used as-
+  A. Object
+  B. Subject
+  C. Adverb
+  D. Complement
+STORED ANSWER: Complement
+EXPLANATION: Follows a linking/be-verb to rename the subject, acting as a subject complement.
+---
+ID 45768 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: No man can live alone.
+  A. lives
+  B. live
+  C. lived
+  D. living
+STORED ANSWER: live
+EXPLANATION: Modal *can* requires the base form of the verb (*live*).
+---
+ID 45769 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: Radio, which used to be a good source of entertainment, has lost its appeal.
+  A. was to
+  B. use to
+  C. used to
+  D. is to
+STORED ANSWER: used to
+EXPLANATION: Expresses past habitual state using *used to*.
+---
+ID 45770 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: Nothing lasts forever. Here 'last' is a-
+  A. Transitive verb
+  B. Intransitive verb
+  C. Causative verb
+  D. Modal verb
+STORED ANSWER: Intransitive verb
+EXPLANATION: Operates without an object, making it intransitive.
+---
+ID 45771 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: I dreamt a wonderful dream.
+  A. Retained object
+  B. Cognate object
+  C. Reflexive object
+  D. Factitive object
+STORED ANSWER: Cognate object
+EXPLANATION: The object "a wonderful dream" shares a cognate root with the verb "dreamt".
+---
+ID 45772 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: He ran a race. Here 'ran' is a ________ verb.
+  A. Causative
+  B. Copulative
+  C. Cognate
+  D. Factitive
+STORED ANSWER: Cognate
+EXPLANATION: The object "a race" shares a cognate relationship with "ran".
+---
+ID 45773 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: He had his hair ________.
+  A. cut
+  B. to be cut
+  C. to cut
+  D. cutting
+STORED ANSWER: cut
+EXPLANATION: Causative *have + thing object + V3* (cut).
+---
+ID 45774 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: The Examiners made us ________ our identification in order to admit to the exam center.
+  A. showing
+  B. show
+  C. showed
+  D. to show
+STORED ANSWER: show
+EXPLANATION: Causative *make* takes the base form (*show*).
+---
+ID 45775 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: Fear of the police made the thief ________ away.
+  A. run
+  B. ran
+  C. to run
+  D. running
+STORED ANSWER: run
+EXPLANATION: Causative *make* takes the base form (*run*).
+---
+ID 45776 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: My friend ________ yesterday.
+  A. got his car repaired
+  B. gets his car repaired
+  C. got his car repair
+  D. have got his car repaired
+STORED ANSWER: got his car repaired
+EXPLANATION: Past time reference ("yesterday") requires past causative *got + thing object + V3* (got his car repaired).
+---
+ID 45777 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: A lot of money in the pocket make one ________ happy.
+  A. to feel
+  B. feel
+  C. feeling
+  D. felt
+STORED ANSWER: feel
+EXPLANATION: Causative *make* takes the base form (*feel*).
+---
+ID 45778 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: Which of the following words is verb?
+  A. Democracy
+  B. Democratize
+  C. Democratic
+  D. Democratically
+STORED ANSWER: Democratize
+EXPLANATION: Suffix *-ize* forms verbs (*democratize*).
+---
+ID 45779 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: My mother had me ________ milk everyday.
+  A. to drink
+  B. drinking
+  C. drink
+  D. drunk
+STORED ANSWER: drink
+EXPLANATION: Causative *have + doer (person) + V1* (drink).
+---
+ID 45780 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · Verb & Causative Verb
+Q: Which causative structure is universally standard for an inanimate receiver object?
+  A. Subject + have/get + object + V3
+  B. Subject + have/get + object + V1
+  C. Subject + make + object + V3
+  D. Subject + let + object + V3
+STORED ANSWER: Subject + have/get + object + V3
+EXPLANATION: When the object is a thing/receiver (inanimate), causative *have/get* always takes *V3*.
+---
+ID 56130 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does the idiom “at sixes and sevens” mean?
+  A. In perfect order
+  B. In a state of confusion
+  C. In complete agreement
+  D. In a state of celebration
+STORED ANSWER: In a state of confusion
+EXPLANATION: “At sixes and sevens” means confused or disorganized. Example: After the manager resigned, the entire office was at sixes and sevens.
+---
+ID 56131 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “a blessing in disguise” mean?
+  A. A hidden danger
+  B. An unexpected expense
+  C. Something that seems bad but proves beneficial
+  D. A deliberate act of kindness
+STORED ANSWER: Something that seems bad but proves beneficial
+EXPLANATION: The idiom describes an apparently unfortunate event that eventually produces a positive result. Example: Losing that job was a blessing in disguise because she found a better one.
+---
+ID 56132 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “once in a blue moon” mean?
+  A. Very rarely
+  B. Every month
+  C. At the right moment
+  D. Unexpectedly soon
+STORED ANSWER: Very rarely
+EXPLANATION: The expression refers to something that happens infrequently. Example: He visits his hometown once in a blue moon.
+---
+ID 56133 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: If someone “spills the beans,” what do they do?
+  A. Waste food
+  B. Make a careless mistake
+  C. Reveal a secret
+  D. Avoid responsibility
+STORED ANSWER: Reveal a secret
+EXPLANATION: “Spill the beans” means to disclose confidential information, often unintentionally. Example: She spilled the beans about the surprise party.
+---
+ID 56134 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “a red-letter day” mean?
+  A. A day of financial loss
+  B. A memorable or important day
+  C. A public holiday only
+  D. A day of bad luck
+STORED ANSWER: A memorable or important day
+EXPLANATION: A red-letter day is a particularly significant or happy occasion. Example: The day he received his appointment letter was a red-letter day in his life.
+---
+ID 56135 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to add fuel to the fire” mean?
+  A. To solve a difficult problem
+  B. To make a situation more intense or worse
+  C. To provide necessary assistance
+  D. To end a disagreement
+STORED ANSWER: To make a situation more intense or worse
+EXPLANATION: This idiom means to aggravate an already difficult or tense situation. Example: His insulting remarks added fuel to the fire.
+---
+ID 56136 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to beat about the bush” mean?
+  A. To avoid coming directly to the point
+  B. To work extremely hard
+  C. To criticize someone openly
+  D. To make a quick decision
+STORED ANSWER: To avoid coming directly to the point
+EXPLANATION: The expression describes speaking indirectly instead of addressing the main issue. Example: Stop beating about the bush and tell me what happened.
+---
+ID 56137 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to hit the nail on the head” mean?
+  A. To cause an accident
+  B. To identify or describe something exactly
+  C. To criticize without evidence
+  D. To complete a task carelessly
+STORED ANSWER: To identify or describe something exactly
+EXPLANATION: The idiom means to be precisely right about a matter. Example: Your analysis of the banking crisis hit the nail on the head.
+---
+ID 56138 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to turn over a new leaf” mean?
+  A. To change for the better
+  B. To abandon a successful career
+  C. To repeat an old mistake
+  D. To conceal the truth
+STORED ANSWER: To change for the better
+EXPLANATION: It means to begin behaving in a better or more responsible way. Example: After receiving a warning, the employee turned over a new leaf.
+---
+ID 56139 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to smell a rat” mean?
+  A. To notice an unpleasant odour
+  B. To suspect something dishonest or wrong
+  C. To discover a minor error
+  D. To become frightened of animals
+STORED ANSWER: To suspect something dishonest or wrong
+EXPLANATION: The idiom means to suspect deception or wrongdoing. Example: The auditor smelled a rat when the figures did not match.
+---
+ID 56140 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to burn the midnight oil” mean?
+  A. To waste electricity
+  B. To work or study late into the night
+  C. To finish work before sunset
+  D. To spend money carelessly
+STORED ANSWER: To work or study late into the night
+EXPLANATION: The expression refers to working late, especially to complete a task or prepare for an examination. Example: She burned the midnight oil before the recruitment test.
+---
+ID 56141 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to cry over spilt milk” mean?
+  A. To regret something that cannot be undone
+  B. To complain about unfair treatment
+  C. To celebrate a small achievement
+  D. To exaggerate a minor success
+STORED ANSWER: To regret something that cannot be undone
+EXPLANATION: The idiom advises against dwelling on an irreversible mistake. Example: The application deadline has passed, so there is no point crying over spilt milk.
+---
+ID 56142 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to keep an eye on” someone or something mean?
+  A. To ignore it deliberately
+  B. To watch it carefully
+  C. To criticize it publicly
+  D. To depend on it financially
+STORED ANSWER: To watch it carefully
+EXPLANATION: “Keep an eye on” means to monitor or observe carefully. Example: The supervisor kept an eye on the cash counter.
+---
+ID 56143 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to make both ends meet” mean?
+  A. To balance one's income and expenses
+  B. To complete two tasks simultaneously
+  C. To settle a dispute between two people
+  D. To increase one's income substantially
+STORED ANSWER: To balance one's income and expenses
+EXPLANATION: The expression means to manage financially with the money available. Example: Many families struggle to make both ends meet during periods of inflation.
+---
+ID 56144 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to be in hot water” mean?
+  A. To be physically exhausted
+  B. To be in trouble
+  C. To be financially secure
+  D. To be extremely enthusiastic
+STORED ANSWER: To be in trouble
+EXPLANATION: This idiom means to be in a difficult situation, often because of wrongdoing. Example: The officer was in hot water after violating the rules.
+---
+ID 56145 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to have an axe to grind” mean?
+  A. To have a personal motive or grievance
+  B. To be skilled at repairing machinery
+  C. To work without supervision
+  D. To seek advice from an expert
+STORED ANSWER: To have a personal motive or grievance
+EXPLANATION: The idiom suggests that someone has a private interest or bias influencing their actions. Example: The critic seemed to have an axe to grind against the candidate.
+---
+ID 56146 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to leave no stone unturned” mean?
+  A. To avoid unnecessary effort
+  B. To search or try every possible method
+  C. To abandon a difficult undertaking
+  D. To conceal important evidence
+STORED ANSWER: To search or try every possible method
+EXPLANATION: The expression means to make every possible effort to achieve a goal. Example: The investigators left no stone unturned while examining the fraud.
+---
+ID 56147 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to bite the bullet” mean?
+  A. To face a difficult or unpleasant situation bravely
+  B. To respond to criticism angrily
+  C. To withdraw from a competition
+  D. To act without thinking
+STORED ANSWER: To face a difficult or unpleasant situation bravely
+EXPLANATION: “Bite the bullet” means to accept and endure something difficult. Example: He decided to bite the bullet and admit his mistake.
+---
+ID 56148 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to cut corners” mean?
+  A. To improve the quality of work
+  B. To take shortcuts, often at the expense of quality
+  C. To divide a task fairly
+  D. To avoid making any changes
+STORED ANSWER: To take shortcuts, often at the expense of quality
+EXPLANATION: The idiom describes doing something cheaply or quickly by neglecting proper procedures. Example: A bank must never cut corners when verifying customers' identities.
+---
+ID 56149 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to get cold feet” mean?
+  A. To feel physically ill
+  B. To lose courage or become nervous before an important event
+  C. To become more confident
+  D. To refuse to accept assistance
+STORED ANSWER: To lose courage or become nervous before an important event
+EXPLANATION: The expression describes sudden nervousness that may prevent someone from proceeding. Example: He got cold feet just before the interview.
+---
+ID 56150 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to be on cloud nine” mean?
+  A. To be extremely happy
+  B. To be deeply confused
+  C. To be physically exhausted
+  D. To be completely unaware
+STORED ANSWER: To be extremely happy
+EXPLANATION: This idiom describes a state of great happiness or delight. Example: She was on cloud nine after passing the examination.
+---
+ID 56151 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to pull someone's leg” mean?
+  A. To help someone escape
+  B. To tease or joke with someone
+  C. To persuade someone formally
+  D. To obstruct someone's progress
+STORED ANSWER: To tease or joke with someone
+EXPLANATION: The expression means to playfully deceive or tease someone. Example: I was only pulling your leg when I said you had failed.
+---
+ID 56152 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to call it a day” mean?
+  A. To announce a holiday
+  B. To stop working for the day
+  C. To postpone a meeting indefinitely
+  D. To begin a new project
+STORED ANSWER: To stop working for the day
+EXPLANATION: The idiom means to stop an activity, especially after working for some time. Example: Having completed the report, the team decided to call it a day.
+---
+ID 56153 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to be in the same boat” mean?
+  A. To share the same difficult circumstances
+  B. To travel to the same destination
+  C. To compete for the same position
+  D. To possess identical qualifications
+STORED ANSWER: To share the same difficult circumstances
+EXPLANATION: The idiom refers to people experiencing the same problem or situation. Example: All the candidates are in the same boat because the examination has been postponed.
+---
+ID 56154 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to make a mountain out of a molehill” mean?
+  A. To solve a complex problem
+  B. To exaggerate a small problem
+  C. To create something valuable
+  D. To overlook a serious threat
+STORED ANSWER: To exaggerate a small problem
+EXPLANATION: This expression means to treat a minor matter as if it were a major problem. Example: You are making a mountain out of a molehill by worrying about one spelling mistake.
+---
+ID 56155 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to keep one's fingers crossed” mean?
+  A. To express hope for a favourable outcome
+  B. To refuse to participate
+  C. To conceal a serious mistake
+  D. To show disapproval
+STORED ANSWER: To express hope for a favourable outcome
+EXPLANATION: The idiom is used when hoping that something will happen successfully. Example: I am keeping my fingers crossed for the final result.
+---
+ID 56156 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to take something with a pinch of salt” mean?
+  A. To accept information without question
+  B. To treat information with some scepticism
+  C. To reject all available evidence
+  D. To explain something in detail
+STORED ANSWER: To treat information with some scepticism
+EXPLANATION: The expression means not to believe something completely without checking its reliability. Example: Take unverified social-media reports with a pinch of salt.
+---
+ID 56157 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to have a sweet tooth” mean?
+  A. To enjoy eating sweet foods
+  B. To speak politely to everyone
+  C. To have excellent dental health
+  D. To dislike spicy food exclusively
+STORED ANSWER: To enjoy eating sweet foods
+EXPLANATION: A person with a sweet tooth particularly enjoys sugary foods and desserts. Example: He has a sweet tooth and often eats chocolate after dinner.
+---
+ID 56158 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to be under the weather” mean?
+  A. To be slightly unwell
+  B. To be financially distressed
+  C. To be in an unfamiliar place
+  D. To be under investigation
+STORED ANSWER: To be slightly unwell
+EXPLANATION: This informal idiom means to feel ill or not quite healthy. Example: I am feeling under the weather, so I will stay home.
+---
+ID 56159 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to hit the sack” mean?
+  A. To begin exercising
+  B. To go to bed
+  C. To start a difficult task
+  D. To dismiss an employee
+STORED ANSWER: To go to bed
+EXPLANATION: “Hit the sack” is an informal expression meaning to go to sleep. Example: After studying for five hours, she decided to hit the sack.
+---
+ID 56160 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to turn a deaf ear” mean?
+  A. To listen very attentively
+  B. To refuse to listen
+  C. To misunderstand a statement
+  D. To speak in a low voice
+STORED ANSWER: To refuse to listen
+EXPLANATION: The idiom means deliberately ignoring what someone says or requests. Example: The authorities turned a deaf ear to repeated complaints.
+---
+ID 56161 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to take the bull by the horns” mean?
+  A. To avoid a dangerous situation
+  B. To confront a difficult situation directly
+  C. To blame another person
+  D. To postpone a decision
+STORED ANSWER: To confront a difficult situation directly
+EXPLANATION: The expression means dealing with a problem boldly and directly. Example: The new manager took the bull by the horns and addressed the corruption issue.
+---
+ID 56162 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to throw in the towel” mean?
+  A. To admit defeat or give up
+  B. To celebrate a victory
+  C. To challenge an opponent
+  D. To change one's strategy successfully
+STORED ANSWER: To admit defeat or give up
+EXPLANATION: The idiom originates from boxing, where throwing in the towel signals surrender. Example: Despite several failures, the researcher refused to throw in the towel.
+---
+ID 56163 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to be the last straw” mean?
+  A. To be the final event that makes a situation intolerable
+  B. To be the least important item
+  C. To be the first sign of success
+  D. To provide a temporary solution
+STORED ANSWER: To be the final event that makes a situation intolerable
+EXPLANATION: “The last straw” is the final problem in a series that causes someone to lose patience. Example: His repeated lateness was bad, but missing the examination was the last straw.
+---
+ID 56164 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to have one's hands full” mean?
+  A. To be very busy
+  B. To be very wealthy
+  C. To be physically injured
+  D. To have complete authority
+STORED ANSWER: To be very busy
+EXPLANATION: This idiom means having so many responsibilities that there is little time for anything else. Example: The branch manager has her hands full during the annual audit.
+---
+ID 56165 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to keep something at arm's length” mean?
+  A. To keep something nearby
+  B. To avoid becoming too involved with someone or something
+  C. To offer assistance immediately
+  D. To measure an object's length
+STORED ANSWER: To avoid becoming too involved with someone or something
+EXPLANATION: The idiom means maintaining distance or limiting involvement. Example: Investors should keep fraudulent schemes at arm's length.
+---
+ID 56166 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to be in someone's good books” mean?
+  A. To be regarded favourably by someone
+  B. To borrow books from someone
+  C. To know someone personally
+  D. To receive written instructions
+STORED ANSWER: To be regarded favourably by someone
+EXPLANATION: The expression means to enjoy someone's approval or favour. Example: The employee remained in the supervisor's good books by consistently meeting deadlines.
+---
+ID 56167 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to bring something to light” mean?
+  A. To make something more expensive
+  B. To reveal previously unknown information
+  C. To make a matter less important
+  D. To explain a familiar fact repeatedly
+STORED ANSWER: To reveal previously unknown information
+EXPLANATION: The idiom means to uncover or disclose facts that were previously hidden. Example: The investigation brought several irregularities to light.
+---
+ID 56168 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to make ends meet” mean in a financial context?
+  A. To save a large amount of money
+  B. To manage one's expenses within one's income
+  C. To borrow money from several sources
+  D. To invest in a profitable business
+STORED ANSWER: To manage one's expenses within one's income
+EXPLANATION: The expression refers to meeting ordinary expenses with available income. Example: Rising prices make it difficult for low-income households to make ends meet.
+---
+ID 56169 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to be a storm in a teacup” mean?
+  A. A serious national emergency
+  B. A great deal of excitement about a trivial matter
+  C. A sudden change in weather
+  D. A conflict with lasting consequences
+STORED ANSWER: A great deal of excitement about a trivial matter
+EXPLANATION: The idiom, also expressed as “a tempest in a teapot,” describes excessive concern over something unimportant. Example: Their argument about the seating arrangement was merely a storm in a teacup.
+---
+ID 56170 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to bite off more than one can chew” mean?
+  A. To accept more responsibility than one can handle
+  B. To refuse a reasonable challenge
+  C. To complete a task easily
+  D. To waste available resources
+STORED ANSWER: To accept more responsibility than one can handle
+EXPLANATION: The expression warns against undertaking more work than one's ability or resources permit. Example: The company bit off more than it could chew by opening ten branches simultaneously.
+---
+ID 56171 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to put the cart before the horse” mean?
+  A. To work in the correct order
+  B. To do things in the wrong order
+  C. To make a quick profit
+  D. To avoid an unnecessary task
+STORED ANSWER: To do things in the wrong order
+EXPLANATION: The idiom describes reversing the proper sequence of actions. Example: Buying furniture before securing a house may be putting the cart before the horse.
+---
+ID 56172 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to burn one's bridges” mean?
+  A. To destroy opportunities for returning or reconciling
+  B. To establish new professional connections
+  C. To avoid taking any risks
+  D. To overcome a difficult obstacle
+STORED ANSWER: To destroy opportunities for returning or reconciling
+EXPLANATION: The expression means acting in a way that makes it difficult or impossible to return to a previous situation. Example: He burned his bridges with his former employer by making insulting public statements.
+---
+ID 56173 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to cross the Rubicon” mean?
+  A. To reconsider an earlier decision
+  B. To take an irreversible step
+  C. To avoid a confrontation
+  D. To overcome a minor inconvenience
+STORED ANSWER: To take an irreversible step
+EXPLANATION: The expression refers to making a decisive move after which turning back is difficult or impossible. It alludes to Julius Caesar's crossing of the Rubicon River.
+---
+ID 56174 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to have a finger in every pie” mean?
+  A. To be involved in many activities or affairs
+  B. To avoid responsibility for everything
+  C. To specialise in a single field
+  D. To interfere with cooking unnecessarily
+STORED ANSWER: To be involved in many activities or affairs
+EXPLANATION: The idiom describes someone who participates in many different activities, sometimes excessively. Example: The entrepreneur has a finger in every pie, from banking to real estate.
+---
+ID 56175 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to throw dust in someone's eyes” mean?
+  A. To protect someone from danger
+  B. To deceive or mislead someone
+  C. To embarrass someone accidentally
+  D. To explain something honestly
+STORED ANSWER: To deceive or mislead someone
+EXPLANATION: This idiom means concealing the truth in order to mislead another person. Example: The dishonest trader tried to throw dust in the customers' eyes with false claims.
+---
+ID 56176 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to hold one's tongue” mean?
+  A. To speak more loudly
+  B. To remain silent
+  C. To express disagreement politely
+  D. To ask a difficult question
+STORED ANSWER: To remain silent
+EXPLANATION: The expression means to refrain from speaking, especially when speaking might be unwise. Example: He held his tongue during the heated discussion.
+---
+ID 56177 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to be a wet blanket” mean?
+  A. To discourage enjoyment or enthusiasm
+  B. To provide practical assistance
+  C. To behave in a generous manner
+  D. To resolve a dispute peacefully
+STORED ANSWER: To discourage enjoyment or enthusiasm
+EXPLANATION: A “wet blanket” is someone whose behaviour spoils other people's enjoyment. Example: Do not be a wet blanket; everyone is celebrating the achievement.
+---
+ID 56178 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to read between the lines” mean?
+  A. To read a passage repeatedly
+  B. To understand an implied or hidden meaning
+  C. To memorise a written document
+  D. To identify grammatical errors
+STORED ANSWER: To understand an implied or hidden meaning
+EXPLANATION: The idiom means interpreting what is suggested but not directly stated. Example: Reading between the lines, the applicant realised that the employer was not satisfied.
+---
+ID 56179 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to be on the fence” mean?
+  A. To take a firm position
+  B. To remain undecided between alternatives
+  C. To reject every available option
+  D. To support the weaker side
+STORED ANSWER: To remain undecided between alternatives
+EXPLANATION: The expression describes someone who has not decided which side or option to support. Example: The committee members were still on the fence about the proposed policy.
+---
+ID 56180 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to throw caution to the wind” mean?
+  A. To act with excessive care
+  B. To ignore possible risks and act boldly
+  C. To delay a decision
+  D. To warn someone of danger
+STORED ANSWER: To ignore possible risks and act boldly
+EXPLANATION: The idiom means to behave recklessly or take a risk without worrying about the consequences. Example: He threw caution to the wind and invested all his savings in the venture.
+---
+ID 56181 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to make a clean sweep” mean?
+  A. To remove dust from a room
+  B. To win or eliminate everything in a particular category
+  C. To conceal evidence
+  D. To begin a new investigation
+STORED ANSWER: To win or eliminate everything in a particular category
+EXPLANATION: A clean sweep means achieving complete success or removing all the members or items in a particular group. Example: The candidate made a clean sweep of the awards.
+---
+ID 56182 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to have one's heart in one's mouth” mean?
+  A. To feel extremely frightened or anxious
+  B. To speak very sincerely
+  C. To feel exceptionally proud
+  D. To be unable to express affection
+STORED ANSWER: To feel extremely frightened or anxious
+EXPLANATION: This idiom describes intense fear or nervous anticipation. Example: My heart was in my mouth as I waited for the interview result.
+---
+ID 56183 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to be in the doldrums” mean?
+  A. To be exceptionally productive
+  B. To be in a state of stagnation or low spirits
+  C. To be extremely wealthy
+  D. To be involved in a dispute
+STORED ANSWER: To be in a state of stagnation or low spirits
+EXPLANATION: The expression describes a period of inactivity, depression, or lack of progress. Example: The company has been in the doldrums since its sales declined.
+---
+ID 56184 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to turn a blind eye” mean?
+  A. To overlook something deliberately
+  B. To misunderstand an instruction
+  C. To investigate a matter thoroughly
+  D. To refuse to recognise a person
+STORED ANSWER: To overlook something deliberately
+EXPLANATION: The idiom means intentionally ignoring wrongdoing or an undesirable situation. Example: The supervisor turned a blind eye to repeated violations of office rules.
+---
+ID 56185 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to put one's foot down” mean?
+  A. To walk very slowly
+  B. To assert authority firmly
+  C. To withdraw from a commitment
+  D. To make an unreasonable demand
+STORED ANSWER: To assert authority firmly
+EXPLANATION: This idiom means to take a firm stand and refuse to allow something. Example: The director put her foot down and prohibited unauthorised spending.
+---
+ID 56186 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to get something off one's chest” mean?
+  A. To avoid an unpleasant duty
+  B. To express something that has been troubling oneself
+  C. To boast about an achievement
+  D. To conceal a personal problem
+STORED ANSWER: To express something that has been troubling oneself
+EXPLANATION: The expression means to speak openly about a worry, guilt, or concern. Example: He confessed his mistake to get it off his chest.
+---
+ID 56187 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to be worth one's salt” mean?
+  A. To be competent and deserving of one's position
+  B. To demand an unusually high salary
+  C. To be excessively ambitious
+  D. To be unwilling to work
+STORED ANSWER: To be competent and deserving of one's position
+EXPLANATION: A person worth their salt is capable and effective at their job. Example: Any auditor worth their salt checks the supporting documents carefully.
+---
+ID 56188 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to take a leaf out of someone's book” mean?
+  A. To copy someone's successful behaviour
+  B. To steal a document
+  C. To criticise someone's writing
+  D. To avoid following established practices
+STORED ANSWER: To copy someone's successful behaviour
+EXPLANATION: The idiom means learning from and imitating another person's example. Example: Other branches could take a leaf out of this branch's book by improving customer service.
+---
+ID 56189 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to be caught red-handed” mean?
+  A. To be praised for hard work
+  B. To be caught in the act of wrongdoing
+  C. To be accused without evidence
+  D. To be embarrassed in public
+STORED ANSWER: To be caught in the act of wrongdoing
+EXPLANATION: The expression means being discovered while committing an offence or doing something wrong. Example: The employee was caught red-handed taking money from the cash drawer.
+---
+ID 56190 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to go the extra mile” mean?
+  A. To travel unnecessarily
+  B. To make an additional effort
+  C. To refuse additional responsibilities
+  D. To complete only the required work
+STORED ANSWER: To make an additional effort
+EXPLANATION: The idiom means doing more than what is expected. Example: A good bank officer goes the extra mile to help customers understand a procedure.
+---
+ID 56191 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to be a hard nut to crack” mean?
+  A. To be an easy person to persuade
+  B. To be a difficult problem or person to deal with
+  C. To be physically weak
+  D. To be easily understood
+STORED ANSWER: To be a difficult problem or person to deal with
+EXPLANATION: The expression refers to something difficult to solve or someone difficult to understand or persuade. Example: The complex fraud case proved to be a hard nut to crack.
+---
+ID 56192 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to keep body and soul together” mean?
+  A. To maintain a luxurious lifestyle
+  B. To survive with the necessities of life
+  C. To improve one's physical strength
+  D. To remain emotionally detached
+STORED ANSWER: To survive with the necessities of life
+EXPLANATION: The idiom means managing to stay alive, often with very limited resources. Example: The family worked several jobs just to keep body and soul together.
+---
+ID 56193 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to have bigger fish to fry” mean?
+  A. To have more important matters to attend to
+  B. To have many household duties
+  C. To plan a large celebration
+  D. To avoid all difficult decisions
+STORED ANSWER: To have more important matters to attend to
+EXPLANATION: This idiom means having more significant issues requiring one's attention. Example: The director declined to discuss the minor complaint, saying she had bigger fish to fry.
+---
+ID 56194 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to be a feather in one's cap” mean?
+  A. To be a source of embarrassment
+  B. To be an achievement one can be proud of
+  C. To be an unnecessary expense
+  D. To be a sign of weakness
+STORED ANSWER: To be an achievement one can be proud of
+EXPLANATION: The expression refers to an accomplishment that enhances someone's reputation. Example: Winning the national debate competition was a feather in her cap.
+---
+ID 56195 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to put all one's eggs in one basket” mean?
+  A. To diversify investments
+  B. To risk everything on a single plan or opportunity
+  C. To distribute responsibilities equally
+  D. To prepare several alternative plans
+STORED ANSWER: To risk everything on a single plan or opportunity
+EXPLANATION: The idiom warns against depending entirely on one option. Example: Investors should avoid putting all their eggs in one basket.
+---
+ID 56196 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to make a long story short” mean?
+  A. To omit the main conclusion
+  B. To summarise a lengthy account
+  C. To exaggerate a simple event
+  D. To prolong a discussion
+STORED ANSWER: To summarise a lengthy account
+EXPLANATION: This expression introduces a brief version of a longer explanation. Example: To make a long story short, the transaction was cancelled.
+---
+ID 56197 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to be up in arms” mean?
+  A. To be physically exhausted
+  B. To be extremely angry or ready to protest
+  C. To be prepared for a celebration
+  D. To be unwilling to cooperate
+STORED ANSWER: To be extremely angry or ready to protest
+EXPLANATION: The idiom describes strong anger or active opposition. Example: Customers were up in arms over the unexpected service charges.
+---
+ID 56198 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to throw good money after bad” mean?
+  A. To donate money generously
+  B. To spend more money trying to recover an unsuccessful investment
+  C. To invest in a profitable business
+  D. To save money for future emergencies
+STORED ANSWER: To spend more money trying to recover an unsuccessful investment
+EXPLANATION: The expression describes continuing to spend money on something that has already proved unsuccessful. Example: The company threw good money after bad by repeatedly financing the failing project.
+---
+ID 56199 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to be in a tight corner” mean?
+  A. To be in a difficult situation with few options
+  B. To occupy a small office
+  C. To have a comfortable financial position
+  D. To avoid a competitive examination
+STORED ANSWER: To be in a difficult situation with few options
+EXPLANATION: The idiom means being in a difficult position from which escape is challenging. Example: The manager was in a tight corner after discovering the accounting error.
+---
+ID 56200 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to take someone to task” mean?
+  A. To assign someone additional work
+  B. To reprimand someone for wrongdoing
+  C. To teach someone a new skill
+  D. To promote someone to a higher post
+STORED ANSWER: To reprimand someone for wrongdoing
+EXPLANATION: The expression means criticising or rebuking someone for a mistake. Example: The supervisor took the clerk to task for submitting inaccurate figures.
+---
+ID 56201 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to have one's cake and eat it too” mean?
+  A. To enjoy two incompatible advantages simultaneously
+  B. To waste resources deliberately
+  C. To make a sensible compromise
+  D. To sacrifice short-term benefits for long-term gains
+STORED ANSWER: To enjoy two incompatible advantages simultaneously
+EXPLANATION: The idiom describes wanting to retain something while also enjoying the benefit of using or giving it up. Example: You cannot demand complete flexibility and strict fixed schedules; you cannot have your cake and eat it too.
+---
+ID 56202 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to leave someone in the lurch” mean?
+  A. To help someone at a critical moment
+  B. To abandon someone in a difficult situation
+  C. To provide someone with financial security
+  D. To invite someone unexpectedly
+STORED ANSWER: To abandon someone in a difficult situation
+EXPLANATION: The idiom means leaving someone without the support they expected. Example: His business partner left him in the lurch before the contract deadline.
+---
+ID 56203 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to make a beeline for” mean?
+  A. To approach something directly and quickly
+  B. To move around without a purpose
+  C. To avoid a familiar destination
+  D. To take a long and indirect route
+STORED ANSWER: To approach something directly and quickly
+EXPLANATION: The expression means moving straight towards a person or place. Example: After entering the hall, she made a beeline for the registration desk.
+---
+ID 56204 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to put one's cards on the table” mean?
+  A. To conceal one's intentions
+  B. To speak openly about one's intentions or position
+  C. To postpone a negotiation
+  D. To change the subject of a discussion
+STORED ANSWER: To speak openly about one's intentions or position
+EXPLANATION: The idiom means being frank and transparent about one's plans or interests. Example: Both parties put their cards on the table during the negotiations.
+---
+ID 56205 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to have a narrow escape” mean?
+  A. To avoid danger by a very small margin
+  B. To escape without any difficulty
+  C. To leave a place secretly
+  D. To escape responsibility permanently
+STORED ANSWER: To avoid danger by a very small margin
+EXPLANATION: A narrow escape occurs when someone nearly experiences danger or harm but avoids it. Example: The passengers had a narrow escape when the bus narrowly avoided a collision.
+---
+ID 56206 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to take something for granted” mean?
+  A. To appreciate something constantly
+  B. To assume something is true or guaranteed without question
+  C. To reject something without consideration
+  D. To obtain something through hard work
+STORED ANSWER: To assume something is true or guaranteed without question
+EXPLANATION: The idiom can mean accepting something as certain or failing to appreciate its value. Example: Never take the trust of your customers for granted.
+---
+ID 56207 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to have one's back to the wall” mean?
+  A. To enjoy complete freedom of choice
+  B. To face serious difficulties with few options left
+  C. To be unwilling to accept a promotion
+  D. To avoid a direct confrontation
+STORED ANSWER: To face serious difficulties with few options left
+EXPLANATION: The expression describes being in a desperate position where one must act decisively. Example: With the deadline approaching and funds running out, the firm had its back to the wall.
+---
+ID 56208 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to throw light on” mean?
+  A. To confuse an issue further
+  B. To clarify or explain something
+  C. To conceal important information
+  D. To reject a proposed explanation
+STORED ANSWER: To clarify or explain something
+EXPLANATION: The idiom means making a subject easier to understand by providing information. Example: The new documents threw light on the disputed transaction.
+---
+ID 56209 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to pay through the nose” mean?
+  A. To pay an excessively high price
+  B. To refuse to pay a debt
+  C. To receive a financial reward
+  D. To pay in instalments
+STORED ANSWER: To pay an excessively high price
+EXPLANATION: The expression refers to paying far more than something is reasonably worth. Example: Travellers had to pay through the nose for accommodation during the festival.
+---
+ID 56210 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to put one's best foot forward” mean?
+  A. To behave carelessly
+  B. To make the best possible impression
+  C. To avoid public attention
+  D. To refuse to compete
+STORED ANSWER: To make the best possible impression
+EXPLANATION: The idiom means presenting oneself as well as possible, especially in a competitive situation. Example: Candidates should put their best foot forward during the interview.
+---
+ID 56211 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to be at daggers drawn” mean?
+  A. To be in a state of bitter hostility
+  B. To be ready to cooperate
+  C. To be involved in a friendly debate
+  D. To be completely indifferent
+STORED ANSWER: To be in a state of bitter hostility
+EXPLANATION: The expression describes two people or groups engaged in intense hostility. Example: The two business partners were at daggers drawn over the ownership dispute.
+---
+ID 56212 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to have one's head in the clouds” mean?
+  A. To be practical and realistic
+  B. To be impractical or lost in daydreams
+  C. To be highly attentive
+  D. To be extremely worried about money
+STORED ANSWER: To be impractical or lost in daydreams
+EXPLANATION: The idiom describes someone who is distracted by unrealistic ideas or fantasies. Example: He needs to focus on his preparation instead of keeping his head in the clouds.
+---
+ID 56213 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to take the wind out of someone's sails” mean?
+  A. To make someone more confident
+  B. To reduce someone's confidence or momentum
+  C. To support someone's argument
+  D. To encourage someone to continue
+STORED ANSWER: To reduce someone's confidence or momentum
+EXPLANATION: The expression means weakening someone's enthusiasm, advantage, or confidence. Example: The unexpected rejection took the wind out of the candidate's sails.
+---
+ID 56214 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to be on the same wavelength” mean?
+  A. To share similar thoughts or understand one another
+  B. To disagree about every issue
+  C. To communicate only through technology
+  D. To follow different strategies
+STORED ANSWER: To share similar thoughts or understand one another
+EXPLANATION: The idiom describes people who understand each other's ideas or think similarly. Example: The two analysts are on the same wavelength regarding the proposed reforms.
+---
+ID 56215 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to put one's foot in one's mouth” mean?
+  A. To make an embarrassing or inappropriate remark
+  B. To remain silent in a debate
+  C. To apologise sincerely
+  D. To make a convincing argument
+STORED ANSWER: To make an embarrassing or inappropriate remark
+EXPLANATION: This idiom refers to saying something foolish, offensive, or embarrassing. Example: He put his foot in his mouth by asking about her dismissal in front of everyone.
+---
+ID 56216 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to keep the wolf from the door” mean?
+  A. To protect wildlife
+  B. To earn enough to avoid poverty or hunger
+  C. To avoid unnecessary competition
+  D. To protect a business from competitors
+STORED ANSWER: To earn enough to avoid poverty or hunger
+EXPLANATION: The idiom refers to having enough money or resources to meet basic needs. Example: The temporary job helped the family keep the wolf from the door.
+---
+ID 56217 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to be a dark horse” mean?
+  A. To be an obvious favourite
+  B. To be a little-known person who may unexpectedly succeed
+  C. To be a dishonest competitor
+  D. To be someone who refuses to participate
+STORED ANSWER: To be a little-known person who may unexpectedly succeed
+EXPLANATION: A dark horse is a relatively unknown candidate or competitor whose abilities or chances are underestimated. Example: Although few expected him to win, he emerged as the dark horse of the competition.
+---
+ID 56218 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to nip something in the bud” mean?
+  A. To prevent a problem from developing further
+  B. To postpone an important decision
+  C. To make a minor problem worse
+  D. To celebrate an early achievement
+STORED ANSWER: To prevent a problem from developing further
+EXPLANATION: The idiom means stopping an undesirable situation at an early stage. Example: The bank introduced controls to nip fraudulent transactions in the bud.
+---
+ID 56219 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to take French leave” mean?
+  A. To leave without permission or without saying goodbye
+  B. To take an authorised vacation
+  C. To resign after giving notice
+  D. To leave a country permanently
+STORED ANSWER: To leave without permission or without saying goodbye
+EXPLANATION: The expression traditionally refers to leaving a gathering or duty without informing the appropriate person. Example: The employee took French leave without notifying the supervisor.
+---
+ID 56220 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to be in someone's shoes” mean?
+  A. To possess someone's property
+  B. To be in someone's situation
+  C. To imitate someone's handwriting
+  D. To compete against someone
+STORED ANSWER: To be in someone's situation
+EXPLANATION: The expression refers to imagining or experiencing another person's circumstances. Example: If you were in my shoes, you would understand the difficulty of the decision.
+---
+ID 56221 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to make a mountain out of a molehill” suggest in a sentence?
+  A. The speaker is exaggerating a trivial difficulty
+  B. The speaker is solving a major crisis
+  C. The speaker is refusing to accept help
+  D. The speaker is underestimating a serious danger
+STORED ANSWER: The speaker is exaggerating a trivial difficulty
+EXPLANATION: The idiom highlights disproportionate concern about a minor matter. In exams, distinguish it from “a storm in a teacup,” which expresses a similar idea.
+---
+ID 56222 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to play it by ear” mean?
+  A. To follow a detailed written plan
+  B. To decide how to act as a situation develops
+  C. To refuse to change a decision
+  D. To repeat a memorised speech
+STORED ANSWER: To decide how to act as a situation develops
+EXPLANATION: The idiom means responding spontaneously rather than following a fixed plan. Example: We have no confirmed schedule, so we will play it by ear.
+---
+ID 56223 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to be a flash in the pan” mean?
+  A. To be a brief success that does not last
+  B. To be a permanent achievement
+  C. To be a sudden financial loss
+  D. To be a carefully planned success
+STORED ANSWER: To be a brief success that does not last
+EXPLANATION: The expression describes something that attracts attention briefly but fails to achieve lasting success. Example: The company's initial popularity proved to be a flash in the pan.
+---
+ID 56224 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to have one's cake and eat it too” imply in a negotiation?
+  A. Accepting a reasonable compromise
+  B. Wanting mutually incompatible benefits
+  C. Giving up every advantage
+  D. Sharing benefits equally
+STORED ANSWER: Wanting mutually incompatible benefits
+EXPLANATION: The idiom criticises an attempt to enjoy two advantages that cannot reasonably coexist. Example: The supplier cannot demand advance payment while refusing to guarantee delivery and still expect every advantage.
+---
+ID 56225 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to keep one's nose to the grindstone” mean?
+  A. To work hard and continuously
+  B. To avoid responsibility
+  C. To interfere in others' affairs
+  D. To work only when supervised
+STORED ANSWER: To work hard and continuously
+EXPLANATION: The idiom means working diligently for a sustained period. Example: She kept her nose to the grindstone throughout the months of examination preparation.
+---
+ID 56226 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to have a chip on one's shoulder” mean?
+  A. To be resentful and easily provoked
+  B. To be confident without arrogance
+  C. To be indifferent to criticism
+  D. To be willing to forgive everyone
+STORED ANSWER: To be resentful and easily provoked
+EXPLANATION: The expression describes someone who carries resentment and readily interprets remarks as insults. Example: He seems to have a chip on his shoulder about his former colleagues.
+---
+ID 56227 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to draw a blank” mean?
+  A. To remember everything clearly
+  B. To fail to remember or produce an answer
+  C. To provide misleading information
+  D. To leave a document incomplete deliberately
+STORED ANSWER: To fail to remember or produce an answer
+EXPLANATION: The idiom means being unable to recall something or find a solution. Example: I drew a blank when asked to name the author.
+---
+ID 56228 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to be the apple of someone's eye” mean?
+  A. To be someone's favourite or most cherished person
+  B. To be someone whom others distrust
+  C. To be the source of someone's anger
+  D. To be a person's business competitor
+STORED ANSWER: To be someone's favourite or most cherished person
+EXPLANATION: The idiom describes someone who is especially loved or valued. Example: The youngest daughter was the apple of her grandfather's eye.
+---
+ID 56229 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-phrasal-verbs
+Q: What does “to take something with a grain of salt” mean?
+  A. To accept it as unquestionably true
+  B. To regard it with caution or scepticism
+  C. To reject it without investigation
+  D. To make it more persuasive
+STORED ANSWER: To regard it with caution or scepticism
+EXPLANATION: This is an alternative form of “take something with a pinch of salt.” It advises the listener not to accept a claim as entirely reliable without further evidence.
+---
+ID 56230 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does the phrasal verb “abide by” mean?
+  A. To violate a rule
+  B. To comply with a rule or decision
+  C. To postpone a decision
+  D. To withdraw from an agreement
+STORED ANSWER: To comply with a rule or decision
+EXPLANATION: “Abide by” means to accept and follow a rule, agreement, or decision. Example: All employees must abide by the bank's code of conduct.
+---
+ID 56231 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “account for” mean in the sentence, “How do you account for this discrepancy?”
+  A. To pay for something
+  B. To explain or provide a reason for something
+  C. To calculate an amount
+  D. To eliminate an error
+STORED ANSWER: To explain or provide a reason for something
+EXPLANATION: “Account for” means to explain something or be the cause of it. Example: The auditor asked the cashier to account for the missing funds.
+---
+ID 56232 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “back out of” mean?
+  A. To withdraw from an agreement or commitment
+  B. To support a proposal
+  C. To investigate a complaint
+  D. To complete a transaction
+STORED ANSWER: To withdraw from an agreement or commitment
+EXPLANATION: “Back out of” means to decide not to do something one previously agreed to do. Example: The supplier backed out of the contract at the last minute.
+---
+ID 56233 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “bear with” mean?
+  A. To tolerate or be patient with someone or something
+  B. To carry something physically
+  C. To compete against someone
+  D. To disagree strongly with someone
+STORED ANSWER: To tolerate or be patient with someone or something
+EXPLANATION: “Bear with” is used to ask someone to be patient. Example: Please bear with us while we process your application.
+---
+ID 56234 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “blow up” mean in the sentence, “The bomb blew up near the building”?
+  A. To inflate
+  B. To explode
+  C. To disappear
+  D. To collapse gradually
+STORED ANSWER: To explode
+EXPLANATION: “Blow up” can mean to explode, inflate something, or become very angry, depending on context. Here, it means to explode.
+---
+ID 56235 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “break down” mean when referring to a machine?
+  A. To stop functioning
+  B. To become more efficient
+  C. To increase production
+  D. To operate continuously
+STORED ANSWER: To stop functioning
+EXPLANATION: “Break down” means to stop working because of a fault. It can also mean to lose emotional control or analyse something into smaller parts.
+---
+ID 56236 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “bring about” mean?
+  A. To postpone
+  B. To cause something to happen
+  C. To carry something away
+  D. To reject a proposal
+STORED ANSWER: To cause something to happen
+EXPLANATION: “Bring about” means to cause or produce a change or event. Example: The new policy brought about significant improvements in customer service.
+---
+ID 56237 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “brush up on” mean?
+  A. To remove dust from something
+  B. To improve or refresh one's knowledge of a subject
+  C. To learn a subject for the first time
+  D. To avoid studying a difficult topic
+STORED ANSWER: To improve or refresh one's knowledge of a subject
+EXPLANATION: “Brush up on” means to revise or improve knowledge and skills that one already possesses. Example: Candidates should brush up on their English grammar before the examination.
+---
+ID 56238 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “call off” mean?
+  A. To cancel
+  B. To announce
+  C. To investigate
+  D. To postpone temporarily without deciding
+STORED ANSWER: To cancel
+EXPLANATION: “Call off” means to cancel a planned event or activity. Example: The authorities called off the recruitment test because of severe weather.
+---
+ID 56239 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “carry out” mean?
+  A. To transport outside
+  B. To execute or perform
+  C. To abandon
+  D. To postpone indefinitely
+STORED ANSWER: To execute or perform
+EXPLANATION: “Carry out” means to perform a task, instruction, investigation, or plan. Example: The audit team carried out a detailed inspection of the accounts.
+---
+ID 56240 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “come across” mean in the sentence, “I came across an old document”?
+  A. To oppose
+  B. To encounter or find by chance
+  C. To understand immediately
+  D. To deliver personally
+STORED ANSWER: To encounter or find by chance
+EXPLANATION: “Come across” means to find or encounter something unexpectedly. Example: While reviewing the files, the officer came across a missing report.
+---
+ID 56241 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “come up with” mean?
+  A. To produce an idea, answer, or solution
+  B. To approach someone physically
+  C. To abandon an argument
+  D. To postpone a decision
+STORED ANSWER: To produce an idea, answer, or solution
+EXPLANATION: “Come up with” means to think of or devise something. Example: The team came up with an effective way to reduce processing time.
+---
+ID 56242 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “cut down on” mean?
+  A. To increase consumption
+  B. To reduce the amount or frequency of something
+  C. To eliminate a person from a competition
+  D. To divide something into pieces
+STORED ANSWER: To reduce the amount or frequency of something
+EXPLANATION: “Cut down on” means to consume or use less of something. Example: The bank advised employees to cut down on unnecessary expenditure.
+---
+ID 56243 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “do away with” mean?
+  A. To abolish or eliminate
+  B. To distribute equally
+  C. To repair completely
+  D. To postpone temporarily
+STORED ANSWER: To abolish or eliminate
+EXPLANATION: “Do away with” means to remove or abolish something. Example: The organisation decided to do away with its outdated procedures.
+---
+ID 56244 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “draw up” mean in the sentence, “The lawyer drew up the agreement”?
+  A. To tear up a document
+  B. To prepare or draft a document
+  C. To summarise a completed report
+  D. To sign a document on behalf of someone
+STORED ANSWER: To prepare or draft a document
+EXPLANATION: “Draw up” means to prepare a formal document, plan, or list. Example: The committee drew up a new set of guidelines.
+---
+ID 56245 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “fall through” mean?
+  A. To succeed unexpectedly
+  B. To fail to happen as planned
+  C. To become legally binding
+  D. To receive official approval
+STORED ANSWER: To fail to happen as planned
+EXPLANATION: “Fall through” describes a plan, deal, or arrangement that fails to materialise. Example: The proposed merger fell through because the parties could not agree on the terms.
+---
+ID 56246 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “figure out” mean?
+  A. To calculate or understand something
+  B. To invent a false story
+  C. To forget a detail
+  D. To make a problem more complicated
+STORED ANSWER: To calculate or understand something
+EXPLANATION: “Figure out” means to find an answer or understand something through reasoning. Example: The accountant figured out why the figures did not match.
+---
+ID 56247 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “get along with” mean?
+  A. To compete with
+  B. To have a friendly relationship with
+  C. To escape from
+  D. To agree on every issue
+STORED ANSWER: To have a friendly relationship with
+EXPLANATION: “Get along with” means to have a harmonious or reasonably good relationship with someone. It does not necessarily mean agreeing on everything.
+---
+ID 56248 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “get away with” mean?
+  A. To escape punishment for wrongdoing
+  B. To leave a place with permission
+  C. To obtain something legally
+  D. To avoid a difficult journey
+STORED ANSWER: To escape punishment for wrongdoing
+EXPLANATION: “Get away with” means to do something wrong without being punished or facing the expected consequences. Example: No employee should expect to get away with falsifying financial records.
+---
+ID 56249 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “give in” mean?
+  A. To surrender or yield
+  B. To donate generously
+  C. To submit an application
+  D. To begin an argument
+STORED ANSWER: To surrender or yield
+EXPLANATION: “Give in” means to stop resisting or accept another person's demands. Example: After prolonged negotiations, the company gave in to the workers' demands.
+---
+ID 56250 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “give rise to” mean?
+  A. To prevent
+  B. To cause or produce
+  C. To explain clearly
+  D. To reduce gradually
+STORED ANSWER: To cause or produce
+EXPLANATION: “Give rise to” means to cause something to happen, especially a problem, situation, or reaction. Example: Inconsistent regulations may give rise to confusion.
+---
+ID 56251 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “go through” mean in the sentence, “The applicant went through the instructions carefully”?
+  A. To examine or read carefully
+  B. To avoid reading
+  C. To reject automatically
+  D. To distribute copies
+STORED ANSWER: To examine or read carefully
+EXPLANATION: “Go through” can mean examine, experience, or endure something. In this context, it means reading or checking the instructions carefully.
+---
+ID 56252 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “hold back” mean?
+  A. To restrain or prevent progress
+  B. To accelerate a process
+  C. To reveal confidential information
+  D. To complete a task immediately
+STORED ANSWER: To restrain or prevent progress
+EXPLANATION: “Hold back” means to restrain, withhold, or prevent something from advancing. Example: Lack of investment held back the company's expansion.
+---
+ID 56253 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “keep up with” mean?
+  A. To remain at the same pace or level as
+  B. To supervise someone constantly
+  C. To avoid a competitor
+  D. To imitate someone's appearance
+STORED ANSWER: To remain at the same pace or level as
+EXPLANATION: “Keep up with” means to stay informed about developments or maintain the same pace as others. Example: Candidates must keep up with changes in banking technology.
+---
+ID 56254 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “look down on” mean?
+  A. To admire
+  B. To regard as inferior
+  C. To investigate
+  D. To depend upon
+STORED ANSWER: To regard as inferior
+EXPLANATION: “Look down on” means to consider someone less worthy or important. Example: A professional should never look down on people because of their occupations.
+---
+ID 56255 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “look into” mean?
+  A. To investigate
+  B. To admire secretly
+  C. To overlook
+  D. To predict accurately
+STORED ANSWER: To investigate
+EXPLANATION: “Look into” means to examine a matter in order to discover the facts. Example: The bank will look into the customer's complaint.
+---
+ID 56256 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “make up for” mean?
+  A. To invent a story
+  B. To compensate for something lost or lacking
+  C. To create a formal document
+  D. To reconcile two conflicting statements
+STORED ANSWER: To compensate for something lost or lacking
+EXPLANATION: “Make up for” means to compensate for a disadvantage, loss, or mistake. Example: Extra practice can make up for a lack of preparation.
+---
+ID 56257 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “put forward” mean?
+  A. To withdraw a proposal
+  B. To present an idea or proposal for consideration
+  C. To delay a meeting
+  D. To reject a suggestion
+STORED ANSWER: To present an idea or proposal for consideration
+EXPLANATION: “Put forward” means to propose or present an idea, argument, or candidate. Example: The committee put forward several recommendations for reform.
+---
+ID 56258 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “put up with” mean?
+  A. To tolerate
+  B. To construct
+  C. To postpone
+  D. To encourage
+STORED ANSWER: To tolerate
+EXPLANATION: “Put up with” means to endure something unpleasant without stopping it. Example: Customers should not have to put up with rude behaviour from service providers.
+---
+ID 56259 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “run out of” mean?
+  A. To distribute something
+  B. To have no more of something available
+  C. To escape from a building
+  D. To use something carelessly
+STORED ANSWER: To have no more of something available
+EXPLANATION: “Run out of” means to exhaust a supply. Example: The branch ran out of application forms before noon.
+---
+ID 56260 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “see off” mean in the sentence, “We went to the airport to see her off”?
+  A. To bid farewell to someone departing
+  B. To supervise someone's work
+  C. To investigate someone's conduct
+  D. To reject someone's application
+STORED ANSWER: To bid farewell to someone departing
+EXPLANATION: “See someone off” means accompanying them to a departure point to say goodbye. Example: Her colleagues went to the station to see her off.
+---
+ID 56261 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “set aside” mean?
+  A. To reserve or put something aside for a particular purpose
+  B. To destroy completely
+  C. To publish officially
+  D. To distribute immediately
+STORED ANSWER: To reserve or put something aside for a particular purpose
+EXPLANATION: “Set aside” means reserve something or decide not to consider it for the moment. Example: The bank set aside funds for employee training.
+---
+ID 56262 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “stand by” mean in the sentence, “I will stand by my decision”?
+  A. To abandon a decision
+  B. To remain firm in support of a decision
+  C. To postpone a decision
+  D. To make a decision secretly
+STORED ANSWER: To remain firm in support of a decision
+EXPLANATION: “Stand by” can mean support, remain loyal to, or remain ready. In this sentence, it means refusing to abandon one's decision.
+---
+ID 56263 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “take after” mean?
+  A. To resemble a parent or relative
+  B. To follow someone immediately
+  C. To criticise a person publicly
+  D. To inherit property legally
+STORED ANSWER: To resemble a parent or relative
+EXPLANATION: “Take after” means to resemble an older family member in appearance or character. Example: She takes after her mother in her patience and determination.
+---
+ID 56264 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “take over” mean?
+  A. To surrender authority
+  B. To assume control or responsibility
+  C. To postpone an undertaking
+  D. To divide a company into units
+STORED ANSWER: To assume control or responsibility
+EXPLANATION: “Take over” means to gain control of a business, organisation, or responsibility. Example: The new director took over the department in January.
+---
+ID 56265 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “turn down” mean in the sentence, “She turned down the job offer”?
+  A. To reduce the volume
+  B. To reject
+  C. To postpone
+  D. To examine
+STORED ANSWER: To reject
+EXPLANATION: “Turn down” means to refuse an offer or request. It can also mean reducing the intensity or volume of something, as in “turn down the radio.”
+---
+ID 56266 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “work out” mean in the sentence, “They worked out a solution to the problem”?
+  A. To calculate or devise
+  B. To cancel
+  C. To postpone
+  D. To ignore
+STORED ANSWER: To calculate or devise
+EXPLANATION: “Work out” can mean solve, calculate, develop, or exercise. Here, it means devising a solution through thought or discussion.
+---
+ID 56267 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “bring up” mean in the sentence, “She brought up an important issue”?
+  A. To raise or introduce a topic
+  B. To resolve an issue permanently
+  C. To conceal an issue
+  D. To exaggerate an issue
+STORED ANSWER: To raise or introduce a topic
+EXPLANATION: “Bring up” means to introduce a subject for discussion. It can also mean to raise a child. Example: The auditor brought up several concerns during the meeting.
+---
+ID 56268 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “break out” mean?
+  A. To begin suddenly, especially referring to a war, fire, or disease
+  B. To conclude peacefully
+  C. To reduce the intensity of an argument
+  D. To escape punishment after a trial
+STORED ANSWER: To begin suddenly, especially referring to a war, fire, or disease
+EXPLANATION: “Break out” describes the sudden beginning of an unpleasant event. Example: A fire broke out in the warehouse.
+---
+ID 56269 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “carry on” mean?
+  A. To continue
+  B. To cancel
+  C. To surrender
+  D. To investigate
+STORED ANSWER: To continue
+EXPLANATION: “Carry on” means to continue an activity despite difficulties or interruptions. Example: The staff carried on working despite the temporary power failure.
+---
+ID 56270 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “come about” mean?
+  A. To happen or occur
+  B. To return to a place
+  C. To become popular
+  D. To disappear gradually
+STORED ANSWER: To happen or occur
+EXPLANATION: “Come about” means to happen, especially as the result of a process or set of circumstances. Example: The change came about after months of consultation.
+---
+ID 56271 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “come up against” mean?
+  A. To encounter a difficulty or opposition
+  B. To support a proposal
+  C. To discover a solution
+  D. To imitate someone's behaviour
+STORED ANSWER: To encounter a difficulty or opposition
+EXPLANATION: “Come up against” means to face a problem, obstacle, or opposition. Example: The reform programme came up against strong resistance.
+---
+ID 56272 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “drop out of” mean?
+  A. To withdraw from a course, competition, or activity
+  B. To perform exceptionally well
+  C. To postpone participation briefly
+  D. To be selected for a position
+STORED ANSWER: To withdraw from a course, competition, or activity
+EXPLANATION: “Drop out of” means to leave something before completing it. Example: He dropped out of the training programme because of financial difficulties.
+---
+ID 56273 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “end up” mean?
+  A. To reach a final state or situation
+  B. To conclude a meeting formally
+  C. To prevent a problem
+  D. To begin a new task
+STORED ANSWER: To reach a final state or situation
+EXPLANATION: “End up” refers to the eventual result of a series of events. Example: Without proper planning, the project may end up costing twice as much.
+---
+ID 56274 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “get over” mean in the sentence, “It took her months to get over the disappointment”?
+  A. To recover from
+  B. To exaggerate
+  C. To cause
+  D. To postpone
+STORED ANSWER: To recover from
+EXPLANATION: “Get over” means to recover from an illness, emotional difficulty, or setback. Example: He quickly got over his initial nervousness.
+---
+ID 56275 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “give off” mean in the sentence, “The chemicals give off a strong smell”?
+  A. To emit or release
+  B. To distribute among people
+  C. To conceal completely
+  D. To consume gradually
+STORED ANSWER: To emit or release
+EXPLANATION: “Give off” means to emit heat, light, gas, smell, or another substance. Example: Some electronic devices give off heat during operation.
+---
+ID 56276 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “go over” mean in the sentence, “Please go over the report before submitting it”?
+  A. To review or examine carefully
+  B. To reject without reading
+  C. To publish immediately
+  D. To translate into another language
+STORED ANSWER: To review or examine carefully
+EXPLANATION: “Go over” means to review, inspect, or check something carefully. Example: Candidates should go over their answers before submitting the paper.
+---
+ID 56277 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “hold on” mean in the sentence, “Hold on for a moment”?
+  A. To wait briefly
+  B. To abandon a task
+  C. To move quickly
+  D. To cancel an arrangement
+STORED ANSWER: To wait briefly
+EXPLANATION: “Hold on” commonly means wait for a short time. It can also mean maintaining one's grip or continuing to endure a difficult situation.
+---
+ID 56278 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “look up to” mean?
+  A. To admire and respect
+  B. To search for information
+  C. To supervise
+  D. To challenge someone's authority
+STORED ANSWER: To admire and respect
+EXPLANATION: “Look up to” means regarding someone with admiration or respect. Example: Young officers often look up to experienced and ethical colleagues.
+---
+ID 56279 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “put off” mean in the sentence, “The meeting was put off until Monday”?
+  A. To cancel permanently
+  B. To postpone
+  C. To bring forward
+  D. To attend reluctantly
+STORED ANSWER: To postpone
+EXPLANATION: “Put off” means to delay an event until a later time. It can also mean discourage someone or make someone dislike something, depending on context.
+---
+ID 56280 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “look into” mean in the sentence, “The central bank will look into the allegations”?
+  A. To dismiss the allegations
+  B. To investigate the allegations
+  C. To publicise the allegations
+  D. To exaggerate the allegations
+STORED ANSWER: To investigate the allegations
+EXPLANATION: “Look into” means to investigate or examine something. It is frequently used in formal and professional contexts. Example: The authorities are looking into the suspected financial irregularities.
+---
+ID 56281 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: Choose the correct phrasal verb to complete the sentence: The chairman decided to ______ the meeting until further notice.
+  A. put off
+  B. put out
+  C. put up
+  D. put through
+STORED ANSWER: put off
+EXPLANATION: “Put off” means postpone. “Put out” can mean extinguish, “put up” can mean accommodate or erect, and “put through” can mean connect by telephone or subject someone to an experience.
+---
+ID 56282 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “see through” mean in the sentence, “The investigator saw through the fraudster's deception”?
+  A. To support a deception
+  B. To detect the truth behind a deception
+  C. To tolerate dishonest behaviour
+  D. To explain a deception publicly
+STORED ANSWER: To detect the truth behind a deception
+EXPLANATION: “See through” means to recognise the true nature of something deceptive or misleading. Example: Experienced auditors can often see through fabricated financial statements.
+---
+ID 56283 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “run into” mean in the sentence, “The project ran into several difficulties”?
+  A. To avoid difficulties
+  B. To encounter difficulties
+  C. To resolve difficulties
+  D. To exaggerate difficulties
+STORED ANSWER: To encounter difficulties
+EXPLANATION: “Run into” means to encounter an unexpected problem or meet someone unexpectedly. Example: The construction project ran into financial difficulties.
+---
+ID 56284 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: Choose the correct phrasal verb: The manager promised to ______ the matter with the relevant department.
+  A. take up
+  B. take after
+  C. take in
+  D. take down
+STORED ANSWER: take up
+EXPLANATION: “Take up a matter” means to raise it for discussion or action. “Take after” means resemble a relative, “take in” can mean understand or deceive, and “take down” can mean record or dismantle.
+---
+ID 56285 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “back up” mean in the sentence, “The witnesses backed up her statement”?
+  A. To contradict
+  B. To support with evidence
+  C. To withdraw from an agreement
+  D. To postpone an investigation
+STORED ANSWER: To support with evidence
+EXPLANATION: “Back up” means support a statement, person, or claim with evidence. In computing, it also means making a copy of data for recovery purposes.
+---
+ID 56286 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: Choose the correct phrasal verb: The company had to ______ several employees because of financial difficulties.
+  A. lay off
+  B. lay out
+  C. lay in
+  D. lay over
+STORED ANSWER: lay off
+EXPLANATION: “Lay off” means dismiss employees, usually because of economic or organisational reasons. Example: The firm laid off several workers after its revenue declined.
+---
+ID 56287 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “make out” mean in the sentence, “I could not make out what he was saying”?
+  A. To invent a story
+  B. To understand or discern
+  C. To announce publicly
+  D. To record in writing
+STORED ANSWER: To understand or discern
+EXPLANATION: “Make out” can mean understand, distinguish, or perceive something. Example: Because of the poor connection, I could not make out the caller's words.
+---
+ID 56288 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: Choose the correct phrasal verb: The authorities must ______ the growing problem of financial fraud.
+  A. deal with
+  B. look after
+  C. get over
+  D. turn into
+STORED ANSWER: deal with
+EXPLANATION: “Deal with” means handle, address, or take action concerning a matter. Example: Banks must deal with customer complaints promptly and fairly.
+---
+ID 56289 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: What does “come down with” mean?
+  A. To recover from an illness
+  B. To begin suffering from an illness
+  C. To pass an examination
+  D. To reduce the cost of something
+STORED ANSWER: To begin suffering from an illness
+EXPLANATION: “Come down with” means to become ill with a particular disease or condition. Example: She came down with the flu before the examination.
+---
+ID 56290 | subject 4959 | topic Phrasal_Verb | source Bank English · idioms-phrasal-verbs
+Q: Choose the correct phrasal verb: The police are trying to ______ the identity of the suspect.
+  A. find out
+  B. find over
+  C. find through
+  D. find across
+STORED ANSWER: find out
+EXPLANATION: “Find out” means discover information or learn a fact. Example: The investigators are trying to find out how the confidential information was leaked.
+---

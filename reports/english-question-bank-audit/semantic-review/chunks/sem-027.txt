@@ -1,0 +1,2700 @@
+ID 88098 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “There are five applicants; ___ has submitted the required documents.”
+  A. every
+  B. each
+  C. all
+  D. many
+STORED ANSWER: B
+EXPLANATION: Each can stand independently as a pronoun and emphasizes individuals separately. Every is a determiner and ordinarily requires a noun after it.
+---
+ID 88099 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “Some students passed, but ___ failed.”
+  A. another
+  B. the others
+  C. other
+  D. each other
+STORED ANSWER: B
+EXPLANATION: The others refers to the remaining members of a specific group. Here, it means the students who did not pass.
+---
+ID 88100 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “I need ___ to write with.”
+  A. something
+  B. someone
+  C. somewhere
+  D. somebody
+STORED ANSWER: A
+EXPLANATION: Something refers to an unspecified thing. Since the speaker needs an object for writing, it is the appropriate indefinite pronoun.
+---
+ID 88101 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “___ knows the answer should raise a hand.”
+  A. Whoever
+  B. Whomever
+  C. Whosever
+  D. Whichever
+STORED ANSWER: A
+EXPLANATION: Whoever is the subject of knows. It introduces a clause referring to any person who meets the stated condition.
+---
+ID 88102 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “I have two pens; you may take ___.”
+  A. neither
+  B. either
+  C. every
+  D. all
+STORED ANSWER: B
+EXPLANATION: Either means one or the other of two alternatives. Neither means not one and not the other.
+---
+ID 88103 | subject 602 | topic Pronoun | source (none)
+Q: Select the correct sentence.
+  A. Everyone have their own opinion.
+  B. Everyone has their own opinion.
+  C. Everyone have his own opinions.
+  D. Everyone are entitled to opinion.
+STORED ANSWER: B
+EXPLANATION: Everyone is grammatically singular and takes has. Singular their is widely accepted in contemporary English and avoids specifying gender.
+---
+ID 88104 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “Few people attended the meeting, and ___ stayed until the end.”
+  A. little
+  B. much
+  C. none
+  D. every
+STORED ANSWER: C
+EXPLANATION: None means not one or not any of a group. It can be used with plural countable nouns or uncountable nouns.
+---
+ID 88105 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “___ of the two proposals is acceptable.”
+  A. Neither
+  B. All
+  C. Several
+  D. Many
+STORED ANSWER: A
+EXPLANATION: Neither means not either of two alternatives. It is conventionally followed by a singular verb in formal examination grammar.
+---
+ID 88106 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “The two teams congratulated ___ after the match.”
+  A. themselves
+  B. each other
+  C. itself
+  D. one
+STORED ANSWER: B
+EXPLANATION: Each other expresses a reciprocal relationship between the teams. Themselves would suggest that each team acted upon itself.
+---
+ID 88107 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “___ is responsible for this decision?”
+  A. Whom
+  B. Whose
+  C. Who
+  D. Which's
+STORED ANSWER: C
+EXPLANATION: Who is the subject complement in this question after the linking verb is. The objective form whom is not appropriate here.
+---
+ID 88108 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “I have read several reports, but ___ of them was convincing.”
+  A. none
+  B. no one
+  C. neither
+  D. every
+STORED ANSWER: A
+EXPLANATION: None refers to zero members of a group and can take a singular verb when the emphasis is on each item or a singular interpretation. The sentence uses the singular was.
+---
+ID 88109 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “One should always keep ___ promises.”
+  A. his or her
+  B. one's
+  C. theirselves
+  D. oneself's
+STORED ANSWER: B
+EXPLANATION: One's is the possessive form of the indefinite pronoun one. Formal writing generally maintains agreement between one and one's.
+---
+ID 88110 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “___ of the candidates were selected for the final interview.”
+  A. Each
+  B. Every
+  C. Several
+  D. Either
+STORED ANSWER: C
+EXPLANATION: Several means more than two but not many, and it takes a plural verb. Each and every are singular.
+---
+ID 88111 | subject 602 | topic Pronoun | source (none)
+Q: Identify the correct sentence.
+  A. This are my books.
+  B. These is my book.
+  C. These are my books.
+  D. Those is my books.
+STORED ANSWER: C
+EXPLANATION: These is the plural demonstrative pronoun corresponding to this. It takes a plural verb and refers to things near the speaker.
+---
+ID 88112 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “___ is the road to the railway station.”
+  A. Those
+  B. These
+  C. This
+  D. Them
+STORED ANSWER: C
+EXPLANATION: This is a singular demonstrative pronoun used for something near the speaker. Its plural form is these.
+---
+ID 88113 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “Of all the applicants, ___ performed best.”
+  A. whoever
+  B. whichever
+  C. the one
+  D. whom
+STORED ANSWER: C
+EXPLANATION: The one can refer to a particular individual from a group. It is the only option that fits the sentence naturally without changing its intended structure.
+---
+ID 88114 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “Not everyone agreed, but ___ supported the proposal.”
+  A. some
+  B. much
+  C. every
+  D. each of
+STORED ANSWER: A
+EXPLANATION: Some is an indefinite pronoun referring to an unspecified number of people. It contrasts naturally with not everyone.
+---
+ID 88115 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “There is ___ in the room; everyone has left.”
+  A. somebody
+  B. anybody
+  C. nobody
+  D. everybody
+STORED ANSWER: C
+EXPLANATION: Nobody means no person. The second clause confirms that the room is empty of people.
+---
+ID 88116 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “You may choose ___ of the three available seats.”
+  A. either
+  B. neither
+  C. any
+  D. every
+STORED ANSWER: C
+EXPLANATION: Any is appropriate when choosing one item from a group of three or more. Either traditionally refers to a choice between two alternatives.
+---
+ID 88117 | subject 602 | topic Pronoun | source (none)
+Q: Select the correct sentence.
+  A. Each of the players received a medal.
+  B. Each of the players received medals each.
+  C. Every of the players received a medal.
+  D. Each players received a medal.
+STORED ANSWER: A
+EXPLANATION: Each of + plural noun takes a singular verb. Every cannot normally replace each directly before of.
+---
+ID 88118 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “The two alternatives are good; ___ will serve our purpose.”
+  A. neither
+  B. either
+  C. none
+  D. no one
+STORED ANSWER: B
+EXPLANATION: Either indicates that one or the other alternative is suitable. Neither would mean that both alternatives are unsuitable.
+---
+ID 88119 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “The jury delivered ___ verdict.”
+  A. their
+  B. its
+  C. them
+  D. themselves
+STORED ANSWER: B
+EXPLANATION: When a collective noun is treated as a single unit, it takes a singular pronoun. Here, the jury acts as one body delivering one verdict.
+---
+ID 88120 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “Neither the teacher nor the students brought ___ books.”
+  A. his
+  B. her
+  C. their
+  D. its
+STORED ANSWER: C
+EXPLANATION: With neither…nor, traditional agreement often follows the nearer subject. Because students is plural and nearest to the blank, their is appropriate.
+---
+ID 88121 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “Every boy and every girl must bring ___ own lunch.”
+  A. their
+  B. his or her
+  C. them
+  D. themselves
+STORED ANSWER: B
+EXPLANATION: In traditional formal grammar, every boy and every girl is treated distributively, so his or her is the expected pronoun. Contemporary English may use singular their for inclusivity.
+---
+ID 88122 | subject 602 | topic Pronoun | source (none)
+Q: Identify the correct sentence.
+  A. The team celebrated their victory as a single unit.
+  B. The team celebrated its victory as a single unit.
+  C. The team celebrated them victory as a single unit.
+  D. The team celebrated themselves victory as a single unit.
+STORED ANSWER: B
+EXPLANATION: A collective noun takes a singular pronoun when its members are considered as one whole. British English sometimes uses plural agreement when emphasizing individual members.
+---
+ID 88123 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “Neither of the girls has completed ___ homework.”
+  A. theirselves
+  B. her
+  C. them
+  D. hers
+STORED ANSWER: B
+EXPLANATION: In traditional examination grammar, neither is singular and the feminine antecedent girls supports her when the individuals are considered separately. Modern English also permits singular their.
+---
+ID 88124 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “The committee has submitted ___ report.”
+  A. their
+  B. its
+  C. them
+  D. themselves
+STORED ANSWER: B
+EXPLANATION: The committee is treated as a single unit, so the singular possessive determiner its is appropriate. The sentence emphasizes one collective report.
+---
+ID 88125 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “The number of applicants has increased, and ___ is encouraging.”
+  A. they
+  B. them
+  C. it
+  D. their
+STORED ANSWER: C
+EXPLANATION: The antecedent is the increase in the number of applicants, understood as a situation or fact. The singular pronoun it refers to that situation.
+---
+ID 88126 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct sentence.
+  A. Every one of the employees must submit their form.
+  B. Every one of the employees must submits his form.
+  C. Every one of the employees must submit his or her form.
+  D. Every one of the employees must submitted their form.
+STORED ANSWER: C
+EXPLANATION: Every one is singular and is followed by the base verb after the modal must. The traditional formal pronoun is his or her, though singular their is also common today.
+---
+ID 88127 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “The police have arrested the suspect, but ___ have not released further details.”
+  A. it
+  B. he
+  C. they
+  D. she
+STORED ANSWER: C
+EXPLANATION: Police is a plural-form noun in standard English and generally takes a plural pronoun. It refers to the officers collectively.
+---
+ID 88128 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “The United States has changed ___ policy.”
+  A. their
+  B. its
+  C. them
+  D. themselves
+STORED ANSWER: B
+EXPLANATION: The name of a country is normally treated as singular when it represents the state as a political entity. Therefore, its policy is correct.
+---
+ID 88129 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “Neither of the two machines is functioning; ___ needs repair.”
+  A. they
+  B. them
+  C. each
+  D. it
+STORED ANSWER: D
+EXPLANATION: The clause treats each machine as a singular item, and it refers to either machine in the singular. The sentence does not require a plural pronoun.
+---
+ID 88130 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “The captain, along with the players, gave ___ opinion.”
+  A. their
+  B. his
+  C. them
+  D. themselves
+STORED ANSWER: B
+EXPLANATION: The main subject is the captain; the phrase along with the players does not change the subject's number. In traditional grammar, the singular subject takes a singular pronoun.
+---
+ID 88131 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “A person should be careful about what ___ says online.”
+  A. they
+  B. them
+  C. theirselves
+  D. theirs
+STORED ANSWER: A
+EXPLANATION: Singular they is standard contemporary English for a person whose gender is unspecified. Traditional exam questions may instead expect he or she, but they is widely accepted today.
+---
+ID 88132 | subject 602 | topic Pronoun | source (none)
+Q: Select the correct sentence.
+  A. The furniture has lost their shine.
+  B. The furniture has lost its shine.
+  C. The furniture have lost its shine.
+  D. The furniture has lost them shine.
+STORED ANSWER: B
+EXPLANATION: Furniture is an uncountable singular noun. It takes the singular verb has and the possessive determiner its.
+---
+ID 88133 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “The audience took ___ seats before the performance.”
+  A. its
+  B. their
+  C. it
+  D. itself
+STORED ANSWER: B
+EXPLANATION: The audience members are considered individually as people taking their respective seats. A plural possessive pronoun is therefore natural, particularly in British English.
+---
+ID 88134 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “Each of the books has ___ own value.”
+  A. their
+  B. its
+  C. them
+  D. themselves
+STORED ANSWER: B
+EXPLANATION: Each is singular, so the corresponding possessive determiner is its. The sentence considers the books individually.
+---
+ID 88135 | subject 602 | topic Pronoun | source (none)
+Q: Identify the correct sentence.
+  A. The scissors has lost its sharpness.
+  B. The scissors have lost their sharpness.
+  C. The scissors has lost their sharpness.
+  D. The scissors have lost its sharpness.
+STORED ANSWER: B
+EXPLANATION: Scissors normally takes a plural verb when referring to the tool. Accordingly, the plural pronoun their is appropriate.
+---
+ID 88136 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “The book and the pen are on the table; ___ belong to me.”
+  A. it
+  B. they
+  C. each
+  D. itself
+STORED ANSWER: B
+EXPLANATION: The antecedent contains two coordinated nouns, making it plural. The pronoun they correctly refers to both objects.
+---
+ID 88137 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “The principal and secretary gave ___ separate reports.”
+  A. his
+  B. her
+  C. their
+  D. its
+STORED ANSWER: C
+EXPLANATION: The phrase the principal and secretary ordinarily denotes two people when the roles are coordinated in this way. The plural pronoun their refers to both.
+---
+ID 88138 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “One of the girls has forgotten ___ umbrella.”
+  A. theirselves
+  B. her
+  C. them
+  D. hers
+STORED ANSWER: B
+EXPLANATION: The head of the phrase is one, which is singular, and the antecedent is identified as one of the girls. In traditional exam grammar, her is the expected choice.
+---
+ID 88139 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “The company announced that ___ would open a new branch.”
+  A. they
+  B. them
+  C. it
+  D. their
+STORED ANSWER: C
+EXPLANATION: A company is treated as a single organization in standard American English and formal international business English. Therefore, it is appropriate.
+---
+ID 88140 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “The rich should help ___ who are in need.”
+  A. them
+  B. those
+  C. their
+  D. themselves
+STORED ANSWER: B
+EXPLANATION: Those is a demonstrative pronoun referring to people. The phrase “those who are in need” is a standard construction.
+---
+ID 88141 | subject 602 | topic Pronoun | source (none)
+Q: Select the correct sentence.
+  A. One must do their duty.
+  B. One must do one's duty.
+  C. One must do oneself duty.
+  D. One must do his duty only.
+STORED ANSWER: B
+EXPLANATION: Traditional formal grammar requires one to agree with one's. Modern usage may use singular their in other constructions, but consistent formal agreement is the standard examination rule.
+---
+ID 88142 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “The majority of the voters cast ___ ballots early.”
+  A. its
+  B. their
+  C. itself
+  D. it
+STORED ANSWER: B
+EXPLANATION: Voters is plural, and the sentence emphasizes the individuals who cast ballots. Therefore, their is appropriate.
+---
+ID 88143 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “Neither the manager nor the assistant admitted that ___ had made the mistake.”
+  A. they
+  B. them
+  C. he or she
+  D. themselves
+STORED ANSWER: C
+EXPLANATION: In traditional exam grammar, the pronoun agrees with the nearer singular subject, assistant. Because the gender is unspecified, he or she is a formal option; singular they is also accepted in modern English.
+---
+ID 88144 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “Let ___ who is without fault cast the first stone.”
+  A. he
+  B. him
+  C. whoever
+  D. whom
+STORED ANSWER: C
+EXPLANATION: Whoever means “any person who” and functions as the subject of is. It introduces the clause referring to the person who meets the condition.
+---
+ID 88145 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “The award was given to my brother and ___.”
+  A. I
+  B. me
+  C. myself
+  D. mine
+STORED ANSWER: B
+EXPLANATION: The pronoun follows the preposition to, which requires the objective case. The correct phrase is “to my brother and me.”
+---
+ID 88146 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct sentence.
+  A. The teacher gave my friend and I extra time.
+  B. The teacher gave my friend and me extra time.
+  C. The teacher gave myself and my friend extra time.
+  D. The teacher gave my friend and mine extra time.
+STORED ANSWER: B
+EXPLANATION: The pronoun is the indirect object of gave and therefore takes the objective form me. Remove the other person to check the construction: “The teacher gave me extra time.”
+---
+ID 88147 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “The secret was shared between the two of ___.”
+  A. they
+  B. them
+  C. their
+  D. themselves
+STORED ANSWER: B
+EXPLANATION: The preposition of requires the objective pronoun them. The phrase “the two of them” is standard English.
+---
+ID 88148 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “The CEO ___ approved the proposal attended the meeting.”
+  A. herself
+  B. her
+  C. hers
+  D. she herself's
+STORED ANSWER: A
+EXPLANATION: Herself emphasizes that the CEO personally approved the proposal. It is an emphatic use rather than an object required by the verb.
+---
+ID 88149 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “He is more experienced than ___.”
+  A. me am
+  B. I am
+  C. myself is
+  D. mine is
+STORED ANSWER: B
+EXPLANATION: The complete comparison is “He is more experienced than I am.” In ordinary conversation, “than me” is also acceptable when than functions as a preposition.
+---
+ID 88150 | subject 602 | topic Pronoun | source (none)
+Q: Identify the correct sentence.
+  A. Please contact John or myself.
+  B. Please contact John or me.
+  C. Please contact John or mine.
+  D. Please contact John or I.
+STORED ANSWER: B
+EXPLANATION: The pronoun is the object of contact, so me is correct. Myself should not be used merely as a more formal-sounding substitute for me.
+---
+ID 88151 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “The responsibility for the error lies with ___.”
+  A. he
+  B. his
+  C. him
+  D. himself's
+STORED ANSWER: C
+EXPLANATION: The preposition with requires the objective pronoun him. Possessive his and reflexive himself do not fit this construction.
+---
+ID 88152 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “The boy hurt ___ while playing football.”
+  A. him
+  B. his
+  C. himself
+  D. he
+STORED ANSWER: C
+EXPLANATION: The boy is both the person performing the action and the person affected by it. Therefore, the reflexive pronoun himself is required.
+---
+ID 88153 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct sentence.
+  A. She and myself prepared the report.
+  B. Herself and I prepared the report.
+  C. She and I prepared the report.
+  D. Her and me prepared the report.
+STORED ANSWER: C
+EXPLANATION: The compound subject requires subject pronouns: she and I. Reflexive pronouns do not normally replace ordinary subject pronouns.
+---
+ID 88154 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “The children made the decorations ___.”
+  A. them
+  B. their
+  C. themselves
+  D. theirs
+STORED ANSWER: C
+EXPLANATION: Themselves emphasizes that the children made the decorations without someone else doing the work for them. It refers back to the subject the children.
+---
+ID 88155 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “It was ___ that the manager selected for the position.”
+  A. she
+  B. her
+  C. hers
+  D. herself
+STORED ANSWER: B
+EXPLANATION: In this cleft sentence, her is the object of selected. The construction is equivalent to “The manager selected her.”
+---
+ID 88156 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “The principal spoke to the students and ___.”
+  A. I
+  B. mine
+  C. me
+  D. myself
+STORED ANSWER: C
+EXPLANATION: The pronoun follows the preposition to, so the objective form me is needed. This is a common pronoun-case question.
+---
+ID 88157 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “He has no one but ___ to blame.”
+  A. he
+  B. himself
+  C. his
+  D. himselves
+STORED ANSWER: B
+EXPLANATION: The expression means that he alone is responsible for the fault. Himself refers back to the subject he and emphasizes personal responsibility.
+---
+ID 88158 | subject 602 | topic Pronoun | source (none)
+Q: Identify the correct sentence.
+  A. The manager himself checked the accounts.
+  B. The manager hisself checked the accounts.
+  C. The manager him checked the accounts.
+  D. The manager he checked the accounts himself did.
+STORED ANSWER: A
+EXPLANATION: Himself is the standard reflexive and emphatic form. Hisself is nonstandard in formal English.
+---
+ID 88159 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “The decision was made by the director and ___.”
+  A. I
+  B. me
+  C. myself
+  D. mine
+STORED ANSWER: B
+EXPLANATION: The pronoun follows the preposition by, so it must be in the objective case. The correct phrase is “by the director and me.”
+---
+ID 88160 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “They looked at ___ in the mirror.”
+  A. them
+  B. themselves
+  C. their
+  D. theirs
+STORED ANSWER: B
+EXPLANATION: The subject they and the object refer to the same people. The reflexive pronoun themselves is required.
+---
+ID 88161 | subject 602 | topic Pronoun | source (none)
+Q: Select the correct sentence.
+  A. The matter concerns you and I.
+  B. The matter concerns you and me.
+  C. The matter concerns yourself and I.
+  D. The matter concerns yours and me.
+STORED ANSWER: B
+EXPLANATION: The verb concerns takes an object, so the objective pronoun me is correct. The pronoun you has the same form in the subject and object cases.
+---
+ID 88162 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “The cat hid ___ under the sofa.”
+  A. it
+  B. its
+  C. itself
+  D. it's
+STORED ANSWER: C
+EXPLANATION: Itself is the reflexive pronoun referring back to the cat. It indicates that the cat performed the action of hiding.
+---
+ID 88163 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “The students were asked to introduce ___.”
+  A. them
+  B. their
+  C. themselves
+  D. theirs
+STORED ANSWER: C
+EXPLANATION: The students introduce their own identities, so the subject and object refer to the same people. The correct reflexive form is themselves.
+---
+ID 88164 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “The old man lives by ___.”
+  A. him
+  B. himself
+  C. his
+  D. he
+STORED ANSWER: B
+EXPLANATION: By himself means alone or without other people. This is a conventional expression using a reflexive pronoun.
+---
+ID 88165 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “We should not deceive ___.”
+  A. our
+  B. ours
+  C. ourselves
+  D. usselves
+STORED ANSWER: C
+EXPLANATION: The subject we and the object refer to the same people. Therefore, ourselves is the correct reflexive pronoun.
+---
+ID 88166 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct sentence.
+  A. He availed him of the opportunity.
+  B. He availed himself of the opportunity.
+  C. He availed his of the opportunity.
+  D. He availed hisself of the opportunity.
+STORED ANSWER: B
+EXPLANATION: The standard expression is avail oneself of something, meaning to make use of an opportunity or resource. The reflexive pronoun must agree with the subject.
+---
+ID 88167 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “You should be ashamed of ___.”
+  A. your
+  B. yours
+  C. yourself
+  D. you
+STORED ANSWER: C
+EXPLANATION: The preposition of is followed by the reflexive pronoun yourself when referring back to the singular subject you. For a plural subject, use yourselves.
+---
+ID 88168 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “She prides ___ on her honesty.”
+  A. her
+  B. herself
+  C. hers
+  D. she
+STORED ANSWER: B
+EXPLANATION: The standard collocation is pride oneself on something. The reflexive pronoun must agree with the subject she.
+---
+ID 88169 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “This is the same man ___ helped us yesterday.”
+  A. whom
+  B. which
+  C. who
+  D. whose
+STORED ANSWER: C
+EXPLANATION: Who is the subject of the relative clause who helped us yesterday. It refers to a person performing the action.
+---
+ID 88170 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “The house ___ we stayed was near the river.”
+  A. where
+  B. who
+  C. whom
+  D. whose
+STORED ANSWER: A
+EXPLANATION: Where introduces a relative clause referring to a place. The sentence can also be expressed as “the house in which we stayed.”
+---
+ID 88171 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “The reason for ___ he was dismissed was never disclosed.”
+  A. that
+  B. which
+  C. whom
+  D. who
+STORED ANSWER: B
+EXPLANATION: The preposition for is followed by the relative pronoun which in the formal phrase for which. The expression refers to the reason for his dismissal.
+---
+ID 88172 | subject 602 | topic Pronoun | source (none)
+Q: Identify the correct sentence.
+  A. My brother, that lives in Dhaka, is a doctor.
+  B. My brother, who lives in Dhaka, is a doctor.
+  C. My brother, whom lives in Dhaka, is a doctor.
+  D. My brother, whose lives in Dhaka, is a doctor.
+STORED ANSWER: B
+EXPLANATION: The clause between commas adds non-essential information about the brother. Use who, not that, in a standard non-defining relative clause.
+---
+ID 88173 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “All ___ glitters is not gold.”
+  A. who
+  B. whom
+  C. that
+  D. whose
+STORED ANSWER: C
+EXPLANATION: That introduces a restrictive relative clause referring to all. The proverb warns that appearances can be deceptive.
+---
+ID 88174 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “He is one of those people ___ never give up.”
+  A. who
+  B. whom
+  C. which
+  D. whose
+STORED ANSWER: A
+EXPLANATION: The relative pronoun refers to those people and is the subject of give up. The plural verb give agrees with people.
+---
+ID 88175 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “She is the only one of the applicants who ___ the required experience.”
+  A. have
+  B. has
+  C. are having
+  D. were having
+STORED ANSWER: B
+EXPLANATION: In the construction the only one of the applicants who, the relative clause identifies the single person. The expected formal examination agreement is singular has.
+---
+ID 88176 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “The person ___ you believe to be honest has deceived us.”
+  A. who
+  B. whom
+  C. whose
+  D. which
+STORED ANSWER: A
+EXPLANATION: The pronoun is the subject of to be honest in the embedded construction. In the full sentence, “you believe” interrupts the relationship between who and the predicate.
+---
+ID 88177 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “I have found the book ___ I had lost.”
+  A. whom
+  B. whose
+  C. that
+  D. who
+STORED ANSWER: C
+EXPLANATION: That refers to the book and functions as the object of had lost. Which would also be correct in this restrictive relative clause.
+---
+ID 88178 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “The candidate to ___ the letter was addressed has arrived.”
+  A. who
+  B. whom
+  C. whose
+  D. which
+STORED ANSWER: B
+EXPLANATION: The preposition to requires the objective relative pronoun whom in formal English. The candidate is the recipient of the letter.
+---
+ID 88179 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “___ you say is not always true.”
+  A. Which
+  B. What
+  C. Whom
+  D. Whose
+STORED ANSWER: B
+EXPLANATION: What means “the thing that” and introduces a noun clause functioning as the subject of is. The sentence makes a general statement about what someone says.
+---
+ID 88180 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “The man and his son, both of ___ were injured, were taken to hospital.”
+  A. who
+  B. whom
+  C. which
+  D. whose
+STORED ANSWER: B
+EXPLANATION: After the quantifier phrase both of, the objective relative pronoun whom is used for people. The clause adds extra information about the man and his son.
+---
+ID 88181 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “The proposal, ___ was discussed yesterday, has been approved.”
+  A. that
+  B. who
+  C. which
+  D. whom
+STORED ANSWER: C
+EXPLANATION: Which introduces a non-defining relative clause referring to the proposal. Because the clause is set off by commas, that is not appropriate in formal standard English.
+---
+ID 88182 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct sentence.
+  A. I know the woman whom lives here.
+  B. I know the woman who lives here.
+  C. I know the woman which lives here.
+  D. I know the woman whose lives here.
+STORED ANSWER: B
+EXPLANATION: Who functions as the subject of lives. The objective form whom is incorrect in this subject position.
+---
+ID 88183 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “The student ___ essay won the prize is my cousin.”
+  A. who
+  B. whom
+  C. whose
+  D. which
+STORED ANSWER: C
+EXPLANATION: Whose indicates possession: the essay belongs to the student. It introduces a relative clause that identifies the student.
+---
+ID 88184 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “You may invite ___ you wish.”
+  A. whoever
+  B. whomever
+  C. whose
+  D. whichever
+STORED ANSWER: B
+EXPLANATION: The pronoun is the object of invite, so whomever is the traditional formal choice. In everyday English, whoever is often used in this position.
+---
+ID 88185 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “___ is more important, honesty or wealth?”
+  A. Who
+  B. Whom
+  C. Which
+  D. Whose
+STORED ANSWER: C
+EXPLANATION: Which asks someone to choose or compare between two specified alternatives. Who and whom are used for people.
+---
+ID 88186 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “The day ___ we first met remains unforgettable.”
+  A. who
+  B. when
+  C. whom
+  D. whose
+STORED ANSWER: B
+EXPLANATION: When introduces a relative clause referring to a time. It can often be replaced by on which in formal writing.
+---
+ID 88187 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “The office in ___ he works is located downtown.”
+  A. who
+  B. whom
+  C. which
+  D. whose
+STORED ANSWER: C
+EXPLANATION: The preposition in is followed by which because the antecedent is a place or institution. The construction is equivalent to “the office where he works.”
+---
+ID 88188 | subject 602 | topic Pronoun | source (none)
+Q: Select the correct sentence.
+  A. Whoever you choose will be acceptable.
+  B. Whomever you choose will be acceptable.
+  C. Whosever you choose will be acceptable.
+  D. Which you choose will be acceptable for person.
+STORED ANSWER: A
+EXPLANATION: In this construction, whoever functions as the subject of will be acceptable. Although it is the object of choose within the embedded clause, its role in the main clause determines the traditional formal case.
+---
+ID 88189 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “This is the very book ___ I was looking for.”
+  A. who
+  B. whom
+  C. that
+  D. whose
+STORED ANSWER: C
+EXPLANATION: That is a suitable relative pronoun after the emphatic phrase the very book. Which is also possible in this restrictive clause.
+---
+ID 88190 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “The woman whose bag was stolen reported it to the police, ___ arrived promptly.”
+  A. who
+  B. whom
+  C. which
+  D. whose
+STORED ANSWER: A
+EXPLANATION: Who refers to the police officers as people and is the subject of arrived. In standard English, police is plural in this sense.
+---
+ID 88191 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “There is no one here ___ can answer your question.”
+  A. whom
+  B. which
+  C. who
+  D. whose
+STORED ANSWER: C
+EXPLANATION: Who is the subject of can answer and refers to a person. The sentence means that no person present can answer the question.
+---
+ID 88192 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “The more you practise, ___ better you become.”
+  A. the
+  B. a
+  C. an
+  D. that
+STORED ANSWER: A
+EXPLANATION: The correlative comparative construction is the more…, the better…. The definite article is part of the fixed grammatical pattern, not a pronoun.
+---
+ID 88193 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “He gave me everything ___ I needed.”
+  A. who
+  B. whom
+  C. that
+  D. whose
+STORED ANSWER: C
+EXPLANATION: That introduces the restrictive relative clause modifying everything. After indefinite pronouns such as everything, something and anything, that is commonly preferred in formal examination grammar.
+---
+ID 88194 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “One another” is primarily used to express —
+  A. Possession
+  B. Mutual relationship
+  C. Personal identity
+  D. Demonstration
+STORED ANSWER: B
+EXPLANATION: One another is a reciprocal pronoun phrase indicating that people perform an action mutually. Example: “The colleagues respect one another.”
+---
+ID 88195 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “Neither of the proposals is satisfactory, and ___ will be accepted.”
+  A. both
+  B. either
+  C. neither
+  D. all
+STORED ANSWER: C
+EXPLANATION: Neither means not one and not the other of two alternatives. The sentence maintains the negative meaning that both proposals are unacceptable.
+---
+ID 88196 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct sentence.
+  A. Anybody can submit their application online.
+  B. Anybody can submits their application online.
+  C. Anybody can submit them application online.
+  D. Anybody can submitted their application online.
+STORED ANSWER: A
+EXPLANATION: Anybody is grammatically singular, so the modal can is followed by the base verb submit. Singular their is widely accepted in modern English for an unspecified person.
+---
+ID 88197 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “There is hardly ___ who does not admire honesty.”
+  A. someone
+  B. anyone
+  C. no one
+  D. everyone
+STORED ANSWER: B
+EXPLANATION: Hardly anyone is a standard expression meaning almost nobody. It is used to convey a strong negative meaning without using not after hardly.
+---
+ID 88198 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “I have two options, but ___ seems practical.”
+  A. neither
+  B. none
+  C. no one
+  D. nothing
+STORED ANSWER: A
+EXPLANATION: Neither refers to neither one of two alternatives. The singular verb seems agrees with the singular pronoun.
+---
+ID 88199 | subject 602 | topic Pronoun | source (none)
+Q: Select the correct sentence.
+  A. Each of the girls blamed herself.
+  B. Each of the girls blamed themselves only in traditional grammar.
+  C. Each of the girls blamed theirselves.
+  D. Each of the girls blamed hers.
+STORED ANSWER: A
+EXPLANATION: Traditional exam grammar treats each as singular, so herself agrees with the feminine antecedent. Singular themselves is also increasingly accepted in contemporary usage when gender is unspecified or intentionally left open.
+---
+ID 88200 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “The two friends often help ___ during difficult times.”
+  A. themselves
+  B. each other
+  C. itself
+  D. himself
+STORED ANSWER: B
+EXPLANATION: Each other expresses mutual assistance between the two friends. Themselves would suggest that each friend helps themselves rather than the other.
+---
+ID 88201 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “There were ten applicants, but only ___ were shortlisted.”
+  A. little
+  B. a little
+  C. a few
+  D. much
+STORED ANSWER: C
+EXPLANATION: A few refers to a small number of countable plural nouns. A little is used with uncountable nouns such as water or time.
+---
+ID 88202 | subject 602 | topic Pronoun | source (none)
+Q: Identify the correct sentence.
+  A. Nobody have submitted the report.
+  B. Nobody has submitted the report.
+  C. Nobody are submitting the report.
+  D. Nobody were submitted the report.
+STORED ANSWER: B
+EXPLANATION: Nobody is a singular indefinite pronoun and takes has. In standard English, it is not followed by a plural verb.
+---
+ID 88203 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “___ of the advice was ignored.”
+  A. Many
+  B. Several
+  C. Most
+  D. Few
+STORED ANSWER: C
+EXPLANATION: Advice is uncountable, so most is appropriate without a plural count noun. The sentence means that the greater part of the advice was ignored.
+---
+ID 88204 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “Somebody has left ___ umbrella here.”
+  A. their
+  B. them
+  C. theirs
+  D. themselves
+STORED ANSWER: A
+EXPLANATION: Singular their is a standard gender-neutral possessive determiner for an unspecified person. The sentence does not identify the owner's gender.
+---
+ID 88205 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “The two brothers do not speak to ___.”
+  A. themselves
+  B. one another
+  C. each
+  D. theirselves
+STORED ANSWER: B
+EXPLANATION: One another expresses a reciprocal relationship, indicating that neither brother speaks to the other. Each other would also be correct for two people.
+---
+ID 88206 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “Of the three explanations, ___ is convincing.”
+  A. neither
+  B. either
+  C. none
+  D. no one
+STORED ANSWER: C
+EXPLANATION: None is appropriate when referring to zero members of a group of three. Neither is traditionally associated with two alternatives.
+---
+ID 88207 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct sentence.
+  A. Much of the students were absent.
+  B. Many of the students were absent.
+  C. Few of the water was wasted.
+  D. Several of the money was missing.
+STORED ANSWER: B
+EXPLANATION: Many is used with plural countable nouns such as students. Much is normally used with uncountable nouns such as water and money.
+---
+ID 88208 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “Everybody must bring ___ identity card.”
+  A. theirselves
+  B. theirs
+  C. their
+  D. them
+STORED ANSWER: C
+EXPLANATION: Their is a possessive determiner modifying identity card. It is commonly used as a gender-neutral form after singular everybody in modern English.
+---
+ID 88209 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “The two roads lead to the same destination; ___ is suitable.”
+  A. neither
+  B. either
+  C. none
+  D. no one
+STORED ANSWER: B
+EXPLANATION: Either means that one or the other of two alternatives will work. The singular verb is agrees with either.
+---
+ID 88210 | subject 602 | topic Pronoun | source (none)
+Q: Identify the correct sentence.
+  A. Someone have taken my notebook.
+  B. Someone has taken my notebook.
+  C. Someone are taking my notebook.
+  D. Someone were taken my notebook.
+STORED ANSWER: B
+EXPLANATION: Someone is a singular indefinite pronoun and takes has. The present perfect indicates that the action has occurred and is relevant now.
+---
+ID 88211 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “Few students understood the lesson, but ___ who did helped their classmates.”
+  A. those
+  B. that
+  C. this
+  D. them
+STORED ANSWER: A
+EXPLANATION: Those refers to the particular students who understood the lesson. The relative clause who did further identifies them.
+---
+ID 88212 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “There is very ___ hope of recovering the lost document.”
+  A. few
+  B. many
+  C. little
+  D. several
+STORED ANSWER: C
+EXPLANATION: Hope is uncountable in this context, so little is correct. Very little hope means that the possibility of recovery is extremely small.
+---
+ID 88213 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct sentence.
+  A. All of the information are correct.
+  B. All of the information is correct.
+  C. All of the informations are correct.
+  D. All information are correctly.
+STORED ANSWER: B
+EXPLANATION: Information is uncountable and takes a singular verb. All can be used with uncountable nouns, but the verb must agree with the noun's grammatical number.
+---
+ID 88214 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “The employees discussed the matter among ___.”
+  A. them
+  B. themselves
+  C. their
+  D. theirs
+STORED ANSWER: B
+EXPLANATION: The expression among themselves means that the employees discussed the matter with one another. The reflexive pronoun refers back to the subject.
+---
+ID 88215 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “Not all the applicants passed; ___ were rejected.”
+  A. others
+  B. another
+  C. other
+  D. each other
+STORED ANSWER: A
+EXPLANATION: Others is a plural indefinite pronoun referring to additional people. Another is singular, while other generally modifies a noun.
+---
+ID 88216 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “I have no money, and my friend has ___.”
+  A. none too
+  B. none either
+  C. no one
+  D. neither one
+STORED ANSWER: B
+EXPLANATION: None either conveys that the friend also has no money, although “my friend has none either” is less common than “my friend has none, either.” In this context, the intended meaning is that both people lack money.
+---
+ID 88217 | subject 602 | topic Pronoun | source (none)
+Q: Select the correct sentence.
+  A. Each of the answers has its own merit.
+  B. Each of the answers have their own merit.
+  C. Each answers has its own merit.
+  D. Every of the answers has its own merit.
+STORED ANSWER: A
+EXPLANATION: Each of + plural noun takes a singular verb. The possessive determiner its refers to each answer individually.
+---
+ID 88218 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “The two candidates blamed ___ for the misunderstanding.”
+  A. one another
+  B. themselves
+  C. itself
+  D. himself
+STORED ANSWER: A
+EXPLANATION: One another expresses reciprocal blame between the candidates. Themselves would mean that each candidate blamed themselves.
+---
+ID 88219 | subject 602 | topic Pronoun | source (none)
+Q: Identify the grammatically correct sentence.
+  A. The person whom I think is responsible has resigned.
+  B. The person who I think is responsible has resigned.
+  C. The person which I think is responsible has resigned.
+  D. The person whose I think is responsible has resigned.
+STORED ANSWER: B
+EXPLANATION: Who is the subject of is responsible; the words I think interrupt the clause. The sentence means “The person who is responsible, I think, has resigned.”
+---
+ID 88220 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “It is essential that everyone do ___ best.”
+  A. them
+  B. their
+  C. theirs
+  D. themselves
+STORED ANSWER: B
+EXPLANATION: Their is the possessive determiner modifying best. The subjunctive form do is used after it is essential that in this construction.
+---
+ID 88221 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “The two witnesses contradicted ___ in court.”
+  A. themselves
+  B. each other
+  C. itself
+  D. himself
+STORED ANSWER: B
+EXPLANATION: Each other indicates that the witnesses' statements conflicted with one another. Themselves would suggest that each witness contradicted their own statements.
+---
+ID 88222 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct sentence.
+  A. The person who the police arrested was released.
+  B. The person whom the police arrested was released.
+  C. Both A and B are acceptable in standard English.
+  D. Neither A nor B is acceptable.
+STORED ANSWER: C
+EXPLANATION: Whom is the traditional formal object form, while who is widely accepted as an object in contemporary English. Both sentences are grammatical.
+---
+ID 88223 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “The man ___ you said was absent has arrived.”
+  A. whom
+  B. who
+  C. whose
+  D. which
+STORED ANSWER: B
+EXPLANATION: The pronoun is the subject of was absent in the clause “you said ___ was absent.” The interrupting phrase you said does not make the pronoun an object.
+---
+ID 88224 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “The book is not mine; it is ___.”
+  A. her
+  B. hers
+  C. she's
+  D. herself
+STORED ANSWER: B
+EXPLANATION: Hers is a possessive pronoun that stands independently. Her ordinarily modifies a noun or functions as an object.
+---
+ID 88225 | subject 602 | topic Pronoun | source (none)
+Q: Identify the correct sentence.
+  A. The boy himself completed the task.
+  B. The boy hisself completed the task.
+  C. The boy him completed the task.
+  D. The boy he himself completed the task.
+STORED ANSWER: A
+EXPLANATION: Himself is used emphatically to stress that the boy personally completed the task. The other forms are nonstandard or unnecessarily redundant.
+---
+ID 88226 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “Whoever breaks the rules will have to explain ___ conduct.”
+  A. their
+  B. them
+  C. theirs
+  D. themselves
+STORED ANSWER: A
+EXPLANATION: Their is a possessive determiner modifying conduct. It is appropriate as a gender-neutral form referring back to whoever.
+---
+ID 88227 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “The report contains several errors, some of ___ are serious.”
+  A. who
+  B. whom
+  C. which
+  D. whose
+STORED ANSWER: C
+EXPLANATION: The phrase some of which introduces a relative clause referring to the errors. The pronoun which is the object of the preposition of.
+---
+ID 88228 | subject 602 | topic Pronoun | source (none)
+Q: Select the correct sentence.
+  A. The students, each of whom had prepared well, passed the examination.
+  B. The students, each of who had prepared well, passed the examination.
+  C. The students, each of whose had prepared well, passed the examination.
+  D. The students, each of which had prepared well, passed the examination.
+STORED ANSWER: A
+EXPLANATION: The expression each of whom refers to people and requires the objective form whom after of. Which is normally used for things rather than people.
+---
+ID 88229 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “The teacher asked the students to keep the matter between ___ and themselves.”
+  A. she
+  B. her
+  C. hers
+  D. herself
+STORED ANSWER: B
+EXPLANATION: The phrase contains the preposition between, which requires the objective form her. The reflexive themselves refers back to the students.
+---
+ID 88230 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “There is no one ___ I trust more than you.”
+  A. which
+  B. whom
+  C. whose
+  D. what
+STORED ANSWER: B
+EXPLANATION: The relative pronoun is the object of trust. In formal English, whom is appropriate, although who is also common in modern usage.
+---
+ID 88231 | subject 602 | topic Pronoun | source (none)
+Q: Identify the correct sentence.
+  A. She is one of the best teachers who has ever taught me.
+  B. She is one of the best teachers who have ever taught me.
+  C. She is one of the best teacher who have ever taught me.
+  D. She is one of the best teachers whom has ever taught me.
+STORED ANSWER: B
+EXPLANATION: The relative pronoun who refers to teachers, which is plural; therefore, have is appropriate. The sentence means she belongs to a group of excellent teachers who taught the speaker.
+---
+ID 88232 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “The only one of the players who ___ injured was the captain.”
+  A. were
+  B. are
+  C. was
+  D. have been
+STORED ANSWER: C
+EXPLANATION: The phrase the only one identifies a single player, so the relative clause takes singular agreement. This construction is a common subject–verb agreement test involving pronoun antecedents.
+---
+ID 88233 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “I am not sure ___ of the two statements is correct.”
+  A. who
+  B. whom
+  C. which
+  D. whose
+STORED ANSWER: C
+EXPLANATION: Which asks the speaker to identify one of two specified statements. Who and whom refer to people, while whose indicates possession.
+---
+ID 88234 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct sentence.
+  A. The manager and myself attended the conference.
+  B. The manager and I attended the conference.
+  C. The manager and me attended the conference.
+  D. Myself and the manager attended the conference.
+STORED ANSWER: B
+EXPLANATION: The pronouns form the subject of attended, so the subject form I is required. Myself should not be used as a substitute for I in this context.
+---
+ID 88235 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “The girl ___ father is a professor won the scholarship.”
+  A. who
+  B. whom
+  C. whose
+  D. which
+STORED ANSWER: C
+EXPLANATION: Whose indicates possession or family relationship. It links the girl to her father.
+---
+ID 88236 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “They looked at one another and smiled, ___?”
+  A. did they
+  B. didn't they
+  C. hadn't they
+  D. weren't they
+STORED ANSWER: B
+EXPLANATION: The main clause is affirmative and uses the past simple verb looked, so the negative question tag is didn't they. The reciprocal phrase one another does not affect the tag.
+---
+ID 88237 | subject 602 | topic Pronoun | source (none)
+Q: Identify the correct sentence.
+  A. Let you and I resolve the issue.
+  B. Let you and me resolve the issue.
+  C. Let yourself and I resolve the issue.
+  D. Let yours and me resolve the issue.
+STORED ANSWER: B
+EXPLANATION: In the construction let + object, the pronoun takes the objective case. Therefore, me is correct rather than I.
+---
+ID 88238 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “The person ___ the award was presented thanked the committee.”
+  A. who
+  B. whom
+  C. to whom
+  D. whose
+STORED ANSWER: C
+EXPLANATION: The award was presented to the recipient. In formal English, the preposition can precede the objective relative pronoun: to whom.
+---
+ID 88239 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “Neither of the brothers has brought ___ passport.”
+  A. theirselves
+  B. his
+  C. them
+  D. theirs
+STORED ANSWER: B
+EXPLANATION: Traditional competitive-exam grammar treats neither as singular and expects his when referring to the two brothers. Modern English may use singular their for gender-neutral agreement.
+---
+ID 88240 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct sentence.
+  A. The book which cover is torn belongs to me.
+  B. The book whose cover is torn belongs to me.
+  C. The book whom cover is torn belongs to me.
+  D. The book who's cover is torn belongs to me.
+STORED ANSWER: B
+EXPLANATION: Whose is the possessive relative pronoun and can refer to things as well as people. Who's means who is or who has, not possession.
+---
+ID 88241 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “The two parties must settle the dispute between ___.”
+  A. them
+  B. themselves
+  C. their
+  D. theirs
+STORED ANSWER: A
+EXPLANATION: The preposition between takes the objective pronoun them. The phrase between themselves is also possible in other contexts, but here the direct object of the preposition is the parties.
+---
+ID 88242 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “It was ___ who first proposed the idea.”
+  A. them
+  B. their
+  C. they
+  D. theirs
+STORED ANSWER: C
+EXPLANATION: In formal grammar, the pronoun in this cleft construction is traditionally the subject form they. The sentence emphasizes that they were the ones who proposed the idea.
+---
+ID 88243 | subject 602 | topic Pronoun | source (none)
+Q: Identify the grammatically correct sentence.
+  A. Whom do you think is the most suitable candidate?
+  B. Who do you think is the most suitable candidate?
+  C. Whose do you think is the most suitable candidate?
+  D. Which whom do you think is the most suitable candidate?
+STORED ANSWER: B
+EXPLANATION: Who is the subject complement associated with is the most suitable candidate in the embedded clause. The words do you think do not make who an object; this is a common advanced pronoun-case trap.
+---
+ID 88244 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “Neither Rahim nor Karim completed ___ assignment.”
+  A. their
+  B. his
+  C. our
+  D. them
+STORED ANSWER: B
+EXPLANATION: In traditional competitive-exam grammar, neither…nor referring to two singular masculine subjects takes a singular pronoun. The sentence refers to Rahim and Karim individually.
+---
+ID 88245 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct option: “This is the student ___ won the scholarship.”
+  A. whom
+  B. whose
+  C. who
+  D. which
+STORED ANSWER: C
+EXPLANATION: Who functions as the subject of the verb won. Use whom when the pronoun functions as an object.
+---
+ID 88246 | subject 4959 | topic Pronoun | source (none)
+Q: Select the correct sentence.
+  A. Me and he went to the bank.
+  B. He and I went to the bank.
+  C. Him and I went to the bank.
+  D. He and me went to the bank.
+STORED ANSWER: B
+EXPLANATION: A subject pronoun is required because the pronouns perform the action of went. He and I are the subject forms.
+---
+ID 88247 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “The manager called you and ___.”
+  A. I
+  B. myself
+  C. mine
+  D. me
+STORED ANSWER: D
+EXPLANATION: The pronoun is the object of called, so the objective form me is required. A useful test is to remove the other person: “The manager called me.”
+---
+ID 88248 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “This pen is ___, not yours.”
+  A. my
+  B. me
+  C. mine
+  D. myself
+STORED ANSWER: C
+EXPLANATION: Mine is a possessive pronoun that stands independently. My is a possessive determiner and must precede a noun, as in “my pen.”
+---
+ID 88249 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “She completed the assignment by ___.”
+  A. her
+  B. herself
+  C. hers
+  D. she
+STORED ANSWER: B
+EXPLANATION: Herself is a reflexive pronoun used when the subject and object refer to the same person. The phrase by herself also means alone or without assistance.
+---
+ID 88250 | subject 4959 | topic Pronoun | source (none)
+Q: Identify the correct sentence.
+  A. Each of the boys brought their book.
+  B. Each of the boys brought his book.
+  C. Each of the boys brought them book.
+  D. Each of the boys brought themselves book.
+STORED ANSWER: B
+EXPLANATION: In traditional examination grammar, each is singular and takes a singular pronoun. Singular they is widely accepted in modern English, but the traditional agreement pattern is often tested in competitive exams.
+---
+ID 88251 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct option: “The responsibility rests with you and ___.”
+  A. I
+  B. mine
+  C. myself
+  D. me
+STORED ANSWER: D
+EXPLANATION: The preposition with requires an objective pronoun. Therefore, me is correct, not I.
+---
+ID 88252 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “The two sisters love ___ very much.”
+  A. each other
+  B. one another's
+  C. themselves each
+  D. theirselves
+STORED ANSWER: A
+EXPLANATION: Each other is a reciprocal pronoun phrase expressing mutual action or feeling. It is appropriate when the sisters love one another.
+---
+ID 88253 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “The dog wagged ___ tail.”
+  A. it's
+  B. its
+  C. their
+  D. itself
+STORED ANSWER: B
+EXPLANATION: Its is the possessive form of it. It's means it is or it has, so the apostrophe changes the meaning.
+---
+ID 88254 | subject 4959 | topic Pronoun | source (none)
+Q: Select the correct sentence.
+  A. This is her's book.
+  B. This book is her.
+  C. This book is hers.
+  D. This is hers book.
+STORED ANSWER: C
+EXPLANATION: Possessive pronouns such as hers, ours, yours and theirs do not take apostrophes and do not directly precede nouns.
+---
+ID 88255 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “Between you and ___, the proposal is impractical.”
+  A. I
+  B. myself
+  C. me
+  D. mine
+STORED ANSWER: C
+EXPLANATION: A pronoun following the preposition between must be in the objective case. Thus, between you and me is correct.
+---
+ID 88256 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct option: “The children enjoyed ___ at the picnic.”
+  A. them
+  B. themselves
+  C. theirselves
+  D. theirs
+STORED ANSWER: B
+EXPLANATION: The reflexive pronoun themselves refers back to the plural subject the children. Theirselves is nonstandard in formal English.
+---
+ID 88257 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “It was ___ who informed the authorities.”
+  A. me
+  B. mine
+  C. myself
+  D. I
+STORED ANSWER: D
+EXPLANATION: In formal grammar, the pronoun following the linking verb was in this cleft construction is traditionally the subject form I. Informal speech may use me, but formal examinations generally prefer I.
+---
+ID 88258 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “The principal praised both Mina and ___.”
+  A. she
+  B. her
+  C. hers
+  D. herself
+STORED ANSWER: B
+EXPLANATION: The pronoun is the object of praised, so the objective form her is correct. Remove the other name to check: “The principal praised her.”
+---
+ID 88259 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct sentence.
+  A. Myself will attend the meeting.
+  B. I myself will attend the meeting.
+  C. Me myself will attend the meeting.
+  D. Mine will attend the meeting.
+STORED ANSWER: B
+EXPLANATION: Myself can emphasize the subject I. A reflexive pronoun should not ordinarily replace a personal pronoun when there is no antecedent.
+---
+ID 88260 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “The house ___ roof was damaged has been repaired.”
+  A. which
+  B. who
+  C. whose
+  D. whom
+STORED ANSWER: C
+EXPLANATION: Whose expresses possession and can refer to things as well as people. Here, it links the house with its roof.
+---
+ID 88261 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “The teacher asked Karim and ___ to stay after class.”
+  A. I
+  B. me
+  C. mine
+  D. myself
+STORED ANSWER: B
+EXPLANATION: The pronoun is the object of asked. The correct objective form is me.
+---
+ID 88262 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct option: “She is older than ___.”
+  A. me am
+  B. I am
+  C. myself am
+  D. mine is
+STORED ANSWER: B
+EXPLANATION: The complete comparison is “She is older than I am.” In ordinary informal English, “older than me” is also standard; however, the supplied option with the complete clause is grammatically correct.
+---
+ID 88263 | subject 4959 | topic Pronoun | source (none)
+Q: Identify the correct sentence.
+  A. Each student must bring their own identity card.
+  B. Each student must bring his or her own identity card.
+  C. Each student must bring them own identity card.
+  D. Each student must bring themselves own identity card.
+STORED ANSWER: B
+EXPLANATION: Traditional formal grammar uses his or her to agree with singular each student. Modern English also commonly accepts singular their, as in option A.
+---
+ID 88264 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “The committee members congratulated ___ on their success.”
+  A. them
+  B. themselves
+  C. their
+  D. theirs
+STORED ANSWER: B
+EXPLANATION: The members are both the subject and the recipients of the congratulation in the intended meaning. Therefore, the reflexive pronoun themselves is appropriate.
+---
+ID 88265 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “That is the colleague to ___ I entrusted the documents.”
+  A. who
+  B. whose
+  C. whom
+  D. which
+STORED ANSWER: C
+EXPLANATION: The preposition to requires an objective pronoun in formal English. Whom is the object form of who.
+---
+ID 88266 | subject 4959 | topic Pronoun | source (none)
+Q: Select the correct sentence.
+  A. The decision is between he and I.
+  B. The decision is between him and me.
+  C. The decision is between he and me.
+  D. The decision is between him and I.
+STORED ANSWER: B
+EXPLANATION: Both pronouns follow the preposition between, so both must be in the objective case.
+---
+ID 88267 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “The cat cleaned ___ after eating.”
+  A. it
+  B. its
+  C. itself
+  D. it's
+STORED ANSWER: C
+EXPLANATION: Itself is the reflexive pronoun referring back to the cat. Its indicates possession, while it's means it is or it has.
+---
+ID 88268 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct option: “The responsibility is ___.”
+  A. your
+  B. yours
+  C. you
+  D. yourself
+STORED ANSWER: B
+EXPLANATION: Yours is an independent possessive pronoun. Your must modify a noun, as in “your responsibility.”
+---
+ID 88269 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “The man ___ you met yesterday is my uncle.”
+  A. which
+  B. whose
+  C. whom
+  D. what
+STORED ANSWER: C
+EXPLANATION: The relative pronoun is the object of met. In informal English, who is also commonly used as an object, but whom is the traditional formal answer.
+---
+ID 88270 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “___ of these two books do you prefer?”
+  A. Who
+  B. Whom
+  C. Which
+  D. Whose
+STORED ANSWER: C
+EXPLANATION: Which is used to ask someone to choose between a limited number of alternatives. Here, the alternatives are two books.
+---
+ID 88271 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “___ is knocking at the door?”
+  A. Whom
+  B. Who
+  C. Whose
+  D. Which's
+STORED ANSWER: B
+EXPLANATION: Who is the subject of the verb is knocking. Use whom when the person is the object of a verb or preposition.
+---
+ID 88272 | subject 4959 | topic Pronoun | source (none)
+Q: Select the correct sentence.
+  A. This is the boy which won the prize.
+  B. This is the boy whom won the prize.
+  C. This is the boy who won the prize.
+  D. This is the boy whose won the prize.
+STORED ANSWER: C
+EXPLANATION: Who refers to a person and functions as the subject of won. Which normally refers to things or animals, while whom is the object form.
+---
+ID 88273 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “The woman ___ son is a doctor lives next door.”
+  A. who
+  B. whom
+  C. whose
+  D. which
+STORED ANSWER: C
+EXPLANATION: Whose expresses possession or relationship. It connects the woman with her son.
+---
+ID 88274 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct option: “To ___ did you send the letter?”
+  A. who
+  B. whom
+  C. whose
+  D. which's
+STORED ANSWER: B
+EXPLANATION: In formal English, whom follows the preposition to. The less formal alternative is “Who did you send the letter to?”
+---
+ID 88275 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “I do not know ___ he wants.”
+  A. that
+  B. which
+  C. what
+  D. who
+STORED ANSWER: C
+EXPLANATION: What means “the thing that” in this sentence and introduces an embedded interrogative clause. The sentence asks indirectly about the thing he wants.
+---
+ID 88276 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “___ comes first will receive the award.”
+  A. Whom
+  B. Whoever
+  C. Whomever
+  D. Whose
+STORED ANSWER: B
+EXPLANATION: Whoever is the subject of the verb comes. A useful test is to identify the role of the pronoun inside its own clause.
+---
+ID 88277 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct option: “Give the prize to ___ you think deserves it.”
+  A. whomever
+  B. whoever
+  C. whom
+  D. whose
+STORED ANSWER: B
+EXPLANATION: Inside the clause “___ deserves it,” the pronoun is the subject of deserves. Therefore, whoever is correct, even though the entire clause follows to.
+---
+ID 88278 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “The book ___ I borrowed from you is fascinating.”
+  A. who
+  B. whom
+  C. which
+  D. whose
+STORED ANSWER: C
+EXPLANATION: Which introduces a relative clause referring to the book. In this restrictive clause, that would also be acceptable.
+---
+ID 88279 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “The person ___ I spoke was very helpful.”
+  A. which
+  B. to whom
+  C. whose
+  D. who
+STORED ANSWER: B
+EXPLANATION: In formal English, the preposition can appear before whom: “the person to whom I spoke.” A more conversational version is “the person who I spoke to.”
+---
+ID 88280 | subject 4959 | topic Pronoun | source (none)
+Q: Select the correct sentence.
+  A. Whom do you think will win?
+  B. Who do you think will win?
+  C. Whose do you think will win?
+  D. Which do you think will win him?
+STORED ANSWER: B
+EXPLANATION: The pronoun is the subject of will win within the embedded clause. The phrase “do you think” does not change that grammatical role.
+---
+ID 88281 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “I will support ___ you choose.”
+  A. whoever
+  B. whomever
+  C. whose
+  D. who
+STORED ANSWER: B
+EXPLANATION: In the clause “you choose ___,” the pronoun is the object of choose. The objective form whomever is therefore appropriate in formal grammar.
+---
+ID 88282 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “The village ___ I was born is now a town.”
+  A. which
+  B. where
+  C. who
+  D. whose
+STORED ANSWER: B
+EXPLANATION: Where refers to a place and means “in which” in this context. The sentence could also be written “the village in which I was born.”
+---
+ID 88283 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “___ of the candidates has submitted the form?”
+  A. Whom
+  B. Which
+  C. Whose
+  D. Who's
+STORED ANSWER: B
+EXPLANATION: Which asks about a person selected from a known group of candidates. Whose asks about possession, and who's means who is or who has.
+---
+ID 88284 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct option: “The reason ___ he resigned remains unclear.”
+  A. whom
+  B. whose
+  C. why
+  D. who
+STORED ANSWER: C
+EXPLANATION: Why introduces a clause explaining a reason. “The reason that he resigned” and “the reason he resigned” are also grammatical constructions.
+---
+ID 88285 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “This is the best film ___ I have ever seen.”
+  A. who
+  B. whom
+  C. that
+  D. whose
+STORED ANSWER: C
+EXPLANATION: After a superlative such as best, that is commonly preferred in restrictive relative clauses. The relative pronoun is the object of seen.
+---
+ID 88286 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “The candidate ___ application was rejected appealed to the authority.”
+  A. who
+  B. whom
+  C. whose
+  D. which
+STORED ANSWER: C
+EXPLANATION: Whose indicates that the application belongs to the candidate. It can be used with people and, in many contexts, things.
+---
+ID 88287 | subject 4959 | topic Pronoun | source (none)
+Q: Select the correct sentence.
+  A. The person which called you is here.
+  B. The person whom called you is here.
+  C. The person who called you is here.
+  D. The person whose called you is here.
+STORED ANSWER: C
+EXPLANATION: Who is the subject of called. The object form whom cannot serve as the subject of this clause.
+---
+ID 88288 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “I cannot understand ___ you mean.”
+  A. whom
+  B. whose
+  C. what
+  D. which's
+STORED ANSWER: C
+EXPLANATION: What refers to the meaning or thing being communicated. It introduces an embedded clause functioning as the object of understand.
+---
+ID 88289 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct option: “The officer with ___ I discussed the matter was courteous.”
+  A. who
+  B. whom
+  C. whose
+  D. which
+STORED ANSWER: B
+EXPLANATION: The preposition with takes the objective relative pronoun whom in formal English. The person is the object of the preposition.
+---
+ID 88290 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “Take ___ you need from the cupboard.”
+  A. whichever
+  B. whoever
+  C. whomever
+  D. whose
+STORED ANSWER: A
+EXPLANATION: Whichever refers to a choice among available items. It is suitable because the object being chosen is understood to be a thing.
+---
+ID 88291 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “___ of the two routes is shorter?”
+  A. Who
+  B. Whom
+  C. Which
+  D. Whose
+STORED ANSWER: C
+EXPLANATION: Which is used when selecting between two or more identified alternatives. Who and whom refer to people.
+---
+ID 88292 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct option: “The man, ___ lives next door, is a banker.”
+  A. that
+  B. which
+  C. who
+  D. whom
+STORED ANSWER: C
+EXPLANATION: A non-defining relative clause adds extra information and is separated by commas. In standard formal English, that is not used in non-defining relative clauses.
+---
+ID 88293 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “She is the only person ___ can solve this problem.”
+  A. whom
+  B. which
+  C. whose
+  D. that
+STORED ANSWER: D
+EXPLANATION: That is appropriate in this restrictive clause after the only person. Who would also be grammatical, but it is not among the options.
+---
+ID 88294 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “___ of the two brothers is honest.”
+  A. Every
+  B. Either
+  C. All
+  D. Many
+STORED ANSWER: B
+EXPLANATION: Either refers to one or the other of two people or things. It is singular in this construction and takes a singular verb.
+---
+ID 88295 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “___ of the information was useful.”
+  A. Many
+  B. Several
+  C. Much
+  D. Few
+STORED ANSWER: C
+EXPLANATION: Information is an uncountable noun, so much is appropriate. Many and few are normally used with countable plural nouns.
+---
+ID 88296 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct option: “___ has its own advantages and disadvantages.”
+  A. Every
+  B. Each
+  C. All
+  D. Many
+STORED ANSWER: B
+EXPLANATION: Each is a distributive pronoun that refers to members individually. It takes a singular verb and can be used with its when the reference is to things.
+---
+ID 88297 | subject 4959 | topic Pronoun | source (none)
+Q: Select the correct sentence.
+  A. Neither of the answers are correct.
+  B. Neither of the answers is correct.
+  C. Neither of the answer are correct.
+  D. Neither answers is correct.
+STORED ANSWER: B
+EXPLANATION: In traditional competitive-exam grammar, neither is treated as singular and takes is. In some informal contexts, plural agreement occurs, but singular agreement is the safer examination choice.
+---
+ID 88298 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “There are five applicants; ___ has submitted the required documents.”
+  A. every
+  B. each
+  C. all
+  D. many
+STORED ANSWER: B
+EXPLANATION: Each can stand independently as a pronoun and emphasizes individuals separately. Every is a determiner and ordinarily requires a noun after it.
+---
+ID 88299 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “Some students passed, but ___ failed.”
+  A. another
+  B. the others
+  C. other
+  D. each other
+STORED ANSWER: B
+EXPLANATION: The others refers to the remaining members of a specific group. Here, it means the students who did not pass.
+---
+ID 88300 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct option: “I need ___ to write with.”
+  A. something
+  B. someone
+  C. somewhere
+  D. somebody
+STORED ANSWER: A
+EXPLANATION: Something refers to an unspecified thing. Since the speaker needs an object for writing, it is the appropriate indefinite pronoun.
+---
+ID 88301 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “___ knows the answer should raise a hand.”
+  A. Whoever
+  B. Whomever
+  C. Whosever
+  D. Whichever
+STORED ANSWER: A
+EXPLANATION: Whoever is the subject of knows. It introduces a clause referring to any person who meets the stated condition.
+---
+ID 88302 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “I have two pens; you may take ___.”
+  A. neither
+  B. either
+  C. every
+  D. all
+STORED ANSWER: B
+EXPLANATION: Either means one or the other of two alternatives. Neither means not one and not the other.
+---
+ID 88303 | subject 4959 | topic Pronoun | source (none)
+Q: Select the correct sentence.
+  A. Everyone have their own opinion.
+  B. Everyone has their own opinion.
+  C. Everyone have his own opinions.
+  D. Everyone are entitled to opinion.
+STORED ANSWER: B
+EXPLANATION: Everyone is grammatically singular and takes has. Singular their is widely accepted in contemporary English and avoids specifying gender.
+---
+ID 88304 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “Few people attended the meeting, and ___ stayed until the end.”
+  A. little
+  B. much
+  C. none
+  D. every
+STORED ANSWER: C
+EXPLANATION: None means not one or not any of a group. It can be used with plural countable nouns or uncountable nouns.
+---
+ID 88305 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “___ of the two proposals is acceptable.”
+  A. Neither
+  B. All
+  C. Several
+  D. Many
+STORED ANSWER: A
+EXPLANATION: Neither means not either of two alternatives. It is conventionally followed by a singular verb in formal examination grammar.
+---
+ID 88306 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “The two teams congratulated ___ after the match.”
+  A. themselves
+  B. each other
+  C. itself
+  D. one
+STORED ANSWER: B
+EXPLANATION: Each other expresses a reciprocal relationship between the teams. Themselves would suggest that each team acted upon itself.
+---
+ID 88307 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct option: “___ is responsible for this decision?”
+  A. Whom
+  B. Whose
+  C. Who
+  D. Which's
+STORED ANSWER: C
+EXPLANATION: Who is the subject complement in this question after the linking verb is. The objective form whom is not appropriate here.
+---
+ID 88308 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “I have read several reports, but ___ of them was convincing.”
+  A. none
+  B. no one
+  C. neither
+  D. every
+STORED ANSWER: A
+EXPLANATION: None refers to zero members of a group and can take a singular verb when the emphasis is on each item or a singular interpretation. The sentence uses the singular was.
+---
+ID 88309 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “One should always keep ___ promises.”
+  A. his or her
+  B. one's
+  C. theirselves
+  D. oneself's
+STORED ANSWER: B
+EXPLANATION: One's is the possessive form of the indefinite pronoun one. Formal writing generally maintains agreement between one and one's.
+---
+ID 88310 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct option: “___ of the candidates were selected for the final interview.”
+  A. Each
+  B. Every
+  C. Several
+  D. Either
+STORED ANSWER: C
+EXPLANATION: Several means more than two but not many, and it takes a plural verb. Each and every are singular.
+---
+ID 88311 | subject 4959 | topic Pronoun | source (none)
+Q: Identify the correct sentence.
+  A. This are my books.
+  B. These is my book.
+  C. These are my books.
+  D. Those is my books.
+STORED ANSWER: C
+EXPLANATION: These is the plural demonstrative pronoun corresponding to this. It takes a plural verb and refers to things near the speaker.
+---
+ID 88312 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “___ is the road to the railway station.”
+  A. Those
+  B. These
+  C. This
+  D. Them
+STORED ANSWER: C
+EXPLANATION: This is a singular demonstrative pronoun used for something near the speaker. Its plural form is these.
+---
+ID 88313 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “Of all the applicants, ___ performed best.”
+  A. whoever
+  B. whichever
+  C. the one
+  D. whom
+STORED ANSWER: C
+EXPLANATION: The one can refer to a particular individual from a group. It is the only option that fits the sentence naturally without changing its intended structure.
+---
+ID 88314 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct option: “Not everyone agreed, but ___ supported the proposal.”
+  A. some
+  B. much
+  C. every
+  D. each of
+STORED ANSWER: A
+EXPLANATION: Some is an indefinite pronoun referring to an unspecified number of people. It contrasts naturally with not everyone.
+---
+ID 88315 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “There is ___ in the room; everyone has left.”
+  A. somebody
+  B. anybody
+  C. nobody
+  D. everybody
+STORED ANSWER: C
+EXPLANATION: Nobody means no person. The second clause confirms that the room is empty of people.
+---
+ID 88316 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “You may choose ___ of the three available seats.”
+  A. either
+  B. neither
+  C. any
+  D. every
+STORED ANSWER: C
+EXPLANATION: Any is appropriate when choosing one item from a group of three or more. Either traditionally refers to a choice between two alternatives.
+---
+ID 88317 | subject 4959 | topic Pronoun | source (none)
+Q: Select the correct sentence.
+  A. Each of the players received a medal.
+  B. Each of the players received medals each.
+  C. Every of the players received a medal.
+  D. Each players received a medal.
+STORED ANSWER: A
+EXPLANATION: Each of + plural noun takes a singular verb. Every cannot normally replace each directly before of.
+---
+ID 88318 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “The two alternatives are good; ___ will serve our purpose.”
+  A. neither
+  B. either
+  C. none
+  D. no one
+STORED ANSWER: B
+EXPLANATION: Either indicates that one or the other alternative is suitable. Neither would mean that both alternatives are unsuitable.
+---
+ID 88319 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “The jury delivered ___ verdict.”
+  A. their
+  B. its
+  C. them
+  D. themselves
+STORED ANSWER: B
+EXPLANATION: When a collective noun is treated as a single unit, it takes a singular pronoun. Here, the jury acts as one body delivering one verdict.
+---
+ID 88320 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “Neither the teacher nor the students brought ___ books.”
+  A. his
+  B. her
+  C. their
+  D. its
+STORED ANSWER: C
+EXPLANATION: With neither…nor, traditional agreement often follows the nearer subject. Because students is plural and nearest to the blank, their is appropriate.
+---
+ID 88321 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “Every boy and every girl must bring ___ own lunch.”
+  A. their
+  B. his or her
+  C. them
+  D. themselves
+STORED ANSWER: B
+EXPLANATION: In traditional formal grammar, every boy and every girl is treated distributively, so his or her is the expected pronoun. Contemporary English may use singular their for inclusivity.
+---
+ID 88322 | subject 4959 | topic Pronoun | source (none)
+Q: Identify the correct sentence.
+  A. The team celebrated their victory as a single unit.
+  B. The team celebrated its victory as a single unit.
+  C. The team celebrated them victory as a single unit.
+  D. The team celebrated themselves victory as a single unit.
+STORED ANSWER: B
+EXPLANATION: A collective noun takes a singular pronoun when its members are considered as one whole. British English sometimes uses plural agreement when emphasizing individual members.
+---
+ID 88323 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct option: “Neither of the girls has completed ___ homework.”
+  A. theirselves
+  B. her
+  C. them
+  D. hers
+STORED ANSWER: B
+EXPLANATION: In traditional examination grammar, neither is singular and the feminine antecedent girls supports her when the individuals are considered separately. Modern English also permits singular their.
+---
+ID 88324 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “The committee has submitted ___ report.”
+  A. their
+  B. its
+  C. them
+  D. themselves
+STORED ANSWER: B
+EXPLANATION: The committee is treated as a single unit, so the singular possessive determiner its is appropriate. The sentence emphasizes one collective report.
+---
+ID 88325 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “The number of applicants has increased, and ___ is encouraging.”
+  A. they
+  B. them
+  C. it
+  D. their
+STORED ANSWER: C
+EXPLANATION: The antecedent is the increase in the number of applicants, understood as a situation or fact. The singular pronoun it refers to that situation.
+---
+ID 88326 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct sentence.
+  A. Every one of the employees must submit their form.
+  B. Every one of the employees must submits his form.
+  C. Every one of the employees must submit his or her form.
+  D. Every one of the employees must submitted their form.
+STORED ANSWER: C
+EXPLANATION: Every one is singular and is followed by the base verb after the modal must. The traditional formal pronoun is his or her, though singular their is also common today.
+---
+ID 88327 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “The police have arrested the suspect, but ___ have not released further details.”
+  A. it
+  B. he
+  C. they
+  D. she
+STORED ANSWER: C
+EXPLANATION: Police is a plural-form noun in standard English and generally takes a plural pronoun. It refers to the officers collectively.
+---
+ID 88328 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “The United States has changed ___ policy.”
+  A. their
+  B. its
+  C. them
+  D. themselves
+STORED ANSWER: B
+EXPLANATION: The name of a country is normally treated as singular when it represents the state as a political entity. Therefore, its policy is correct.
+---
+ID 88329 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct option: “Neither of the two machines is functioning; ___ needs repair.”
+  A. they
+  B. them
+  C. each
+  D. it
+STORED ANSWER: D
+EXPLANATION: The clause treats each machine as a singular item, and it refers to either machine in the singular. The sentence does not require a plural pronoun.
+---
+ID 88330 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “The captain, along with the players, gave ___ opinion.”
+  A. their
+  B. his
+  C. them
+  D. themselves
+STORED ANSWER: B
+EXPLANATION: The main subject is the captain; the phrase along with the players does not change the subject's number. In traditional grammar, the singular subject takes a singular pronoun.
+---
+ID 88331 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “A person should be careful about what ___ says online.”
+  A. they
+  B. them
+  C. theirselves
+  D. theirs
+STORED ANSWER: A
+EXPLANATION: Singular they is standard contemporary English for a person whose gender is unspecified. Traditional exam questions may instead expect he or she, but they is widely accepted today.
+---
+ID 88332 | subject 4959 | topic Pronoun | source (none)
+Q: Select the correct sentence.
+  A. The furniture has lost their shine.
+  B. The furniture has lost its shine.
+  C. The furniture have lost its shine.
+  D. The furniture has lost them shine.
+STORED ANSWER: B
+EXPLANATION: Furniture is an uncountable singular noun. It takes the singular verb has and the possessive determiner its.
+---
+ID 88333 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “The audience took ___ seats before the performance.”
+  A. its
+  B. their
+  C. it
+  D. itself
+STORED ANSWER: B
+EXPLANATION: The audience members are considered individually as people taking their respective seats. A plural possessive pronoun is therefore natural, particularly in British English.
+---
+ID 88334 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct option: “Each of the books has ___ own value.”
+  A. their
+  B. its
+  C. them
+  D. themselves
+STORED ANSWER: B
+EXPLANATION: Each is singular, so the corresponding possessive determiner is its. The sentence considers the books individually.
+---
+ID 88335 | subject 4959 | topic Pronoun | source (none)
+Q: Identify the correct sentence.
+  A. The scissors has lost its sharpness.
+  B. The scissors have lost their sharpness.
+  C. The scissors has lost their sharpness.
+  D. The scissors have lost its sharpness.
+STORED ANSWER: B
+EXPLANATION: Scissors normally takes a plural verb when referring to the tool. Accordingly, the plural pronoun their is appropriate.
+---
+ID 88336 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “The book and the pen are on the table; ___ belong to me.”
+  A. it
+  B. they
+  C. each
+  D. itself
+STORED ANSWER: B
+EXPLANATION: The antecedent contains two coordinated nouns, making it plural. The pronoun they correctly refers to both objects.
+---
+ID 88337 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “The principal and secretary gave ___ separate reports.”
+  A. his
+  B. her
+  C. their
+  D. its
+STORED ANSWER: C
+EXPLANATION: The phrase the principal and secretary ordinarily denotes two people when the roles are coordinated in this way. The plural pronoun their refers to both.
+---
+ID 88338 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct option: “One of the girls has forgotten ___ umbrella.”
+  A. theirselves
+  B. her
+  C. them
+  D. hers
+STORED ANSWER: B
+EXPLANATION: The head of the phrase is one, which is singular, and the antecedent is identified as one of the girls. In traditional exam grammar, her is the expected choice.
+---
+ID 88339 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “The company announced that ___ would open a new branch.”
+  A. they
+  B. them
+  C. it
+  D. their
+STORED ANSWER: C
+EXPLANATION: A company is treated as a single organization in standard American English and formal international business English. Therefore, it is appropriate.
+---
+ID 88340 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “The rich should help ___ who are in need.”
+  A. them
+  B. those
+  C. their
+  D. themselves
+STORED ANSWER: B
+EXPLANATION: Those is a demonstrative pronoun referring to people. The phrase “those who are in need” is a standard construction.
+---
+ID 88341 | subject 4959 | topic Pronoun | source (none)
+Q: Select the correct sentence.
+  A. One must do their duty.
+  B. One must do one's duty.
+  C. One must do oneself duty.
+  D. One must do his duty only.
+STORED ANSWER: B
+EXPLANATION: Traditional formal grammar requires one to agree with one's. Modern usage may use singular their in other constructions, but consistent formal agreement is the standard examination rule.
+---
+ID 88342 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “The majority of the voters cast ___ ballots early.”
+  A. its
+  B. their
+  C. itself
+  D. it
+STORED ANSWER: B
+EXPLANATION: Voters is plural, and the sentence emphasizes the individuals who cast ballots. Therefore, their is appropriate.
+---
+ID 88343 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “Neither the manager nor the assistant admitted that ___ had made the mistake.”
+  A. they
+  B. them
+  C. he or she
+  D. themselves
+STORED ANSWER: C
+EXPLANATION: In traditional exam grammar, the pronoun agrees with the nearer singular subject, assistant. Because the gender is unspecified, he or she is a formal option; singular they is also accepted in modern English.
+---
+ID 88344 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct option: “Let ___ who is without fault cast the first stone.”
+  A. he
+  B. him
+  C. whoever
+  D. whom
+STORED ANSWER: C
+EXPLANATION: Whoever means “any person who” and functions as the subject of is. It introduces the clause referring to the person who meets the condition.
+---
+ID 88345 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “The award was given to my brother and ___.”
+  A. I
+  B. me
+  C. myself
+  D. mine
+STORED ANSWER: B
+EXPLANATION: The pronoun follows the preposition to, which requires the objective case. The correct phrase is “to my brother and me.”
+---
+ID 88346 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct sentence.
+  A. The teacher gave my friend and I extra time.
+  B. The teacher gave my friend and me extra time.
+  C. The teacher gave myself and my friend extra time.
+  D. The teacher gave my friend and mine extra time.
+STORED ANSWER: B
+EXPLANATION: The pronoun is the indirect object of gave and therefore takes the objective form me. Remove the other person to check the construction: “The teacher gave me extra time.”
+---
+ID 88347 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct option: “The secret was shared between the two of ___.”
+  A. they
+  B. them
+  C. their
+  D. themselves
+STORED ANSWER: B
+EXPLANATION: The preposition of requires the objective pronoun them. The phrase “the two of them” is standard English.
+---
+ID 88348 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “The CEO ___ approved the proposal attended the meeting.”
+  A. herself
+  B. her
+  C. hers
+  D. she herself's
+STORED ANSWER: A
+EXPLANATION: Herself emphasizes that the CEO personally approved the proposal. It is an emphatic use rather than an object required by the verb.
+---
+ID 88349 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “He is more experienced than ___.”
+  A. me am
+  B. I am
+  C. myself is
+  D. mine is
+STORED ANSWER: B
+EXPLANATION: The complete comparison is “He is more experienced than I am.” In ordinary conversation, “than me” is also acceptable when than functions as a preposition.
+---
+ID 88350 | subject 4959 | topic Pronoun | source (none)
+Q: Identify the correct sentence.
+  A. Please contact John or myself.
+  B. Please contact John or me.
+  C. Please contact John or mine.
+  D. Please contact John or I.
+STORED ANSWER: B
+EXPLANATION: The pronoun is the object of contact, so me is correct. Myself should not be used merely as a more formal-sounding substitute for me.
+---
+ID 88351 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “The responsibility for the error lies with ___.”
+  A. he
+  B. his
+  C. him
+  D. himself's
+STORED ANSWER: C
+EXPLANATION: The preposition with requires the objective pronoun him. Possessive his and reflexive himself do not fit this construction.
+---
+ID 88352 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct option: “The boy hurt ___ while playing football.”
+  A. him
+  B. his
+  C. himself
+  D. he
+STORED ANSWER: C
+EXPLANATION: The boy is both the person performing the action and the person affected by it. Therefore, the reflexive pronoun himself is required.
+---
+ID 88353 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct sentence.
+  A. She and myself prepared the report.
+  B. Herself and I prepared the report.
+  C. She and I prepared the report.
+  D. Her and me prepared the report.
+STORED ANSWER: C
+EXPLANATION: The compound subject requires subject pronouns: she and I. Reflexive pronouns do not normally replace ordinary subject pronouns.
+---
+ID 88354 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “The children made the decorations ___.”
+  A. them
+  B. their
+  C. themselves
+  D. theirs
+STORED ANSWER: C
+EXPLANATION: Themselves emphasizes that the children made the decorations without someone else doing the work for them. It refers back to the subject the children.
+---
+ID 88355 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “It was ___ that the manager selected for the position.”
+  A. she
+  B. her
+  C. hers
+  D. herself
+STORED ANSWER: B
+EXPLANATION: In this cleft sentence, her is the object of selected. The construction is equivalent to “The manager selected her.”
+---
+ID 88356 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “The principal spoke to the students and ___.”
+  A. I
+  B. mine
+  C. me
+  D. myself
+STORED ANSWER: C
+EXPLANATION: The pronoun follows the preposition to, so the objective form me is needed. This is a common pronoun-case question.
+---
+ID 88357 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct option: “He has no one but ___ to blame.”
+  A. he
+  B. himself
+  C. his
+  D. himselves
+STORED ANSWER: B
+EXPLANATION: The expression means that he alone is responsible for the fault. Himself refers back to the subject he and emphasizes personal responsibility.
+---
+ID 88358 | subject 4959 | topic Pronoun | source (none)
+Q: Identify the correct sentence.
+  A. The manager himself checked the accounts.
+  B. The manager hisself checked the accounts.
+  C. The manager him checked the accounts.
+  D. The manager he checked the accounts himself did.
+STORED ANSWER: A
+EXPLANATION: Himself is the standard reflexive and emphatic form. Hisself is nonstandard in formal English.
+---
+ID 88359 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “The decision was made by the director and ___.”
+  A. I
+  B. me
+  C. myself
+  D. mine
+STORED ANSWER: B
+EXPLANATION: The pronoun follows the preposition by, so it must be in the objective case. The correct phrase is “by the director and me.”
+---
+ID 88360 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct option: “They looked at ___ in the mirror.”
+  A. them
+  B. themselves
+  C. their
+  D. theirs
+STORED ANSWER: B
+EXPLANATION: The subject they and the object refer to the same people. The reflexive pronoun themselves is required.
+---
+ID 88361 | subject 4959 | topic Pronoun | source (none)
+Q: Select the correct sentence.
+  A. The matter concerns you and I.
+  B. The matter concerns you and me.
+  C. The matter concerns yourself and I.
+  D. The matter concerns yours and me.
+STORED ANSWER: B
+EXPLANATION: The verb concerns takes an object, so the objective pronoun me is correct. The pronoun you has the same form in the subject and object cases.
+---
+ID 88362 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “The cat hid ___ under the sofa.”
+  A. it
+  B. its
+  C. itself
+  D. it's
+STORED ANSWER: C
+EXPLANATION: Itself is the reflexive pronoun referring back to the cat. It indicates that the cat performed the action of hiding.
+---
+ID 88363 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “The students were asked to introduce ___.”
+  A. them
+  B. their
+  C. themselves
+  D. theirs
+STORED ANSWER: C
+EXPLANATION: The students introduce their own identities, so the subject and object refer to the same people. The correct reflexive form is themselves.
+---
+ID 88364 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct option: “The old man lives by ___.”
+  A. him
+  B. himself
+  C. his
+  D. he
+STORED ANSWER: B
+EXPLANATION: By himself means alone or without other people. This is a conventional expression using a reflexive pronoun.
+---
+ID 88365 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “We should not deceive ___.”
+  A. our
+  B. ours
+  C. ourselves
+  D. usselves
+STORED ANSWER: C
+EXPLANATION: The subject we and the object refer to the same people. Therefore, ourselves is the correct reflexive pronoun.
+---
+ID 88366 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct sentence.
+  A. He availed him of the opportunity.
+  B. He availed himself of the opportunity.
+  C. He availed his of the opportunity.
+  D. He availed hisself of the opportunity.
+STORED ANSWER: B
+EXPLANATION: The standard expression is avail oneself of something, meaning to make use of an opportunity or resource. The reflexive pronoun must agree with the subject.
+---
+ID 88367 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “You should be ashamed of ___.”
+  A. your
+  B. yours
+  C. yourself
+  D. you
+STORED ANSWER: C
+EXPLANATION: The preposition of is followed by the reflexive pronoun yourself when referring back to the singular subject you. For a plural subject, use yourselves.
+---
+ID 88368 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct option: “She prides ___ on her honesty.”
+  A. her
+  B. herself
+  C. hers
+  D. she
+STORED ANSWER: B
+EXPLANATION: The standard collocation is pride oneself on something. The reflexive pronoun must agree with the subject she.
+---
+ID 88369 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “This is the same man ___ helped us yesterday.”
+  A. whom
+  B. which
+  C. who
+  D. whose
+STORED ANSWER: C
+EXPLANATION: Who is the subject of the relative clause who helped us yesterday. It refers to a person performing the action.
+---
+ID 88370 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “The house ___ we stayed was near the river.”
+  A. where
+  B. who
+  C. whom
+  D. whose
+STORED ANSWER: A
+EXPLANATION: Where introduces a relative clause referring to a place. The sentence can also be expressed as “the house in which we stayed.”
+---
+ID 88371 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct option: “The reason for ___ he was dismissed was never disclosed.”
+  A. that
+  B. which
+  C. whom
+  D. who
+STORED ANSWER: B
+EXPLANATION: The preposition for is followed by the relative pronoun which in the formal phrase for which. The expression refers to the reason for his dismissal.
+---
+ID 88372 | subject 4959 | topic Pronoun | source (none)
+Q: Identify the correct sentence.
+  A. My brother, that lives in Dhaka, is a doctor.
+  B. My brother, who lives in Dhaka, is a doctor.
+  C. My brother, whom lives in Dhaka, is a doctor.
+  D. My brother, whose lives in Dhaka, is a doctor.
+STORED ANSWER: B
+EXPLANATION: The clause between commas adds non-essential information about the brother. Use who, not that, in a standard non-defining relative clause.
+---
+ID 88373 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “All ___ glitters is not gold.”
+  A. who
+  B. whom
+  C. that
+  D. whose
+STORED ANSWER: C
+EXPLANATION: That introduces a restrictive relative clause referring to all. The proverb warns that appearances can be deceptive.
+---
+ID 88374 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “He is one of those people ___ never give up.”
+  A. who
+  B. whom
+  C. which
+  D. whose
+STORED ANSWER: A
+EXPLANATION: The relative pronoun refers to those people and is the subject of give up. The plural verb give agrees with people.
+---
+ID 88375 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “She is the only one of the applicants who ___ the required experience.”
+  A. have
+  B. has
+  C. are having
+  D. were having
+STORED ANSWER: B
+EXPLANATION: In the construction the only one of the applicants who, the relative clause identifies the single person. The expected formal examination agreement is singular has.
+---
+ID 88376 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct option: “The person ___ you believe to be honest has deceived us.”
+  A. who
+  B. whom
+  C. whose
+  D. which
+STORED ANSWER: A
+EXPLANATION: The pronoun is the subject of to be honest in the embedded construction. In the full sentence, “you believe” interrupts the relationship between who and the predicate.
+---
+ID 88377 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “I have found the book ___ I had lost.”
+  A. whom
+  B. whose
+  C. that
+  D. who
+STORED ANSWER: C
+EXPLANATION: That refers to the book and functions as the object of had lost. Which would also be correct in this restrictive relative clause.
+---
+ID 88378 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “The candidate to ___ the letter was addressed has arrived.”
+  A. who
+  B. whom
+  C. whose
+  D. which
+STORED ANSWER: B
+EXPLANATION: The preposition to requires the objective relative pronoun whom in formal English. The candidate is the recipient of the letter.
+---
+ID 88379 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct option: “___ you say is not always true.”
+  A. Which
+  B. What
+  C. Whom
+  D. Whose
+STORED ANSWER: B
+EXPLANATION: What means “the thing that” and introduces a noun clause functioning as the subject of is. The sentence makes a general statement about what someone says.
+---
+ID 88380 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “The man and his son, both of ___ were injured, were taken to hospital.”
+  A. who
+  B. whom
+  C. which
+  D. whose
+STORED ANSWER: B
+EXPLANATION: After the quantifier phrase both of, the objective relative pronoun whom is used for people. The clause adds extra information about the man and his son.
+---
+ID 88381 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “The proposal, ___ was discussed yesterday, has been approved.”
+  A. that
+  B. who
+  C. which
+  D. whom
+STORED ANSWER: C
+EXPLANATION: Which introduces a non-defining relative clause referring to the proposal. Because the clause is set off by commas, that is not appropriate in formal standard English.
+---
+ID 88382 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct sentence.
+  A. I know the woman whom lives here.
+  B. I know the woman who lives here.
+  C. I know the woman which lives here.
+  D. I know the woman whose lives here.
+STORED ANSWER: B
+EXPLANATION: Who functions as the subject of lives. The objective form whom is incorrect in this subject position.
+---
+ID 88383 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “The student ___ essay won the prize is my cousin.”
+  A. who
+  B. whom
+  C. whose
+  D. which
+STORED ANSWER: C
+EXPLANATION: Whose indicates possession: the essay belongs to the student. It introduces a relative clause that identifies the student.
+---
+ID 88384 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct option: “You may invite ___ you wish.”
+  A. whoever
+  B. whomever
+  C. whose
+  D. whichever
+STORED ANSWER: B
+EXPLANATION: The pronoun is the object of invite, so whomever is the traditional formal choice. In everyday English, whoever is often used in this position.
+---
+ID 88385 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “___ is more important, honesty or wealth?”
+  A. Who
+  B. Whom
+  C. Which
+  D. Whose
+STORED ANSWER: C
+EXPLANATION: Which asks someone to choose or compare between two specified alternatives. Who and whom are used for people.
+---
+ID 88386 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “The day ___ we first met remains unforgettable.”
+  A. who
+  B. when
+  C. whom
+  D. whose
+STORED ANSWER: B
+EXPLANATION: When introduces a relative clause referring to a time. It can often be replaced by on which in formal writing.
+---
+ID 88387 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct option: “The office in ___ he works is located downtown.”
+  A. who
+  B. whom
+  C. which
+  D. whose
+STORED ANSWER: C
+EXPLANATION: The preposition in is followed by which because the antecedent is a place or institution. The construction is equivalent to “the office where he works.”
+---
+ID 88388 | subject 4959 | topic Pronoun | source (none)
+Q: Select the correct sentence.
+  A. Whoever you choose will be acceptable.
+  B. Whomever you choose will be acceptable.
+  C. Whosever you choose will be acceptable.
+  D. Which you choose will be acceptable for person.
+STORED ANSWER: A
+EXPLANATION: In this construction, whoever functions as the subject of will be acceptable. Although it is the object of choose within the embedded clause, its role in the main clause determines the traditional formal case.
+---
+ID 88389 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “This is the very book ___ I was looking for.”
+  A. who
+  B. whom
+  C. that
+  D. whose
+STORED ANSWER: C
+EXPLANATION: That is a suitable relative pronoun after the emphatic phrase the very book. Which is also possible in this restrictive clause.
+---
+ID 88390 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “The woman whose bag was stolen reported it to the police, ___ arrived promptly.”
+  A. who
+  B. whom
+  C. which
+  D. whose
+STORED ANSWER: A
+EXPLANATION: Who refers to the police officers as people and is the subject of arrived. In standard English, police is plural in this sense.
+---
+ID 88391 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “There is no one here ___ can answer your question.”
+  A. whom
+  B. which
+  C. who
+  D. whose
+STORED ANSWER: C
+EXPLANATION: Who is the subject of can answer and refers to a person. The sentence means that no person present can answer the question.
+---
+ID 88392 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct option: “The more you practise, ___ better you become.”
+  A. the
+  B. a
+  C. an
+  D. that
+STORED ANSWER: A
+EXPLANATION: The correlative comparative construction is the more…, the better…. The definite article is part of the fixed grammatical pattern, not a pronoun.
+---
+ID 88393 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “He gave me everything ___ I needed.”
+  A. who
+  B. whom
+  C. that
+  D. whose
+STORED ANSWER: C
+EXPLANATION: That introduces the restrictive relative clause modifying everything. After indefinite pronouns such as everything, something and anything, that is commonly preferred in formal examination grammar.
+---
+ID 88394 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct option: “One another” is primarily used to express —
+  A. Possession
+  B. Mutual relationship
+  C. Personal identity
+  D. Demonstration
+STORED ANSWER: B
+EXPLANATION: One another is a reciprocal pronoun phrase indicating that people perform an action mutually. Example: “The colleagues respect one another.”
+---
+ID 88395 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “Neither of the proposals is satisfactory, and ___ will be accepted.”
+  A. both
+  B. either
+  C. neither
+  D. all
+STORED ANSWER: C
+EXPLANATION: Neither means not one and not the other of two alternatives. The sentence maintains the negative meaning that both proposals are unacceptable.
+---
+ID 88396 | subject 4959 | topic Pronoun | source (none)
+Q: Choose the correct sentence.
+  A. Anybody can submit their application online.
+  B. Anybody can submits their application online.
+  C. Anybody can submit them application online.
+  D. Anybody can submitted their application online.
+STORED ANSWER: A
+EXPLANATION: Anybody is grammatically singular, so the modal can is followed by the base verb submit. Singular their is widely accepted in modern English for an unspecified person.
+---
+ID 88397 | subject 4959 | topic Pronoun | source (none)
+Q: Fill in the blank: “There is hardly ___ who does not admire honesty.”
+  A. someone
+  B. anyone
+  C. no one
+  D. everyone
+STORED ANSWER: B
+EXPLANATION: Hardly anyone is a standard expression meaning almost nobody. It is used to convey a strong negative meaning without using not after hardly.
+---

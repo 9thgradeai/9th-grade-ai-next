@@ -1,0 +1,2700 @@
+ID 87003 | subject 602 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Lethargy
+  B. Lethargie
+  C. Letharjy
+  D. Letharggy
+STORED ANSWER: A
+EXPLANATION: Lethargy means a state of sluggishness or lack of energy. Its adjective is lethargic.
+---
+ID 87004 | subject 602 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Malevolence
+  B. Malevolance
+  C. Malevolense
+  D. Malevolencee
+STORED ANSWER: A
+EXPLANATION: Malevolence means ill will or the desire to harm others. It is the noun form of malevolent.
+---
+ID 87005 | subject 602 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Nauseous
+  B. Nauseus
+  C. Nauseouss
+  D. Nausious
+STORED ANSWER: A
+EXPLANATION: Nauseous commonly means causing or experiencing nausea, depending on context. The correct ending is -eous.
+---
+ID 87006 | subject 602 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Occult
+  B. Ocult
+  C. Occullt
+  D. Okkult
+STORED ANSWER: A
+EXPLANATION: Occult refers to supernatural, mystical, or hidden practices and knowledge. It contains double c and double l.
+---
+ID 87007 | subject 602 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Pseudonym
+  B. Pseudonim
+  C. Seudonym
+  D. Pseudonymm
+STORED ANSWER: A
+EXPLANATION: A pseudonym is an assumed name used by an author or another person. The initial p is silent.
+---
+ID 87008 | subject 602 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Rendezvous
+  B. Randezvous
+  C. Rendezvous
+  D. Rendevous
+STORED ANSWER: A
+EXPLANATION: Rendezvous means a planned meeting at a particular time or place. The final s is silent; option C duplicates A.
+---
+ID 87009 | subject 602 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Schizophrenia
+  B. Schizophre nia
+  C. Scizophrenia
+  D. Schizofrenia
+STORED ANSWER: A
+EXPLANATION: Schizophrenia is a psychiatric disorder. The spelling begins with sch- and contains ph.
+---
+ID 87010 | subject 602 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Susceptibility
+  B. Susceptability
+  C. Susceptibilty
+  D. Susceptibillity
+STORED ANSWER: A
+EXPLANATION: Susceptibility means the state of being vulnerable to something. It is formed from susceptible by changing the ending to -ibility.
+---
+ID 87011 | subject 602 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Tantamount
+  B. Tantamont
+  C. Tantamound
+  D. Tantamountt
+STORED ANSWER: A
+EXPLANATION: Tantamount means equivalent in value, effect, or significance. It is commonly used in the phrase “tantamount to.”
+---
+ID 87012 | subject 602 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Uncanny
+  B. Uncany
+  C. Uncannie
+  D. Uncanny
+STORED ANSWER: A
+EXPLANATION: Uncanny means strange or mysterious in a way that is difficult to explain. Option D duplicates A.
+---
+ID 87013 | subject 602 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Verisimilitude
+  B. Verisimilatudе
+  C. Verisimilitude
+  D. Verisimilutude
+STORED ANSWER: A
+EXPLANATION: Verisimilitude means the appearance of being true or real, especially in literature. Option C duplicates A.
+---
+ID 87014 | subject 602 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Abhor
+  B. Abhore
+  C. Abhorre
+  D. Abhore
+STORED ANSWER: A
+EXPLANATION: Abhor means to hate or detest intensely. It has one final r and no final e.
+---
+ID 87015 | subject 602 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Belligerence
+  B. Beligerence
+  C. Belligerance
+  D. Belligerense
+STORED ANSWER: A
+EXPLANATION: Belligerence means aggressive or hostile behaviour. It is the noun form of belligerent.
+---
+ID 87016 | subject 602 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Circumlocution
+  B. Circumlocusion
+  C. Circumloquition
+  D. Circumlocutionn
+STORED ANSWER: A
+EXPLANATION: Circumlocution means using more words than necessary to express an idea. It is often used to describe indirect or evasive speech.
+---
+ID 87017 | subject 602 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Disingenuous
+  B. Disingenuos
+  C. Disingenious
+  D. Disingenuus
+STORED ANSWER: A
+EXPLANATION: Disingenuous means not candid or sincere. Do not confuse it with ingenuous, which means innocent or straightforward.
+---
+ID 87018 | subject 602 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Effervescence
+  B. Effervescense
+  C. Effervecence
+  D. Efervescence
+STORED ANSWER: A
+EXPLANATION: Effervescence refers to the formation of bubbles or lively enthusiasm. It contains double f and ends in -escence.
+---
+ID 87019 | subject 602 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Exonerate
+  B. Exhonorate
+  C. Exonerete
+  D. Exoneratte
+STORED ANSWER: A
+EXPLANATION: Exonerate means to clear someone of blame or responsibility. The middle vowel sequence is -oner-.
+---
+ID 87020 | subject 602 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Flamboyant
+  B. Flamboyent
+  C. Flamboyent
+  D. Flamboyantt
+STORED ANSWER: A
+EXPLANATION: Flamboyant means strikingly colourful, confident, or extravagant. It ends in -oyant.
+---
+ID 87021 | subject 602 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Gregarious
+  B. Gregarous
+  C. Gregariouss
+  D. Gregorious
+STORED ANSWER: A
+EXPLANATION: Gregarious describes someone who enjoys the company of others. The ending is -arious.
+---
+ID 87022 | subject 602 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Hypocrisy
+  B. Hypocracy
+  C. Hypocrasy
+  D. Hypocricy
+STORED ANSWER: A
+EXPLANATION: Hypocrisy means pretending to possess beliefs or virtues that one's behaviour contradicts. Its adjective is hypocritical.
+---
+ID 87023 | subject 602 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Intransigent
+  B. Intransigentt
+  C. Intransigent
+  D. Intransigent
+STORED ANSWER: A
+EXPLANATION: Intransigent means unwilling to compromise. Options B, C, and D are not useful distinct distractors as written; C and D duplicate A exactly.
+---
+ID 87024 | subject 602 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Loquacious
+  B. Loquaciouss
+  C. Loquacius
+  D. Loquasious
+STORED ANSWER: A
+EXPLANATION: Loquacious means very talkative. Its spelling contains -quacious.
+---
+ID 87025 | subject 602 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Mendacious
+  B. Mendatious
+  C. Mendaciouss
+  D. Mendecious
+STORED ANSWER: A
+EXPLANATION: Mendacious means dishonest or lying. It is related to mendacity, meaning dishonesty.
+---
+ID 87026 | subject 602 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Nonchalant
+  B. Nonchalent
+  C. Nonchalantt
+  D. Nonchallant
+STORED ANSWER: A
+EXPLANATION: Nonchalant means appearing calm and unconcerned. The correct spelling has one l in the middle.
+---
+ID 87027 | subject 602 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Ostentatious
+  B. Ostentatous
+  C. Ostentatiouss
+  D. Ostentetious
+STORED ANSWER: A
+EXPLANATION: Ostentatious means designed to attract attention through an excessive display of wealth or style. It ends in -tious.
+---
+ID 87028 | subject 602 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Perspicacious
+  B. Perspicatious
+  C. Perspicacous
+  D. Perspicaciouss
+STORED ANSWER: A
+EXPLANATION: Perspicacious means having keen insight or sound judgement. The ending is -cacious.
+---
+ID 87029 | subject 602 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Quintessential
+  B. Quintessencial
+  C. Quintessantial
+  D. Quintessentiall
+STORED ANSWER: A
+EXPLANATION: Quintessential means representing the most typical or perfect example of something. It contains double s and ends in -tial.
+---
+ID 87030 | subject 602 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Reprehensible
+  B. Reprehensable
+  C. Reprehensibel
+  D. Reprehesible
+STORED ANSWER: A
+EXPLANATION: Reprehensible means deserving criticism or condemnation. It ends in -ible.
+---
+ID 87031 | subject 602 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Superfluous
+  B. Superflous
+  C. Superfluos
+  D. Superfluuous
+STORED ANSWER: A
+EXPLANATION: Superfluous means unnecessary or more than required. It contains -flu- followed by -ous.
+---
+ID 87032 | subject 602 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Untenable
+  B. Untenible
+  C. Untenablee
+  D. Untenabel
+STORED ANSWER: A
+EXPLANATION: Untenable means impossible to defend or maintain. It ends in -able.
+---
+ID 87033 | subject 602 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Vicarious
+  B. Vicariuos
+  C. Vicarous
+  D. Vicariouss
+STORED ANSWER: A
+EXPLANATION: Vicarious describes experiencing something through another person's actions or feelings. It is commonly used in the phrase “vicarious pleasure.”
+---
+ID 87034 | subject 602 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Whimsical
+  B. Whimiscal
+  C. Whimssical
+  D. Whimsicle
+STORED ANSWER: A
+EXPLANATION: Whimsical means playfully unusual or fanciful. It is derived from whim.
+---
+ID 87035 | subject 602 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Xenophobia
+  B. Xenaphobia
+  C. Xenophobya
+  D. Zenophobia
+STORED ANSWER: A
+EXPLANATION: Xenophobia means fear or dislike of people perceived as foreign. The prefix xeno- relates to foreigners or strangers.
+---
+ID 87036 | subject 602 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Yearling
+  B. Yearlling
+  C. Yierling
+  D. Yearleng
+STORED ANSWER: A
+EXPLANATION: A yearling is an animal, especially a horse, that is approximately one year old. It is formed from year and -ling.
+---
+ID 87037 | subject 602 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Abysmal
+  B. Abysmall
+  C. Abyssmal
+  D. Abismal
+STORED ANSWER: A
+EXPLANATION: Abysmal means extremely bad or profound. The spelling has one s after y.
+---
+ID 87038 | subject 602 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Conscientious
+  B. Consciencious
+  C. Conscientous
+  D. Conscienctious
+STORED ANSWER: A
+EXPLANATION: Conscientious means diligent, careful, and guided by duty. It is often confused with conscious, which means aware.
+---
+ID 87039 | subject 602 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Incontrovertible
+  B. Incontrovertable
+  C. Incontrovertibel
+  D. Incontrovertibile
+STORED ANSWER: A
+EXPLANATION: Incontrovertible means impossible to dispute or deny. It ends in -ible.
+---
+ID 87040 | subject 602 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Peremptory
+  B. Peremptary
+  C. Peremptoryy
+  D. Peremptary
+STORED ANSWER: A
+EXPLANATION: Peremptory means insisting on immediate obedience or ending discussion. It ends in -ory, not -ary.
+---
+ID 87041 | subject 602 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Rejuvenate
+  B. Rejuvinate
+  C. Rejuvenete
+  D. Rejuvvenate
+STORED ANSWER: A
+EXPLANATION: Rejuvenate means to make young or fresh again. The middle sequence is -ven-.
+---
+ID 87042 | subject 602 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Sacrosanct
+  B. Sacrosanctt
+  C. Sacrosent
+  D. Sacrosanckt
+STORED ANSWER: A
+EXPLANATION: Sacrosanct means regarded as too important or sacred to be interfered with. It ends in -sanct.
+---
+ID 87043 | subject 602 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Surreptitious
+  B. Surrepticious
+  C. Sureptitious
+  D. Surreptitous
+STORED ANSWER: A
+EXPLANATION: Surreptitious means secretive or done without attracting notice. Remember the double r and the ending -titious.
+---
+ID 87044 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Accomodation
+  B. Accommodation
+  C. Acommodation
+  D. Accommadation
+STORED ANSWER: B
+EXPLANATION: Accommodation has double c and double m. Remember the pattern: ac-commo-da-tion.
+---
+ID 87045 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Acknowledge
+  B. Aknowled ge
+  C. Acknowlege
+  D. Acknowladge
+STORED ANSWER: A
+EXPLANATION: The correct spelling is acknowledge, with a silent k at the beginning and dge at the end.
+---
+ID 87046 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Acquaintence
+  B. Aquaintance
+  C. Acquaintance
+  D. Acquantance
+STORED ANSWER: C
+EXPLANATION: Acquaintance means a person one knows slightly or the state of being familiar with someone. The sequence acquaint is followed by ance.
+---
+ID 87047 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Admissable
+  B. Admisible
+  C. Admissible
+  D. Admissibel
+STORED ANSWER: C
+EXPLANATION: Admissible means acceptable or allowable, especially as evidence. The ending is -ible, and the word retains the double s.
+---
+ID 87048 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Agressive
+  B. Aggressive
+  C. Aggresive
+  D. Aggrissive
+STORED ANSWER: B
+EXPLANATION: Aggressive is spelt with double g and double s. The related noun is aggression.
+---
+ID 87049 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Apparent
+  B. Apparentt
+  C. Aparrent
+  D. Apparent
+STORED ANSWER: A
+EXPLANATION: Apparent means clear, evident, or seeming to be true. Its spelling has double p and single r.
+---
+ID 87050 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Argumant
+  B. Arguement
+  C. Argument
+  D. Argement
+STORED ANSWER: C
+EXPLANATION: Argument is formed from argue by dropping the final e before adding -ment.
+---
+ID 87051 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Beleive
+  B. Believe
+  C. Belive
+  D. Beleave
+STORED ANSWER: B
+EXPLANATION: The correct spelling is believe. A useful reminder is “i before e” in this word, although that spelling rule has many exceptions.
+---
+ID 87052 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Calender
+  B. Callendar
+  C. Calendar
+  D. Calandar
+STORED ANSWER: C
+EXPLANATION: Calendar contains -ar at the end, not -er. It refers to a system for organising days, weeks, and months.
+---
+ID 87053 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Camouflage
+  B. Camoflage
+  C. Camoflague
+  D. Camouflag
+STORED ANSWER: A
+EXPLANATION: Camouflage means disguising something by making it blend into its surroundings. Pay attention to the sequence mou in the middle.
+---
+ID 87054 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Catagory
+  B. Category
+  C. Categary
+  D. Categorie
+STORED ANSWER: B
+EXPLANATION: Category means a class or group of things. Its final syllable is -gory, not -gary.
+---
+ID 87055 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Commitee
+  B. Committe
+  C. Committee
+  D. Comittee
+STORED ANSWER: C
+EXPLANATION: Committee contains double m, double t, and double e at the end. This is a frequent competitive-exam spelling trap.
+---
+ID 87056 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Concience
+  B. Conscience
+  C. Consciense
+  D. Consience
+STORED ANSWER: B
+EXPLANATION: Conscience is a person's moral sense of right and wrong. Do not confuse it with conscious, which means awake or aware.
+---
+ID 87057 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Conscientious
+  B. Consciencious
+  C. Conscientous
+  D. Conscentious
+STORED ANSWER: A
+EXPLANATION: Conscientious means careful, responsible, and guided by a sense of duty. Its spelling includes science followed by tious.
+---
+ID 87058 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Consistant
+  B. Consistent
+  C. Consistantt
+  D. Consestent
+STORED ANSWER: B
+EXPLANATION: Consistent means steady or compatible with something else. The ending is -ent, not -ant.
+---
+ID 87059 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Controversy
+  B. Contraversy
+  C. Controvercy
+  D. Controversy
+STORED ANSWER: A
+EXPLANATION: Controversy means prolonged public disagreement or debate. The correct middle sequence is -trover-.
+---
+ID 87060 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Definately
+  B. Definetely
+  C. Definitely
+  D. Definitly
+STORED ANSWER: C
+EXPLANATION: Definitely is derived from definite. Retaining the i in the root helps avoid the common error definately.
+---
+ID 87061 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Dilemma
+  B. Dilemna
+  C. Dilema
+  D. Dilemmah
+STORED ANSWER: A
+EXPLANATION: Dilemma means a situation requiring a difficult choice between alternatives. It contains double m.
+---
+ID 87062 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Disipline
+  B. Discipline
+  C. Disciplene
+  D. Disciplin
+STORED ANSWER: B
+EXPLANATION: Discipline means training, order, or controlled behaviour. Notice the sc combination after the initial di.
+---
+ID 87063 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Embarrassment
+  B. Embarassment
+  C. Embarrasment
+  D. Embarasment
+STORED ANSWER: A
+EXPLANATION: Embarrassment has double r and double s. The related verb is embarrass.
+---
+ID 87064 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Existence
+  B. Existense
+  C. Existance
+  D. Exsistence
+STORED ANSWER: A
+EXPLANATION: Existence means the state of being real or present. The noun ends in -ence, not -ance.
+---
+ID 87065 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Experiance
+  B. Experience
+  C. Expereince
+  D. Experiense
+STORED ANSWER: B
+EXPLANATION: Experience can be a noun or a verb. Its spelling contains -ience, which is often confused with -iance.
+---
+ID 87066 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Fourty
+  B. Fortey
+  C. Forty
+  D. Fourtye
+STORED ANSWER: C
+EXPLANATION: The number 40 is spelt forty, without the u found in four. This is a common number-word spelling question.
+---
+ID 87067 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Goverment
+  B. Government
+  C. Governmentt
+  D. Governmant
+STORED ANSWER: B
+EXPLANATION: Government retains the n from govern before -ment. It is especially relevant to formal and administrative English.
+---
+ID 87068 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Grammer
+  B. Grammar
+  C. Gramar
+  D. Gramm ar
+STORED ANSWER: B
+EXPLANATION: Grammar has double m and ends in -ar. Do not confuse its pronunciation with its spelling.
+---
+ID 87069 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Harassment
+  B. Harrassment
+  C. Harasment
+  D. Harrasment
+STORED ANSWER: A
+EXPLANATION: Harassment contains one r and double s. The verb is harass.
+---
+ID 87070 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Hierachy
+  B. Heirarchy
+  C. Hierarchy
+  D. Hierarcy
+STORED ANSWER: C
+EXPLANATION: Hierarchy means a system in which people or things are ranked. The correct sequence is hier-ar-chy.
+---
+ID 87071 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Immediatly
+  B. Immediately
+  C. Immediateley
+  D. Immedietely
+STORED ANSWER: B
+EXPLANATION: Immediately is formed from immediate by adding -ly. The spelling retains the e before the suffix.
+---
+ID 87072 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Independant
+  B. Independent
+  C. Independet
+  D. Independantt
+STORED ANSWER: B
+EXPLANATION: Independent ends in -ent, although the related noun independence ends in -ence.
+---
+ID 87073 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Inteligence
+  B. Intelligence
+  C. Intelligance
+  D. Intellgence
+STORED ANSWER: B
+EXPLANATION: Intelligence contains double l and ends in -ence. The adjective is intelligent.
+---
+ID 87074 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Interruption
+  B. Interuption
+  C. Interruptionn
+  D. Interrupttion
+STORED ANSWER: A
+EXPLANATION: Interruption contains double r and ends in -tion. It refers to an act of stopping or disturbing continuity.
+---
+ID 87075 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Knowlege
+  B. Knowledge
+  C. Knowladge
+  D. Knowled ge
+STORED ANSWER: B
+EXPLANATION: Knowledge is spelt with a silent initial k and the ending -ledge. It means information, understanding, or expertise.
+---
+ID 87076 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Liaison
+  B. Liason
+  C. Liasion
+  D. Liaision
+STORED ANSWER: A
+EXPLANATION: Liaison means communication or cooperation between people or organisations. The sequence iai is a common source of mistakes.
+---
+ID 87077 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Maintainance
+  B. Maintenence
+  C. Maintenance
+  D. Maintanance
+STORED ANSWER: C
+EXPLANATION: Maintenance is the noun related to maintain. The correct spelling uses -tenance, not -tainance.
+---
+ID 87078 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Millenium
+  B. Millennium
+  C. Milennium
+  D. Millennum
+STORED ANSWER: B
+EXPLANATION: Millennium means a period of one thousand years. It contains double l and double n.
+---
+ID 87079 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Mischievious
+  B. Mischevious
+  C. Mischievous
+  D. Mischivous
+STORED ANSWER: C
+EXPLANATION: Mischievous means playfully troublesome. There is no extra i between v and o.
+---
+ID 87080 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Neccessary
+  B. Necesary
+  C. Necessary
+  D. Neccesary
+STORED ANSWER: C
+EXPLANATION: Necessary has one c and double s. A useful memory aid is “one coat, two sleeves”: one c, two s letters.
+---
+ID 87081 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Occassion
+  B. Ocassion
+  C. Occasion
+  D. Occation
+STORED ANSWER: C
+EXPLANATION: Occasion has double c but only one s. Its adjective is occasional.
+---
+ID 87082 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Occurrence
+  B. Occurence
+  C. Ocurrence
+  D. Occurrance
+STORED ANSWER: A
+EXPLANATION: Occurrence contains double c and double r, and ends in -ence. It means an event or incident.
+---
+ID 87083 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Parliment
+  B. Parliament
+  C. Parliement
+  D. Parlement
+STORED ANSWER: B
+EXPLANATION: Parliament is the legislative body of a country. The spelling includes -lia- in the middle.
+---
+ID 87084 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Perseverance
+  B. Perseverence
+  C. Perserverance
+  D. Perseveranse
+STORED ANSWER: A
+EXPLANATION: Perseverance means persistence in doing something despite difficulty. It ends in -ance, and the correct root sequence is per-se-ver-.
+---
+ID 87085 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Possession
+  B. Posession
+  C. Possesion
+  D. Possesionn
+STORED ANSWER: A
+EXPLANATION: Possession contains double s in both the root area and the ending. It means ownership or something owned.
+---
+ID 87086 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Priviledge
+  B. Privilege
+  C. Privelege
+  D. Privilage
+STORED ANSWER: B
+EXPLANATION: Privilege means a special right or advantage. Despite its pronunciation, the word does not contain d.
+---
+ID 87087 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Pronounciation
+  B. Pronunciation
+  C. Pronunciaton
+  D. Pronounciaton
+STORED ANSWER: B
+EXPLANATION: Pronunciation is derived from pronounce, but the noun uses -nunciation, not -nounciation. This is a frequently tested distinction.
+---
+ID 87088 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Recieve
+  B. Receive
+  C. Receeve
+  D. Receve
+STORED ANSWER: B
+EXPLANATION: Receive follows the familiar “i before e except after c” pattern. The ei comes after c.
+---
+ID 87089 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Recomendation
+  B. Recommendation
+  C. Reccommendation
+  D. Recommondation
+STORED ANSWER: B
+EXPLANATION: Recommendation contains double m in the root recommend. It is formed by adding -ation.
+---
+ID 87090 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Seperate
+  B. Separate
+  C. Separete
+  D. Separrate
+STORED ANSWER: B
+EXPLANATION: Separate has a in the middle syllable. The word can function as a verb or adjective.
+---
+ID 87091 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Succesful
+  B. Successfull
+  C. Successful
+  D. Sucessful
+STORED ANSWER: C
+EXPLANATION: Successful has double c, double s in success, and one l at the end. The adverb is successfully.
+---
+ID 87092 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Threshold
+  B. Threshhold
+  C. Thresold
+  D. Threashold
+STORED ANSWER: A
+EXPLANATION: Threshold means a doorway's bottom edge or the starting point of a process. It contains only one h after the s.
+---
+ID 87093 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Vaccum
+  B. Vacuume
+  C. Vacuum
+  D. Vaccuum
+STORED ANSWER: C
+EXPLANATION: Vacuum contains two consecutive u letters and no e at the end. This unusual vowel sequence makes it a common spelling trap.
+---
+ID 87094 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Acquiescence
+  B. Acquiscence
+  C. Aquiescence
+  D. Acquiesence
+STORED ANSWER: A
+EXPLANATION: Acquiescence means silent acceptance or agreement. Remember the sequence acqui-es-cence.
+---
+ID 87095 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Arithemetic
+  B. Arithmetic
+  C. Arithmatic
+  D. Arithmetick
+STORED ANSWER: B
+EXPLANATION: Arithmetic refers to elementary numerical calculations. The correct middle sequence is -thme-.
+---
+ID 87096 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Benefitted
+  B. Benefittted
+  C. Benefited
+  D. Benifited
+STORED ANSWER: C
+EXPLANATION: In standard British and American usage, benefited is widely accepted; benefitted is also a valid British variant. The question uses the single-t form as its intended answer, but both forms can be correct depending on the style guide.
+---
+ID 87097 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Bureaucracy
+  B. Beurocracy
+  C. Bureaucrasy
+  D. Bureacracy
+STORED ANSWER: A
+EXPLANATION: Bureaucracy refers to administration through government departments or complex official procedures. Note the sequence bureau-cracy.
+---
+ID 87098 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Carreer
+  B. Career
+  C. Carrer
+  D. Carear
+STORED ANSWER: B
+EXPLANATION: Career means a person's professional course of work. It contains one r between the vowels and ends in -eer.
+---
+ID 87099 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Cemetry
+  B. Cemetary
+  C. Cemetery
+  D. Semetery
+STORED ANSWER: C
+EXPLANATION: Cemetery is a burial ground. Its middle syllable is -e-te-, not -a-ta-.
+---
+ID 87100 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Collegue
+  B. Colleague
+  C. Coleague
+  D. Colleage
+STORED ANSWER: B
+EXPLANATION: Colleague means a person with whom one works. Remember the -league ending.
+---
+ID 87101 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Comission
+  B. Commision
+  C. Commission
+  D. Comissionn
+STORED ANSWER: C
+EXPLANATION: Commission contains double m and double s. It may mean an authorised task, a committee, or a fee.
+---
+ID 87102 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Comparision
+  B. Comparison
+  C. Comparason
+  D. Comparisson
+STORED ANSWER: B
+EXPLANATION: Comparison is the noun formed from compare. The ending is -ison, not -ision.
+---
+ID 87103 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Competetion
+  B. Competition
+  C. Competetion
+  D. Competision
+STORED ANSWER: B
+EXPLANATION: Competition is formed from compete by dropping the final e before adding -ition.
+---
+ID 87104 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Convinient
+  B. Convenient
+  C. Conveniant
+  D. Conveneint
+STORED ANSWER: B
+EXPLANATION: Convenient means suitable or easy to use. Its spelling contains -venient.
+---
+ID 87105 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Curiculum
+  B. Curriculam
+  C. Curriculum
+  D. Curricullum
+STORED ANSWER: C
+EXPLANATION: Curriculum means the subjects and content taught in an educational programme. Its plural is curricula or curriculums.
+---
+ID 87106 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Desperate
+  B. Desparate
+  C. Desperrate
+  D. Despirate
+STORED ANSWER: A
+EXPLANATION: Desperate means feeling or showing extreme urgency. The middle vowel is e, not a.
+---
+ID 87107 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Deterioriate
+  B. Deteriorate
+  C. Deteriorrate
+  D. Deteriate
+STORED ANSWER: B
+EXPLANATION: Deteriorate means to become worse. It ends in -orate, and its noun is deterioration.
+---
+ID 87108 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Efficient
+  B. Effecient
+  C. Efficent
+  D. Efficcient
+STORED ANSWER: A
+EXPLANATION: Efficient means achieving results without wasting time or resources. It begins with eff- and contains -icient.
+---
+ID 87109 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Elimentary
+  B. Elementary
+  C. Elementery
+  D. Elemantary
+STORED ANSWER: B
+EXPLANATION: Elementary means basic or introductory. The ending is -tary, not -tery.
+---
+ID 87110 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Exagerate
+  B. Exaggerate
+  C. Exaggerrate
+  D. Exaggarate
+STORED ANSWER: B
+EXPLANATION: Exaggerate means to represent something as greater than it is. It contains double g.
+---
+ID 87111 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Exhilirate
+  B. Exhilarate
+  C. Exhilerate
+  D. Exhilarait
+STORED ANSWER: B
+EXPLANATION: Exhilarate means to make someone feel very happy or excited. Its second syllable contains a, not i.
+---
+ID 87112 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Febuary
+  B. February
+  C. Februery
+  D. Febraury
+STORED ANSWER: B
+EXPLANATION: February contains r after the first b. Although the first r is often weakened in pronunciation, it must appear in spelling.
+---
+ID 87113 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Fluorescent
+  B. Flourescent
+  C. Florescent
+  D. Fluorrescent
+STORED ANSWER: A
+EXPLANATION: Fluorescent describes something that emits light under suitable radiation. The spelling begins with fluor-.
+---
+ID 87114 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Foriegn
+  B. Foreign
+  C. Forein
+  D. Forign
+STORED ANSWER: B
+EXPLANATION: Foreign means belonging to another country. Its eign sequence is a frequent spelling challenge.
+---
+ID 87115 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Guarantee
+  B. Guarentee
+  C. Gaurantee
+  D. Guaranty
+STORED ANSWER: A
+EXPLANATION: Guarantee means a promise or assurance. The standard verb and noun spelling contains -antee.
+---
+ID 87116 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Humourous
+  B. Humorous
+  C. Humorrous
+  D. Humerous
+STORED ANSWER: B
+EXPLANATION: Humorous means funny or amusing. The adjective is formed from humour by adding -ous and dropping the u before the suffix.
+---
+ID 87117 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Idiosyncracy
+  B. Idiosyncrasy
+  C. Idiosyncrasy
+  D. Idiosyncrasey
+STORED ANSWER: B
+EXPLANATION: Idiosyncrasy means a distinctive personal characteristic or habit. It ends in -crasy, with y.
+---
+ID 87118 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Inoculate
+  B. Innoculate
+  C. Inocullate
+  D. Inoculatte
+STORED ANSWER: A
+EXPLANATION: Inoculate means to introduce a vaccine or biological agent to provide protection. It has one n and one c.
+---
+ID 87119 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Irresistable
+  B. Irresistible
+  C. Irresistibel
+  D. Irresisteble
+STORED ANSWER: B
+EXPLANATION: Irresistible means impossible or very difficult to resist. It ends in -ible.
+---
+ID 87120 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Judgement
+  B. Judgment
+  C. Both A and B
+  D. Judgemant
+STORED ANSWER: C
+EXPLANATION: Judgment is the usual spelling in American English and is also standard in legal contexts; judgement is common in British English. In an exam, check whether a specific style convention is required.
+---
+ID 87121 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Leutenant
+  B. Lieutenant
+  C. Lieutennant
+  D. Lieutanant
+STORED ANSWER: B
+EXPLANATION: Lieutenant is a military or police rank. Its spelling begins with lieu-, which may not match how some speakers pronounce it.
+---
+ID 87122 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Manuever
+  B. Manoeuvre
+  C. Manouver
+  D. Manoeuver
+STORED ANSWER: B
+EXPLANATION: Manoeuvre is the traditional British spelling; maneuver is the American spelling. The question tests the British form commonly used in many Bangladesh examinations.
+---
+ID 87123 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Miniscule
+  B. Minuscule
+  C. Minisculel
+  D. Minusculle
+STORED ANSWER: B
+EXPLANATION: Minuscule means extremely small. Although miniscule is common in informal usage, minuscule is the standard spelling.
+---
+ID 87124 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Occassionally
+  B. Occasionally
+  C. Ocasionally
+  D. Occationally
+STORED ANSWER: B
+EXPLANATION: Occasionally means from time to time. It derives from occasional, which contains double c and one s.
+---
+ID 87125 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Ommission
+  B. Omission
+  C. Ommision
+  D. Omision
+STORED ANSWER: B
+EXPLANATION: Omission means leaving something out. It has one m after the initial o, but double s.
+---
+ID 87126 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Oportunity
+  B. Opportunity
+  C. Oppertunity
+  D. Opportunety
+STORED ANSWER: B
+EXPLANATION: Opportunity means a favourable chance. It contains double p and ends in -unity.
+---
+ID 87127 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Parallel
+  B. Paralell
+  C. Parrallel
+  D. Paralel
+STORED ANSWER: A
+EXPLANATION: Parallel means side by side and equally distant, or comparable. It contains double l at the end.
+---
+ID 87128 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Persuassion
+  B. Persuasion
+  C. Persuation
+  D. Perswasion
+STORED ANSWER: B
+EXPLANATION: Persuasion means the act of convincing someone. It is formed from persuade with the ending -sion.
+---
+ID 87129 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Possesive
+  B. Possessive
+  C. Posessive
+  D. Possissive
+STORED ANSWER: B
+EXPLANATION: Possessive means showing ownership or a desire to control. It contains double s in possess and ends in -ive.
+---
+ID 87130 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Preceed
+  B. Precede
+  C. Procede
+  D. Presede
+STORED ANSWER: B
+EXPLANATION: Precede means to come before. Its spelling has c before the final e; compare it with proceed and procedure.
+---
+ID 87131 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Prefered
+  B. Preferred
+  C. Preffered
+  D. Preferredd
+STORED ANSWER: B
+EXPLANATION: When prefer takes the suffix -ed, the final consonant is doubled: preferred. The stress falls on the final syllable.
+---
+ID 87132 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Propoganda
+  B. Propaganda
+  C. Propogenda
+  D. Propogandha
+STORED ANSWER: B
+EXPLANATION: Propaganda means information or messaging intended to influence opinions, often in a biased way. Its middle syllable is -gan-.
+---
+ID 87133 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Questionaire
+  B. Questionnaire
+  C. Questionnair
+  D. Questionnare
+STORED ANSWER: B
+EXPLANATION: Questionnaire is a set of questions used to collect information. It contains double n and ends in -aire.
+---
+ID 87134 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Relevent
+  B. Relevant
+  C. Relevante
+  D. Relevunt
+STORED ANSWER: B
+EXPLANATION: Relevant means closely connected with the matter being considered. It ends in -ant, not -ent.
+---
+ID 87135 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Resistence
+  B. Resistance
+  C. Resistense
+  D. Resistanse
+STORED ANSWER: B
+EXPLANATION: Resistance means opposition or the ability to withstand something. It ends in -ance, unlike existence.
+---
+ID 87136 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Restuarant
+  B. Restaurant
+  C. Restaurent
+  D. Restorant
+STORED ANSWER: B
+EXPLANATION: Restaurant refers to a place where meals are prepared and served. Remember the sequence rest-au-rant.
+---
+ID 87137 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Rythm
+  B. Rhythm
+  C. Rhythym
+  D. Rithm
+STORED ANSWER: B
+EXPLANATION: Rhythm is a pattern of beats, sounds, or movements. It begins with silent h after r and contains no conventional vowel letter apart from y.
+---
+ID 87138 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Sacrilegious
+  B. Sacreligious
+  C. Sacriligeous
+  D. Sacrilejious
+STORED ANSWER: A
+EXPLANATION: Sacrilegious describes an act that shows disrespect towards something sacred. The correct root is sacrilege.
+---
+ID 87139 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Supercede
+  B. Supersede
+  C. Superseed
+  D. Supersceed
+STORED ANSWER: B
+EXPLANATION: Supersede means to replace something older or less effective. It is an important exception to the common -cede/-ceed spelling patterns.
+---
+ID 87140 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Temperary
+  B. Temporary
+  C. Temporery
+  D. Temparary
+STORED ANSWER: B
+EXPLANATION: Temporary means lasting for a limited period. The middle vowel is o, while the ending is -ary.
+---
+ID 87141 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Tragedy
+  B. Tradgedy
+  C. Tragedey
+  D. Tragidy
+STORED ANSWER: A
+EXPLANATION: Tragedy is a disastrous event or a serious dramatic genre. It is spelt with ge, not dge.
+---
+ID 87142 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Unanimous
+  B. Unanamous
+  C. Unanimus
+  D. Unanemous
+STORED ANSWER: A
+EXPLANATION: Unanimous means fully agreed by everyone involved. It contains -anim-, related to the Latin root for mind or spirit.
+---
+ID 87143 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Vaccination
+  B. Vacination
+  C. Vaccenation
+  D. Vaccinattion
+STORED ANSWER: A
+EXPLANATION: Vaccination contains double c in the root vaccin-. It refers to administering a vaccine to stimulate immunity.
+---
+ID 87144 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Abbreviate
+  B. Abreviate
+  C. Abbreviatte
+  D. Abbriviate
+STORED ANSWER: A
+EXPLANATION: Abbreviate means to shorten a word or text. It contains double b and ends in -iate.
+---
+ID 87145 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Absense
+  B. Absence
+  C. Abscence
+  D. Abcence
+STORED ANSWER: B
+EXPLANATION: Absence means the state of not being present. The noun ends in -ence.
+---
+ID 87146 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Accommodate
+  B. Acommodate
+  C. Accomodate
+  D. Accommadate
+STORED ANSWER: A
+EXPLANATION: Accommodate has double c and double m. The same spelling pattern appears in accommodation.
+---
+ID 87147 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Aesthetic
+  B. Estheticall
+  C. Aesthethic
+  D. Aestetic
+STORED ANSWER: A
+EXPLANATION: Aesthetic relates to beauty or the appreciation of art. The American variant esthetic is also accepted, but option A is the standard British form.
+---
+ID 87148 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Allegeance
+  B. Allegiance
+  C. Allegience
+  D. Allegence
+STORED ANSWER: B
+EXPLANATION: Allegiance means loyalty or commitment to a person, cause, or country. The ending is -iance.
+---
+ID 87149 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Anonymous
+  B. Anonymus
+  C. Anonimous
+  D. Anonymouse
+STORED ANSWER: A
+EXPLANATION: Anonymous means having an unknown or undisclosed name. Remember the y after n.
+---
+ID 87150 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Apparatus
+  B. Apparattus
+  C. Aparatus
+  D. Apparatous
+STORED ANSWER: A
+EXPLANATION: Apparatus means equipment or a set of instruments. Its plural can be apparatus or apparatuses, depending on context.
+---
+ID 87151 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Arbitrary
+  B. Arbitary
+  C. Arbitrery
+  D. Arbitrairy
+STORED ANSWER: A
+EXPLANATION: Arbitrary means based on personal choice rather than a fixed rule. The spelling includes tr after arbi.
+---
+ID 87152 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Assassination
+  B. Assasination
+  C. Asassination
+  D. Assassinnation
+STORED ANSWER: A
+EXPLANATION: Assassination means the deliberate killing of a prominent person. The root assassin contains double s at the beginning and end.
+---
+ID 87153 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Auxiliary
+  B. Auxilary
+  C. Auxilliary
+  D. Auxillary
+STORED ANSWER: A
+EXPLANATION: Auxiliary means providing additional help or support. Its spelling contains -ili-, followed by -ary.
+---
+ID 87154 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Belligerent
+  B. Beligerent
+  C. Belligerant
+  D. Beligerant
+STORED ANSWER: A
+EXPLANATION: Belligerent means hostile or aggressive. It contains double l and ends in -ent.
+---
+ID 87155 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Connoisseur
+  B. Connoiseur
+  C. Connoisieur
+  D. Conoisseur
+STORED ANSWER: A
+EXPLANATION: Connoisseur means an expert judge of art, food, or another field. The French-derived spelling contains double n and double s.
+---
+ID 87156 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Deceive
+  B. Decieve
+  C. Deseive
+  D. Deceeve
+STORED ANSWER: A
+EXPLANATION: Deceive means to mislead someone. The ei follows c, as in receive.
+---
+ID 87157 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Deterence
+  B. Deterrence
+  C. Deterrance
+  D. Deterrense
+STORED ANSWER: B
+EXPLANATION: Deterrence means discouraging an action by creating fear of its consequences. It has double r and ends in -ence.
+---
+ID 87158 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Discrepancy
+  B. Discrepency
+  C. Discrepansy
+  D. Discripancy
+STORED ANSWER: A
+EXPLANATION: Discrepancy means a difference or inconsistency between facts or figures. It ends in -ancy.
+---
+ID 87159 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Ecstasy
+  B. Extacy
+  C. Ecstacy
+  D. Ecstasey
+STORED ANSWER: A
+EXPLANATION: Ecstasy means overwhelming happiness or excitement. Its spelling begins with ecst-.
+---
+ID 87160 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Endevour
+  B. Endeavour
+  C. Endeaver
+  D. Endevourr
+STORED ANSWER: B
+EXPLANATION: Endeavour is the British spelling of a serious effort. The American form is endeavor.
+---
+ID 87161 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Entrepreneur
+  B. Entreprenuer
+  C. Enterpreneur
+  D. Entrepreneaur
+STORED ANSWER: A
+EXPLANATION: An entrepreneur establishes or manages a business, usually taking financial risks. The French-derived spelling ends in -neur.
+---
+ID 87162 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Epilogue
+  B. Epiloge
+  C. Eppilogue
+  D. Epilogoue
+STORED ANSWER: A
+EXPLANATION: An epilogue is a concluding section of a literary work. Its opposite in dramatic structure is prologue.
+---
+ID 87163 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Exhilaration
+  B. Exhileration
+  C. Exhilarasion
+  D. Exhiliration
+STORED ANSWER: A
+EXPLANATION: Exhilaration means intense happiness or excitement. It is formed from exhilarate by replacing the final e with -ion.
+---
+ID 87164 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Facsimile
+  B. Faximile
+  C. Facsimille
+  D. Facsimilie
+STORED ANSWER: A
+EXPLANATION: Facsimile means an exact copy or reproduction. The word is also associated with the abbreviation fax.
+---
+ID 87165 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Feasable
+  B. Feasible
+  C. Feasibel
+  D. Feasibile
+STORED ANSWER: B
+EXPLANATION: Feasible means possible or practical to achieve. The correct ending is -ible.
+---
+ID 87166 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Fictitious
+  B. Ficticious
+  C. Fictitous
+  D. Fictious
+STORED ANSWER: A
+EXPLANATION: Fictitious means imaginary or invented. It ends in -titious, not -ticious.
+---
+ID 87167 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Idiosyncratic
+  B. Idiosyncratic
+  C. Idiosyncratick
+  D. Idiosyncrattic
+STORED ANSWER: A
+EXPLANATION: Idiosyncratic describes something characteristic of an individual's distinctive habits or style. It is derived from idiosyncrasy.
+---
+ID 87168 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Illegitimate
+  B. Illegitamate
+  C. Illegitimet
+  D. Ilegitimate
+STORED ANSWER: A
+EXPLANATION: Illegitimate means unlawful, invalid, or not recognised as proper. It contains double l at the beginning.
+---
+ID 87169 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Inadvertent
+  B. Inadverent
+  C. Inadvertant
+  D. Inadvertaint
+STORED ANSWER: A
+EXPLANATION: Inadvertent means unintentional or accidental. It ends in -ent, as does inadvertently when the adverbial suffix is added.
+---
+ID 87170 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Inconvenience
+  B. Inconvinience
+  C. Inconveniance
+  D. Inconvienence
+STORED ANSWER: A
+EXPLANATION: Inconvenience means trouble or difficulty caused by something unsuitable. It is formed from convenience with the prefix in-.
+---
+ID 87171 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Indispensable
+  B. Indispensible
+  C. Indispensabel
+  D. Indespensable
+STORED ANSWER: A
+EXPLANATION: Indispensable means absolutely necessary. The correct ending is -able, despite the related word possible ending in -ible.
+---
+ID 87172 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Inocuous
+  B. Innocuous
+  C. Innoquous
+  D. Inocous
+STORED ANSWER: B
+EXPLANATION: Innocuous means harmless or unlikely to offend. It contains double n and ends in -uous.
+---
+ID 87173 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Irrelevant
+  B. Irrelavent
+  C. Irrelevent
+  D. Irrelevante
+STORED ANSWER: A
+EXPLANATION: Irrelevant means not related to the matter in question. It is formed by adding ir- to relevant.
+---
+ID 87174 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Magnanimous
+  B. Magnanimus
+  C. Magnanimouse
+  D. Magnanamous
+STORED ANSWER: A
+EXPLANATION: Magnanimous means generous and forgiving, especially towards a rival. It contains -anim- and ends in -ous.
+---
+ID 87175 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Miscellaneous
+  B. Miscellanous
+  C. Miscelaneous
+  D. Miscelleneous
+STORED ANSWER: A
+EXPLANATION: Miscellaneous means consisting of various kinds of things. Its ending is -aneous, which is frequently misspelt.
+---
+ID 87176 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Negotiable
+  B. Negociable
+  C. Negotiabel
+  D. Negotible
+STORED ANSWER: A
+EXPLANATION: Negotiable means capable of being discussed, adjusted, or transferred under agreed conditions. It is formed from negotiate.
+---
+ID 87177 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Obsolescence
+  B. Obsolesence
+  C. Obsolescense
+  D. Obsolescencee
+STORED ANSWER: A
+EXPLANATION: Obsolescence is the process of becoming outdated. The noun ends in -escence.
+---
+ID 87178 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Omnipotent
+  B. Omnipotant
+  C. Omnipottent
+  D. Omnipotentt
+STORED ANSWER: A
+EXPLANATION: Omnipotent means having unlimited power. The ending is -potent, not -potant.
+---
+ID 87179 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Perennial
+  B. Perenial
+  C. Perenniel
+  D. Perenniall
+STORED ANSWER: A
+EXPLANATION: Perennial means lasting for a long time or recurring year after year. It contains double n.
+---
+ID 87180 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Phenomenon
+  B. Phenomenom
+  C. Phenomenan
+  D. Phenomonen
+STORED ANSWER: A
+EXPLANATION: Phenomenon means an observable event or fact. Its plural is phenomena, a common singular–plural distinction in exams.
+---
+ID 87181 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Plagiarism
+  B. Plagarism
+  C. Plagiarizm
+  D. Plagerism
+STORED ANSWER: A
+EXPLANATION: Plagiarism means presenting another person's work or ideas as one's own without proper acknowledgement. The spelling contains -giar-.
+---
+ID 87182 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Prejudice
+  B. Predjudice
+  C. Prejudise
+  D. Prejuidice
+STORED ANSWER: A
+EXPLANATION: Prejudice means an unfair opinion formed without adequate knowledge. The word ends in -dice, not -dise.
+---
+ID 87183 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Procrastinate
+  B. Procastinate
+  C. Procrastanate
+  D. Procrastenate
+STORED ANSWER: A
+EXPLANATION: Procrastinate means to delay doing something. Remember the sequence pro-cras-ti-nate.
+---
+ID 87184 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Reconciliation
+  B. Reconcilliation
+  C. Reconcilation
+  D. Reconsiliation
+STORED ANSWER: A
+EXPLANATION: Reconciliation means restoring friendly relations or resolving a disagreement. It is derived from reconcile.
+---
+ID 87185 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Reminiscence
+  B. Reminiscance
+  C. Reminiscense
+  D. Remeniscence
+STORED ANSWER: A
+EXPLANATION: Reminiscence means recollection of past experiences. The noun ends in -ence.
+---
+ID 87186 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Silhouette
+  B. Silouhette
+  C. Silhoette
+  D. Silhouettee
+STORED ANSWER: A
+EXPLANATION: Silhouette means the dark outline or shape of something against a lighter background. It is a French-derived spelling worth memorising.
+---
+ID 87187 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Simultaneous
+  B. Simulteneous
+  C. Simultaneous
+  D. Simultanous
+STORED ANSWER: A
+EXPLANATION: Simultaneous means occurring at the same time. It ends in -aneous.
+---
+ID 87188 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Spontaneous
+  B. Spontanious
+  C. Sponteneous
+  D. Spontaneouss
+STORED ANSWER: A
+EXPLANATION: Spontaneous means occurring naturally or without prior planning. The ending is -aneous.
+---
+ID 87189 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Subpoena
+  B. Subpena
+  C. Subpoenae
+  D. Subpoenae
+STORED ANSWER: A
+EXPLANATION: Subpoena is a legal order requiring someone to appear or produce evidence. Its spelling contains the vowel sequence oe.
+---
+ID 87190 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Susceptible
+  B. Susceptable
+  C. Susceptibel
+  D. Susceptibile
+STORED ANSWER: A
+EXPLANATION: Susceptible means likely to be affected by something. The ending is -ible.
+---
+ID 87191 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Transcendence
+  B. Transcendance
+  C. Transcendense
+  D. Transcendencee
+STORED ANSWER: A
+EXPLANATION: Transcendence means existence or experience beyond ordinary limits. It ends in -ence.
+---
+ID 87192 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Unprecedented
+  B. Unprecidented
+  C. Unprecedanted
+  D. Unpresedented
+STORED ANSWER: A
+EXPLANATION: Unprecedented means never having happened or existed before. It is formed from precedent with the prefix un- and suffix -ed.
+---
+ID 87193 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Vulnerable
+  B. Vulnerible
+  C. Vulnarable
+  D. Vulnerabel
+STORED ANSWER: A
+EXPLANATION: Vulnerable means susceptible to harm or attack. It ends in -able, not -ible.
+---
+ID 87194 | subject 4959 | topic Spellings | source (none)
+Q: Which is the standard British spelling?
+  A. Color
+  B. Colour
+  C. Coloure
+  D. Collour
+STORED ANSWER: B
+EXPLANATION: Colour is standard British English, while color is standard American English. Bangladesh examinations commonly follow British spelling conventions.
+---
+ID 87195 | subject 4959 | topic Spellings | source (none)
+Q: Which is the standard British spelling?
+  A. Center
+  B. Centre
+  C. Centar
+  D. Centere
+STORED ANSWER: B
+EXPLANATION: British English uses centre, while American English uses center. Both are correct in their respective varieties.
+---
+ID 87196 | subject 4959 | topic Spellings | source (none)
+Q: Which is the standard British spelling?
+  A. Defense
+  B. Defence
+  C. Defance
+  D. Defensce
+STORED ANSWER: B
+EXPLANATION: British English uses defence as the noun and defend as the verb. American English normally uses defense.
+---
+ID 87197 | subject 4959 | topic Spellings | source (none)
+Q: Which is the standard British spelling?
+  A. Analyze
+  B. Analyse
+  C. Analyize
+  D. Analyce
+STORED ANSWER: B
+EXPLANATION: Analyse is the traditional British spelling, while analyze is standard American English. Follow the convention specified in an exam.
+---
+ID 87198 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt British English word.
+  A. Organize
+  B. Organise
+  C. Organizee
+  D. Orgenise
+STORED ANSWER: B
+EXPLANATION: Organise is a standard British spelling, although organize is also accepted in some British dictionaries and styles. American English strongly favours organize.
+---
+ID 87199 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Defence
+  B. Defensce
+  C. Defance
+  D. Defenss
+STORED ANSWER: A
+EXPLANATION: Defence is the British noun spelling. Do not confuse it with defendant, which has a different ending.
+---
+ID 87200 | subject 4959 | topic Spellings | source (none)
+Q: Which is the standard British spelling?
+  A. Traveling
+  B. Travelling
+  C. Travelinng
+  D. Traviling
+STORED ANSWER: B
+EXPLANATION: British English usually doubles the l in travelling, while American English generally uses traveling.
+---
+ID 87201 | subject 4959 | topic Spellings | source (none)
+Q: Which is the standard British spelling?
+  A. Canceled
+  B. Cancelled
+  C. Canceld
+  D. Cancellled
+STORED ANSWER: B
+EXPLANATION: British English normally doubles the final l in cancelled. American English typically uses canceled.
+---
+ID 87202 | subject 4959 | topic Spellings | source (none)
+Q: Choose the standard British spelling.
+  A. Jewelry
+  B. Jewellery
+  C. Jewellary
+  D. Jewelery
+STORED ANSWER: B
+EXPLANATION: Jewellery is the usual British spelling, while jewelry is American English. The difference is useful in formal writing and spelling tests.
+---
+ID 87203 | subject 4959 | topic Spellings | source (none)
+Q: Choose the standard British spelling.
+  A. Program
+  B. Programme
+  C. Programm
+  D. Programmee
+STORED ANSWER: B
+EXPLANATION: British English commonly uses programme for a schedule or broadcast series, but program is standard in computing. American English generally uses program in both contexts.
+---
+ID 87204 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Practise (verb)
+  B. Practice (verb only in British English)
+  C. Practize
+  D. Practisse
+STORED ANSWER: A
+EXPLANATION: In traditional British usage, practise is the verb and practice is the noun. American English uses practice for both.
+---
+ID 87205 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Licence (British noun)
+  B. Licensee (British noun meaning permission)
+  C. Lisence
+  D. Licance
+STORED ANSWER: A
+EXPLANATION: In traditional British English, licence is the noun and license is the verb. American English uses license for both.
+---
+ID 87206 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Judgement
+  B. Judgemant
+  C. Judgemint
+  D. Judgemend
+STORED ANSWER: A
+EXPLANATION: Judgement is a standard British variant, while judgment is also widely used and preferred in many legal contexts. The intended spelling depends on the required style.
+---
+ID 87207 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Grey
+  B. Grayy
+  C. Graey
+  D. Greay
+STORED ANSWER: A
+EXPLANATION: Grey is the usual British spelling, whereas gray is the usual American spelling.
+---
+ID 87208 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Cheque
+  B. Checke
+  C. Chekque
+  D. Checque
+STORED ANSWER: A
+EXPLANATION: Cheque is the British spelling for a written order directing a bank to pay money. Check is the American spelling for this banking instrument.
+---
+ID 87209 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Plough
+  B. Plowgh
+  C. Plaugh
+  D. Ploughe
+STORED ANSWER: A
+EXPLANATION: Plough is the British spelling of the agricultural implement; plow is the American form. The final gh is silent.
+---
+ID 87210 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Tyre
+  B. Tire (British spelling only)
+  C. Tyree
+  D. Tyer
+STORED ANSWER: A
+EXPLANATION: Tyre is the standard British spelling for the rubber covering of a wheel. Tire is standard American English and is also a verb meaning to become weary.
+---
+ID 87211 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Aeroplane
+  B. Airroplane
+  C. Aeroplain
+  D. Airoplane
+STORED ANSWER: A
+EXPLANATION: Aeroplane is the traditional British form; airplane is standard American English. Both refer to a powered flying vehicle.
+---
+ID 87212 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Defenceable
+  B. Defensible
+  C. Defencible
+  D. Defensable
+STORED ANSWER: B
+EXPLANATION: Defensible means capable of being justified or defended. It is normally spelt with s and the ending -ible, even in British English.
+---
+ID 87213 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Enrolment
+  B. Enrollment (British only)
+  C. Enrolmant
+  D. Enrollmant
+STORED ANSWER: A
+EXPLANATION: Enrolment is the usual British spelling, while enrollment is standard American English. The difference involves the doubling of l.
+---
+ID 87214 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Fulfil
+  B. Fulfill (British only)
+  C. Fullfil
+  D. Fulfilly
+STORED ANSWER: A
+EXPLANATION: British English usually spells the verb fulfil with one final l, but American English uses fulfill. The British past form is fulfilled.
+---
+ID 87215 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Installment
+  B. Instalment
+  C. Installmant
+  D. Instalmant
+STORED ANSWER: B
+EXPLANATION: Instalment is the common British spelling, while installment is the standard American spelling. Both refer to one of a series of payments or parts.
+---
+ID 87216 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Ageing
+  B. Ageingg
+  C. Agieng
+  D. Ageeng
+STORED ANSWER: A
+EXPLANATION: Ageing is the traditional British spelling, while aging is the usual American form. Both refer to the process of growing older.
+---
+ID 87217 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Defence
+  B. Defance
+  C. Defince
+  D. Deffence
+STORED ANSWER: A
+EXPLANATION: The British noun defence retains c before e. Its related verb is defend.
+---
+ID 87218 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Encyclopaedia
+  B. Encyclopedea
+  C. Encyclopediaa
+  D. Encycopedia
+STORED ANSWER: A
+EXPLANATION: Encyclopaedia is a traditional British spelling, while encyclopedia is standard American English. Both refer to a reference work covering many subjects.
+---
+ID 87219 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Manoeuvre
+  B. Maneouver
+  C. Manouevre
+  D. Manoevre
+STORED ANSWER: A
+EXPLANATION: Manoeuvre is the standard British spelling; maneuver is the American form. It means a planned movement or skilful action.
+---
+ID 87220 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Mould
+  B. Mouled
+  C. Moulde
+  D. Mowld
+STORED ANSWER: A
+EXPLANATION: Mould is the usual British spelling, while mold is standard American English. It can refer to a shaping container or a type of fungus.
+---
+ID 87221 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Neighbour
+  B. Neigbour
+  C. Neighbor (British only)
+  D. Neighbourr
+STORED ANSWER: A
+EXPLANATION: British English uses neighbour, while American English uses neighbor. The British form includes u before r.
+---
+ID 87222 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Plagiarism
+  B. Plagerism
+  C. Plagiarizm
+  D. Plagiarismm
+STORED ANSWER: A
+EXPLANATION: Plagiarism means using another person's work without appropriate acknowledgement. It is a standard academic-integrity term.
+---
+ID 87223 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Catalogue
+  B. Cataloge
+  C. Catelogue
+  D. Cataloggue
+STORED ANSWER: A
+EXPLANATION: Catalogue is the traditional British spelling, while catalog is standard American English. Both refer to an organised list of items.
+---
+ID 87224 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Programme
+  B. Programmee
+  C. Programe
+  D. Programma
+STORED ANSWER: A
+EXPLANATION: Programme is used in British English for many non-computing contexts. In computing, program is standard in both British and American English.
+---
+ID 87225 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Sceptical
+  B. Skeptical (British only)
+  C. Scepticle
+  D. Sceiptical
+STORED ANSWER: A
+EXPLANATION: Sceptical is the usual British spelling, while skeptical is standard American English. Both mean doubtful or questioning.
+---
+ID 87226 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Sulphur
+  B. Sulfer
+  C. Sulphure
+  D. Sulpher
+STORED ANSWER: A
+EXPLANATION: Sulphur is a traditional British spelling, while sulfur is preferred internationally in modern chemical nomenclature. The scientific context may determine the preferred form.
+---
+ID 87227 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Theatre
+  B. Theator
+  C. Theetre
+  D. Theatere
+STORED ANSWER: A
+EXPLANATION: Theatre is standard British English, while theater is standard American English. It can refer to a venue or the art of dramatic performance.
+---
+ID 87228 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Traveller
+  B. Traveler (British only)
+  C. Travellar
+  D. Travellor
+STORED ANSWER: A
+EXPLANATION: British English normally doubles the l in traveller. American English generally uses traveler.
+---
+ID 87229 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Defence
+  B. Defencse
+  C. Deffence
+  D. Defensse
+STORED ANSWER: A
+EXPLANATION: Defence is the British spelling of the noun. American English uses defense.
+---
+ID 87230 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Woollen
+  B. Woolen (British only)
+  C. Woollenne
+  D. Wollen
+STORED ANSWER: A
+EXPLANATION: Woollen is the traditional British spelling, while woolen is the common American form. It means made of wool.
+---
+ID 87231 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Aluminium
+  B. Aluminiam
+  C. Aluminimum
+  D. Alumunium
+STORED ANSWER: A
+EXPLANATION: Aluminium is the British spelling of the chemical element; American English uses aluminum. Both refer to the same metal.
+---
+ID 87232 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Licence
+  B. Lisence
+  C. Licance
+  D. Liscence
+STORED ANSWER: A
+EXPLANATION: In traditional British usage, licence is a noun meaning official permission. The verb is license.
+---
+ID 87233 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Humour
+  B. Humer
+  C. Humourr
+  D. Hummour
+STORED ANSWER: A
+EXPLANATION: Humour is standard British English, whereas humor is standard American English. It refers to the quality of being amusing or the ability to appreciate comedy.
+---
+ID 87234 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Centre
+  B. Centtre
+  C. Centere
+  D. Centeer
+STORED ANSWER: A
+EXPLANATION: Centre is the standard British form of the word for a middle point or an organisation providing a service. American English uses center.
+---
+ID 87235 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Metre
+  B. Meter (British only)
+  C. Metar
+  D. Meetre
+STORED ANSWER: A
+EXPLANATION: Metre is the British spelling of the unit of length; meter is American. In British English, meter can also refer to a measuring device.
+---
+ID 87236 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Licence
+  B. Licience
+  C. Liciense
+  D. Liscense
+STORED ANSWER: A
+EXPLANATION: The British noun licence contains c before e. Remember the distinction between the noun licence and verb license.
+---
+ID 87237 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Offence
+  B. Offencee
+  C. Offence (American standard only)
+  D. Offanse
+STORED ANSWER: A
+EXPLANATION: Offence is the British spelling of the noun meaning a violation or an act that causes displeasure. American English normally uses offense.
+---
+ID 87238 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Defence
+  B. Defens
+  C. Defenc
+  D. Defanse
+STORED ANSWER: A
+EXPLANATION: The British noun defence ends in -ce. The American spelling is defense.
+---
+ID 87239 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Recognise
+  B. Recognaise
+  C. Recognizee
+  D. Recignise
+STORED ANSWER: A
+EXPLANATION: Recognise is a standard British spelling, while recognize is widely used in American English and is also accepted by some British style guides.
+---
+ID 87240 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Cheque
+  B. Checque
+  C. Cheque (American standard only)
+  D. Checke
+STORED ANSWER: A
+EXPLANATION: Cheque is the traditional British spelling of the banking document. American English uses check.
+---
+ID 87241 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Honour
+  B. Honer
+  C. Hounour
+  D. Honourr
+STORED ANSWER: A
+EXPLANATION: Honour is standard British English, while honor is American English. It means high respect or adherence to ethical principles.
+---
+ID 87242 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Labour
+  B. Laboure
+  C. Lavour
+  D. Labbor
+STORED ANSWER: A
+EXPLANATION: Labour is the British spelling, whereas labor is the American form. It can refer to work, effort, or the process of childbirth.
+---
+ID 87243 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Favourite
+  B. Favoritte
+  C. Favourate
+  D. Favouret
+STORED ANSWER: A
+EXPLANATION: Favourite is standard British English, while favorite is American English. The British form includes u before r.
+---
+ID 87244 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Acquitted
+  B. Aquitted
+  C. Acquited
+  D. Acquitted
+STORED ANSWER: A
+EXPLANATION: Acquitted means declared not guilty in a court of law. It contains double c and double t; option D repeats the same spelling, so this item has a duplicate-option flaw.
+---
+ID 87245 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Amateur
+  B. Amature
+  C. Amatuer
+  D. Amatour
+STORED ANSWER: A
+EXPLANATION: Amateur means someone who engages in an activity without being a professional. Remember the order a-ma-teur.
+---
+ID 87246 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Apprehensive
+  B. Aprehensive
+  C. Apprehansive
+  D. Apprehenssive
+STORED ANSWER: A
+EXPLANATION: Apprehensive means anxious or worried about something that may happen. It begins with double p.
+---
+ID 87247 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Beneficiary
+  B. Beneficary
+  C. Benificiary
+  D. Benefisiary
+STORED ANSWER: A
+EXPLANATION: A beneficiary is someone who receives a benefit, money, or property. The correct middle sequence is -fici-.
+---
+ID 87248 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Coercion
+  B. Coersion
+  C. Coercion
+  D. Coercsion
+STORED ANSWER: A
+EXPLANATION: Coercion means forcing someone to act against their will. Its spelling includes -ercion; option C duplicates option A.
+---
+ID 87249 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Conscientious
+  B. Consciencious
+  C. Conscientous
+  D. Conscienctious
+STORED ANSWER: A
+EXPLANATION: Conscientious describes a careful and dutiful person. The spelling contains science followed by tious.
+---
+ID 87250 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Debilitating
+  B. Debillitating
+  C. Debilating
+  D. Debilitaiting
+STORED ANSWER: A
+EXPLANATION: Debilitating means weakening someone or something. It is formed from debilitate by adding -ing.
+---
+ID 87251 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Deterioration
+  B. Deterioriation
+  C. Deteriorasion
+  D. Deteriorration
+STORED ANSWER: A
+EXPLANATION: Deterioration means the process of becoming worse. It is derived from deteriorate.
+---
+ID 87252 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Exorbitant
+  B. Exhorbitant
+  C. Exorbitent
+  D. Exorbidant
+STORED ANSWER: A
+EXPLANATION: Exorbitant means unreasonably high, especially in reference to prices or charges. The correct spelling begins with exor-.
+---
+ID 87253 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Fastidious
+  B. Fastidous
+  C. Fastidiouss
+  D. Fasticious
+STORED ANSWER: A
+EXPLANATION: Fastidious means very attentive to detail or difficult to please. It contains -tidious.
+---
+ID 87254 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Grievance
+  B. Greivance
+  C. Grievence
+  D. Grivance
+STORED ANSWER: A
+EXPLANATION: A grievance is a complaint about unfair treatment or an injustice. The word follows the ie spelling in grief.
+---
+ID 87255 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Impetuous
+  B. Impetous
+  C. Impetuouss
+  D. Impituous
+STORED ANSWER: A
+EXPLANATION: Impetuous means acting suddenly without careful thought. It is not the same as impetuosity, the corresponding noun.
+---
+ID 87256 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Inflammable
+  B. Inflamable
+  C. Inflammible
+  D. Inflamible
+STORED ANSWER: A
+EXPLANATION: Inflammable means capable of catching fire easily. Despite the prefix-like in-, it does not mean non-flammable.
+---
+ID 87257 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Legitimate
+  B. Legitamate
+  C. Legitemate
+  D. Legittimate
+STORED ANSWER: A
+EXPLANATION: Legitimate means lawful, valid, or reasonable. The ending is -imate.
+---
+ID 87258 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Malevolent
+  B. Malevolant
+  C. Malevelent
+  D. Malevolant
+STORED ANSWER: A
+EXPLANATION: Malevolent means wishing harm to others. It is the opposite of benevolent.
+---
+ID 87259 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Meticulous
+  B. Meticulus
+  C. Meticulious
+  D. Meticullous
+STORED ANSWER: A
+EXPLANATION: Meticulous means extremely careful and precise. It ends in -ulous, not -ulious.
+---
+ID 87260 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Nostalgia
+  B. Nostelgia
+  C. Nostalgya
+  D. Nostallgia
+STORED ANSWER: A
+EXPLANATION: Nostalgia is a sentimental longing for the past. The spelling contains -talgia.
+---
+ID 87261 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Ostensible
+  B. Ostensable
+  C. Ostensibel
+  D. Ostencible
+STORED ANSWER: A
+EXPLANATION: Ostensible means appearing to be true or stated as a reason, though it may not be the actual reason. It ends in -ible.
+---
+ID 87262 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Perpetrator
+  B. Perpertrator
+  C. Perpetrater
+  D. Perpitrator
+STORED ANSWER: A
+EXPLANATION: A perpetrator is someone who commits a crime or harmful act. Do not confuse it with perpetuator, which has a different meaning.
+---
+ID 87263 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Plausible
+  B. Plausable
+  C. Plausibel
+  D. Plaucible
+STORED ANSWER: A
+EXPLANATION: Plausible means appearing reasonable or believable. The ending is -ible.
+---
+ID 87264 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Repertoire
+  B. Repertoir
+  C. Repartoire
+  D. Repertuar
+STORED ANSWER: A
+EXPLANATION: Repertoire means the range of skills, works, or performances a person can offer. The French-derived spelling ends in -toire.
+---
+ID 87265 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Resilient
+  B. Resilliant
+  C. Resileant
+  D. Resiliant
+STORED ANSWER: A
+EXPLANATION: Resilient means able to recover quickly from difficulty. It ends in -ient.
+---
+ID 87266 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Scrutinise
+  B. Scrutinis
+  C. Scrutenise
+  D. Scrutinizee
+STORED ANSWER: A
+EXPLANATION: Scrutinise is a standard British spelling meaning to examine closely. Scrutinize is the common American form and is also accepted in some British styles.
+---
+ID 87267 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Soliloquy
+  B. Soliloquie
+  C. Soliloqy
+  D. Soliloque
+STORED ANSWER: A
+EXPLANATION: A soliloquy is a speech in which a character speaks their thoughts aloud, often while alone on stage. It is a useful literary and vocabulary term.
+---
+ID 87268 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Surreptitious
+  B. Surrepticious
+  C. Sureptitious
+  D. Surreptitous
+STORED ANSWER: A
+EXPLANATION: Surreptitious means secretive or done without attracting attention. It contains double r and ends in -titious.
+---
+ID 87269 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Tenacious
+  B. Tenatious
+  C. Tenaciouss
+  D. Tenecious
+STORED ANSWER: A
+EXPLANATION: Tenacious means persistent or firmly holding on to something. The spelling includes -acious.
+---
+ID 87270 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Ubiquitous
+  B. Ubiquituous
+  C. Ubiqitous
+  D. Ubiquitious
+STORED ANSWER: A
+EXPLANATION: Ubiquitous means present or found everywhere. Its ending is -uitous.
+---
+ID 87271 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Vicissitude
+  B. Vicisitude
+  C. Vicissitute
+  D. Vicesitude
+STORED ANSWER: A
+EXPLANATION: Vicissitude means a change in circumstances, especially an unexpected one. It contains double s and ends in -tude.
+---
+ID 87272 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Vindictive
+  B. Vindictiv
+  C. Vindective
+  D. Vindictivee
+STORED ANSWER: A
+EXPLANATION: Vindictive means seeking revenge. It ends in -ive.
+---
+ID 87273 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Wistful
+  B. Wistfull
+  C. Wistfal
+  D. Wistfull
+STORED ANSWER: A
+EXPLANATION: Wistful describes a feeling of gentle sadness or longing. The adjective takes a single final l.
+---
+ID 87274 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Zealous
+  B. Zeelous
+  C. Zealious
+  D. Zeallous
+STORED ANSWER: A
+EXPLANATION: Zealous means showing great enthusiasm or dedication. It is derived from zeal.
+---
+ID 87275 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Bellwether
+  B. Bellweather
+  C. Belwether
+  D. Bellwethar
+STORED ANSWER: A
+EXPLANATION: A bellwether is a person or thing that indicates a trend or future development. It is often confused with weather.
+---
+ID 87276 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Brochure
+  B. Brocher
+  C. Broshure
+  D. Brochurre
+STORED ANSWER: A
+EXPLANATION: A brochure is a small booklet containing information or promotional material. Its ending is -chure.
+---
+ID 87277 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Convalescence
+  B. Convalesence
+  C. Convalescense
+  D. Convalasence
+STORED ANSWER: A
+EXPLANATION: Convalescence is the period of recovery after an illness. The ending is -escence.
+---
+ID 87278 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Exquisite
+  B. Exqusite
+  C. Exquisit
+  D. Exquisitte
+STORED ANSWER: A
+EXPLANATION: Exquisite means exceptionally beautiful, delicate, or finely made. It contains the sequence -quisit-.
+---
+ID 87279 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Harbinger
+  B. Harbringer
+  C. Harbinger
+  D. Harbenger
+STORED ANSWER: A
+EXPLANATION: A harbinger is a sign or indication of something that is approaching. The spelling does not contain an extra r after b.
+---
+ID 87280 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Innuendo
+  B. Innuendoe
+  C. Innuendo
+  D. Innuendoe
+STORED ANSWER: A
+EXPLANATION: An innuendo is an indirect or suggestive remark, often implying something negative. Its plural is innuendos or innuendoes.
+---
+ID 87281 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Juxtaposition
+  B. Juxtoposition
+  C. Juxtapostion
+  D. Juxtapposition
+STORED ANSWER: A
+EXPLANATION: Juxtaposition means placing things side by side to highlight a contrast or relationship. It is frequently used in literary analysis.
+---
+ID 87282 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Labyrinth
+  B. Labrynth
+  C. Labirinth
+  D. Labyrinthh
+STORED ANSWER: A
+EXPLANATION: A labyrinth is a complicated network of passages or a confusing situation. The correct sequence is lab-y-rinth.
+---
+ID 87283 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Magnificent
+  B. Magnifiscent
+  C. Magnifecent
+  D. Magnifficent
+STORED ANSWER: A
+EXPLANATION: Magnificent means exceptionally impressive or beautiful. It contains -nificent, not -nifiscent.
+---
+ID 87284 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Obsequious
+  B. Obsequeous
+  C. Obsequiouss
+  D. Obsequisous
+STORED ANSWER: A
+EXPLANATION: Obsequious describes excessive eagerness to please or obey someone powerful. It ends in -quious.
+---
+ID 87285 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Panacea
+  B. Panecia
+  C. Panasea
+  D. Panaceia
+STORED ANSWER: A
+EXPLANATION: A panacea is a supposed solution or remedy for every problem. The spelling ends in -acea.
+---
+ID 87286 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Quarantine
+  B. Quarentine
+  C. Quarrantine
+  D. Quarantaine
+STORED ANSWER: A
+EXPLANATION: Quarantine is a period or condition of isolation to prevent the spread of disease. It is spelt with -antine.
+---
+ID 87287 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Recalcitrant
+  B. Recalicitrant
+  C. Recalcitrent
+  D. Recalcitrent
+STORED ANSWER: A
+EXPLANATION: Recalcitrant means stubbornly resistant to authority or control. It ends in -ant.
+---
+ID 87288 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Sycophant
+  B. Syccophant
+  C. Sycophent
+  D. Sicophant
+STORED ANSWER: A
+EXPLANATION: A sycophant is someone who flatters powerful people to gain advantage. The spelling begins with syco-.
+---
+ID 87289 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Vicinity
+  B. Viccinity
+  C. Vicenety
+  D. Vicinitty
+STORED ANSWER: A
+EXPLANATION: Vicinity means the area around a particular place. It contains one c after the initial vi.
+---
+ID 87290 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Withhold
+  B. Withold
+  C. Withhhold
+  D. Witholde
+STORED ANSWER: A
+EXPLANATION: Withhold means to refuse to give or disclose something. It contains the word hold.
+---
+ID 87291 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Yearn
+  B. Yearn
+  C. Yearne
+  D. Yernn
+STORED ANSWER: A
+EXPLANATION: Yearn means to long deeply for something. It is a short but frequently confused vocabulary word.
+---
+ID 87292 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Zephyr
+  B. Zepher
+  C. Zeffyr
+  D. Zepheer
+STORED ANSWER: A
+EXPLANATION: A zephyr is a gentle, mild breeze. The word is also used in literary contexts to evoke a soft wind.
+---
+ID 87293 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Abysmal
+  B. Abissmal
+  C. Abysmall
+  D. Abysmel
+STORED ANSWER: A
+EXPLANATION: Abysmal means extremely bad or very deep. It is derived from abyss.
+---
+ID 87294 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Acquiesce
+  B. Acquiese
+  C. Aquiesce
+  D. Acquiesse
+STORED ANSWER: A
+EXPLANATION: Acquiesce means to accept something without protest. Remember the ending -esce.
+---
+ID 87295 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Appall
+  B. Apall
+  C. Appal
+  D. Appaull
+STORED ANSWER: A
+EXPLANATION: Appall means to shock or horrify. Appal is also a valid British spelling, so the intended answer depends on the spelling convention; both A and C are acceptable variants.
+---
+ID 87296 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Circumstantial
+  B. Circumstancial
+  C. Circumstential
+  D. Circumstansial
+STORED ANSWER: A
+EXPLANATION: Circumstantial means relating to circumstances or indirect evidence. The correct ending is -tial.
+---
+ID 87297 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Deference
+  B. Defference
+  C. Defferance
+  D. Deferrence
+STORED ANSWER: A
+EXPLANATION: Deference means respectful submission to another person's judgement or authority. It has one f and ends in -ence.
+---
+ID 87298 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Eccentric
+  B. Eccenttric
+  C. Eccentriс
+  D. Ecentrick
+STORED ANSWER: A
+EXPLANATION: Eccentric describes someone or something unconventional or unusual. It begins with ec- and contains double c.
+---
+ID 87299 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Exacerbate
+  B. Exascerbate
+  C. Exacerbate
+  D. Exacerbete
+STORED ANSWER: A
+EXPLANATION: Exacerbate means to make a problem or situation worse. The spelling contains -acerb-; option C duplicates A, so this item has a duplicate-option flaw.
+---
+ID 87300 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Fuchsia
+  B. Fuschia
+  C. Fushia
+  D. Fuchia
+STORED ANSWER: A
+EXPLANATION: Fuchsia is the name of a flowering plant and a vivid pink-purple colour. The unusual letter order makes it a common spelling trap.
+---
+ID 87301 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Heterogeneous
+  B. Hetrogeneous
+  C. Heterogenous
+  D. Heterogeneus
+STORED ANSWER: A
+EXPLANATION: Heterogeneous means consisting of different kinds of elements. It contrasts with homogeneous, which describes uniform composition.
+---
+ID 87302 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Inexorable
+  B. Inexhorable
+  C. Inexorable
+  D. Inexorible
+STORED ANSWER: A
+EXPLANATION: Inexorable means impossible to stop or persuade. Option C duplicates A; the correct spelling ends in -able.
+---

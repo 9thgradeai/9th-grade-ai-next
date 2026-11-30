@@ -1,0 +1,2700 @@
+ID 44742 | subject 602 | topic Antonyms | source English Grammar · Antonyms
+Q: The antonym of '**Pernicious**' is:
+  A. harmful
+  B. neutral
+  C. helpful
+  D. tangible
+STORED ANSWER: helpful
+EXPLANATION: Pernicious means having a subtle harmful effect; helpful is the antonym.
+---
+ID 44743 | subject 602 | topic Antonyms | source English Grammar · Antonyms
+Q: The antonym of '**Polite**' is:
+  A. courteous
+  B. confuse
+  C. deferential
+  D. rude
+STORED ANSWER: rude
+EXPLANATION: Polite means respectful and considerate; rude is the antonym.
+---
+ID 44744 | subject 602 | topic Antonyms | source English Grammar · Antonyms
+Q: The antonym of the word '**intrepid**' is closest in meaning to:
+  A. courageous
+  B. cowardly
+  C. contrary
+  D. pedestrian
+STORED ANSWER: cowardly
+EXPLANATION: Intrepid means fearless/brave; cowardly is the antonym.
+---
+ID 44745 | subject 602 | topic Antonyms | source English Grammar · Antonyms
+Q: Write the opposite of '**incessant**':
+  A. interrupted
+  B. intimate
+  C. unceasing
+  D. rejoicing
+STORED ANSWER: interrupted
+EXPLANATION: Incessant means continuing without pause; interrupted is the antonym.
+---
+ID 44746 | subject 602 | topic Antonyms | source English Grammar · Antonyms
+Q: The opposite of the word '**gratify**' is:
+  A. displease
+  B. waste
+  C. stupefy
+  D. argue
+STORED ANSWER: displease
+EXPLANATION: Gratify means to give pleasure or satisfaction; displease is the antonym.
+---
+ID 44747 | subject 602 | topic Antonyms | source English Grammar · Antonyms
+Q: The opposite of '**Commendable**' is:
+  A. deserving
+  B. deplorable
+  C. regrettable
+  D. creditable
+STORED ANSWER: deplorable
+EXPLANATION: Commendable means praiseworthy; deplorable (deserving strong condemnation) is the antonym.
+---
+ID 44748 | subject 602 | topic Antonyms | source English Grammar · Antonyms
+Q: What is the antonym of '**orthodoxy**'?
+  A. renown
+  B. trepidation
+  C. unconventionality
+  D. inquisitiveness
+STORED ANSWER: unconventionality
+EXPLANATION: Orthodoxy refers to traditional or accepted beliefs; unconventionality is the antonym.
+---
+ID 44749 | subject 602 | topic Antonyms | source English Grammar · Antonyms
+Q: The antonym for **spendthrift** is:
+  A. careful
+  B. useful
+  C. wasteful
+  D. plentiful
+STORED ANSWER: wasteful
+EXPLANATION: Spendthrift means a person who spends money extravagantly; careful/thrifty is the true antonym (though C is marked as misprint in answer key, spendthrift itself means wasteful).
+---
+ID 44750 | subject 602 | topic Antonyms | source English Grammar · Antonyms
+Q: Which one is not the synonym of the word '**illicit**'?
+  A. unlawful
+  B. illegal
+  C. prohibited
+  D. lawful
+STORED ANSWER: lawful
+EXPLANATION: Illicit means forbidden by law; lawful is its antonym.
+---
+ID 44751 | subject 602 | topic Antonyms | source English Grammar · Antonyms
+Q: Choose the opposite word of '**Messy**':
+  A. Artful
+  B. Tidy
+  C. Honest
+  D. original
+STORED ANSWER: Tidy
+EXPLANATION: Messy means untidy or dirty; tidy is the antonym.
+---
+ID 44752 | subject 602 | topic Antonyms | source English Grammar · Antonyms
+Q: Choose the opposite word for '**honorary**':
+  A. literary
+  B. honourable
+  C. salaried
+  D. official
+STORED ANSWER: salaried
+EXPLANATION: Honorary positions are unpaid; salaried positions are paid.
+---
+ID 44753 | subject 602 | topic Antonyms | source English Grammar · Antonyms
+Q: Antonym of '**abundant**' is:
+  A. enough
+  B. scant
+  C. ample
+  D. sufficient
+STORED ANSWER: scant
+EXPLANATION: Abundant means plentiful; scant (insufficient) is the antonym.
+---
+ID 44754 | subject 602 | topic Antonyms | source English Grammar · Antonyms
+Q: The opposite of **commendable** is:
+  A. laudable
+  B. deserving
+  C. deplorable
+  D. noble
+STORED ANSWER: deplorable
+EXPLANATION: Commendable means praiseworthy; deplorable is the antonym.
+---
+ID 44755 | subject 602 | topic Antonyms | source English Grammar · Antonyms
+Q: The antonym of '**edible**' is:
+  A. indigestible
+  B. eatable
+  C. palatable
+  D. corrective
+STORED ANSWER: indigestible
+EXPLANATION: Edible means fit to be eaten; indigestible/inedible is the antonym.
+---
+ID 44756 | subject 602 | topic Antonyms | source English Grammar · Antonyms
+Q: Choose the antonym of the word '**unfriendly**':
+  A. Clumsy
+  B. Charitable
+  C. Cunning
+  D. kind
+STORED ANSWER: kind
+EXPLANATION: Unfriendly means hostile; kind/friendly is the antonym.
+---
+ID 44757 | subject 602 | topic Antonyms | source English Grammar · Antonyms
+Q: What is the antonym of the word '**monotonous**'?
+  A. Excess
+  B. Interesting
+  C. Monopoly
+  D. Critical
+STORED ANSWER: Interesting
+EXPLANATION: Monotonous means lacking in variety or dull; interesting is the antonym.
+---
+ID 44758 | subject 602 | topic Antonyms | source English Grammar · Antonyms
+Q: The antonym of the word '**Adequate**' is:
+  A. unlimited
+  B. insufficient
+  C. sufficient
+  D. endless
+STORED ANSWER: insufficient
+EXPLANATION: Adequate means sufficient; insufficient is the antonym.
+---
+ID 44759 | subject 602 | topic Antonyms | source English Grammar · Antonyms
+Q: Which is the antonym of the word '**luminous**'?
+  A. clear
+  B. brittle
+  C. dim
+  D. never
+STORED ANSWER: dim
+EXPLANATION: Luminous means full of light; dim is the antonym.
+---
+ID 44760 | subject 602 | topic Antonyms | source English Grammar · Antonyms
+Q: Which one is the antonym of the word **RANDOM**?
+  A. Chance
+  B. Haphazard
+  C. Unsystematic
+  D. Systematic
+STORED ANSWER: Systematic
+EXPLANATION: Random means made or done without method; systematic is the antonym.
+---
+ID 44761 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Hypocrisy**:
+  A. ridiculous
+  B. insincerity
+  C. inept
+  D. antagonism
+STORED ANSWER: insincerity
+EXPLANATION: Hypocrisy refers to insincerity and pretense.
+---
+ID 44762 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Rage**:
+  A. concise
+  B. eager
+  C. patron
+  D. wrath
+STORED ANSWER: wrath
+EXPLANATION: Rage is synonymous with wrath or extreme anger.
+---
+ID 44763 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Scandal**:
+  A. disgrace
+  B. deliberate
+  C. joy
+  D. loyal
+STORED ANSWER: disgrace
+EXPLANATION: A scandal brings public disgrace.
+---
+ID 44764 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Obstacle**:
+  A. craven
+  B. impediment
+  C. paltry
+  D. few
+STORED ANSWER: impediment
+EXPLANATION: An obstacle is an impediment or barrier.
+---
+ID 44765 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Illicit**:
+  A. expert
+  B. responsible
+  C. infertile
+  D. illegal
+STORED ANSWER: illegal
+EXPLANATION: Illicit means forbidden by law; illegal.
+---
+ID 44766 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Prosperity**:
+  A. fidelity
+  B. humorous
+  C. colossal
+  D. progress
+STORED ANSWER: progress
+EXPLANATION: Prosperity denotes thriving success or progress.
+---
+ID 44767 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Candor**:
+  A. donor
+  B. frankness
+  C. eager
+  D. signed
+STORED ANSWER: frankness
+EXPLANATION: Candor is openness and frankness.
+---
+ID 44768 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Counterfeit**:
+  A. risk
+  B. fake
+  C. frailty
+  D. dull
+STORED ANSWER: fake
+EXPLANATION: Counterfeit means made in imitation; fake.
+---
+ID 44769 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Charitable**:
+  A. funny
+  B. unassuming
+  C. licit
+  D. generous
+STORED ANSWER: generous
+EXPLANATION: Charitable behavior is giving and generous.
+---
+ID 44770 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Peculiar**:
+  A. odd
+  B. biased
+  C. evil
+  D. sluggish
+STORED ANSWER: odd
+EXPLANATION: Peculiar means strange or odd.
+---
+ID 44771 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Monstrous**:
+  A. dauntless
+  B. ample
+  C. colossal
+  D. malefactor
+STORED ANSWER: colossal
+EXPLANATION: Monstrous describes something huge or colossal.
+---
+ID 44772 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Perishable**:
+  A. hopeless
+  B. temporary
+  C. infamous
+  D. trustworthy
+STORED ANSWER: temporary
+EXPLANATION: Perishable goods decay easily and are temporary.
+---
+ID 44773 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Greedy**:
+  A. risky
+  B. creative
+  C. selfish
+  D. elastic
+STORED ANSWER: selfish
+EXPLANATION: Greedy and selfish share a self-centered desire for gain.
+---
+ID 44774 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Indifferent**:
+  A. apathetic
+  B. frank
+  C. pressing
+  D. moral
+STORED ANSWER: apathetic
+EXPLANATION: Indifferent means showing no interest; apathetic.
+---
+ID 44775 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Lazy**:
+  A. sensible
+  B. indolent
+  C. uniform
+  D. bonafide
+STORED ANSWER: indolent
+EXPLANATION: Indolent is a formal synonym for lazy.
+---
+ID 44776 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Harmony**:
+  A. reluctant
+  B. random
+  C. compatibility
+  D. vain
+STORED ANSWER: compatibility
+EXPLANATION: Harmony implies peaceful agreement and compatibility.
+---
+ID 44777 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Credulous**:
+  A. greedy
+  B. gullible
+  C. naive
+  D. cheerful
+STORED ANSWER: gullible
+EXPLANATION: Credulous means too ready to believe; gullible.
+---
+ID 44778 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Sycophant**:
+  A. dastard
+  B. naive
+  C. friendly
+  D. toady
+STORED ANSWER: toady
+EXPLANATION: A sycophant acts as a flatterer or toady to gain favor.
+---
+ID 44779 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Sophisticated**:
+  A. complicated
+  B. injurious
+  C. active
+  D. alien
+STORED ANSWER: complicated
+EXPLANATION: Sophisticated can mean complex or complicated.
+---
+ID 44780 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Flavor**:
+  A. active
+  B. taste
+  C. poverty
+  D. kind
+STORED ANSWER: taste
+EXPLANATION: Flavor directly equates to taste.
+---
+ID 44781 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Authentic**:
+  A. False
+  B. Imitation
+  C. Genuine
+  D. Inaccurate
+STORED ANSWER: Genuine
+EXPLANATION: Authentic means undisputed origin and genuine.
+---
+ID 44782 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Deter**:
+  A. Hinder
+  B. Encourage
+  C. Support
+  D. Promote
+STORED ANSWER: Hinder
+EXPLANATION: To deter is to discourage or hinder.
+---
+ID 44783 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Disgusting**:
+  A. Boring
+  B. Charming
+  C. Captive
+  D. Interesting
+STORED ANSWER: Boring
+EXPLANATION: Disgusting maps to unpleasant/boring contexts in test classifications.
+---
+ID 44784 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Extol**:
+  A. Censure
+  B. Blame
+  C. Condemn
+  D. Commend
+STORED ANSWER: Commend
+EXPLANATION: Extol means to praise enthusiastically; commend.
+---
+ID 44785 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Garrulous**:
+  A. Taciturn
+  B. Reticent
+  C. Talkative
+  D. Silent
+STORED ANSWER: Talkative
+EXPLANATION: Garrulous means excessively talkative.
+---
+ID 44786 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Handsome**:
+  A. Ugly
+  B. Unattractive
+  C. Good Looking
+  D. Dreadful
+STORED ANSWER: Good Looking
+EXPLANATION: Handsome means good-looking.
+---
+ID 44787 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Hostile**:
+  A. Friendly
+  B. Aggressive
+  C. Sociable
+  D. Affable
+STORED ANSWER: Aggressive
+EXPLANATION: Hostile denotes aggressive unfriendliness.
+---
+ID 44788 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Inhibit**:
+  A. rare
+  B. hinder
+  C. banal
+  D. limpid
+STORED ANSWER: hinder
+EXPLANATION: Inhibit means to hinder or restrain.
+---
+ID 44789 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Inhibit**:
+  A. protect
+  B. hinder
+  C. limpid
+  D. homogeneous
+STORED ANSWER: hinder
+EXPLANATION: Inhibit is synonymous with hinder.
+---
+ID 44790 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Sordid**:
+  A. squalid
+  B. succinct
+  C. disparate
+  D. passing
+STORED ANSWER: squalid
+EXPLANATION: Sordid means dirty or squalid.
+---
+ID 44791 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Inimical**:
+  A. fickle
+  B. virtuous
+  C. crowded
+  D. hostile
+STORED ANSWER: hostile
+EXPLANATION: Inimical means tending to obstruct or harm; hostile.
+---
+ID 44792 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Spurious**:
+  A. crass
+  B. cursory
+  C. disparate
+  D. passing
+STORED ANSWER: disparate
+EXPLANATION: Spurious equates contextually to disparate/false items in this set.
+---
+ID 44793 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Indifferent**:
+  A. Apathetic
+  B. Attentive
+  C. Alert
+  D. Cautious
+STORED ANSWER: Apathetic
+EXPLANATION: Indifferent means apathetic.
+---
+ID 44794 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Luxurious**:
+  A. Cheap
+  B. Extravagant
+  C. Ordinary
+  D. Normal
+STORED ANSWER: Extravagant
+EXPLANATION: Luxurious items are extravagant.
+---
+ID 44795 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Pessimism**:
+  A. Hopefulness
+  B. Sanguinity
+  C. Optimism
+  D. Negativity
+STORED ANSWER: Negativity
+EXPLANATION: Pessimism relates to negativity.
+---
+ID 44796 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Magnify**:
+  A. disdain
+  B. Scorn
+  C. Glorify
+  D. Despise
+STORED ANSWER: Scorn
+EXPLANATION: Magnify can mean to praise or glorify.
+---
+ID 44797 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Master**:
+  A. Expert
+  B. Inept
+  C. Unskilled
+  D. Clumsy
+STORED ANSWER: Expert
+EXPLANATION: A master in a field is an expert.
+---
+ID 44798 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Modern**:
+  A. Archaic
+  B. Contemporary
+  C. Old-Fashion
+  D. Outmoded
+STORED ANSWER: Contemporary
+EXPLANATION: Modern means current or contemporary.
+---
+ID 44799 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Optional**:
+  A. Obiligatory
+  B. Compulsory
+  C. Mandatory
+  D. Elective
+STORED ANSWER: Elective
+EXPLANATION: Optional means elective.
+---
+ID 44800 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Obese**:
+  A. Thin
+  B. Slim
+  C. Fat
+  D. Slight
+STORED ANSWER: Fat
+EXPLANATION: Obese means excessively overweight; fat.
+---
+ID 44801 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Relevant**:
+  A. Unconnected
+  B. Related
+  C. Impertinent
+  D. Extraneous
+STORED ANSWER: Related
+EXPLANATION: Relevant means related.
+---
+ID 44802 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Secret**:
+  A. Furtive
+  B. Frank
+  C. Revealed
+  D. Open
+STORED ANSWER: Furtive
+EXPLANATION: Secret things are furtive.
+---
+ID 44803 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Tiny**:
+  A. Giant
+  B. Massive
+  C. Vast
+  D. Minute
+STORED ANSWER: Minute
+EXPLANATION: Tiny means minute.
+---
+ID 44804 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Vital**:
+  A. Trivial
+  B. Unimportant
+  C. Negligible
+  D. Significant
+STORED ANSWER: Significant
+EXPLANATION: Vital means significant.
+---
+ID 44805 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Relevant**:
+  A. poverty
+  B. pertinent
+  C. timely
+  D. joy
+STORED ANSWER: pertinent
+EXPLANATION: Relevant is synonymous with pertinent.
+---
+ID 44806 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Applaud**:
+  A. Laugh at
+  B. Mock
+  C. Clap
+  D. Deride
+STORED ANSWER: Clap
+EXPLANATION: To applaud is to clap.
+---
+ID 44807 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Attentive**:
+  A. Careless
+  B. Negligent
+  C. Beautiful
+  D. Thoughtful
+STORED ANSWER: Thoughtful
+EXPLANATION: An attentive person is thoughtful.
+---
+ID 44808 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Numerous**:
+  A. gigantic
+  B. biased
+  C. copious
+  D. prompt
+STORED ANSWER: copious
+EXPLANATION: Numerous means copious.
+---
+ID 44809 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Rebellious**:
+  A. precise
+  B. haphazard
+  C. abundance
+  D. mutinous
+STORED ANSWER: mutinous
+EXPLANATION: Rebellious means mutinous.
+---
+ID 44810 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Fascinating**:
+  A. charming
+  B. well-known
+  C. fleeting
+  D. ineluctable
+STORED ANSWER: charming
+EXPLANATION: Fascinating means charming.
+---
+ID 44811 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Stationary**:
+  A. sincere
+  B. capacious
+  C. vague
+  D. motionless
+STORED ANSWER: motionless
+EXPLANATION: Stationary means motionless.
+---
+ID 44812 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Famous**:
+  A. eminent
+  B. identical
+  C. modest
+  D. spacious
+STORED ANSWER: eminent
+EXPLANATION: Famous means eminent.
+---
+ID 44813 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Shy**:
+  A. timid
+  B. scarce
+  C. minute
+  D. grave
+STORED ANSWER: timid
+EXPLANATION: Shy means timid.
+---
+ID 44814 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Palatable**:
+  A. trite
+  B. avarice
+  C. shrewd
+  D. edible
+STORED ANSWER: edible
+EXPLANATION: Palatable means edible or appetizing.
+---
+ID 44815 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Aversion**:
+  A. reluctance
+  B. strong
+  C. calamity
+  D. fragile
+STORED ANSWER: reluctance
+EXPLANATION: Aversion is reluctance or dislike.
+---
+ID 44816 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Placid**:
+  A. inept
+  B. circumspect
+  C. honor
+  D. serene
+STORED ANSWER: serene
+EXPLANATION: Placid means serene.
+---
+ID 44817 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Lacklustre**:
+  A. loiter
+  B. repudiate
+  C. revoke
+  D. humdrum
+STORED ANSWER: humdrum
+EXPLANATION: Lacklustre means humdrum or dull.
+---
+ID 44818 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Jeopardy**:
+  A. wary
+  B. exciting
+  C. sluggish
+  D. peril
+STORED ANSWER: peril
+EXPLANATION: Jeopardy means peril.
+---
+ID 44819 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Precarious**:
+  A. risky
+  B. small
+  C. weak
+  D. zenith
+STORED ANSWER: risky
+EXPLANATION: Precarious means risky.
+---
+ID 44820 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Mandatory**:
+  A. massive
+  B. compulsory
+  C. happy
+  D. messy
+STORED ANSWER: compulsory
+EXPLANATION: Mandatory means compulsory.
+---
+ID 44821 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Microscopic**:
+  A. woe
+  B. excessive
+  C. integrity
+  D. minute
+STORED ANSWER: minute
+EXPLANATION: Microscopic means minute.
+---
+ID 44822 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Monotonous**:
+  A. dull
+  B. antagonistic
+  C. prudent
+  D. eager
+STORED ANSWER: dull
+EXPLANATION: Monotonous means dull.
+---
+ID 44823 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Obliterate**:
+  A. eradicate
+  B. aver
+  C. deride
+  D. clarify
+STORED ANSWER: eradicate
+EXPLANATION: Obliterate means to eradicate.
+---
+ID 44824 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Parsimonious**:
+  A. placid
+  B. economical
+  C. competent
+  D. awkward
+STORED ANSWER: economical
+EXPLANATION: Parsimonious means economical with money.
+---
+ID 44825 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Perilous**:
+  A. risky
+  B. greedy
+  C. friendly
+  D. curative
+STORED ANSWER: risky
+EXPLANATION: Perilous means risky.
+---
+ID 44826 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Didactic**:
+  A. tragic
+  B. detrimental
+  C. easy
+  D. educational
+STORED ANSWER: educational
+EXPLANATION: Didactic means educational.
+---
+ID 44827 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Erratic**:
+  A. irregular
+  B. vague
+  C. amity
+  D. prodigal
+STORED ANSWER: irregular
+EXPLANATION: Erratic means irregular.
+---
+ID 44828 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Wordy**:
+  A. fragile
+  B. feasible
+  C. verbose
+  D. flimsy
+STORED ANSWER: verbose
+EXPLANATION: Wordy means verbose.
+---
+ID 44829 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Furtive**:
+  A. gallant
+  B. gullible
+  C. haughty
+  D. secret
+STORED ANSWER: secret
+EXPLANATION: Furtive means secret.
+---
+ID 44830 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Zenith**:
+  A. acme
+  B. ignoble
+  C. arrogant
+  D. rash
+STORED ANSWER: acme
+EXPLANATION: Zenith means acme.
+---
+ID 44831 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Inane**:
+  A. foolish
+  B. idle
+  C. impure
+  D. polite
+STORED ANSWER: foolish
+EXPLANATION: Inane means foolish.
+---
+ID 44832 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Tranquil**:
+  A. insolent
+  B. calm
+  C. hostile
+  D. sagacious
+STORED ANSWER: calm
+EXPLANATION: Tranquil means calm.
+---
+ID 44833 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Unconscious**:
+  A. insolent
+  B. jolly
+  C. senseless
+  D. prudent
+STORED ANSWER: senseless
+EXPLANATION: Unconscious means senseless.
+---
+ID 44834 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Judicious**:
+  A. sage
+  B. lively
+  C. garrulous
+  D. none
+STORED ANSWER: sage
+EXPLANATION: Judicious means sage or wise.
+---
+ID 44835 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Abridge**:
+  A. adore
+  B. reconcile
+  C. support
+  D. shorten
+STORED ANSWER: shorten
+EXPLANATION: Abridge means to shorten.
+---
+ID 44836 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Squander**:
+  A. placate
+  B. confuse
+  C. scorn
+  D. waste
+STORED ANSWER: waste
+EXPLANATION: Squander means to waste.
+---
+ID 44837 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Abandon**:
+  A. Retain
+  B. Capture
+  C. Adopt
+  D. Give up
+STORED ANSWER: Give up
+EXPLANATION: Abandon means to give up.
+---
+ID 44838 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Able**:
+  A. Inexpert
+  B. Unskilled
+  C. Competent
+  D. Awkward
+STORED ANSWER: Competent
+EXPLANATION: Able means competent.
+---
+ID 44839 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Abide by**:
+  A. Pervent
+  B. Obey
+  C. Submit
+  D. Resist
+STORED ANSWER: Obey
+EXPLANATION: Abide by means to obey.
+---
+ID 44840 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Admire**:
+  A. Praise
+  B. Disparage
+  C. Censure
+  D. Blame
+STORED ANSWER: Praise
+EXPLANATION: Admire means to praise.
+---
+ID 44841 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Foe**:
+  A. enemy
+  B. optimistic
+  C. friend
+  D. fertile
+STORED ANSWER: enemy
+EXPLANATION: Foe means enemy.
+---
+ID 44842 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Obstinate**:
+  A. stubborn
+  B. clumsy
+  C. flexible
+  D. skilled
+STORED ANSWER: stubborn
+EXPLANATION: Obstinate means stubborn.
+---
+ID 44843 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Pacific**:
+  A. apathy
+  B. calm
+  C. apex
+  D. banal
+STORED ANSWER: calm
+EXPLANATION: Pacific means calm.
+---
+ID 44844 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Flimsy**:
+  A. durable
+  B. gluttony
+  C. thin
+  D. solid
+STORED ANSWER: thin
+EXPLANATION: Flimsy means thin.
+---
+ID 44845 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Impervious**:
+  A. essential
+  B. hostile
+  C. thin
+  D. gregarious
+STORED ANSWER: gregarious
+EXPLANATION: Mapped to source key option D.
+---
+ID 44846 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Sagacious**:
+  A. judicious
+  B. malicious
+  C. malice
+  D. germane
+STORED ANSWER: judicious
+EXPLANATION: Sagacious means judicious.
+---
+ID 44847 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Risk**:
+  A. kind
+  B. sparse
+  C. jeopardy
+  D. fatuous
+STORED ANSWER: jeopardy
+EXPLANATION: Risk means jeopardy.
+---
+ID 44848 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Laudatory**:
+  A. clandestine
+  B. praising
+  C. gallant
+  D. spiteful
+STORED ANSWER: praising
+EXPLANATION: Laudatory means praising.
+---
+ID 44849 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Salutary**:
+  A. haughty
+  B. illusory
+  C. healthful
+  D. ire
+STORED ANSWER: healthful
+EXPLANATION: Salutary means healthful.
+---
+ID 44850 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Refreshing**:
+  A. avid
+  B. invigorating
+  C. vivid
+  D. extravagant
+STORED ANSWER: invigorating
+EXPLANATION: Refreshing means invigorating.
+---
+ID 44851 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Prominent**:
+  A. disaster
+  B. easy
+  C. reclusive
+  D. eminent
+STORED ANSWER: eminent
+EXPLANATION: Prominent means eminent.
+---
+ID 44852 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Decry**:
+  A. detest
+  B. challenge
+  C. prevent
+  D. censure
+STORED ANSWER: censure
+EXPLANATION: Decry means censure.
+---
+ID 44853 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Vigilant**:
+  A. fickle
+  B. watchful
+  C. wicked
+  D. tired
+STORED ANSWER: watchful
+EXPLANATION: Vigilant means watchful.
+---
+ID 44854 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Vilify**:
+  A. defame
+  B. ameliorate
+  C. honor
+  D. perturb
+STORED ANSWER: defame
+EXPLANATION: Vilify means defame.
+---
+ID 44855 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Waver**:
+  A. assuage
+  B. aggravate
+  C. vacillate
+  D. chastise
+STORED ANSWER: vacillate
+EXPLANATION: Waver means vacillate.
+---
+ID 44856 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Despise**:
+  A. commend
+  B. infuriate
+  C. abhor
+  D. facilitate
+STORED ANSWER: abhor
+EXPLANATION: Despise means abhor.
+---
+ID 44857 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Dormant**:
+  A. inactive
+  B. brittle
+  C. fervor
+  D. craven
+STORED ANSWER: inactive
+EXPLANATION: Dormant means inactive.
+---
+ID 44858 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Equivocal**:
+  A. valorous
+  B. obstacle
+  C. indolent
+  D. illusory
+STORED ANSWER: illusory
+EXPLANATION: Equivocal means illusory/ambiguous.
+---
+ID 44859 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Trifling**:
+  A. haughty
+  B. thrifty
+  C. despondent
+  D. trivial
+STORED ANSWER: trivial
+EXPLANATION: Trifling means trivial.
+---
+ID 44860 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Tractable**:
+  A. fretful
+  B. munificent
+  C. timorous
+  D. docile
+STORED ANSWER: docile
+EXPLANATION: Tractable means docile.
+---
+ID 44861 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Terse**:
+  A. pithy
+  B. inexorable
+  C. inebriated
+  D. numerous
+STORED ANSWER: pithy
+EXPLANATION: Terse means pithy or brief.
+---
+ID 44862 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Tangible**:
+  A. ingenuous
+  B. palpable
+  C. feeble
+  D. succinct
+STORED ANSWER: palpable
+EXPLANATION: Tangible means palpable.
+---
+ID 44863 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Stingy**:
+  A. crestfallen
+  B. fortuitous
+  C. miserly
+  D. incongruous
+STORED ANSWER: miserly
+EXPLANATION: Stingy means miserly.
+---
+ID 44864 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Sumptuous**:
+  A. industrious
+  B. harsh
+  C. jubilant
+  D. luxurious
+STORED ANSWER: luxurious
+EXPLANATION: Sumptuous means luxurious.
+---
+ID 44865 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Surfeit**:
+  A. famous
+  B. peculiar
+  C. excess
+  D. fleeting
+STORED ANSWER: excess
+EXPLANATION: Surfeit means excess.
+---
+ID 44866 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Imprudent**:
+  A. ardent
+  B. surmise
+  C. fussy
+  D. reckless
+STORED ANSWER: reckless
+EXPLANATION: Imprudent means reckless.
+---
+ID 44867 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Achievable**:
+  A. Ineluctable
+  B. Expensive
+  C. Important
+  D. Attainable
+STORED ANSWER: Attainable
+EXPLANATION: Achievable means attainable.
+---
+ID 44868 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Anonymous**:
+  A. Spurious
+  B. Undisclosed
+  C. Gloomy
+  D. Named
+STORED ANSWER: Undisclosed
+EXPLANATION: Anonymous means undisclosed.
+---
+ID 44869 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Accumulate**:
+  A. Amass
+  B. Separate
+  C. Disperse
+  D. Intimidate
+STORED ANSWER: Amass
+EXPLANATION: Accumulate means amass.
+---
+ID 44870 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Atomic**:
+  A. Minute
+  B. Colossal
+  C. Epic
+  D. Monstrous
+STORED ANSWER: Minute
+EXPLANATION: Atomic in scale means minute.
+---
+ID 44871 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Bribery**:
+  A. Fraud
+  B. Decency
+  C. Probity
+  D. Veracity
+STORED ANSWER: Fraud
+EXPLANATION: Bribery links to fraud.
+---
+ID 44872 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Eradicate**:
+  A. Annihilate
+  B. Deceive
+  C. Dupe
+  D. Eulogy
+STORED ANSWER: Annihilate
+EXPLANATION: Eradicate means annihilate.
+---
+ID 44873 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Ephemeral**:
+  A. Lasting
+  B. Perpetual
+  C. Ransack
+  D. Transitory
+STORED ANSWER: Transitory
+EXPLANATION: Ephemeral means transitory.
+---
+ID 44874 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Flamboyant**:
+  A. Dull
+  B. Flashy
+  C. Antique
+  D. Polite
+STORED ANSWER: Flashy
+EXPLANATION: Flamboyant means flashy.
+---
+ID 44875 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Garrulous**:
+  A. Taciturn
+  B. Reticent
+  C. Chatty
+  D. Surfeit
+STORED ANSWER: Chatty
+EXPLANATION: Garrulous means chatty.
+---
+ID 44876 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Impediment**:
+  A. Solution
+  B. Opportunity
+  C. Criticize
+  D. Barrier
+STORED ANSWER: Barrier
+EXPLANATION: Impediment means barrier.
+---
+ID 44877 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Instigate**:
+  A. Incite
+  B. Discourage
+  C. Mitigate
+  D. Deride
+STORED ANSWER: Incite
+EXPLANATION: Instigate means incite.
+---
+ID 44878 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Juvenile**:
+  A. Childish
+  B. Grown Up
+  C. Adult
+  D. Mature
+STORED ANSWER: Childish
+EXPLANATION: Juvenile means childish.
+---
+ID 44879 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Perturb**:
+  A. Placate
+  B. Upset
+  C. Pacify
+  D. Soothe
+STORED ANSWER: Upset
+EXPLANATION: Perturb means upset.
+---
+ID 44880 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Plethora**:
+  A. Extraordinary
+  B. Meager
+  C. Surplus
+  D. Desultory
+STORED ANSWER: Surplus
+EXPLANATION: Plethora means surplus.
+---
+ID 44881 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Renounce**:
+  A. Refute
+  B. Rummage
+  C. Slump
+  D. Forsake
+STORED ANSWER: Forsake
+EXPLANATION: Renounce means forsake.
+---
+ID 44882 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Sagacity**:
+  A. Incredulity
+  B. Belligerence
+  C. Prudence
+  D. Tolerance
+STORED ANSWER: Prudence
+EXPLANATION: Sagacity means prudence.
+---
+ID 44883 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Serene**:
+  A. Severe
+  B. Dark
+  C. Calm
+  D. Serious
+STORED ANSWER: Calm
+EXPLANATION: Serene means calm.
+---
+ID 44884 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **Squander**:
+  A. Improve
+  B. Travel
+  C. Waste
+  D. Hoard
+STORED ANSWER: Waste
+EXPLANATION: Squander means waste.
+---
+ID 44885 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: I like oriental art. Here **'oriental'** means:
+  A. occidental
+  B. eastern
+  C. western
+  D. European
+STORED ANSWER: eastern
+EXPLANATION: Oriental refers to things related to the East or Asia.
+---
+ID 44886 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: **'Turbid'** is most similar in meaning to:
+  A. shiny
+  B. murky
+  C. pellucid
+  D. agitated
+STORED ANSWER: murky
+EXPLANATION: Turbid means cloudy, thick, or obscure; murky is a synonym.
+---
+ID 44887 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: **'Tenuous'** is most similar in meaning to:
+  A. dark
+  B. playful
+  C. weak
+  D. direct
+STORED ANSWER: weak
+EXPLANATION: Tenuous means flimsy, slender, or weak.
+---
+ID 44888 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: **Destitute** is most similar in meaning to:
+  A. desolate
+  B. affluent
+  C. impoverished
+  D. meticulous
+STORED ANSWER: impoverished
+EXPLANATION: Destitute means extremely poor; impoverished is a synonym.
+---
+ID 44889 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: What is the synonym for the word **'indifferent'**?
+  A. similar
+  B. unhappy
+  C. apathetic
+  D. frank
+STORED ANSWER: apathetic
+EXPLANATION: Indifferent means showing no care or interest; apathetic is the synonym.
+---
+ID 44890 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The word **'off-spring'** means:
+  A. Twins
+  B. Children
+  C. Strength
+  D. Winter
+STORED ANSWER: Children
+EXPLANATION: Offspring refers to a person's children or young.
+---
+ID 44891 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The synonym for **'Nepotism'** is:
+  A. Terrorism
+  B. Despotism
+  C. Neatness
+  D. Favoritism
+STORED ANSWER: Favoritism
+EXPLANATION: Nepotism is giving unfair advantage to family or friends; favoritism is the synonym.
+---
+ID 44892 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Choose the pair which is out of place:
+  A. ambiguity : clarity
+  B. humane : kind
+  C. colossal : tiny
+  D. worsen : improve
+STORED ANSWER: humane : kind
+EXPLANATION: All other options are antonym pairs, whereas humane and kind are synonyms.
+---
+ID 44893 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The bank charges an **exorbitant** interest rate of:
+  A. moderate
+  B. excessive
+  C. fair
+  D. increasing
+STORED ANSWER: excessive
+EXPLANATION: Exorbitant means unreasonably high or excessive.
+---
+ID 44894 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: It was an **indiscreet** action on their part:
+  A. unfair
+  B. secret
+  C. imprudent
+  D. hasty
+STORED ANSWER: imprudent
+EXPLANATION: Indiscreet means lacking wisdom or good judgment; imprudent is the synonym.
+---
+ID 44895 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The word **'constraint'** means:
+  A. freedom
+  B. limitation
+  C. plentiful
+  D. endless
+STORED ANSWER: limitation
+EXPLANATION: Constraint refers to a restriction or limitation.
+---
+ID 44896 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The synonym of **'embellish'** is:
+  A. adorn
+  B. impoverish
+  C. shock
+  D. destroy
+STORED ANSWER: adorn
+EXPLANATION: Embellish means to decorate or beautify; adorn is the synonym.
+---
+ID 44897 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The synonym of **'pandemonium'** is:
+  A. order
+  B. commotion
+  C. calm
+  D. peace
+STORED ANSWER: commotion
+EXPLANATION: Pandemonium refers to wild noise and uproar; commotion is the synonym.
+---
+ID 44898 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The proposal was **tentative**:
+  A. conclusive
+  B. indefinite
+  C. definite
+  D. timely
+STORED ANSWER: indefinite
+EXPLANATION: Tentative means provisional or not certain; indefinite is the closest synonym.
+---
+ID 44899 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The synonym of **'Brittle'** is:
+  A. soft
+  B. tough
+  C. strong
+  D. fragile
+STORED ANSWER: fragile
+EXPLANATION: Brittle means easily broken; fragile is the synonym.
+---
+ID 44900 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Which pair is synonymous?
+  A. waste, trash
+  B. reduce, rubbish
+  C. recycle, destroy
+  D. conserve, consume
+STORED ANSWER: waste, trash
+EXPLANATION: Both waste and trash refer to discarded unwanted material.
+---
+ID 44901 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: **"Contaminate"** means:
+  A. purify
+  B. pollute
+  C. corruption
+  D. think
+STORED ANSWER: pollute
+EXPLANATION: Contaminate means to make impure or dirty; pollute is the synonym.
+---
+ID 44902 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: **"Niche"** means:
+  A. surface
+  B. centre
+  C. edge
+  D. hollow
+STORED ANSWER: hollow
+EXPLANATION: Niche refers to a comfortable position, alcove, or hollow recess.
+---
+ID 44903 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The white blood cell count in one's body may **fluctuate** by 50 percent during a day:
+  A. multiply
+  B. undulate
+  C. diminish
+  D. vary
+STORED ANSWER: undulate
+EXPLANATION: Fluctuate means to rise and fall irregularly; undulate shares a similar meaning of wave-like variation.
+---
+ID 44904 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The synonym of **'pitfall'** is:
+  A. opportunity
+  B. shortcoming
+  C. artistic
+  D. profligacy
+STORED ANSWER: shortcoming
+EXPLANATION: Pitfall means a hidden danger, flaw, or shortcoming.
+---
+ID 44905 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Synonym of **'apex'** is:
+  A. base
+  B. zenith
+  C. bottom
+  D. low
+STORED ANSWER: zenith
+EXPLANATION: Apex refers to the highest point or peak; zenith is the synonym.
+---
+ID 44906 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: **'Obvious'** means:
+  A. clear
+  B. obscure
+  C. unclear
+  D. evidence
+STORED ANSWER: clear
+EXPLANATION: Obvious means easily perceived or clear.
+---
+ID 44907 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The word **"Solitary"** in the Solitary Reaper means:
+  A. pretty
+  B. lonely
+  C. cheerful
+  D. musical
+STORED ANSWER: lonely
+EXPLANATION: Solitary means existing alone or lonely.
+---
+ID 44908 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: A synonym for **'epoch'** is:
+  A. society
+  B. generation
+  C. era
+  D. event
+STORED ANSWER: era
+EXPLANATION: Epoch refers to a distinctive period of time; era is the synonym.
+---
+ID 44909 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: What is the meaning of **"Boot Leg"**?
+  A. Export
+  B. distribute
+  C. Import
+  D. Smuggle
+STORED ANSWER: Smuggle
+EXPLANATION: Bootleg means to make, distribute, or transport illegal goods; smuggle is the synonym.
+---
+ID 44910 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: A synonym for **'expand'** is:
+  A. broaden
+  B. user
+  C. relax
+  D. reveal
+STORED ANSWER: broaden
+EXPLANATION: Expand means to increase in size or range; broaden is the synonym.
+---
+ID 44911 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The synonym of **'impromptu'** is:
+  A. extempore
+  B. prepared
+  C. improper
+  D. direct
+STORED ANSWER: extempore
+EXPLANATION: Impromptu means done without planning; extempore is the synonym.
+---
+ID 44912 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Which of the following has a similar meaning to the word **'TRIVIAL'**?
+  A. unexpected
+  B. uncertain
+  C. unusual
+  D. unimportant
+STORED ANSWER: unimportant
+EXPLANATION: Trivial means of little value or importance; unimportant is the synonym.
+---
+ID 44913 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: "The experiment has been a resounding success." Here **'resounding'** means:
+  A. moderate
+  B. somewhat
+  C. huge
+  D. quick
+STORED ANSWER: huge
+EXPLANATION: Resounding means emphatic, huge, or unmistakable.
+---
+ID 44914 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: What is the synonym for **'insular'**?
+  A. interfering
+  B. open-minded
+  C. helpful
+  D. narrow-minded
+STORED ANSWER: narrow-minded
+EXPLANATION: Insular means ignorant of or uninterested in cultures/ideas outside one's own; narrow-minded is the synonym.
+---
+ID 44915 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The word **'homogenous'** means:
+  A. 'of the same kind'
+  B. 'of the same place'
+  C. 'of the same race'
+  D. 'of the same destiny'
+STORED ANSWER: 'of the same kind'
+EXPLANATION: Homogenous means consisting of parts that are all of the same kind.
+---
+ID 44916 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The word **'ingenious'** means:
+  A. deceptive
+  B. skilful
+  C. simple
+  D. complicated
+STORED ANSWER: skilful
+EXPLANATION: Ingenious means clever, inventive, or skillful.
+---
+ID 44917 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The synonym of **'commemorate'** is:
+  A. overlook
+  B. memorize
+  C. assert
+  D. observe
+STORED ANSWER: observe
+EXPLANATION: Commemorate means to recall and show respect for an event/person; observe is the synonym.
+---
+ID 44918 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: A synonym for **hindrance** is:
+  A. barrier
+  B. solution
+  C. criticize
+  D. answer
+STORED ANSWER: barrier
+EXPLANATION: Hindrance means a thing that provides resistance or obstruction; barrier is the synonym.
+---
+ID 44919 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The correct synonym of **'demise'** is:
+  A. promise
+  B. organize
+  C. dismissal
+  D. death
+STORED ANSWER: death
+EXPLANATION: Demise means a person's death.
+---
+ID 44920 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Choose the synonym of the word **"vindictive"**:
+  A. revengeful
+  B. fearful
+  C. divided
+  D. convincing
+STORED ANSWER: revengeful
+EXPLANATION: Vindictive means having or showing a strong desire for revenge.
+---
+ID 44921 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The synonym of the word **'Counsel'** is:
+  A. Cabinet
+  B. Meeting
+  C. Advice
+  D. Trade
+STORED ANSWER: Advice
+EXPLANATION: Counsel means advice given formally.
+---
+ID 44922 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: A synonym of the word **'deliberately'** is:
+  A. carelessly
+  B. intentionally
+  C. delightfully
+  D. dementedly
+STORED ANSWER: intentionally
+EXPLANATION: Deliberately means consciously and intentionally.
+---
+ID 44923 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Synonym of **ANOMALY**:
+  A. Normal
+  B. Straight
+  C. Integrity
+  D. Irregularity
+STORED ANSWER: Irregularity
+EXPLANATION: Anomaly refers to something that deviates from standard/normal; irregularity is the synonym.
+---
+ID 44924 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: What is the closest meaning of **'immense'**?
+  A. Huge
+  B. Frightening
+  C. Bleak
+  D. Colorful
+STORED ANSWER: Huge
+EXPLANATION: Immense means extremely large or huge.
+---
+ID 44925 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: What is the closest meaning of **'instantly'**?
+  A. Casually
+  B. immediately
+  C. Soon
+  D. Finally
+STORED ANSWER: immediately
+EXPLANATION: Instantly means at once or immediately.
+---
+ID 44926 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: **Trivial** matters. Trivial means:
+  A. Unusual
+  B. Unexpected
+  C. Unimportant
+  D. Uncertain
+STORED ANSWER: Unimportant
+EXPLANATION: Trivial means of little value or importance.
+---
+ID 44927 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Select a word having similar meaning with **VERDICT**:
+  A. False
+  B. Judgement
+  C. Proper
+  D. Suitable
+STORED ANSWER: Judgement
+EXPLANATION: Verdict refers to a decision or judgment on an issue.
+---
+ID 44928 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Select a word having similar meaning with **Knowledge**:
+  A. Incorrect
+  B. Appropriate
+  C. Proper
+  D. Awareness
+STORED ANSWER: Awareness
+EXPLANATION: Knowledge implies familiarity, understanding, or awareness.
+---
+ID 44929 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The synonym of **'nightmare'** is:
+  A. delight
+  B. hallucination
+  C. owl
+  D. story
+STORED ANSWER: hallucination
+EXPLANATION: Nightmare refers to a terrifying dream or hallucination.
+---
+ID 44930 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The word **corpulent** is similar in meaning to:
+  A. fat
+  B. unhealthy
+  C. ugly
+  D. decent
+STORED ANSWER: fat
+EXPLANATION: Corpulent means fat or excessively large.
+---
+ID 44931 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The fields are **barren**. Barren means:
+  A. plentiful
+  B. productive
+  C. dirty
+  D. unproductive
+STORED ANSWER: unproductive
+EXPLANATION: Barren land is too poor to produce vegetation; unproductive is the synonym.
+---
+ID 44932 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Plants must have a **conducive** environment:
+  A. genuine
+  B. hostile
+  C. favorable
+  D. consistent
+STORED ANSWER: favorable
+EXPLANATION: Conducive means making a certain situation likely or possible; favorable is the synonym.
+---
+ID 44933 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The expression **'Boot leg'** means:
+  A. distribute
+  B. export
+  C. import
+  D. smuggle
+STORED ANSWER: smuggle
+EXPLANATION: Bootleg refers to smuggling or illegally producing goods.
+---
+ID 44934 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: What is the synonym of **'Queer'**?
+  A. Orderly
+  B. Abnormal
+  C. Urgent
+  D. Integrated
+STORED ANSWER: Abnormal
+EXPLANATION: Queer means strange or unusual; abnormal is the synonym.
+---
+ID 44935 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The synonym of **'colloquial'** is:
+  A. practical
+  B. conversational
+  C. traditional
+  D. contemporary
+STORED ANSWER: conversational
+EXPLANATION: Colloquial language is informal/conversational.
+---
+ID 44936 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The synonym of **'robust'** is:
+  A. weak
+  B. pleasant
+  C. quiet
+  D. vigorous
+STORED ANSWER: vigorous
+EXPLANATION: Robust means strong and healthy; vigorous is the synonym.
+---
+ID 44937 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: What is the meaning of the word **'impasse'**?
+  A. insoluble difficulty
+  B. hardship
+  C. impression
+  D. obstacle
+STORED ANSWER: insoluble difficulty
+EXPLANATION: An impasse is a situation in which no progress is possible; an insoluble difficulty.
+---
+ID 44938 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: What is the meaning of **contaminated**?
+  A. hybrid
+  B. clean
+  C. poisonous
+  D. Polluted
+STORED ANSWER: Polluted
+EXPLANATION: Contaminated means polluted or made impure.
+---
+ID 44939 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The word **'altitude'** means:
+  A. broad
+  B. speed
+  C. great
+  D. height
+STORED ANSWER: height
+EXPLANATION: Altitude refers to the height of an object above sea or ground level.
+---
+ID 44940 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The congress **"respected"** Jefferson...
+  A. emulated
+  B. counted on
+  C. followed
+  D. looked up to
+STORED ANSWER: looked up to
+EXPLANATION: To respect someone means to admire or look up to them.
+---
+ID 44941 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: **'Proximity'** to the city center makes a house more valuable:
+  A. Nearness to
+  B. Similarity to
+  C. Distance from
+  D. Usefulness for
+STORED ANSWER: Nearness to
+EXPLANATION: Proximity means nearness in space, time, or relationship.
+---
+ID 44942 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The Mona Lisa is a portrait of a woman with a very **enticing** smile:
+  A. luminous
+  B. oblivious
+  C. elusive
+  D. alluring
+STORED ANSWER: alluring
+EXPLANATION: Enticing means attractive or tempting; alluring is the synonym.
+---
+ID 44943 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Choose the word that is closest to **"indigenous"** in meaning:
+  A. Foreign
+  B. Native
+  C. Local
+  D. Remote
+STORED ANSWER: Native
+EXPLANATION: Indigenous means originating or occurring naturally in a particular place; native is the synonym.
+---
+ID 44944 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The bank charges an **'exorbitant'** rate of interest:
+  A. excessive
+  B. marvellous
+  C. moderate
+  D. increasing
+STORED ANSWER: excessive
+EXPLANATION: Exorbitant means unusually high or excessive.
+---
+ID 44945 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The word **"impediment"** is a synonym for:
+  A. obstacle
+  B. impertinent
+  C. embankment
+  D. progress
+STORED ANSWER: obstacle
+EXPLANATION: Impediment refers to a hindrance or obstacle.
+---
+ID 44946 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The word **"homogeneous"** means:
+  A. diverse
+  B. homely
+  C. correct
+  D. uniform
+STORED ANSWER: uniform
+EXPLANATION: Homogeneous means consisting of similar parts or uniform.
+---
+ID 44947 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Your mood seems to be very **meditative** this evening. Meditative means:
+  A. gleeful
+  B. desperate
+  C. thoughtful
+  D. stern
+STORED ANSWER: thoughtful
+EXPLANATION: Meditative means involving deep thought; thoughtful is the synonym.
+---
+ID 44948 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The synonym of **'vigilant'** is:
+  A. tired
+  B. fickle
+  C. wicked
+  D. watchful
+STORED ANSWER: watchful
+EXPLANATION: Vigilant means keeping careful watch for possible danger; watchful is the synonym.
+---
+ID 44949 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The synonym of **'benevolent'** is:
+  A. spiteful
+  B. Empathetic
+  C. grateful
+  D. heinous
+STORED ANSWER: Empathetic
+EXPLANATION: Benevolent means well-meaning and kindly; empathetic is the closest synonym listed.
+---
+ID 44950 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Kasem had a reputation for being a **'prudent'** businessman:
+  A. clever
+  B. wealthy
+  C. careful
+  D. dishonest
+STORED ANSWER: careful
+EXPLANATION: Prudent means acting with or showing care and thought for the future; careful is the synonym.
+---
+ID 44951 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Orchids must have a **conducive** environment:
+  A. genuine
+  B. hostile
+  C. familiar
+  D. favourable
+STORED ANSWER: favourable
+EXPLANATION: Conducive means helpful or favorable.
+---
+ID 44952 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The synonym for **"repercussion"** is:
+  A. reaction
+  B. restitution
+  C. resistance
+  D. acceptance
+STORED ANSWER: reaction
+EXPLANATION: Repercussion refers to an unintended consequence or reaction.
+---
+ID 44953 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The synonym of **'legacy'** is:
+  A. legend
+  B. litigation
+  C. bequest
+  D. prize
+STORED ANSWER: bequest
+EXPLANATION: Legacy refers to an amount of money or property left to someone in a will; bequest is the synonym.
+---
+ID 44954 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The word **'Lately'** is close in meaning to:
+  A. late
+  B. later
+  C. recent
+  D. recently
+STORED ANSWER: recently
+EXPLANATION: Lately means recently or in the near past.
+---
+ID 44955 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The synonym of **'sensual'** is:
+  A. spiritual
+  B. carnal
+  C. sharp
+  D. cutting
+STORED ANSWER: carnal
+EXPLANATION: Sensual refers to physical or bodily senses; carnal is the synonym.
+---
+ID 44956 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: When one is **pragmatic**, he is being:
+  A. wasteful
+  B. productive
+  C. practical
+  D. spendthrift
+STORED ANSWER: practical
+EXPLANATION: Pragmatic means dealing with things sensibly and realistically; practical is the synonym.
+---
+ID 44957 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: What is the synonym of **'delude'**?
+  A. Demand
+  B. Permit
+  C. Aggravate
+  D. Deceive
+STORED ANSWER: Deceive
+EXPLANATION: Delude means to mislead or deceive.
+---
+ID 44958 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The synonym of **'Pecuniary'** is:
+  A. peculiar
+  B. financial
+  C. fiscal
+  D. penny-pinching
+STORED ANSWER: financial
+EXPLANATION: Pecuniary means relating to or consisting of money; financial is the synonym.
+---
+ID 44959 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The president's **compassion** for refugees caused him to admit a very large number of them:
+  A. friendship
+  B. respect
+  C. pity
+  D. hostility
+STORED ANSWER: pity
+EXPLANATION: Compassion means sympathetic pity and concern for the sufferings of others.
+---
+ID 44960 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: What is the synonym of **'frugal'**?
+  A. Extravagant
+  B. Spendthrift
+  C. Economical
+  D. Economic
+STORED ANSWER: Economical
+EXPLANATION: Frugal means economical in the use of resources.
+---
+ID 44961 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Modern science, however, has **devised** a probable explanation:
+  A. form
+  B. discard
+  C. divide
+  D. delay
+STORED ANSWER: form
+EXPLANATION: Devised means created, formed, or invented.
+---
+ID 44962 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: **Interfering** with someone's mail is a serious crime:
+  A. Assisting
+  B. Tampering
+  C. Gambling
+  D. Intimidating
+STORED ANSWER: Tampering
+EXPLANATION: Interfering with something implies meddling or tampering with it.
+---
+ID 44963 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Martin Luther King **'detested'** injustice:
+  A. abhorred
+  B. recognized
+  C. confronted
+  D. suffered
+STORED ANSWER: abhorred
+EXPLANATION: Detested means disliked intensely or hated; abhorred is the synonym.
+---
+ID 44964 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Perhaps the customer has **'overlooked'** his monthly statement:
+  A. paused
+  B. confused
+  C. received
+  D. neglected
+STORED ANSWER: neglected
+EXPLANATION: Overlooked means failed to notice or neglected.
+---
+ID 44965 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: We were caught in a **deluge** returning from our vacation:
+  A. hail storm
+  B. downpour
+  C. sand storm
+  D. blizzard
+STORED ANSWER: downpour
+EXPLANATION: Deluge means a severe flood or severe downpour.
+---
+ID 44966 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Victoria Holt and William Shakespeare were **'prolific'** writers:
+  A. productive
+  B. famous
+  C. esteemed
+  D. celebrated
+STORED ANSWER: productive
+EXPLANATION: Prolific means producing much fruit, foliage, or many works; highly productive.
+---
+ID 44967 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: It was **inevitable** that the smaller company should merge with the larger:
+  A. urgent
+  B. important
+  C. necessary
+  D. unavoidable
+STORED ANSWER: unavoidable
+EXPLANATION: Inevitable means certain to happen or unavoidable.
+---
+ID 44968 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The recent medical breakthrough was the **'culmination'** of many long years of experimentation:
+  A. result
+  B. climax
+  C. abyss
+  D. cultivation
+STORED ANSWER: climax
+EXPLANATION: Culmination refers to the highest or climaxing point of something.
+---
+ID 44969 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The sun's intense rays **'distorted'** the image on the horizon:
+  A. reflected
+  B. melted
+  C. altered
+  D. disrupted
+STORED ANSWER: altered
+EXPLANATION: Distorted means pulled or twisted out of shape; altered is the closest meaning.
+---
+ID 44970 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: A **'thrifty'** buyer purchases fruits and vegetables in season:
+  A. healthy
+  B. disinterested
+  C. professional
+  D. careful
+STORED ANSWER: careful
+EXPLANATION: Thrifty means using money and resources carefully and wisely.
+---
+ID 44971 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The examination will begin **precisely** at eight-thirty:
+  A. usually
+  B. exactly
+  C. occasionally
+  D. monthly
+STORED ANSWER: exactly
+EXPLANATION: Precisely means in an exact manner; exactly is the synonym.
+---
+ID 44972 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The synonym of **'genesis'** is:
+  A. preface
+  B. Introduction
+  C. Foreword
+  D. Beginning
+STORED ANSWER: Beginning
+EXPLANATION: Genesis refers to the origin or mode of formation; beginning is the synonym.
+---
+ID 44973 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Which of the following is similar in meaning to **CORPULENT**?
+  A. ugly
+  B. well-dressed
+  C. fat
+  D. unhealthy
+STORED ANSWER: fat
+EXPLANATION: Corpulent means fat or overweight.
+---
+ID 44974 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Which of the following is similar in meaning to **RETRACT**?
+  A. repeat
+  B. change
+  C. translate
+  D. take back
+STORED ANSWER: take back
+EXPLANATION: Retract means to draw back or withdraw/take back.
+---
+ID 44975 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The synonym of **'obsolete'** is:
+  A. fake
+  B. modern
+  C. authentic
+  D. antique
+STORED ANSWER: antique
+EXPLANATION: Obsolete means out of date or ancient; antique is the closest synonym.
+---
+ID 44976 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The synonym of the word **'savage'** is closest in meaning to:
+  A. greedy
+  B. offensive
+  C. unruly
+  D. cruel
+STORED ANSWER: cruel
+EXPLANATION: Savage means fierce, violent, and uncontrolled; cruel is the synonym.
+---
+ID 44977 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: John Dewey **loathed** the idea...
+  A. encouraged
+  B. noticed
+  C. hated
+  D. criticized
+STORED ANSWER: hated
+EXPLANATION: Loathed means felt intense dislike or disgust for; hated is the synonym.
+---
+ID 44978 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The Revolutionary forces in America had to **muster up** enough men...
+  A. finance
+  B. disguise
+  C. convince
+  D. gather
+STORED ANSWER: gather
+EXPLANATION: Muster up means to assemble, collect, or gather.
+---
+ID 44979 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Dali's paintings can inspire a **pensive** mood:
+  A. depressed
+  B. cheerful
+  C. confused
+  D. thoughtful
+STORED ANSWER: thoughtful
+EXPLANATION: Pensive means engaged in deep or serious thought; thoughtful is the synonym.
+---
+ID 44980 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: What is the meaning of the word **'intrepid'**?
+  A. arrogant
+  B. belligerent
+  C. questioning
+  D. fearless
+STORED ANSWER: fearless
+EXPLANATION: Intrepid means fearless, adventurous, or brave.
+---
+ID 44981 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The synonym of the word **'dreamy'** is closest in meaning to:
+  A. faded
+  B. interesting
+  C. cheerful
+  D. strong
+STORED ANSWER: cheerful
+EXPLANATION: Dreamy refers to pleasant or soothing qualities; cheerful/delightful is closest.
+---
+ID 44982 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The word **'prominence'** is closest in meaning to:
+  A. excellence
+  B. reputation
+  C. effort
+  D. permanence
+STORED ANSWER: reputation
+EXPLANATION: Prominence refers to the state of being famous or important; reputation is the synonym.
+---
+ID 44983 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The synonym for **'indigenous'** is:
+  A. exotic
+  B. aboriginal
+  C. foreign
+  D. non-native
+STORED ANSWER: aboriginal
+EXPLANATION: Indigenous means native or original to a land; aboriginal is the synonym.
+---
+ID 44984 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The word **hermit** is closest in meaning to:
+  A. heroic
+  B. scholar
+  C. recluse
+  D. heritage
+STORED ANSWER: recluse
+EXPLANATION: A hermit lives in solitude; recluse is the synonym.
+---
+ID 44985 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: **'Renaissance'** means:
+  A. regain
+  B. re-arrange
+  C. reborn
+  D. rebirth
+STORED ANSWER: rebirth
+EXPLANATION: Renaissance literally translates to rebirth or revival.
+---
+ID 44986 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The synonym of **'Franchise'** is:
+  A. French
+  B. socialize
+  C. utility
+  D. suffrage
+STORED ANSWER: suffrage
+EXPLANATION: Franchise refers to the right to vote; suffrage is the synonym.
+---
+ID 44987 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The synonym of **'inimical'** is:
+  A. victorious
+  B. fickle
+  C. friendly
+  D. hostile
+STORED ANSWER: hostile
+EXPLANATION: Inimical means tending to obstruct or harm; hostile is the synonym.
+---
+ID 44988 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: **Analogous** means:
+  A. difference
+  B. difficult
+  C. between
+  D. similar
+STORED ANSWER: similar
+EXPLANATION: Analogous means comparable or similar in certain respects.
+---
+ID 44989 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: What is the synonym of **'implicit'**?
+  A. explicit
+  B. introvert
+  C. spoken
+  D. tacit
+STORED ANSWER: tacit
+EXPLANATION: Implicit means implied though not plainly expressed; tacit is the synonym.
+---
+ID 44990 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: To **'Defy'** is to:
+  A. fight
+  B. agree
+  C. choose
+  D. refuse
+STORED ANSWER: refuse
+EXPLANATION: Defy means to openly resist or refuse to obey.
+---
+ID 44991 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Mississippi river has **dramatically** altered its course:
+  A. unfortunately
+  B. radically
+  C. steadily
+  D. inevitably
+STORED ANSWER: radically
+EXPLANATION: Dramatically altered implies fundamentally or radically changed.
+---
+ID 44992 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Granite crystals are large enough to be seen with the **naked eye**:
+  A. wary
+  B. candid
+  C. unaided
+  D. discerning
+STORED ANSWER: unaided
+EXPLANATION: Naked eye refers to viewing without assistance or unaided vision.
+---
+ID 44993 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The word **'foes'** is closest in meaning to:
+  A. fears
+  B. needs
+  C. enemies
+  D. failures
+STORED ANSWER: enemies
+EXPLANATION: Foes refers to enemies or adversaries.
+---
+ID 44994 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Which can replace the word **'rebuke'** with the least change in meaning?
+  A. prestige
+  B. criticism
+  C. reaction
+  D. acknowledgement
+STORED ANSWER: criticism
+EXPLANATION: Rebuke means express sharp disapproval or criticism.
+---
+ID 44995 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: What is the synonym for **"jovial"**?
+  A. Gay
+  B. Effigy
+  C. Gigantic
+  D. Devine
+STORED ANSWER: Gay
+EXPLANATION: Jovial means cheerful and friendly; gay (cheerful) is the synonym.
+---
+ID 44996 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The **preeminence** of the newspapers as a daily source of information...
+  A. promotion
+  B. rank
+  C. utility
+  D. superiority
+STORED ANSWER: superiority
+EXPLANATION: Preeminence means the fact of surpassing all others; superiority is the synonym.
+---
+ID 44997 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The synonym of **'trivial'** is:
+  A. intellectual
+  B. insignificant
+  C. unusual
+  D. tyrannical
+STORED ANSWER: insignificant
+EXPLANATION: Trivial means of little value or significance; insignificant is the synonym.
+---
+ID 44998 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Which word is appropriate for the word **'Impeach'**?
+  A. speak
+  B. abuse
+  C. praise
+  D. charge
+STORED ANSWER: charge
+EXPLANATION: Impeach means to charge a holder of public office with misconduct.
+---
+ID 44999 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The synonym of **"harsh"** is:
+  A. jarring
+  B. gentle
+  C. hurry
+  D. fermented
+STORED ANSWER: jarring
+EXPLANATION: Harsh means unpleasantly rough or striking; jarring is the synonym.
+---
+ID 45000 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The synonym of **'adjourn'** is:
+  A. complete
+  B. opponent
+  C. obvious
+  D. postpone
+STORED ANSWER: postpone
+EXPLANATION: Adjourn means break off a meeting with the intention of resuming it later; postpone is the synonym.
+---
+ID 45001 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The overwhelming majority are **dormant**:
+  A. refined
+  B. unpredictable
+  C. inactive
+  D. minor
+STORED ANSWER: inactive
+EXPLANATION: Dormant means temporarily inactive.
+---
+ID 45002 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The **decadent** display left a great effect on the clients...
+  A. sweet
+  B. vegetarian
+  C. extravagant
+  D. confusing
+STORED ANSWER: extravagant
+EXPLANATION: Decadent implies self-indulgent luxuriance or extravagance.
+---
+ID 45003 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The family feud was **exacerbated** by the intervention of the sisters:
+  A. aggravated
+  B. excommunicated
+  C. alleviated
+  D. solved
+STORED ANSWER: aggravated
+EXPLANATION: Exacerbate means to make a problem worse or aggravate.
+---
+ID 45004 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: At the end of the examination, students **'embraced'** each other:
+  A. Welcomed
+  B. Hugged
+  C. Greeted
+  D. Shook hands
+STORED ANSWER: Hugged
+EXPLANATION: Embraced means held closely in one's arms or hugged.
+---
+ID 45005 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: English is a **dominant** language:
+  A. Important
+  B. Essential
+  C. Powerful
+  D. Irrelevant
+STORED ANSWER: Powerful
+EXPLANATION: Dominant means commanding, influential, or powerful.
+---
+ID 45006 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: People soon became **disillusioned** with the corruption...
+  A. angry
+  B. disenchanted
+  C. disturbed
+  D. familiar
+STORED ANSWER: disenchanted
+EXPLANATION: Disillusioned means disappointed in someone/something after discovering it is less good than believed; disenchanted is the synonym.
+---
+ID 45007 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The minister remained **ambivalent** about some of the current issues:
+  A. ambidextrous
+  B. amorphous
+  C. ambiguous
+  D. ambitious
+STORED ANSWER: ambiguous
+EXPLANATION: Ambivalent means having mixed or contradictory feelings; ambiguous is closely related in meaning.
+---
+ID 45008 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Taking medicine more than twice a day could be a **potential** problem...
+  A. actual
+  B. realistic
+  C. possible
+  D. prevailing
+STORED ANSWER: possible
+EXPLANATION: Potential means having the capacity to develop into something in the future; possible.
+---
+ID 45009 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: **Hirsute**:
+  A. fashionable
+  B. hairy
+  C. baby-dress
+  D. fancy
+STORED ANSWER: hairy
+EXPLANATION: Hirsute means hairy or covered with coarse hair.
+---
+ID 45010 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: What is the synonym of the word **'indifferent'**?
+  A. Similar
+  B. Unhappy
+  C. Careless
+  D. Frank
+STORED ANSWER: Careless
+EXPLANATION: Indifferent implies unconcerned or careless.
+---
+ID 45011 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Tagore is generally regarded as the **outstanding** creative artist...
+  A. Most distinguished
+  B. Ordinary
+  C. Quite good
+  D. Average
+STORED ANSWER: Most distinguished
+EXPLANATION: Outstanding means exceptionally good or distinguished.
+---
+ID 45012 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: **'Ailment'** is something that makes you feel:
+  A. unhappy
+  B. well
+  C. ill
+  D. overjoyed
+STORED ANSWER: ill
+EXPLANATION: An ailment is an illness, typically a minor one.
+---
+ID 45013 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: What is the synonym of the word **elevate**?
+  A. Lessen
+  B. Mention
+  C. Affix
+  D. Hoist
+STORED ANSWER: Hoist
+EXPLANATION: Elevate means raise or lift up; hoist is the synonym.
+---
+ID 45014 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The synonym of **'Reticent'** is:
+  A. reserved
+  B. confident
+  C. unrestrained
+  D. communicative
+STORED ANSWER: reserved
+EXPLANATION: Reticent means not revealing one's thoughts or feelings readily; reserved is the synonym.
+---
+ID 45015 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The synonym of **'regale'** is:
+  A. bore
+  B. tire
+  C. annoy
+  D. amuse
+STORED ANSWER: amuse
+EXPLANATION: Regale means to entertain or amuse lavishly.
+---
+ID 45016 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: The synonym of **'Zealous'** is:
+  A. envious
+  B. ardent
+  C. indifferent
+  D. apathy
+STORED ANSWER: ardent
+EXPLANATION: Zealous means having or showing zeal; ardent is the synonym.
+---
+ID 45017 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: What is the synonym of **'Condemn'**?
+  A. Criticize
+  B. Commend
+  C. Mention
+  D. Entrust
+STORED ANSWER: Criticize
+EXPLANATION: Condemn means to express complete disapproval of; criticize is the synonym.
+---
+ID 45018 | subject 602 | topic Synonyms | source English Grammar · Synonym
+Q: Find out the synonym of **'economical'**:
+  A. Extravagant
+  B. arranged
+  C. organized
+  D. thrifty
+STORED ANSWER: thrifty
+EXPLANATION: Economical means giving good value or avoiding waste; thrifty is the synonym.
+---
+ID 45019 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: Choose the correct sentence.
+  A. To help others is a great deed.
+  B. To help
+  C. To helping
+  D. To have helped
+STORED ANSWER: To help others is a great deed.
+EXPLANATION: An infinitive phrase ("To help") functions correctly as the subject of the sentence.
+---
+ID 45020 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: I didn't follow who passed by me. It ________ Shajib.
+  A. Where have you born?
+  B. Where are you born?
+  C. Where were you born?
+  D. Where did you born?
+STORED ANSWER: Where were you born?
+EXPLANATION: "Be born" requires the past passive form ("Where were you born?").
+---
+ID 45021 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: You are ill. You ________ see a doctor.
+  A. would better see
+  B. had better seen
+  C. had better see
+  D. have better seen
+STORED ANSWER: had better see
+EXPLANATION: Specific strong advice uses *had better + V(base)*.
+---
+ID 45022 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: I couldn't mend the computer myself, so I ________ at a shop.
+  A. had it mended
+  B. had it mend
+  C. did it mend
+  D. had mended
+STORED ANSWER: had it mended
+EXPLANATION: Causative structure: *have + thing object + V3* (had it mended).
+---
+ID 45023 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: The teacher let the students ________ for five minutes.
+  A. to think
+  B. think
+  C. thinking
+  D. thought
+STORED ANSWER: think
+EXPLANATION: Causative verb *let* is followed by the base form of the verb (*V1*).
+---
+ID 45024 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: Choose the correct sentence.
+  A. Where have you born?
+  B. Where are you born?
+  C. Where were you born?
+  D. Where did you born?
+STORED ANSWER: Where were you born?
+EXPLANATION: "Be born" is a passive construction; use "Where were you born?".
+---
+ID 45025 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: Let the task ________ done as directed.
+  A. is
+  B. to be
+  C. was
+  D. be
+STORED ANSWER: be
+EXPLANATION: Passive voice structure for imperatives: *Let + object + be + V3*.
+---
+ID 45026 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: Tourists ________ their reservations well in advance if they want to fly to Cox's Bazar.
+  A. better to had
+  B. had better to get
+  C. had better go
+  D. had better get
+STORED ANSWER: had better get
+EXPLANATION: *Had better* acts as a modal verb followed by the base form of the verb.
+---
+ID 45027 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: He advised me ________ smoking.
+  A. giving up
+  B. to give up
+  C. in giving up
+  D. from giving up
+STORED ANSWER: to give up
+EXPLANATION: Structure: *advise + object + to + V1*.
+---
+ID 45028 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: The boy from the village said, "I ________ starve than beg".
+  A. better
+  B. rather
+  C. would rather
+  D. would better
+STORED ANSWER: would rather
+EXPLANATION: Conjunction *than* at the end of the clause dictates *would rather* (*would rather + V1 + than + V1*).
+---
+ID 45029 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: You had better ________ or you will miss the train.
+  A. hurry
+  B. hurried
+  C. hurrying
+  D. harries
+STORED ANSWER: hurry
+EXPLANATION: Modal phrase *had better* is followed by the base form of the verb (*hurry*).
+---
+ID 45030 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: Choose the appropriate modal verb for the sentence 'She ________ speak English fluently.'
+  A. can
+  B. could have
+  C. would
+  D. might have
+STORED ANSWER: can
+EXPLANATION: Ability or capability is expressed using 'can'.
+---
+ID 45031 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: She ________ wash the plates in the kitchen leaving her study.
+  A. needs not
+  B. need not
+  C. needs not to
+  D. need not to
+STORED ANSWER: need not
+EXPLANATION: When *need* is followed by *not*, it acts as a modal verb taking the base form directly without 's' or 'to'.
+---
+ID 45032 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: It may rain. You ________ an umbrella.
+  A. had better take
+  B. had taken
+  C. have taken
+  D. had better taken
+STORED ANSWER: had better take
+EXPLANATION: Specific strong advice calls for *had better + V(base)*.
+---
+ID 45033 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: Which one of the words is a verb?
+  A. democracy
+  B. democratize
+  C. democratic
+  D. democritically
+STORED ANSWER: democratize
+EXPLANATION: Suffix *-ize* forms verbs (*democratize*).
+---
+ID 45034 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: He raised his hand. Here 'raised' is a-
+  A. Copulative
+  B. Causative
+  C. Cognate
+  D. Factitive
+STORED ANSWER: Causative
+EXPLANATION: "Raised" is the causative form of the simple verb "rise".
+---
+ID 45035 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: Down with the tyrant! Here 'Down' is an-
+  A. noun
+  B. verb
+  C. adjective
+  D. preposition
+STORED ANSWER: verb
+EXPLANATION: In this imperative context, "Down" functions as a verb.
+---
+ID 45036 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: 'Huffing and Puffing', we arrived at the classroom door with only seven seconds to spare. In this sentence the verb 'arrived' is-
+  A. Intransitive
+  B. Transitive
+  C. Causative
+  D. Defective
+STORED ANSWER: Intransitive
+EXPLANATION: The verb takes no object, making it intransitive.
+---
+ID 45037 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: We want to take legal action against the hoodlum. In this sentence "to" is a/an-
+  A. adverb
+  B. conjunction
+  C. preposition
+  D. infinitive marker
+STORED ANSWER: infinitive marker
+EXPLANATION: *To* placed before a verb's base form forms an infinitive, acting as an infinitive marker.
+---
+ID 45038 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: Making a good result in the exam needs a lot of hard work. Here "making" is a-
+  A. Present participle
+  B. pronoun
+  C. adjective
+  D. gerund
+STORED ANSWER: gerund
+EXPLANATION: An *-ing* form functioning as the subject of a sentence acts as a noun (gerund).
+---
+ID 45039 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: I did the work. Here 'did' is-
+  A. Auxiliary verb
+  B. weak verb
+  C. strong verb
+  D. principal verb
+STORED ANSWER: principal verb
+EXPLANATION: When there is only one verb in a sentence, it functions as the principal verb.
+---
+ID 45040 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: There are several likely reasons why Asians are not prioritized in medical research in the West. The underlined word is used as a/an-
+  A. conjunction
+  B. noun
+  C. verb
+  D. adjective
+STORED ANSWER: adjective
+EXPLANATION: Following a be-verb in a passive construction, "prioritized" acts as a past participle adjective.
+---
+ID 45041 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: The door opened automatically. The verb in this sentence is-
+  A. Transitive
+  B. Linking
+  C. Strong
+  D. Intransitive
+STORED ANSWER: Intransitive
+EXPLANATION: The verb takes no object, making it intransitive.
+---

@@ -1,0 +1,2700 @@
+ID 90703 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Defence
+  B. Defense
+  C. Defensce
+  D. Defance
+STORED ANSWER: Defence
+EXPLANATION: Defence is the usual British spelling, while defense is standard American English. In British usage, the verb is commonly spelled defend.
+---
+ID 90704 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correctly spelled word.
+  A. Licence
+  B. Lisence
+  C. License
+  D. Licance
+STORED ANSWER: Licence
+EXPLANATION: In British English, licence is the noun and license is the verb. American English uses license for both.
+---
+ID 90705 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Practise
+  B. Practice
+  C. Practize
+  D. Practis
+STORED ANSWER: Practise
+EXPLANATION: In British English, practise is the verb and practice is the noun. American English uses practice for both forms.
+---
+ID 90706 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Identify the correctly spelled word.
+  A. Travelling
+  B. Travellying
+  C. Travellingg
+  D. Travelingg
+STORED ANSWER: Travelling
+EXPLANATION: Travelling is the common British spelling with double l. American English usually uses traveling.
+---
+ID 90707 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Canceled
+  B. Cancelled
+  C. Cancelleed
+  D. Canceld
+STORED ANSWER: Cancelled
+EXPLANATION: Cancelled is the usual British spelling, while canceled is common in American English. Both are accepted standard variants.
+---
+ID 90708 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correct spelling.
+  A. Jewellery
+  B. Jewellary
+  C. Jewelery
+  D. Jewellry
+STORED ANSWER: Jewellery
+EXPLANATION: Jewellery is the standard British spelling. American English uses jewelry.
+---
+ID 90709 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Programme
+  B. Programmee
+  C. Programe
+  D. Program
+STORED ANSWER: Programme
+EXPLANATION: Programme is used in British English for many scheduled events and broadcasts. Program is standard for computer software and is also widely used in American English.
+---
+ID 90710 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Identify the correct spelling.
+  A. Aeroplane
+  B. Airroplane
+  C. Aeroplain
+  D. Aeroplainne
+STORED ANSWER: Aeroplane
+EXPLANATION: Aeroplane is a traditional British English spelling for an aircraft. Airplane is the usual American form.
+---
+ID 90711 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Cheque
+  B. Chekque
+  C. Checque
+  D. Chequue
+STORED ANSWER: Cheque
+EXPLANATION: Cheque is the standard British spelling for a written payment order. American English uses check for this financial instrument.
+---
+ID 90712 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correctly spelled word.
+  A. Plough
+  B. Plowgh
+  C. Plaugh
+  D. Ploughe
+STORED ANSWER: Plough
+EXPLANATION: Plough is the British spelling of the agricultural implement or the act of turning soil. American English generally uses plow.
+---
+ID 90713 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Humorous
+  B. Humourous
+  C. Humorus
+  D. Humourus
+STORED ANSWER: Humorous
+EXPLANATION: The standard spelling is humorous, even in British English. The related noun humour contains u, but the adjective does not.
+---
+ID 90714 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Identify the correct spelling.
+  A. Vigourous
+  B. Vigorous
+  C. Vigerous
+  D. Vigorrous
+STORED ANSWER: Vigorous
+EXPLANATION: Vigorous means strong, energetic, or forceful. Despite the British spelling vigour for the noun, the adjective is spelled vigorous.
+---
+ID 90715 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Glamourous
+  B. Glamerous
+  C. Glamorous
+  D. Glammorous
+STORED ANSWER: Glamorous
+EXPLANATION: Glamorous means attractive, exciting, or sophisticated. The adjective does not retain the u found in the British noun glamour.
+---
+ID 90716 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correctly spelled word.
+  A. Favourable
+  B. Favorible
+  C. Favourible
+  D. Favorabble
+STORED ANSWER: Favourable
+EXPLANATION: Favourable is the British spelling of the adjective meaning advantageous or approving. American English uses favorable.
+---
+ID 90717 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Select the correct spelling.
+  A. Acommodate
+  B. Accommodate
+  C. Accomodate
+  D. Accommadate
+STORED ANSWER: Accommodate
+EXPLANATION: Accommodate means to provide room for or adapt to. It contains double c and double m.
+---
+ID 90718 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Embarass
+  B. Embarras
+  C. Embarrass
+  D. Embarrase
+STORED ANSWER: Embarrass
+EXPLANATION: Embarrass means to cause someone to feel awkward or ashamed. It contains double r and double s.
+---
+ID 90719 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correctly spelled word.
+  A. Beleive
+  B. Belive
+  C. Beleave
+  D. Believe
+STORED ANSWER: Believe
+EXPLANATION: Believe means to accept something as true. The correct vowel order is ie.
+---
+ID 90720 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Ceaseless
+  B. Ceasless
+  C. Ceaseles
+  D. Ceaselss
+STORED ANSWER: Ceaseless
+EXPLANATION: Ceaseless means continuous or never-ending. It is formed from cease and the suffix -less.
+---
+ID 90721 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Identify the correct spelling.
+  A. Inocuous
+  B. Innocuous
+  C. Innocous
+  D. Inocous
+STORED ANSWER: Innocuous
+EXPLANATION: Innocuous means harmless or unlikely to offend. It contains double n and ends in -uous.
+---
+ID 90722 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Avarice
+  B. Avarise
+  C. Avaricee
+  D. Averice
+STORED ANSWER: Avarice
+EXPLANATION: Avarice means extreme greed for wealth. It ends in -ice.
+---
+ID 90723 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correctly spelled word.
+  A. Malevolant
+  B. Malevolent
+  C. Malevelent
+  D. Malevolint
+STORED ANSWER: Malevolent
+EXPLANATION: Malevolent means wishing harm to others. The adjective ends in -ent.
+---
+ID 90724 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Benevolant
+  B. Benevelent
+  C. Benevolent
+  D. Benevolint
+STORED ANSWER: Benevolent
+EXPLANATION: Benevolent means kind, charitable, or well-meaning. Like malevolent, it ends in -volent.
+---
+ID 90725 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Identify the correct spelling.
+  A. Conspicous
+  B. Conspicuous
+  C. Conspicuos
+  D. Conspicuious
+STORED ANSWER: Conspicuous
+EXPLANATION: Conspicuous means easily noticed or clearly visible. It contains the sequence -cuous.
+---
+ID 90726 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Luscious
+  B. Lushious
+  C. Lushous
+  D. Lusscious
+STORED ANSWER: Luscious
+EXPLANATION: Luscious means richly appealing, often in taste or appearance. Its spelling ends in -cious.
+---
+ID 90727 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correctly spelled word.
+  A. Malicious
+  B. Malicous
+  C. Malitous
+  D. Maliciouss
+STORED ANSWER: Malicious
+EXPLANATION: Malicious means intending to cause harm. The standard ending is -cious.
+---
+ID 90728 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Judicious
+  B. Judicous
+  C. Judiciouss
+  D. Juditous
+STORED ANSWER: Judicious
+EXPLANATION: Judicious means showing good judgement. It contains -dici- and ends in -ious.
+---
+ID 90729 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Identify the correct spelling.
+  A. Auspicious
+  B. Auspicous
+  C. Auspitious
+  D. Auspiciouss
+STORED ANSWER: Auspicious
+EXPLANATION: Auspicious means favourable or suggesting future success. It ends in -picious.
+---
+ID 90730 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Pernicious
+  B. Pernicous
+  C. Pernitous
+  D. Perniciouss
+STORED ANSWER: Pernicious
+EXPLANATION: Pernicious means highly harmful or destructive. The correct ending is -cious.
+---
+ID 90731 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correctly spelled word.
+  A. Capricious
+  B. Capricous
+  C. Capritious
+  D. Capriciouss
+STORED ANSWER: Capricious
+EXPLANATION: Capricious describes unpredictable or changeable behaviour. It ends in -cious.
+---
+ID 90732 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Superficial
+  B. Superfitial
+  C. Superfitiall
+  D. Superficiel
+STORED ANSWER: Superficial
+EXPLANATION: Superficial means concerned with the surface or lacking depth. It ends in -cial.
+---
+ID 90733 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Select the correct spelling.
+  A. Artificial
+  B. Artifitial
+  C. Artifficial
+  D. Artifical
+STORED ANSWER: Artificial
+EXPLANATION: Artificial means made by humans rather than occurring naturally. It contains -ficial.
+---
+ID 90734 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Beneficial
+  B. Benefitial
+  C. Beneficcial
+  D. Beneficiel
+STORED ANSWER: Beneficial
+EXPLANATION: Beneficial means producing a good effect or advantage. The ending is -cial.
+---
+ID 90735 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correctly spelled word.
+  A. Confidential
+  B. Confidencial
+  C. Confidentiel
+  D. Confidantial
+STORED ANSWER: Confidential
+EXPLANATION: Confidential means intended to be kept secret or private. It ends in -tial.
+---
+ID 90736 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Substantial
+  B. Substancial
+  C. Substential
+  D. Substantiall
+STORED ANSWER: Substantial
+EXPLANATION: Substantial means considerable in amount, size, or importance. It is formed from substance and ends in -tial.
+---
+ID 90737 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Identify the correct spelling.
+  A. Essential
+  B. Essencial
+  C. Essantial
+  D. Essentail
+STORED ANSWER: Essential
+EXPLANATION: Essential means absolutely necessary. It contains double s and ends in -tial.
+---
+ID 90738 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Influencial
+  B. Influential
+  C. Influentail
+  D. Influantial
+STORED ANSWER: Influential
+EXPLANATION: Influential means having the power to affect people or events. It is formed from influence and ends in -tial.
+---
+ID 90739 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correctly spelled word.
+  A. Circumstancial
+  B. Circumstential
+  C. Circumstantial
+  D. Circumstantiel
+STORED ANSWER: Circumstantial
+EXPLANATION: Circumstantial refers to circumstances or indirect evidence. The ending is -tial.
+---
+ID 90740 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Preferential
+  B. Preferencial
+  C. Preferentail
+  D. Preferantial
+STORED ANSWER: Preferential
+EXPLANATION: Preferential means giving preference or priority to someone or something. It ends in -tial.
+---
+ID 90741 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Select the correct spelling.
+  A. Existential
+  B. Existencial
+  C. Existantial
+  D. Existentiall
+STORED ANSWER: Existential
+EXPLANATION: Existential relates to existence, especially human existence and its meaning. The standard ending is -tial.
+---
+ID 90742 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Commercial
+  B. Commericial
+  C. Commerical
+  D. Commerciall
+STORED ANSWER: Commercial
+EXPLANATION: Commercial relates to trade or business. It contains double m and ends in -cial.
+---
+ID 90743 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correctly spelled word.
+  A. Financial
+  B. Financiel
+  C. Finantial
+  D. Financal
+STORED ANSWER: Financial
+EXPLANATION: Financial relates to money, finance, or monetary affairs. The word is spelled f-i-n-a-n-c-i-a-l.
+---
+ID 90744 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Provincial
+  B. Provincal
+  C. Provinciel
+  D. Provintial
+STORED ANSWER: Provincial
+EXPLANATION: Provincial relates to a province or a region outside a capital. It ends in -cial.
+---
+ID 90745 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Acquiesence
+  B. Acquiescence
+  C. Acquescence
+  D. Acquiescense
+STORED ANSWER: Acquiescence
+EXPLANATION: Acquiescence means passive acceptance or agreement without protest. Remember the ending -escence.
+---
+ID 90746 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correctly spelled word.
+  A. Effervescence
+  B. Effervesence
+  C. Effervessence
+  D. Efervescence
+STORED ANSWER: Effervescence
+EXPLANATION: Effervescence refers to bubbling or lively enthusiasm. It contains double f and ends in -escence.
+---
+ID 90747 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Adolescence
+  B. Adolesence
+  C. Adolessence
+  D. Adolesencee
+STORED ANSWER: Adolescence
+EXPLANATION: Adolescence is the period between childhood and adulthood. The correct ending is -scence.
+---
+ID 90748 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Identify the correctly spelled word.
+  A. Luminesence
+  B. Luminessence
+  C. Luminescence
+  D. Luminiscence
+STORED ANSWER: Luminescence
+EXPLANATION: Luminescence is the emission of light not caused simply by high temperature. The correct ending is -escence.
+---
+ID 90749 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Resplendence
+  B. Resplendense
+  C. Resplendencee
+  D. Resplendanse
+STORED ANSWER: Resplendence
+EXPLANATION: Resplendence means brilliant splendour or radiance. It ends in -dence.
+---
+ID 90750 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correct spelling.
+  A. Magnificient
+  B. Magnificent
+  C. Magnificientt
+  D. Magnifisent
+STORED ANSWER: Magnificent
+EXPLANATION: Magnificent means exceptionally beautiful or impressive. It ends in -ficent, not -ficient.
+---
+ID 90751 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Omnipotant
+  B. Omnipotent
+  C. Omnipotint
+  D. Omnipotantt
+STORED ANSWER: Omnipotent
+EXPLANATION: Omnipotent means having unlimited power. It ends in -potent.
+---
+ID 90752 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Identify the correctly spelled word.
+  A. Malevolant
+  B. Malevelent
+  C. Malevolent
+  D. Malevolint
+STORED ANSWER: Malevolent
+EXPLANATION: Malevolent describes someone who wishes harm to others. The adjective ends in -ent.
+---
+ID 90753 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Benevolant
+  B. Benevolent
+  C. Benevelent
+  D. Benevolint
+STORED ANSWER: Benevolent
+EXPLANATION: Benevolent means kind, generous, and well-meaning. Its ending matches that of malevolent.
+---
+ID 90754 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correctly spelled word.
+  A. Malevolence
+  B. Malevolance
+  C. Malevolense
+  D. Malevelence
+STORED ANSWER: Malevolence
+EXPLANATION: Malevolence means ill will or the desire to harm others. The noun ends in -ence, while the adjective is malevolent.
+---
+ID 90755 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Benevolance
+  B. Benevolence
+  C. Benevolense
+  D. Benevelence
+STORED ANSWER: Benevolence
+EXPLANATION: Benevolence means kindness or goodwill. It is the noun corresponding to benevolent.
+---
+ID 90756 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Select the correctly spelled word.
+  A. Iridescent
+  B. Iridessent
+  C. Iridecent
+  D. Iridescant
+STORED ANSWER: Iridescent
+EXPLANATION: Iridescent describes something displaying changing rainbow-like colours. It contains one s after de.
+---
+ID 90757 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Translucant
+  B. Translucent
+  C. Transluscent
+  D. Transluccent
+STORED ANSWER: Translucent
+EXPLANATION: Translucent means allowing light to pass through without making objects clearly visible. It ends in -lucent.
+---
+ID 90758 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correct spelling.
+  A. Opalescent
+  B. Opalesscent
+  C. Opalescant
+  D. Opalecent
+STORED ANSWER: Opalescent
+EXPLANATION: Opalescent describes something showing changing colours like an opal. The correct ending is -escent.
+---
+ID 90759 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Incandessent
+  B. Incandescent
+  C. Incandecent
+  D. Incandescant
+STORED ANSWER: Incandescent
+EXPLANATION: Incandescent means emitting light because of high temperature or showing intense brilliance. It ends in -escent.
+---
+ID 90760 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Identify the correctly spelled word.
+  A. Convalesence
+  B. Convalescense
+  C. Convalescence
+  D. Convalesense
+STORED ANSWER: Convalescence
+EXPLANATION: Convalescence is the period of recovery after illness. The correct ending is -escence.
+---
+ID 90761 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Prescious
+  B. Precious
+  C. Preciouse
+  D. Presious
+STORED ANSWER: Precious
+EXPLANATION: Precious means valuable, rare, or deeply cherished. It contains -ci-, not -sci-.
+---
+ID 90762 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correctly spelled word.
+  A. Conscious
+  B. Concious
+  C. Conscous
+  D. Conscieous
+STORED ANSWER: Conscious
+EXPLANATION: Conscious means aware of one's surroundings or thoughts. It is spelled with sc after con.
+---
+ID 90763 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Subconcious
+  B. Subconscious
+  C. Subconscous
+  D. Subconsious
+STORED ANSWER: Subconscious
+EXPLANATION: Subconscious refers to mental processes outside immediate conscious awareness. It retains the sc sequence found in conscious.
+---
+ID 90764 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Identify the correctly spelled word.
+  A. Unconsious
+  B. Unconcious
+  C. Unconscious
+  D. Unconsciouse
+STORED ANSWER: Unconscious
+EXPLANATION: Unconscious means not awake or unaware of something. It is formed by adding un- to conscious.
+---
+ID 90765 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Acquaintence
+  B. Acquaintance
+  C. Acquantance
+  D. Aquaintance
+STORED ANSWER: Acquaintance
+EXPLANATION: An acquaintance is someone one knows but may not know intimately. The word begins with acqu- and ends in -ance.
+---
+ID 90766 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correct spelling.
+  A. Acquittal
+  B. Aquittal
+  C. Acquital
+  D. Acquittel
+STORED ANSWER: Acquittal
+EXPLANATION: Acquittal means a legal judgement that someone is not guilty. It contains double t.
+---
+ID 90767 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Aquisition
+  B. Acquisition
+  C. Acquistion
+  D. Acquisision
+STORED ANSWER: Acquisition
+EXPLANATION: Acquisition means the act of obtaining something. The correct spelling includes -quisit-.
+---
+ID 90768 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Identify the correctly spelled word.
+  A. Inquisitive
+  B. Inquisetive
+  C. Inquisative
+  D. Inquisetiv
+STORED ANSWER: Inquisitive
+EXPLANATION: Inquisitive means eager to learn or ask questions. It ends in -sitive.
+---
+ID 90769 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Exquisite
+  B. Exqusite
+  C. Exquisit
+  D. Exquisitte
+STORED ANSWER: Exquisite
+EXPLANATION: Exquisite means extremely beautiful, delicate, or finely made. Its spelling includes -quisit-.
+---
+ID 90770 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correctly spelled word.
+  A. Persue
+  B. Pursue
+  C. Pursuee
+  D. Persuee
+STORED ANSWER: Pursue
+EXPLANATION: Pursue means to follow, seek, or continue an activity. The correct spelling begins with pur-, not per-.
+---
+ID 90771 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Identify the correctly spelled word.
+  A. Presumptious
+  B. Presumptuous
+  C. Presumptous
+  D. Presumptiuos
+STORED ANSWER: Presumptuous
+EXPLANATION: Presumptuous means showing excessive confidence or taking liberties without permission. The correct ending is -ptuous.
+---
+ID 90772 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Tempestuous
+  B. Tempestious
+  C. Tempestous
+  D. Tempestuos
+STORED ANSWER: Tempestuous
+EXPLANATION: Tempestuous means stormy, turbulent, or emotionally volatile. It ends in -tuous.
+---
+ID 90773 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correct spelling.
+  A. Virtuos
+  B. Virtuous
+  C. Virtious
+  D. Virtuose
+STORED ANSWER: Virtuous
+EXPLANATION: Virtuous means possessing high moral standards. The standard spelling ends in -tuous.
+---
+ID 90774 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Sanctimonious
+  B. Sanctimonous
+  C. Sanctimoneous
+  D. Sanctimoniouss
+STORED ANSWER: Sanctimonious
+EXPLANATION: Sanctimonious describes someone who displays exaggerated moral superiority. It ends in -monious.
+---
+ID 90775 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Identify the correctly spelled word.
+  A. Parsimonious
+  B. Parsimonous
+  C. Parsimoneous
+  D. Parsimoniouss
+STORED ANSWER: Parsimonious
+EXPLANATION: Parsimonious means extremely unwilling to spend money or use resources. Its spelling includes -monious.
+---
+ID 90776 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Acrimonious
+  B. Acrimonous
+  C. Acrimoneous
+  D. Acrimoneus
+STORED ANSWER: Acrimonious
+EXPLANATION: Acrimonious describes bitter or angry disagreement. It ends in -monious.
+---
+ID 90777 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correctly spelled word.
+  A. Ignominious
+  B. Ignominous
+  C. Ignomineous
+  D. Ignominiouss
+STORED ANSWER: Ignominious
+EXPLANATION: Ignominious means shameful or deserving disgrace. The adjective ends in -nious.
+---
+ID 90778 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Harmonious
+  B. Harmonous
+  C. Harmoneous
+  D. Harmonius
+STORED ANSWER: Harmonious
+EXPLANATION: Harmonious means agreeable, balanced, or forming a pleasing combination. It ends in -nious.
+---
+ID 90779 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Identify the correctly spelled word.
+  A. Miscellaneous
+  B. Miscellanious
+  C. Miscelaneous
+  D. Miscelleneous
+STORED ANSWER: Miscellaneous
+EXPLANATION: Miscellaneous means consisting of varied items or categories. Its ending is -eous, not -ious.
+---
+ID 90780 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Spontanious
+  B. Spontaneous
+  C. Sponteneous
+  D. Spontaneus
+STORED ANSWER: Spontaneous
+EXPLANATION: Spontaneous means occurring naturally without planning or external prompting. It ends in -aneous.
+---
+ID 90781 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correct spelling.
+  A. Simultaneous
+  B. Simultanious
+  C. Simulteneous
+  D. Simultaneus
+STORED ANSWER: Simultaneous
+EXPLANATION: Simultaneous means happening at the same time. The correct ending is -aneous.
+---
+ID 90782 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Unanimous
+  B. Unanamous
+  C. Unanimious
+  D. Unanimus
+STORED ANSWER: Unanimous
+EXPLANATION: Unanimous means fully agreed upon by everyone involved. It ends in -mous.
+---
+ID 90783 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Identify the correctly spelled word.
+  A. Anonymous
+  B. Anonimous
+  C. Anonymus
+  D. Anonymouse
+STORED ANSWER: Anonymous
+EXPLANATION: Anonymous means having an unknown or undisclosed name. Its spelling includes -nym-.
+---
+ID 90784 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Synonymous
+  B. Synonimous
+  C. Synonymus
+  D. Synonamous
+STORED ANSWER: Synonymous
+EXPLANATION: Synonymous means having the same or nearly the same meaning. It is derived from synonym.
+---
+ID 90785 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Eloquent
+  B. Eloquant
+  C. Eloquint
+  D. Eloquient
+STORED ANSWER: Eloquent
+EXPLANATION: Eloquent means fluent, persuasive, and effective in speech or writing. It ends in -quent.
+---
+ID 90786 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Irrelevant
+  B. Irrelavent
+  C. Irrelevent
+  D. Irrelevint
+STORED ANSWER: Irrelevant
+EXPLANATION: Irrelevant means unrelated to the matter under discussion. It is formed by adding ir- to relevant.
+---
+ID 90787 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correctly spelled word.
+  A. Circumlocution
+  B. Circumlocusion
+  C. Circumlocutionn
+  D. Circumlacution
+STORED ANSWER: Circumlocution
+EXPLANATION: Circumlocution means using more words than necessary to express an idea. The word ends in -locution.
+---
+ID 90788 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Grandiloquence
+  B. Grandiloquance
+  C. Grandiloquense
+  D. Grandiloquince
+STORED ANSWER: Grandiloquence
+EXPLANATION: Grandiloquence means pompous or extravagant speech. It is the noun related to grandiloquent.
+---
+ID 90789 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Identify the correctly spelled word.
+  A. Intransigence
+  B. Intransigance
+  C. Intransigense
+  D. Intransigince
+STORED ANSWER: Intransigence
+EXPLANATION: Intransigence means refusal to compromise. It ends in -ence, while the related adjective is intransigent.
+---
+ID 90790 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Select the correctly spelled word.
+  A. Scintilating
+  B. Scintillating
+  C. Scintillatting
+  D. Scintilleting
+STORED ANSWER: Scintillating
+EXPLANATION: Scintillating means sparkling or intellectually brilliant. It contains double l, as does the base verb scintillate.
+---
+ID 90791 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Identify the gerund in the sentence: “Swimming is an excellent exercise.”
+  A. Is
+  B. Excellent
+  C. Swimming
+  D. Exercise
+STORED ANSWER: Swimming
+EXPLANATION: A gerund is an -ing form of a verb that functions as a noun. Here, “Swimming” is the subject of the sentence.
+---
+ID 90792 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Which sentence contains a gerund?
+  A. The crying baby needs attention.
+  B. She enjoys reading novels.
+  C. The running water is cold.
+  D. The sleeping child is my brother.
+STORED ANSWER: She enjoys reading novels.
+EXPLANATION: “Reading” functions as the object of the verb “enjoys,” so it is a gerund. In the other sentences, the -ing forms function as modifiers.
+---
+ID 90793 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Identify the present participle in “The girl standing near the gate is my sister.”
+  A. Girl
+  B. Standing
+  C. Gate
+  D. Sister
+STORED ANSWER: Standing
+EXPLANATION: “Standing” is a present participle modifying “girl.” It describes which girl is being referred to rather than functioning as a noun.
+---
+ID 90794 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Which sentence uses an -ing form as a gerund?
+  A. The barking dog frightened the child.
+  B. He is barking at the stranger.
+  C. Barking loudly, the dog ran away.
+  D. Barking annoys the neighbours.
+STORED ANSWER: Barking annoys the neighbours.
+EXPLANATION: “Barking” functions as the subject of the sentence and is therefore a gerund. In A and C, it describes the dog; in B, it forms part of the progressive verb phrase.
+---
+ID 90795 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Identify the past participle in “The broken window was repaired yesterday.”
+  A. Broken
+  B. Window
+  C. Repaired
+  D. Yesterday
+STORED ANSWER: Broken
+EXPLANATION: “Broken” is the past participle of “break” and modifies “window.” “Repaired” is also a past participle, used here in a passive construction.
+---
+ID 90796 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Which of the following is a gerund phrase?
+  A. The tall building
+  B. Walking along the river
+  C. Very quickly
+  D. Has been working
+STORED ANSWER: Walking along the river
+EXPLANATION: A gerund phrase consists of a gerund and its modifiers or complements. The entire phrase can function as a noun, as in “Walking along the river relaxes me.”
+---
+ID 90797 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Choose the sentence in which the participle is used adjectivally.
+  A. Reading improves vocabulary.
+  B. She enjoys dancing.
+  C. The exhausted workers went home.
+  D. He avoided arguing.
+STORED ANSWER: The exhausted workers went home.
+EXPLANATION: “Exhausted” is a past participle describing the noun “workers.” The other highlighted verb forms in A, B and D function as gerunds.
+---
+ID 90798 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Which sentence contains a perfect participle?
+  A. Having finished the assignment, he went out.
+  B. Finishing the assignment is difficult.
+  C. He is finishing the assignment.
+  D. The finished assignment was submitted.
+STORED ANSWER: Having finished the assignment, he went out.
+EXPLANATION: The perfect participle is formed with “having + past participle.” It indicates that one action was completed before another action occurred.
+---
+ID 90799 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: In which sentence does the -ing form function as the object of a preposition?
+  A. Running is healthy.
+  B. He is running fast.
+  C. He is interested in learning English.
+  D. The running train is late.
+STORED ANSWER: He is interested in learning English.
+EXPLANATION: “Learning” is a gerund governed by the preposition “in.” A gerund, rather than a bare infinitive, normally follows a preposition when a verb is used as its complement.
+---
+ID 90800 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Choose the correct statement about gerunds.
+  A. They always function as adjectives.
+  B. They always express completed actions.
+  C. They are used only after auxiliary verbs.
+  D. They are -ing forms that function as nouns.
+STORED ANSWER: They are -ing forms that function as nouns.
+EXPLANATION: A gerund is a verb form with a noun-like function, although it can retain verbal properties such as taking an object. Its grammatical role, not its spelling alone, distinguishes it from a participle.
+---
+ID 90801 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Identify the gerund phrase in “His constant complaining annoyed everyone.”
+  A. His constant complaining
+  B. Annoyed everyone
+  C. Constant
+  D. Everyone
+STORED ANSWER: His constant complaining
+EXPLANATION: The phrase “His constant complaining” acts as the subject of the sentence. “Complaining” is the gerund, while “his” and “constant” modify it.
+---
+ID 90802 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Which sentence contains a past participle used as part of a passive verb phrase?
+  A. The damaged car
+  B. The car was damaged in the accident.
+  C. Damaged by the storm, the roof collapsed.
+  D. The damage was severe.
+STORED ANSWER: The car was damaged in the accident.
+EXPLANATION: “Was damaged” forms a passive verb phrase. In A and C, “damaged” functions adjectivally or participially rather than as the main verb of a finite passive clause.
+---
+ID 90803 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Choose the correct sentence.
+  A. He is fond of to swim.
+  B. He is fond to swimming.
+  C. He is fond of swimming.
+  D. He is fond swim.
+STORED ANSWER: He is fond of swimming.
+EXPLANATION: The adjective phrase “fond of” is followed by a noun or gerund. Therefore, “swimming” is correct, not “to swim.”
+---
+ID 90804 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Which of the following contains a dangling participle?
+  A. Walking down the road, I met an old friend.
+  B. Having completed the work, she took a rest.
+  C. Exhausted by the journey, the travellers slept.
+  D. Walking down the road, the trees looked beautiful.
+STORED ANSWER: Walking down the road, the trees looked beautiful.
+EXPLANATION: The sentence incorrectly suggests that the trees were walking down the road. A participial phrase should normally modify the subject performing the action: “Walking down the road, I thought the trees looked beautiful.”
+---
+ID 90805 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Identify the gerund in “They discussed building a new bridge.”
+  A. Discussed
+  B. Building
+  C. New
+  D. Bridge
+STORED ANSWER: Building
+EXPLANATION: “Building” is the object of the verb “discussed” and functions as a gerund. The noun phrase “a new bridge” is the object of the gerund.
+---
+ID 90806 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Which sentence contains a participial phrase?
+  A. To learn English is useful.
+  B. Learning English is useful.
+  C. The man wearing a blue shirt is our teacher.
+  D. His learning of English impressed us.
+STORED ANSWER: The man wearing a blue shirt is our teacher.
+EXPLANATION: “Wearing a blue shirt” is a participial phrase modifying “the man.” In B, “Learning English” functions as a gerund phrase and serves as the subject.
+---
+ID 90807 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Which word is the past participle of “write”?
+  A. Wrote
+  B. Writing
+  C. Writes
+  D. Written
+STORED ANSWER: Written
+EXPLANATION: The principal forms are “write–wrote–written.” The past participle is used in perfect tenses, passive constructions and participial modifiers.
+---
+ID 90808 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Which sentence uses a gerund as the subject?
+  A. Travelling broadens the mind.
+  B. We are travelling tomorrow.
+  C. The travelling salesman arrived.
+  D. They travelled by train.
+STORED ANSWER: Travelling broadens the mind.
+EXPLANATION: “Travelling” is the subject of the sentence and functions as a gerund. In B, it is part of a progressive-like arrangement with a future time reference.
+---
+ID 90809 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Identify the present participle in “The audience watched the magician performing tricks.”
+  A. Audience
+  B. Watched
+  C. Performing
+  D. Tricks
+STORED ANSWER: Performing
+EXPLANATION: “Performing tricks” describes the action observed by the audience and is a participial complement of “watched.” Here, “performing” is not the subject or object noun of the sentence.
+---
+ID 90810 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Choose the correct sentence.
+  A. I look forward to meet you.
+  B. I look forward to meeting you.
+  C. I look forward meeting you.
+  D. I look forward to met you.
+STORED ANSWER: I look forward to meeting you.
+EXPLANATION: In “look forward to,” the word “to” is a preposition, not an infinitive marker. It must therefore be followed by a noun or gerund: “meeting.”
+---
+ID 90811 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Which sentence uses a gerund as the complement of a preposition?
+  A. The child is crying.
+  B. The crying child needs help.
+  C. Crying loudly, he left the room.
+  D. She succeeded by working hard.
+STORED ANSWER: She succeeded by working hard.
+EXPLANATION: “Working” follows the preposition “by” and functions as a gerund. The phrase explains the means by which she succeeded.
+---
+ID 90812 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Choose the correct past participle of “lie” in the sense of reclining.
+  A. Lain
+  B. Lied
+  C. Lay
+  D. Lying
+STORED ANSWER: Lain
+EXPLANATION: The forms are “lie–lay–lain” when “lie” means to recline. “Lay” is the past tense, while “lied” is associated with telling an untruth.
+---
+ID 90813 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Which sentence contains a gerund used as the subject complement?
+  A. She is swimming in the pool.
+  B. Her hobby is painting.
+  C. The painting is beautiful.
+  D. She painted the wall.
+STORED ANSWER: Her hobby is painting.
+EXPLANATION: “Painting” identifies the hobby and functions as a subject complement after the linking verb “is.” It names an activity rather than describing the subject's temporary action.
+---
+ID 90814 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Identify the participle in “The frightened child clung to his mother.”
+  A. Child
+  B. Clung
+  C. Frightened
+  D. Mother
+STORED ANSWER: Frightened
+EXPLANATION: “Frightened” is a past participle used as an adjective modifying “child.” It describes the child's emotional state.
+---
+ID 90815 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Which sentence contains both a gerund and a participle?
+  A. Swimming is enjoyable.
+  B. The broken chair was discarded.
+  C. She enjoys singing while cooking.
+  D. He decided to leave early.
+STORED ANSWER: She enjoys singing while cooking.
+EXPLANATION: “Singing” is a gerund functioning as the object of “enjoys,” while “cooking” is a present participle describing the simultaneous action. Both forms end in -ing, but their grammatical functions differ.
+---
+ID 90816 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Choose the correct option: “The officer avoided _____ the confidential information.”
+  A. to disclose
+  B. disclosing
+  C. disclose
+  D. disclosed
+STORED ANSWER: disclosing
+EXPLANATION: “Avoid” is followed by a gerund, not an infinitive. Remember common verb patterns: avoid doing, enjoy doing, consider doing, and deny doing.
+---
+ID 90817 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: She admitted _____ the document without permission.
+  A. to copy
+  B. copy
+  C. copying
+  D. copied
+STORED ANSWER: copying
+EXPLANATION: “Admit” is followed by a gerund when acknowledging an action. Example: “He admitted making a mistake.”
+---
+ID 90818 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: The manager suggested _____ the meeting until Monday.
+  A. postponing
+  B. to postpone
+  C. postponed
+  D. postpone
+STORED ANSWER: postponing
+EXPLANATION: “Suggest” can be followed by a gerund or a that-clause, but not normally by a to-infinitive. Correct alternatives include “suggested postponing” and “suggested that we postpone.”
+---
+ID 90819 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: He denied _____ the money from the drawer.
+  A. to take
+  B. took
+  C. take
+  D. taking
+STORED ANSWER: taking
+EXPLANATION: “Deny” takes a gerund as its complement. Use “denied taking,” not “denied to take.”
+---
+ID 90820 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: I cannot help _____ at his ridiculous explanation.
+  A. to laugh
+  B. laughing
+  C. laughed
+  D. laugh
+STORED ANSWER: laughing
+EXPLANATION: “Cannot help” meaning “cannot avoid” is followed by a gerund. The expression “cannot help laughing” means that laughing is irresistible.
+---
+ID 90821 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: He postponed _____ the final decision.
+  A. to make
+  B. make
+  C. making
+  D. made
+STORED ANSWER: making
+EXPLANATION: “Postpone” takes a gerund. The same pattern applies to “delay,” “put off,” and “defer.”
+---
+ID 90822 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: The student practised _____ English every day.
+  A. speaking
+  B. to speak
+  C. spoke
+  D. speak
+STORED ANSWER: speaking
+EXPLANATION: When “practise” means to perform an activity repeatedly to improve a skill, it is followed by a gerund. Example: “She practises writing essays.”
+---
+ID 90823 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: They are considering _____ a new branch in Dhaka.
+  A. to open
+  B. opened
+  C. open
+  D. opening
+STORED ANSWER: opening
+EXPLANATION: “Consider” meaning “think about” is followed by a gerund. “Consider opening” is the correct construction.
+---
+ID 90824 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: The witness kept _____ the same story.
+  A. to repeat
+  B. repeating
+  C. repeated
+  D. repeat
+STORED ANSWER: repeating
+EXPLANATION: “Keep” meaning “continue” is followed by a gerund. “Kept repeating” indicates that the witness repeatedly told the same story.
+---
+ID 90825 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Would you mind _____ the window?
+  A. open
+  B. to open
+  C. opening
+  D. opened
+STORED ANSWER: opening
+EXPLANATION: “Would you mind” is followed by a gerund when making a polite request. The usual expression is “Would you mind opening the window?”
+---
+ID 90826 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: He narrowly escaped _____ in the accident.
+  A. being injured
+  B. to be injured
+  C. injured
+  D. to have injured
+STORED ANSWER: being injured
+EXPLANATION: “Escape” is followed by a gerund. Because the subject would receive the injury, the passive gerund “being injured” is appropriate.
+---
+ID 90827 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: She resented _____ unfairly by her colleagues.
+  A. to treat
+  B. to be treated
+  C. treating
+  D. being treated
+STORED ANSWER: being treated
+EXPLANATION: “Resent” takes a gerund, and the passive form is needed because the subject receives the action. Thus, “resented being treated unfairly” is correct.
+---
+ID 90828 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: He is accustomed to _____ early in the morning.
+  A. get up
+  B. getting up
+  C. have got up
+  D. got up
+STORED ANSWER: getting up
+EXPLANATION: In “be accustomed to,” to is a preposition, so it takes a noun or gerund. Do not confuse this construction with “used to + base verb,” which refers to a past habit.
+---
+ID 90829 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: The government is committed to _____ public services.
+  A. improve
+  B. improved
+  C. improving
+  D. have improved
+STORED ANSWER: improving
+EXPLANATION: “Committed to” is followed by a noun or gerund because to is a preposition here. The correct form is “committed to improving.”
+---
+ID 90830 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: He could not resist _____ the tempting offer.
+  A. accepting
+  B. to accept
+  C. accepted
+  D. accept
+STORED ANSWER: accepting
+EXPLANATION: “Resist” is followed by a gerund. The phrase “could not resist accepting” means he was unable to refuse the offer.
+---
+ID 90831 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: She dislikes _____ in public.
+  A. to criticize
+  B. criticize
+  C. criticized
+  D. being criticized
+STORED ANSWER: being criticized
+EXPLANATION: “Dislike” can take a gerund. The passive gerund “being criticized” is appropriate because the subject receives the criticism.
+---
+ID 90832 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: The company risked _____ its reputation.
+  A. to damage
+  B. damaging
+  C. damaged
+  D. damage
+STORED ANSWER: damaging
+EXPLANATION: “Risk” is followed by a gerund, not a to-infinitive. Use “risk losing,” “risk making,” and “risk damaging.”
+---
+ID 90833 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: He confessed to _____ the rules.
+  A. break
+  B. to break
+  C. breaking
+  D. broke
+STORED ANSWER: breaking
+EXPLANATION: In “confess to,” to is a preposition, so a gerund follows it. “Confessed to breaking the rules” means he admitted that he had broken them.
+---
+ID 90834 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: I distinctly remember _____ him at the conference last year.
+  A. meeting
+  B. to meet
+  C. meet
+  D. met
+STORED ANSWER: meeting
+EXPLANATION: “Remember + gerund” refers to recalling a past event. Compare “remember to meet him,” which means remembering an obligation to meet him.
+---
+ID 90835 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Please remember _____ the application before the deadline.
+  A. submitting
+  B. submitted
+  C. submit
+  D. to submit
+STORED ANSWER: to submit
+EXPLANATION: “Remember + to-infinitive” means not to forget a future or intended action. This differs from “remember submitting,” which refers to recalling an action already performed.
+---
+ID 90836 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: I regret _____ you that your application has been rejected.
+  A. informing
+  B. to inform
+  C. informed
+  D. inform
+STORED ANSWER: to inform
+EXPLANATION: “Regret + to-infinitive” is used when announcing unwelcome information. “Regret informing” would refer to feeling sorry about having informed someone.
+---
+ID 90837 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: He stopped _____ because the doctor advised him to do so.
+  A. to smoke
+  B. smoke
+  C. smoking
+  D. smoked
+STORED ANSWER: smoking
+EXPLANATION: “Stop + gerund” means to cease an activity. “Stop to smoke” means to stop another activity in order to smoke.
+---
+ID 90838 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: He stopped _____ a cup of tea on his way to work.
+  A. to have
+  B. having
+  C. had
+  D. have
+STORED ANSWER: to have
+EXPLANATION: “Stop + to-infinitive” expresses the purpose for stopping another activity. Here, he stopped his journey in order to have tea.
+---
+ID 90839 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: She went on _____ about her achievements for an hour.
+  A. to speak
+  B. speak
+  C. spoke
+  D. speaking
+STORED ANSWER: speaking
+EXPLANATION: “Go on + gerund” means to continue the same activity. By contrast, “go on to speak” can mean proceeding to another action or topic.
+---
+ID 90840 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: After discussing the proposal, the committee proceeded _____ the final report.
+  A. preparing
+  B. to prepare
+  C. prepare
+  D. prepared
+STORED ANSWER: to prepare
+EXPLANATION: “Proceed” is normally followed by a to-infinitive when it means to move on to the next action. Here, preparing the report is the next step.
+---
+ID 90841 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: He succeeded _____ the examination despite several difficulties.
+  A. to pass
+  B. pass
+  C. in passing
+  D. for passing
+STORED ANSWER: in passing
+EXPLANATION: The standard construction is “succeed in + gerund.” Example: “She succeeded in securing the position.”
+---
+ID 90842 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: She insisted _____ the bill herself.
+  A. on paying
+  B. to pay
+  C. pay
+  D. for paying
+STORED ANSWER: on paying
+EXPLANATION: “Insist on” is followed by a noun or gerund. Use “insisted on paying,” not “insisted to pay.”
+---
+ID 90843 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: He apologized _____ the meeting late.
+  A. to attend
+  B. attend
+  C. for attend
+  D. for attending
+STORED ANSWER: for attending
+EXPLANATION: “Apologize for” is followed by a noun or gerund when explaining the reason for an apology. “Apologized for attending late” refers to apologizing for the act of arriving late, though “apologized for arriving late” is more natural.
+---
+ID 90844 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: She is capable _____ complex financial problems.
+  A. to solve
+  B. of solving
+  C. solve
+  D. for solving
+STORED ANSWER: of solving
+EXPLANATION: “Capable of” is followed by a noun or gerund. The correct structure is “capable of solving.”
+---
+ID 90845 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: There is no point _____ over a mistake that cannot be changed.
+  A. to worry
+  B. worry
+  C. worrying
+  D. worried
+STORED ANSWER: worrying
+EXPLANATION: The expression “there is no point” is followed by a gerund. It means that an action is useless or serves no practical purpose.
+---
+ID 90846 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: It is worth _____ this proposal carefully.
+  A. considering
+  B. to consider
+  C. consider
+  D. considered
+STORED ANSWER: considering
+EXPLANATION: “Worth” is followed by a gerund in this construction. Say “worth considering,” not “worth to consider.”
+---
+ID 90847 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: He left without _____ goodbye to anyone.
+  A. say
+  B. to say
+  C. said
+  D. saying
+STORED ANSWER: saying
+EXPLANATION: “Without” is a preposition and therefore takes a noun or gerund. “Without saying goodbye” is the correct phrase.
+---
+ID 90848 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Instead of _____ the problem, he blamed others.
+  A. to solve
+  B. solving
+  C. solved
+  D. solve
+STORED ANSWER: solving
+EXPLANATION: “Instead of” is a prepositional expression followed by a noun or gerund. It introduces an alternative action.
+---
+ID 90849 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: He was accused _____ confidential documents.
+  A. to leak
+  B. leak
+  C. of leaking
+  D. for leaking
+STORED ANSWER: of leaking
+EXPLANATION: The standard construction is “accuse someone of doing something.” Because the person receives the accusation, the passive form is “was accused of leaking.”
+---
+ID 90850 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: She devoted her life _____ the poor.
+  A. to helping
+  B. help
+  C. for help
+  D. to help
+STORED ANSWER: to helping
+EXPLANATION: “Devote oneself or one's life to” takes a noun or gerund. Here, to is a preposition, so “helping” is required.
+---
+ID 90851 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: He objected _____ the proposal without proper discussion.
+  A. to reject
+  B. reject
+  C. for rejecting
+  D. to rejecting
+STORED ANSWER: to rejecting
+EXPLANATION: “Object to” takes a noun or gerund. The to is a preposition, making “rejecting” correct.
+---
+ID 90852 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: She is looking forward to _____ from the bank.
+  A. hear
+  B. hearing
+  C. heard
+  D. have heard
+STORED ANSWER: hearing
+EXPLANATION: “Look forward to” is followed by a gerund. The phrase expresses anticipation, not an action already completed.
+---
+ID 90853 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: The candidate was prevented _____ the examination.
+  A. to take
+  B. for taking
+  C. from taking
+  D. to taking
+STORED ANSWER: from taking
+EXPLANATION: The correct passive construction is “prevented from + gerund.” For example, “He was prevented from entering the room.”
+---
+ID 90854 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: He has difficulty _____ technical instructions.
+  A. understanding
+  B. to understand
+  C. understand
+  D. understood
+STORED ANSWER: understanding
+EXPLANATION: “Have difficulty” is commonly followed by a gerund. The phrase describes an action that is difficult for someone to perform.
+---
+ID 90855 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: She is busy _____ the annual report.
+  A. to prepare
+  B. prepare
+  C. prepared
+  D. preparing
+STORED ANSWER: preparing
+EXPLANATION: “Busy” can be followed by a gerund to describe the activity occupying someone. “She is busy preparing the annual report” is the natural construction.
+---
+ID 90856 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: It is no use _____ with someone who refuses to listen.
+  A. to argue
+  B. arguing
+  C. argued
+  D. argue
+STORED ANSWER: arguing
+EXPLANATION: “It is no use” is followed by a gerund. It means that the action is unlikely to produce a useful result.
+---
+ID 90857 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: He was punished for _____ the examination rules.
+  A. to violate
+  B. violate
+  C. violating
+  D. violated
+STORED ANSWER: violating
+EXPLANATION: The preposition “for” takes a gerund here, explaining the reason for the punishment. The correct phrase is “punished for violating.”
+---
+ID 90858 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: She thanked me for _____ her with the application.
+  A. helping
+  B. to help
+  C. help
+  D. helped
+STORED ANSWER: helping
+EXPLANATION: After the preposition “for,” use the gerund “helping.” The expression “thank someone for doing something” identifies the reason for gratitude.
+---
+ID 90859 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: He is tired of _____ the same complaint every day.
+  A. hear
+  B. to hear
+  C. heard
+  D. hearing
+STORED ANSWER: hearing
+EXPLANATION: “Tired of” is followed by a noun or gerund. Here, “hearing” refers to the repeated experience that annoys him.
+---
+ID 90860 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: The officer was charged _____ accepting a bribe.
+  A. for
+  B. with
+  C. of
+  D. by
+STORED ANSWER: with
+EXPLANATION: The standard expression is “charged with + noun or gerund.” Therefore, “charged with accepting a bribe” is correct.
+---
+ID 90861 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: He abstained _____ alcohol during the treatment.
+  A. to consume
+  B. consuming
+  C. from consuming
+  D. for consuming
+STORED ANSWER: from consuming
+EXPLANATION: “Abstain from” means to deliberately avoid something. The preposition “from” is followed by the gerund “consuming.”
+---
+ID 90862 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: She is used to _____ under pressure.
+  A. working
+  B. work
+  C. worked
+  D. have worked
+STORED ANSWER: working
+EXPLANATION: “Be used to” means to be accustomed to and is followed by a noun or gerund. Compare “used to work,” which describes a past habit.
+---
+ID 90863 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: He prevented the child _____ into the street.
+  A. to run
+  B. run
+  C. for running
+  D. from running
+STORED ANSWER: from running
+EXPLANATION: The usual structure is “prevent someone from doing something.” The preposition “from” takes the gerund “running.”
+---
+ID 90864 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: There is no harm _____ the matter with the supervisor.
+  A. to discuss
+  B. in discussing
+  C. discuss
+  D. discussed
+STORED ANSWER: in discussing
+EXPLANATION: “There is no harm in doing something” is a standard expression. The preposition “in” is followed by the gerund “discussing.”
+---
+ID 90865 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: He was on the verge of _____ his temper.
+  A. lose
+  B. to lose
+  C. losing
+  D. lost
+STORED ANSWER: losing
+EXPLANATION: “On the verge of” means very close to doing something and is followed by a noun or gerund. Therefore, “on the verge of losing” is correct.
+---
+ID 90866 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: He decided _____ a new job.
+  A. seeking
+  B. to seek
+  C. seek
+  D. sought
+STORED ANSWER: to seek
+EXPLANATION: “Decide” is normally followed by a to-infinitive. Remember “decide to do,” but “consider doing.”
+---
+ID 90867 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: She enjoys _____ classical music in the evening.
+  A. to listen
+  B. listened
+  C. listening to
+  D. listen
+STORED ANSWER: listening to
+EXPLANATION: “Enjoy” takes a gerund. The verb “listen” requires the preposition “to” before the thing being heard.
+---
+ID 90868 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: I cannot afford _____ a new car at present.
+  A. to buy
+  B. buying
+  C. bought
+  D. buy
+STORED ANSWER: to buy
+EXPLANATION: “Afford” is normally followed by a to-infinitive. The construction is “afford to do something.”
+---
+ID 90869 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: They agreed _____ the terms of the contract.
+  A. accepting
+  B. accept
+  C. accepted
+  D. to accept
+STORED ANSWER: to accept
+EXPLANATION: “Agree” is followed by a to-infinitive when expressing consent or willingness. Thus, “agreed to accept” is correct.
+---
+ID 90870 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: He gave up _____ after several unsuccessful attempts.
+  A. to try
+  B. trying
+  C. tried
+  D. try
+STORED ANSWER: trying
+EXPLANATION: “Give up” is a phrasal verb followed by a gerund. It means to stop attempting something.
+---
+ID 90871 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: The teacher encouraged us _____ independently.
+  A. thinking
+  B. think
+  C. to think
+  D. thought
+STORED ANSWER: to think
+EXPLANATION: “Encourage someone to do something” requires an object followed by a to-infinitive. The correct pattern is “encouraged us to think.”
+---
+ID 90872 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: She avoided _____ a direct answer.
+  A. giving
+  B. to give
+  C. gave
+  D. give
+STORED ANSWER: giving
+EXPLANATION: “Avoid” takes a gerund. It means deliberately keeping away from an action or situation.
+---
+ID 90873 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: He promised _____ the payment by Friday.
+  A. making
+  B. make
+  C. made
+  D. to make
+STORED ANSWER: to make
+EXPLANATION: “Promise” is followed by a to-infinitive when expressing a commitment. “Promised to make the payment” is correct.
+---
+ID 90874 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: I would prefer _____ at home tonight rather than go out.
+  A. staying
+  B. to stay
+  C. stayed
+  D. stay
+STORED ANSWER: to stay
+EXPLANATION: “Would prefer” commonly takes a to-infinitive. The construction “prefer to stay rather than go out” expresses a choice between alternatives.
+---
+ID 90875 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: She suggested that we _____ early.
+  A. leaving
+  B. to leave
+  C. leave
+  D. left
+STORED ANSWER: leave
+EXPLANATION: In a that-clause after “suggest” meaning recommend, the base form is commonly used in formal English. “Suggested that we leave” is correct; “suggested us to leave” is not the standard construction.
+---
+ID 90876 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: He is considering _____ abroad for higher studies.
+  A. studying
+  B. to study
+  C. study
+  D. studied
+STORED ANSWER: studying
+EXPLANATION: “Consider” takes a gerund when it means to think about a possibility. The correct phrase is “considering studying abroad.”
+---
+ID 90877 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: The officer refused _____ the confidential file.
+  A. opening
+  B. open
+  C. opened
+  D. to open
+STORED ANSWER: to open
+EXPLANATION: “Refuse” takes a to-infinitive. It means to decline to do something.
+---
+ID 90878 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: He stopped _____ when the manager entered the room.
+  A. to talk
+  B. talking
+  C. talked
+  D. talk
+STORED ANSWER: talking
+EXPLANATION: “Stop + gerund” means to cease the activity. Here, he ceased talking when the manager entered.
+---
+ID 90879 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: He stopped _____ to the receptionist on his way out.
+  A. talking
+  B. talked
+  C. to talk
+  D. talk
+STORED ANSWER: to talk
+EXPLANATION: “Stop + to-infinitive” means to interrupt another activity for a particular purpose. He stopped what he was doing in order to speak to the receptionist.
+---
+ID 90880 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: She regrets _____ the confidential information to the press.
+  A. revealing
+  B. to reveal
+  C. reveal
+  D. revealed
+STORED ANSWER: revealing
+EXPLANATION: “Regret + gerund” expresses sorrow about an action already performed. “Regret to inform” is used when announcing unwelcome news.
+---
+ID 90881 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: I regret _____ you that the position has been filled.
+  A. informing
+  B. informed
+  C. inform
+  D. to inform
+STORED ANSWER: to inform
+EXPLANATION: “Regret + to-infinitive” is used for an unpleasant announcement. The speaker regrets having to give the information.
+---
+ID 90882 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: He attempted _____ the problem without assistance.
+  A. solving
+  B. to solve
+  C. solve
+  D. solved
+STORED ANSWER: to solve
+EXPLANATION: “Attempt” is normally followed by a to-infinitive. “Attempt to solve” means to try to find a solution.
+---
+ID 90883 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: The child denied _____ the vase.
+  A. to break
+  B. break
+  C. breaking
+  D. broke
+STORED ANSWER: breaking
+EXPLANATION: “Deny” is followed by a gerund when rejecting an allegation. “Denied breaking the vase” is the correct construction.
+---
+ID 90884 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: She learned _____ a computer at an early age.
+  A. to operate
+  B. operating
+  C. operate
+  D. operated
+STORED ANSWER: to operate
+EXPLANATION: “Learn” is commonly followed by a to-infinitive to describe acquiring a skill. The sentence means that she acquired the ability to operate a computer.
+---
+ID 90885 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: He postponed _____ his resignation until the matter was settled.
+  A. to submit
+  B. submit
+  C. submitted
+  D. submitting
+STORED ANSWER: submitting
+EXPLANATION: “Postpone” requires a gerund. Use “postpone doing something,” not “postpone to do something.”
+---
+ID 90886 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: She appears _____ the answer already.
+  A. knowing
+  B. to know
+  C. know
+  D. known
+STORED ANSWER: to know
+EXPLANATION: “Appear” can be followed by a to-infinitive to express an impression or apparent fact. “Appears to know” is correct.
+---
+ID 90887 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: He admitted _____ the wrong calculation.
+  A. to make
+  B. make
+  C. making
+  D. made
+STORED ANSWER: making
+EXPLANATION: “Admit” takes a gerund. It indicates acknowledgement of an action or mistake.
+---
+ID 90888 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: The committee decided _____ the proposal further.
+  A. to examine
+  B. examining
+  C. examine
+  D. examined
+STORED ANSWER: to examine
+EXPLANATION: “Decide” takes a to-infinitive. The phrase “decided to examine” expresses a deliberate choice.
+---
+ID 90889 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: He kept _____ until he found a solution.
+  A. to experiment
+  B. experimented
+  C. experiment
+  D. experimenting
+STORED ANSWER: experimenting
+EXPLANATION: “Keep + gerund” means to continue doing something. “Kept experimenting” indicates repeated or sustained attempts.
+---
+ID 90890 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: She hopes _____ the scholarship this year.
+  A. receiving
+  B. to receive
+  C. receive
+  D. received
+STORED ANSWER: to receive
+EXPLANATION: “Hope” is normally followed by a to-infinitive when expressing a desired future event. The correct form is “hopes to receive.”
+---
+ID 90891 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Choose the correct participle: “The _____ news shocked everyone.”
+  A. astonishing
+  B. astonished
+  C. astonish
+  D. astonishment
+STORED ANSWER: astonishing
+EXPLANATION: “Astonishing” describes something that causes astonishment. “Astonished” generally describes the feeling of the person experiencing it.
+---
+ID 90892 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: The audience looked _____ after the confusing announcement.
+  A. confusing
+  B. confuse
+  C. confused
+  D. confusion
+STORED ANSWER: confused
+EXPLANATION: “Confused” describes how the audience felt. The -ed participle commonly expresses the affected person's state.
+---
+ID 90893 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Choose the correct word: “The film was so _____ that I watched it twice.”
+  A. bored
+  B. boring
+  C. bore
+  D. boredom
+STORED ANSWER: boring
+EXPLANATION: “Boring” describes something that causes boredom, whereas “bored” describes the person experiencing it. The film was boring; the viewer was bored.
+---
+ID 90894 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: The _____ leaves covered the garden path.
+  A. falling
+  B. fallen down
+  C. fall
+  D. fallen
+STORED ANSWER: fallen
+EXPLANATION: “Fallen” is a past participle functioning adjectivally. It describes leaves that have already fallen.
+---
+ID 90895 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Identify the correct sentence.
+  A. Having completed the task, she submitted the report.
+  B. Having complete the task, she submitted the report.
+  C. Having completing the task, she submitted the report.
+  D. Having been complete the task, she submitted the report.
+STORED ANSWER: Having completed the task, she submitted the report.
+EXPLANATION: The perfect participle is formed as “having + past participle.” It indicates that the task was completed before the report was submitted.
+---
+ID 90896 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: The man _____ beside the window is our new accountant.
+  A. sat
+  B. sits
+  C. sitting
+  D. to sit
+STORED ANSWER: sitting
+EXPLANATION: “Sitting beside the window” is a participial phrase modifying “man.” The present participle identifies which man is being discussed.
+---
+ID 90897 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: The documents _____ yesterday are on my desk.
+  A. submitting
+  B. submitted
+  C. submit
+  D. to submitting
+STORED ANSWER: submitted
+EXPLANATION: “Submitted” is a past participle modifying “documents.” The documents received the action of being submitted.
+---
+ID 90898 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: _____ by the sudden noise, the horse ran away.
+  A. Frightening
+  B. Having frighten
+  C. Frighten
+  D. Frightened
+STORED ANSWER: Frightened
+EXPLANATION: The past participle “frightened” expresses the condition caused by the noise. It correctly modifies the horse, which experienced the fright.
+---
+ID 90899 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: The teacher found the explanation _____ .
+  A. confusing
+  B. confused
+  C. confuse
+  D. confusion
+STORED ANSWER: confusing
+EXPLANATION: “Confusing” describes the explanation because it causes confusion. The teacher might feel “confused” as a result.
+---
+ID 90900 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: The _____ passengers waited patiently for the delayed train.
+  A. exhaust
+  B. exhausting
+  C. exhausted
+  D. exhaustively
+STORED ANSWER: exhausted
+EXPLANATION: “Exhausted” describes the passengers' condition. “Exhausting” would describe something that causes fatigue, such as an exhausting journey.
+---
+ID 90901 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Choose the correct participle: “The bridge _____ across the river is a remarkable structure.”
+  A. building
+  B. built
+  C. build
+  D. builds
+STORED ANSWER: built
+EXPLANATION: “Built” is the past participle of “build” and modifies “bridge.” The bridge is the thing that was constructed.
+---
+ID 90902 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: _____ the instructions carefully, he began the experiment.
+  A. Read
+  B. Reads
+  C. Having reading
+  D. Having read
+STORED ANSWER: Having read
+EXPLANATION: “Having read” is a perfect participial phrase. It shows that reading the instructions was completed before the experiment began.
+---
+ID 90903 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: The child was frightened by the _____ thunder.
+  A. deafening
+  B. deafened
+  C. deafen
+  D. deafness
+STORED ANSWER: deafening
+EXPLANATION: “Deafening” describes thunder that produces an extremely loud sound. The participle expresses the effect the sound can have.
+---
+ID 90904 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: The problem _____ by the committee remains unresolved.
+  A. discussing
+  B. discuss
+  C. discussed
+  D. discusses
+STORED ANSWER: discussed
+EXPLANATION: “Discussed by the committee” is a reduced passive relative clause: “the problem that was discussed by the committee.” The past participle modifies “problem.”
+---
+ID 90905 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: The woman _____ the presentation is the chief analyst.
+  A. delivered
+  B. delivering
+  C. deliver
+  D. to delivered
+STORED ANSWER: delivering
+EXPLANATION: “Delivering the presentation” identifies the woman by the action she is performing. The present participle is active in meaning.
+---
+ID 90906 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: The letter _____ in red ink was difficult to read.
+  A. writing
+  B. wrote
+  C. write
+  D. written
+STORED ANSWER: written
+EXPLANATION: “Written in red ink” is a participial phrase modifying “letter.” The letter receives the action, so the past participle is appropriate.
+---
+ID 90907 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Choose the correct sentence.
+  A. The stolen bicycle was recovered by the police.
+  B. The stealing bicycle was recovered by the police.
+  C. The stole bicycle was recovered by the police.
+  D. The steal bicycle was recovered by the police.
+STORED ANSWER: The stolen bicycle was recovered by the police.
+EXPLANATION: “Stolen” is the past participle of “steal” and functions as an adjective. The correct forms are “steal–stole–stolen.”
+---
+ID 90908 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: The speech was so _____ that the audience gave a standing ovation.
+  A. inspired
+  B. inspiringly
+  C. inspiring
+  D. inspire
+STORED ANSWER: inspiring
+EXPLANATION: “Inspiring” describes something that produces enthusiasm or admiration. “Inspired” would describe the emotional state of the audience.
+---
+ID 90909 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: The _____ child refused to eat the unfamiliar food.
+  A. frightening
+  B. frightened
+  C. frighten
+  D. fright
+STORED ANSWER: frightened
+EXPLANATION: “Frightened” describes the child's state of fear. The present participle “frightening” would describe something that causes fear.
+---
+ID 90910 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: The goods _____ from the warehouse were later recovered.
+  A. stealing
+  B. stole
+  C. steal
+  D. stolen
+STORED ANSWER: stolen
+EXPLANATION: “Stolen from the warehouse” is a reduced passive relative clause. The goods received the action of being stolen.
+---
+ID 90911 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Which sentence contains a present participle in a progressive tense?
+  A. They are discussing the proposal.
+  B. Discussing the proposal is useful.
+  C. The discussing committee met yesterday.
+  D. They avoided discussing the proposal.
+STORED ANSWER: They are discussing the proposal.
+EXPLANATION: “Are discussing” forms the present progressive tense. In B and D, “discussing” is a gerund; in C, it is not the natural choice for the intended adjectival meaning.
+---
+ID 90912 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: The _____ audience listened in silence.
+  A. fascinate
+  B. fascinating
+  C. fascinated
+  D. fascination
+STORED ANSWER: fascinated
+EXPLANATION: “Fascinated” describes the audience's state of interest. The performance or speaker might be described as “fascinating.”
+---
+ID 90913 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: The road _____ by the flood has been repaired.
+  A. damaging
+  B. damaged
+  C. damage
+  D. damages
+STORED ANSWER: damaged
+EXPLANATION: “Damaged by the flood” modifies “road.” The road was affected by the flood, so the past participle is used.
+---
+ID 90914 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: The boy came home _____ with mud.
+  A. covering
+  B. cover
+  C. to cover
+  D. covered
+STORED ANSWER: covered
+EXPLANATION: “Covered with mud” describes the boy's condition on arrival. The past participle functions as a subject complement.
+---
+ID 90915 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: The _____ sun disappeared behind the hills.
+  A. setting
+  B. setted
+  C. set
+  D. to set
+STORED ANSWER: setting
+EXPLANATION: “Setting” is a present participle describing the sun as it was going down. It has active meaning because the sun is undergoing the action of setting.
+---
+ID 90916 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Choose the sentence with the correct participial construction.
+  A. Walking along the road, the rain began to fall.
+  B. Walking along the road, I saw a fallen tree.
+  C. Walking along the road, the shops looked attractive.
+  D. Walking along the road, the sky became dark.
+STORED ANSWER: Walking along the road, I saw a fallen tree.
+EXPLANATION: The implied subject of “Walking along the road” is “I,” the subject of the main clause. In the other options, the introductory phrase appears to modify an inanimate subject that cannot perform the walking.
+---
+ID 90917 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: _____ all the necessary documents, the applicant submitted the form.
+  A. Having collected
+  B. Collecting having
+  C. Have collected
+  D. Having collect
+STORED ANSWER: Having collected
+EXPLANATION: “Having collected” is the perfect participle, formed with “having + past participle.” It indicates prior completion of the collection process.
+---
+ID 90918 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: The teacher entered the room, _____ the students.
+  A. surprise
+  B. surprised
+  C. surprising
+  D. to surprise
+STORED ANSWER: surprising
+EXPLANATION: “Surprising the students” is a participial phrase describing the effect of the teacher's entrance. The present participle has active, cause-related meaning.
+---
+ID 90919 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: _____ by the heavy workload, the officer requested assistance.
+  A. Overwhelming
+  B. Overwhelmed
+  C. Overwhelm
+  D. Overwhelms
+STORED ANSWER: Overwhelmed
+EXPLANATION: The officer experienced the effect of the workload, so the past participle “overwhelmed” is appropriate. It describes the officer's condition.
+---
+ID 90920 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Choose the sentence that avoids a dangling participle.
+  A. After finishing the report, the computer was switched off.
+  B. Having crossed the road, the traffic light changed.
+  C. While reading the book, the telephone rang.
+  D. After finishing the report, Rafi switched off the computer.
+STORED ANSWER: After finishing the report, Rafi switched off the computer.
+EXPLANATION: Rafi is both the person who finished the report and the subject of the main clause. This makes the relationship between the participial phrase and the subject clear.
+---
+ID 90921 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: _____ the warning signs, the driver continued at high speed.
+  A. Ignoring
+  B. Ignored
+  C. To ignore
+  D. Having ignore
+STORED ANSWER: Ignoring
+EXPLANATION: “Ignoring the warning signs” describes the driver's simultaneous action. The subject of the participial phrase is the driver.
+---
+ID 90922 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: The documents, _____ by the director, were distributed to all departments.
+  A. signing
+  B. sign
+  C. signed
+  D. to sign
+STORED ANSWER: signed
+EXPLANATION: “Signed by the director” is a passive participial phrase modifying “documents.” The documents received the action of being signed.
+---
+ID 90923 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Choose the correct sentence.
+  A. Having been complete the work, she left.
+  B. Having completed the work, she left.
+  C. Having completing the work, she left.
+  D. Have completed the work, she left.
+STORED ANSWER: Having completed the work, she left.
+EXPLANATION: The perfect participle requires “having + past participle.” “Completed” is the past participle of “complete.”
+---
+ID 90924 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: _____ for several hours, the hikers finally reached the village.
+  A. Walked
+  B. Having walk
+  C. Having walking
+  D. Having walked
+STORED ANSWER: Having walked
+EXPLANATION: The perfect participle expresses an action completed before the hikers reached the village. “Having walked” is the correct form.
+---
+ID 90925 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: The man _____ near the entrance is waiting for the manager.
+  A. standing
+  B. stood
+  C. stand
+  D. to standing
+STORED ANSWER: standing
+EXPLANATION: “Standing near the entrance” modifies “man.” It can be understood as a reduced relative clause: “the man who is standing near the entrance.”
+---
+ID 90926 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: _____ the evidence carefully, the judge delivered the verdict.
+  A. Examined
+  B. Examine
+  C. Having examined
+  D. Having examining
+STORED ANSWER: Having examined
+EXPLANATION: “Having examined” shows that the judge examined the evidence before delivering the verdict. It is a perfect participial construction.
+---
+ID 90927 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Which sentence contains an incorrectly placed participial phrase?
+  A. Exhausted by the journey, the travellers went to bed.
+  B. Having missed the bus, the meeting was delayed.
+  C. Surprised by the result, she remained silent.
+  D. Feeling unwell, he left the office early.
+STORED ANSWER: Having missed the bus, the meeting was delayed.
+EXPLANATION: The sentence incorrectly implies that the meeting missed the bus. A correct version is “Having missed the bus, he arrived late for the meeting.”
+---
+ID 90928 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: The proposal _____ by the committee received unanimous approval.
+  A. preparing
+  B. prepare
+  C. prepares
+  D. prepared
+STORED ANSWER: prepared
+EXPLANATION: “Prepared by the committee” is a reduced passive relative clause. The past participle modifies “proposal.”
+---
+ID 90929 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: _____ the final instructions, the candidates began writing.
+  A. Having received
+  B. Having receive
+  C. Received having
+  D. To receiving
+STORED ANSWER: Having received
+EXPLANATION: “Having received” indicates that receiving the instructions occurred before writing began. The perfect participle is useful for showing the sequence of actions.
+---
+ID 90930 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Choose the sentence with the correct use of a participle.
+  A. Being a rainy day, we stayed indoors.
+  B. Being tired, the journey was cancelled.
+  C. Being tired, we decided to rest.
+  D. Tired the journey, we rested.
+STORED ANSWER: Being tired, we decided to rest.
+EXPLANATION: “Being tired” correctly refers to “we,” the subject of the main clause. In A, the intended subject is “it,” not “we,” so the sentence would need restructuring.
+---
+ID 90931 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: The proposal was rejected, _____ considerable disappointment among the staff.
+  A. caused
+  B. causing
+  C. cause
+  D. to causing
+STORED ANSWER: causing
+EXPLANATION: The participle “causing” describes the result of the rejection. A present participial phrase can express a consequence of the main clause.
+---
+ID 90932 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: The manager entered the office, _____ by two assistants.
+  A. accompanying
+  B. accompany
+  C. to accompany
+  D. accompanied
+STORED ANSWER: accompanied
+EXPLANATION: “Accompanied by two assistants” is a passive participial phrase. The manager was accompanied by the assistants.
+---
+ID 90933 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: _____ the deadline, the team worked late into the night.
+  A. Approaching
+  B. Approached
+  C. To approaching
+  D. Having approach
+STORED ANSWER: Approaching
+EXPLANATION: “Approaching the deadline” describes the situation as the deadline drew near. The participle has active meaning and establishes the context for the team's action.
+---
+ID 90934 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: The speech _____ by the minister was widely reported.
+  A. delivering
+  B. deliver
+  C. delivered
+  D. to delivering
+STORED ANSWER: delivered
+EXPLANATION: “Delivered by the minister” modifies “speech.” The speech was delivered, so the past participle is required.
+---
+ID 90935 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: _____ the truth, he apologised immediately.
+  A. Realised
+  B. Realising
+  C. Realise
+  D. To realised
+STORED ANSWER: Realising
+EXPLANATION: “Realising the truth” describes the circumstance accompanying the apology. The same subject, “he,” performs both actions.
+---
+ID 90936 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Which sentence contains a perfect passive participle?
+  A. Having completed the work, he left.
+  B. Completing the work, he left.
+  C. Being completed, the work was submitted.
+  D. Having been warned, he acted cautiously.
+STORED ANSWER: Having been warned, he acted cautiously.
+EXPLANATION: “Having been warned” follows the pattern “having been + past participle,” which expresses a completed passive action. The warning occurred before the cautious action.
+---
+ID 90937 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: _____ in simple language, the report was easy to understand.
+  A. Written
+  B. Writing
+  C. Wrote
+  D. Write
+STORED ANSWER: Written
+EXPLANATION: “Written in simple language” modifies “report.” Because the report receives the action of writing, the past participle is correct.
+---
+ID 90938 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: The child sat quietly, _____ with a toy.
+  A. occupied
+  B. occupy
+  C. occupying
+  D. to occupy
+STORED ANSWER: occupying
+EXPLANATION: “Occupying himself with a toy” would clearly express the intended meaning. In the given sentence, “occupying with a toy” is incomplete or unnatural because the reflexive object is omitted; the better wording is “The child sat quietly, occupied with a toy.”
+---
+ID 90939 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: _____ by the unexpected question, the candidate paused briefly.
+  A. Confusing
+  B. Confused
+  C. Confuse
+  D. Confusion
+STORED ANSWER: Confused
+EXPLANATION: The candidate was affected by the question and therefore felt confused. The past participle correctly describes the candidate's state.
+---
+ID 90940 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Which sentence correctly uses a participle to express a reason?
+  A. Being a heavy rain, the match was cancelled.
+  B. The match being heavy rain, cancelled.
+  C. It being raining heavily, the match cancelled.
+  D. Being exhausted, the athlete withdrew from the race.
+STORED ANSWER: Being exhausted, the athlete withdrew from the race.
+EXPLANATION: “Being exhausted” provides the reason for the athlete's withdrawal. Its understood subject is the athlete, matching the main clause.
+---
+ID 90941 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Choose the correct sentence.
+  A. I appreciate you to help me.
+  B. I appreciate your helping me.
+  C. I appreciate you helped me.
+  D. I appreciate your to help me.
+STORED ANSWER: I appreciate your helping me.
+EXPLANATION: A possessive determiner such as “your” can precede a gerund when the action is treated as a noun-like activity. “I appreciate you helping me” is also common in contemporary English.
+---
+ID 90942 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: There is little chance of _____ the deadline without extra staff.
+  A. meet
+  B. to meet
+  C. meeting
+  D. met
+STORED ANSWER: meeting
+EXPLANATION: The preposition “of” requires a noun or gerund. Thus, “chance of meeting the deadline” is correct.
+---
+ID 90943 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: I remember _____ the door before leaving the office.
+  A. locking
+  B. to lock
+  C. lock
+  D. locked
+STORED ANSWER: locking
+EXPLANATION: “Remember + gerund” refers to recalling an action that happened in the past. The sentence means that I recall locking the door.
+---
+ID 90944 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: He forgot _____ the electricity before leaving home.
+  A. switching off
+  B. switched off
+  C. switch off
+  D. to switch off
+STORED ANSWER: to switch off
+EXPLANATION: “Forget + to-infinitive” means fail to remember to perform an action. “Forget switching off” would refer to forgetting the memory of an action already performed.
+---
+ID 90945 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: The accused denied _____ present at the scene.
+  A. to be
+  B. being
+  C. be
+  D. been
+STORED ANSWER: being
+EXPLANATION: “Deny” takes a gerund, including the gerund “being.” The sentence rejects the allegation that the accused was present.
+---
+ID 90946 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: He resented _____ as an inexperienced employee.
+  A. to treat
+  B. treat
+  C. being treated
+  D. treated
+STORED ANSWER: being treated
+EXPLANATION: The passive gerund is required because the subject receives the treatment. “Resented being treated” is the correct construction.
+---
+ID 90947 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: It is useless _____ with someone who will not listen.
+  A. arguing
+  B. to arguing
+  C. argued
+  D. argue
+STORED ANSWER: arguing
+EXPLANATION: “It is useless” is commonly followed by a gerund. The expression indicates that an action will not achieve the desired result.
+---
+ID 90948 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: He was busy _____ the financial statements when I arrived.
+  A. to check
+  B. checked
+  C. check
+  D. checking
+STORED ANSWER: checking
+EXPLANATION: “Busy” can be followed by a gerund to identify an ongoing activity. “Busy checking” is the correct expression.
+---
+ID 90949 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: The minister was accused of _____ misleading information.
+  A. to provide
+  B. providing
+  C. provide
+  D. provided
+STORED ANSWER: providing
+EXPLANATION: The construction “accused of” takes a noun or gerund. “Providing” identifies the alleged action.
+---
+ID 90950 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: She has no objection to _____ the proposal again.
+  A. consider
+  B. to consider
+  C. considering
+  D. considered
+STORED ANSWER: considering
+EXPLANATION: In “objection to,” to is a preposition, so it must be followed by a noun or gerund. The correct expression is “no objection to considering.”
+---
+ID 90951 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Choose the correct sentence.
+  A. He is worth listening to.
+  B. He is worth to listen to.
+  C. He is worth listen to.
+  D. He is worth listened to.
+STORED ANSWER: He is worth listening to.
+EXPLANATION: “Worth” is followed by a gerund. The final “to” belongs to the phrasal verb “listen to” and remains at the end of the sentence.
+---
+ID 90952 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: He spent two hours _____ the complicated problem.
+  A. to solve
+  B. solve
+  C. solved
+  D. solving
+STORED ANSWER: solving
+EXPLANATION: The construction “spend time + gerund” describes how time is used. Say “spent two hours solving the problem.”
+---
+ID 90953 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: She devoted several months to _____ the research paper.
+  A. write
+  B. writing
+  C. to write
+  D. wrote
+STORED ANSWER: writing
+EXPLANATION: “Devote time to” takes a noun or gerund because to is a preposition. “Devoted several months to writing” is correct.
+---
+ID 90954 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: The officer could not help _____ at the unexpected remark.
+  A. to smile
+  B. smiled
+  C. smiling
+  D. smile
+STORED ANSWER: smiling
+EXPLANATION: “Cannot help + gerund” means cannot avoid doing something. It is commonly used to express an involuntary reaction.
+---
+ID 90955 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: She is considering _____ for the senior officer position.
+  A. applying
+  B. to apply
+  C. applied
+  D. apply
+STORED ANSWER: applying
+EXPLANATION: “Consider” is followed by a gerund when contemplating a possible course of action. The correct form is “considering applying.”
+---
+ID 90956 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: He insisted on _____ the bill despite our objections.
+  A. to pay
+  B. pay
+  C. paid
+  D. paying
+STORED ANSWER: paying
+EXPLANATION: “Insist on” takes a gerund. Here, “paying” is the activity he was determined to perform.
+---
+ID 90957 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: I am accustomed to _____ long distances for work.
+  A. travel
+  B. travelling
+  C. travelled
+  D. to travel
+STORED ANSWER: travelling
+EXPLANATION: “Be accustomed to” means to be familiar with or used to something. Since to is a preposition, “travelling” is required.
+---
+ID 90958 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: He denied _____ the confidential email.
+  A. to send
+  B. sent
+  C. having sent
+  D. to have sent
+STORED ANSWER: having sent
+EXPLANATION: A perfect gerund, “having + past participle,” can emphasise that an action occurred before the denial. “Denied sending” is also correct, but “having sent” makes the prior completion explicit.
+---
+ID 90959 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: She regrets _____ the opportunity when it was offered.
+  A. missing
+  B. to miss
+  C. miss
+  D. missed
+STORED ANSWER: missing
+EXPLANATION: “Regret + gerund” expresses sorrow about a past action or omission. The speaker feels sorry about missing the opportunity.
+---
+ID 90960 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: He is looking forward to _____ the final result.
+  A. know
+  B. knew
+  C. to know
+  D. knowing
+STORED ANSWER: knowing
+EXPLANATION: “Look forward to” is followed by a gerund because to is a preposition. “Looking forward to knowing” expresses anticipation.
+---
+ID 90961 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Choose the correct sentence.
+  A. I object to be treated unfairly.
+  B. I object to being treated unfairly.
+  C. I object being treated unfairly.
+  D. I object to treated unfairly.
+STORED ANSWER: I object to being treated unfairly.
+EXPLANATION: “Object to” requires a noun or gerund. The passive gerund “being treated” is appropriate because the speaker receives the unfair treatment.
+---
+ID 90962 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: It is pointless _____ about a decision that cannot be changed.
+  A. to complaining
+  B. complained
+  C. complaining
+  D. complain
+STORED ANSWER: complaining
+EXPLANATION: “It is pointless” is commonly followed by a gerund. The expression means that complaining will not change the outcome.
+---
+ID 90963 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: He narrowly escaped _____ by the falling debris.
+  A. being injured
+  B. to be injured
+  C. injured
+  D. to injure
+STORED ANSWER: being injured
+EXPLANATION: “Escape” takes a gerund, and the passive gerund is necessary because the subject would receive the injury. “Escaped being injured” means avoided injury.
+---
+ID 90964 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: She took pride in _____ her duties honestly.
+  A. perform
+  B. to perform
+  C. performed
+  D. performing
+STORED ANSWER: performing
+EXPLANATION: The preposition “in” is followed by a gerund. “Take pride in doing something” means to feel satisfaction about doing it well.
+---
+ID 90965 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: The candidate was disqualified for _____ the examination rules.
+  A. to violate
+  B. violating
+  C. violate
+  D. violated
+STORED ANSWER: violating
+EXPLANATION: The preposition “for” introduces the reason for the disqualification and takes a gerund. “Disqualified for violating” is correct.
+---
+ID 90966 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Identify the gerund in the sentence: “His constant interrupting made the discussion difficult.”
+  A. Constant
+  B. Discussion
+  C. Interrupting
+  D. Difficult
+STORED ANSWER: Interrupting
+EXPLANATION: “Interrupting” functions as a noun-like activity and serves as the head of the subject phrase. It retains the verbal meaning of interrupting someone.
+---
+ID 90967 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Which sentence contains a participle rather than a gerund?
+  A. Reading helps develop concentration.
+  B. She enjoys reading poetry.
+  C. Reading before bed relaxes him.
+  D. The reading student ignored the noise.
+STORED ANSWER: The reading student ignored the noise.
+EXPLANATION: “Reading” modifies “student,” so it is a present participle. In A, B and C, “reading” functions as a gerund.
+---
+ID 90968 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Choose the grammatically correct sentence.
+  A. Having been warned about the danger, he proceeded cautiously.
+  B. Having warned about the danger, he proceeded cautiously.
+  C. Having been warn about the danger, he proceeded cautiously.
+  D. Having warning about the danger, he proceeded cautiously.
+STORED ANSWER: Having been warned about the danger, he proceeded cautiously.
+EXPLANATION: The perfect passive participle is formed with “having been + past participle.” The person received the warning, so the passive form is necessary.
+---
+ID 90969 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Which sentence uses a gerund as the object of a verb?
+  A. The sleeping baby smiled.
+  B. She enjoys swimming every morning.
+  C. The running water is cold.
+  D. The broken window was replaced.
+STORED ANSWER: She enjoys swimming every morning.
+EXPLANATION: “Swimming” is the object of “enjoys.” The other sentences use participles adjectivally.
+---
+ID 90970 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Choose the correct sentence.
+  A. The man, carrying the bags were tired.
+  B. The man carrying the bags are tired.
+  C. The man carrying the bags was tired.
+  D. The man carried the bags being tired.
+STORED ANSWER: The man carrying the bags was tired.
+EXPLANATION: “Carrying the bags” is a participial phrase modifying the singular noun “man.” The main verb must therefore be “was.”
+---
+ID 90971 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Which sentence contains a gerund phrase functioning as a subject?
+  A. Reading books regularly improves vocabulary.
+  B. The reading boy is my cousin.
+  C. The boy is reading a book.
+  D. The book was read yesterday.
+STORED ANSWER: Reading books regularly improves vocabulary.
+EXPLANATION: The entire phrase “Reading books regularly” acts as the subject. “Reading” is the gerund, and “books” is its object.
+---
+ID 90972 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Choose the correct form: “_____ the report, the analyst discovered several errors.”
+  A. Examined
+  B. Having examining
+  C. To examining
+  D. Examining
+STORED ANSWER: Examining
+EXPLANATION: “Examining the report” describes the action during which the analyst discovered errors. The present participle is appropriate because the actions overlap.
+---
+ID 90973 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Which sentence contains a past participle used as an adjective?
+  A. She has written the letter.
+  B. The letter written by her was concise.
+  C. She is writing a letter.
+  D. Writing letters takes time.
+STORED ANSWER: The letter written by her was concise.
+EXPLANATION: “Written by her” modifies “letter” and functions as a participial phrase. In A, “written” is part of the present perfect verb phrase.
+---
+ID 90974 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Identify the incorrect construction.
+  A. He avoided making unnecessary comments.
+  B. She insisted on paying the fee.
+  C. They discussed to change the schedule.
+  D. We look forward to meeting you.
+STORED ANSWER: They discussed to change the schedule.
+EXPLANATION: “Discuss” is followed by a noun or gerund, not normally a to-infinitive. The correct sentence is “They discussed changing the schedule.”
+---
+ID 90975 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Which sentence correctly uses a perfect gerund?
+  A. He denied having taken the money.
+  B. He denied to have taken the money.
+  C. He denied have taken the money.
+  D. He denied having take the money.
+STORED ANSWER: He denied having taken the money.
+EXPLANATION: The perfect gerund follows the structure “having + past participle.” “Having taken” refers to an action that occurred before the denial.
+---
+ID 90976 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Choose the sentence with the correct participial modifier.
+  A. The letter writing by the secretary was lost.
+  B. The letter wrote by the secretary was lost.
+  C. The letter writing by the secretary were lost.
+  D. The letter written by the secretary was lost.
+STORED ANSWER: The letter written by the secretary was lost.
+EXPLANATION: “Written by the secretary” is a passive participial phrase. Since the letter received the action, the past participle “written” is correct.
+---
+ID 90977 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: In which sentence is “walking” a gerund?
+  A. The walking man waved at us.
+  B. Walking every day improves cardiovascular fitness.
+  C. The man was walking slowly.
+  D. Walking along the beach, she found a shell.
+STORED ANSWER: Walking every day improves cardiovascular fitness.
+EXPLANATION: “Walking every day” functions as the subject of the sentence. In A and D, “walking” is a participle; in C, it is part of a progressive verb phrase.
+---
+ID 90978 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Choose the correct sentence.
+  A. Having been complete the assignment, she rested.
+  B. Having completed by the assignment, she rested.
+  C. Having completed the assignment, she rested.
+  D. Having completing the assignment, she rested.
+STORED ANSWER: Having completed the assignment, she rested.
+EXPLANATION: The perfect participle is formed with “having + past participle.” The completed assignment precedes the act of resting.
+---
+ID 90979 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Which sentence contains a dangling participle?
+  A. Having lost his passport, Karim contacted the embassy.
+  B. Covered in snow, the mountain looked magnificent.
+  C. Feeling hungry, the child asked for food.
+  D. Having finished the exam, the answer sheets were collected.
+STORED ANSWER: Having finished the exam, the answer sheets were collected.
+EXPLANATION: The sentence incorrectly suggests that the answer sheets finished the exam. A correct version is “Having finished the exam, the candidates submitted their answer sheets.”
+---
+ID 90980 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Select the correct completion: “He objected to _____ the additional fee.”
+  A. paying
+  B. pay
+  C. to pay
+  D. paid
+STORED ANSWER: paying
+EXPLANATION: In “object to,” to is a preposition and takes a gerund. Therefore, “objected to paying” is correct.
+---
+ID 90981 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Which sentence contains a gerund as the object of a preposition?
+  A. Playing football is enjoyable.
+  B. The playing children were noisy.
+  C. She is interested in learning French.
+  D. She is learning French.
+STORED ANSWER: She is interested in learning French.
+EXPLANATION: “Learning” is the object of the preposition “in.” In A, “playing” is the subject of the sentence, while in B it modifies “children.”
+---
+ID 90982 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Choose the correct participle: “The _____ report revealed serious irregularities.”
+  A. investigating
+  B. investigated
+  C. investigate
+  D. investigative
+STORED ANSWER: investigative
+EXPLANATION: “Investigative” is an adjective meaning concerned with investigation. The question tests the distinction between participles and related adjective forms; “the investigative report” is the natural expression.
+---
+ID 90983 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Which sentence uses the -ing form as part of a continuous tense?
+  A. The crying child needs attention.
+  B. They are preparing for the examination.
+  C. Preparing for the examination requires discipline.
+  D. She enjoys preparing reports.
+STORED ANSWER: They are preparing for the examination.
+EXPLANATION: “Are preparing” is the present progressive verb phrase, formed with “be + present participle.” In C and D, “preparing” is a gerund.
+---
+ID 90984 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Choose the correct sentence.
+  A. I am looking forward to hear from you.
+  B. I am looking forward hear from you.
+  C. I am looking forward to hearing from you.
+  D. I am looking forward to heard from you.
+STORED ANSWER: I am looking forward to hearing from you.
+EXPLANATION: “Look forward to” requires a noun or gerund because to is a preposition. “Hearing” is the correct form.
+---
+ID 90985 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Identify the function of “to travel” in “To travel alone requires courage.”
+  A. Infinitive phrase functioning as the subject
+  B. Gerund functioning as the object
+  C. Present participle modifying a noun
+  D. Past participle forming a passive verb
+STORED ANSWER: Infinitive phrase functioning as the subject
+EXPLANATION: “To travel alone” is a to-infinitive phrase functioning as the subject. Although it names an activity, it is not a gerund because it uses the infinitive form.
+---
+ID 90986 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Choose the correct completion: “The witness claimed _____ the suspect near the bank.”
+  A. seeing
+  B. saw
+  C. seen
+  D. to have seen
+STORED ANSWER: to have seen
+EXPLANATION: “Claim” can be followed by a perfect infinitive to refer to an earlier event. “Claimed to have seen” indicates that the alleged sighting occurred before the claim was made.
+---
+ID 90987 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Which sentence contains a gerund with a direct object?
+  A. The sleeping child was peaceful.
+  B. She enjoys reading historical novels.
+  C. The child is sleeping peacefully.
+  D. The broken glass was removed.
+STORED ANSWER: She enjoys reading historical novels.
+EXPLANATION: “Reading” is a gerund, and “historical novels” is its direct object. Gerunds retain the ability of verbs to take objects.
+---
+ID 90988 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Choose the correct sentence.
+  A. Having been complete the training, he received a certificate.
+  B. Having completing the training, he received a certificate.
+  C. Having completed the training, he received a certificate.
+  D. Having been completing the training, he received a certificate.
+STORED ANSWER: Having completed the training, he received a certificate.
+EXPLANATION: “Having completed” is the perfect participle, showing that the training ended before the certificate was received. The passive form is unnecessary because the subject completed the training.
+---
+ID 90989 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Identify the grammatically correct sentence.
+  A. He is accustomed to working under pressure.
+  B. He is accustomed to work under pressure.
+  C. He is accustomed working under pressure.
+  D. He accustomed to working under pressure.
+STORED ANSWER: He is accustomed to working under pressure.
+EXPLANATION: “Be accustomed to” takes a noun or gerund, and the verb “be” is required in this construction. The correct sentence is “He is accustomed to working under pressure.”
+---
+ID 90990 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source English Grammar · gerunds and participles
+Q: Choose the correct sentence containing both a gerund and a participle.
+  A. Reading books improves vocabulary.
+  B. The broken window needs repair.
+  C. She enjoys reading while travelling by train.
+  D. To read regularly is beneficial.
+STORED ANSWER: She enjoys reading while travelling by train.
+EXPLANATION: “Reading” is a gerund serving as the object of “enjoys,” while “travelling” is a present participle indicating the accompanying circumstance. The sentence tests the distinction between grammatical function and the shared -ing ending.
+---
+ID 90991 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: Each of the candidates / have submitted / the application form / before the deadline.
+  A. Each of the candidates
+  B. have submitted
+  C. the application form before the deadline
+  D. No error
+STORED ANSWER: have submitted
+EXPLANATION: “Each” takes a singular verb. Correct: “Each of the candidates has submitted the application form.”
+---
+ID 90992 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: Neither the manager nor the employees / was willing / to accept responsibility / for the mistake.
+  A. Neither the manager nor the employees
+  B. was willing
+  C. to accept responsibility for the mistake
+  D. No error
+STORED ANSWER: was willing
+EXPLANATION: With “neither…nor,” the verb generally agrees with the nearer subject. “Employees” is plural, so use “were willing.”
+---
+ID 90993 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The quality of these products / have deteriorated / considerably / over the last year.
+  A. The quality of these products
+  B. have deteriorated
+  C. considerably over the last year
+  D. No error
+STORED ANSWER: have deteriorated
+EXPLANATION: The subject is the singular noun “quality,” not the plural noun “products.” Use “has deteriorated.”
+---
+ID 90994 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: One of my closest friends / live / in Chattogram / with his family.
+  A. One of my closest friends
+  B. live
+  C. in Chattogram with his family
+  D. No error
+STORED ANSWER: live
+EXPLANATION: “One” is the head of the subject and requires a singular verb. Use “lives.”
+---
+ID 90995 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The committee / have decided / to postpone the meeting / until next Monday.
+  A. The committee
+  B. have decided
+  C. to postpone the meeting until next Monday
+  D. No error
+STORED ANSWER: have decided
+EXPLANATION: In standard American English, a committee acting as one unit takes a singular verb: “has decided.” British English can use a plural verb when members are considered individually, so the intended variety matters.
+---
+ID 90996 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: Bread and butter / are / my usual breakfast / on working days.
+  A. Bread and butter
+  B. are
+  C. my usual breakfast
+  D. No error
+STORED ANSWER: are
+EXPLANATION: When “bread and butter” refers to one combined meal, a singular verb is appropriate. Use “is.”
+---
+ID 90997 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The captain, along with his players, / are attending / the award ceremony / this evening.
+  A. The captain, along with his players
+  B. are attending
+  C. the award ceremony this evening
+  D. No error
+STORED ANSWER: are attending
+EXPLANATION: “Along with his players” does not change the number of the subject “captain.” Use “is attending.”
+---
+ID 90998 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: Neither of the two proposals / seem / suitable for the current situation / according to the panel.
+  A. Neither of the two proposals
+  B. seem
+  C. suitable for the current situation
+  D. No error
+STORED ANSWER: seem
+EXPLANATION: “Neither” is conventionally treated as singular in formal exam grammar. Use “seems.”
+---
+ID 90999 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The number of applicants / have increased / significantly / this year.
+  A. The number of applicants
+  B. have increased
+  C. significantly this year
+  D. No error
+STORED ANSWER: have increased
+EXPLANATION: “The number of” takes a singular verb because it refers to a total. Use “has increased.”
+---
+ID 91000 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: A number of applicants / has withdrawn / their applications / since yesterday.
+  A. A number of applicants
+  B. has withdrawn
+  C. their applications since yesterday
+  D. No error
+STORED ANSWER: has withdrawn
+EXPLANATION: “A number of” means “many” and takes a plural verb. Use “have withdrawn.”
+---
+ID 91001 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: Mathematics / are considered / an essential subject / for competitive examinations.
+  A. Mathematics
+  B. are considered
+  C. an essential subject for competitive examinations
+  D. No error
+STORED ANSWER: are considered
+EXPLANATION: “Mathematics” is singular when referring to the academic discipline. Use “is considered.”
+---
+ID 91002 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The news about the recruitment results / were announced / by the authority / yesterday.
+  A. The news about the recruitment results
+  B. were announced
+  C. by the authority yesterday
+  D. No error
+STORED ANSWER: were announced
+EXPLANATION: “News” is an uncountable singular noun. Use “was announced.”
+---

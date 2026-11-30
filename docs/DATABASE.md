@@ -305,11 +305,13 @@ Per-question mastery stage in the mistake-practice model (see `UserQuestionProgr
 - `paperId` Int? — FK to ExamPaper (SetNull on delete). Null for generic subject-wise questions
 - `paper` ExamPaper? — relation
 - `questionNumber` Int? — position of the question in the original paper, if known
+- `active` Boolean — default `true`. Content-quality state: `false` rows are **retained** but excluded from practice/custom/mock/adaptive assembly (soft deactivation). Grading/history lookups deliberately ignore this flag so in-flight and historical attempts can still resolve their question text.
+- `auditStatus` String — default `"UNREVIEWED"`; one of `UNREVIEWED`, `VERIFIED_VALID`, `REPAIRED`, `NEEDS_HUMAN_REVIEW`, `INVALID`, `DUPLICATE_CANDIDATE`. Set by the English-bank audit (`scripts/english-audit/`); never used for authorization.
 - `createdAt` DateTime — default `now()`
 - `updatedAt` DateTime — updatedAt
 - `sourceKey` String — default `""`; deterministic seed identity (md5 of `subjectId|…|question`). Lets the seeder upsert instead of wipe-and-recreate so Question ids — and every user row referencing them — stay stable across deploys. Unique with `subjectId`.
 - Relations: `bookmarks`, `attempts`
-- Indexes: `[subjectId, difficulty]`, `[subjectId, topic]`, `[subjectId, topic, subtopic]`, `[subjectId, path]`, `[topicId]`, `[examId]`, `[paperId, questionNumber]`; Unique: `[subjectId, sourceKey]`
+- Indexes: `[subjectId, difficulty]`, `[subjectId, topic]`, `[subjectId, topic, subtopic]`, `[subjectId, path]`, `[topicId]`, `[examId]`, `[paperId, questionNumber]`, `[active, subjectId]`; Unique: `[subjectId, sourceKey]`
 
 > **Content-quality gate**: every Question row is importable per
 > `scripts/qb-forensics/import-gate.ts` — Unicode-healthy (NFC, no replacement

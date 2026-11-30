@@ -1,0 +1,373 @@
+{
+  "generatedAt": "2026-11-29T18:54:43.644Z",
+  "purpose": "Explicit coverage markers for every ID in the 40 independent semantic-review chunks; sparse findings are preserved verbatim.",
+  "chunkFiles": 40,
+  "sparseResultFiles": 40,
+  "completeResultFiles": 40,
+  "expectedIds": 11750,
+  "baselineIds": 11750,
+  "missingFromBaseline": 0,
+  "duplicateAcrossChunks": 0,
+  "chunks": [
+    {
+      "chunk": "sem-001",
+      "expected": 300,
+      "reviewedFindings": 8,
+      "coverageMarkers": 292,
+      "outsideChunk": 0,
+      "missingFromChunk": 0,
+      "sha256": "47b75581a3e7833b0f001022fdea588bbc608799aaed88d9b5d501716187a093"
+    },
+    {
+      "chunk": "sem-002",
+      "expected": 300,
+      "reviewedFindings": 7,
+      "coverageMarkers": 293,
+      "outsideChunk": 0,
+      "missingFromChunk": 0,
+      "sha256": "720c856d136d50b5021b76879d8227dd19650040ef629b8c98660297a0d6bb9d"
+    },
+    {
+      "chunk": "sem-003",
+      "expected": 300,
+      "reviewedFindings": 4,
+      "coverageMarkers": 296,
+      "outsideChunk": 0,
+      "missingFromChunk": 0,
+      "sha256": "a282708e92eb12de8669819144a7f347cbfe22ec443231b080b99ba53461792f"
+    },
+    {
+      "chunk": "sem-004",
+      "expected": 300,
+      "reviewedFindings": 11,
+      "coverageMarkers": 289,
+      "outsideChunk": 0,
+      "missingFromChunk": 0,
+      "sha256": "b666887e5e99a04a16e3af2795f0dc1cfdfd2631a2695fce03790643e44b98d2"
+    },
+    {
+      "chunk": "sem-005",
+      "expected": 300,
+      "reviewedFindings": 28,
+      "coverageMarkers": 272,
+      "outsideChunk": 0,
+      "missingFromChunk": 0,
+      "sha256": "23d24800646c91a8f8aa9ffcbfb0978097e745998e951e970eb317c7a637e441"
+    },
+    {
+      "chunk": "sem-006",
+      "expected": 300,
+      "reviewedFindings": 10,
+      "coverageMarkers": 290,
+      "outsideChunk": 0,
+      "missingFromChunk": 0,
+      "sha256": "dd9ba63585d2c144f8992a6489d9abf19451279055d75a1e6abf6ef8e9dac589"
+    },
+    {
+      "chunk": "sem-007",
+      "expected": 300,
+      "reviewedFindings": 32,
+      "coverageMarkers": 268,
+      "outsideChunk": 0,
+      "missingFromChunk": 0,
+      "sha256": "7903490908e74f0224a73f945c94aee6b080a028bcae973a5a3268aac77a1a29"
+    },
+    {
+      "chunk": "sem-008",
+      "expected": 300,
+      "reviewedFindings": 12,
+      "coverageMarkers": 288,
+      "outsideChunk": 0,
+      "missingFromChunk": 0,
+      "sha256": "3113c058323818f85227c16c131a3401644fc0cd84c68813fe88c65ea5fca6c6"
+    },
+    {
+      "chunk": "sem-009",
+      "expected": 300,
+      "reviewedFindings": 7,
+      "coverageMarkers": 293,
+      "outsideChunk": 0,
+      "missingFromChunk": 0,
+      "sha256": "e286595d2ba4743443f09fbc4a6e23cbdef6455a1aa7370d96ac7a5a554c172c"
+    },
+    {
+      "chunk": "sem-010",
+      "expected": 300,
+      "reviewedFindings": 6,
+      "coverageMarkers": 294,
+      "outsideChunk": 0,
+      "missingFromChunk": 0,
+      "sha256": "fa81bb75025a47ddb5ec03c62194ae6d460a416e758e1e3586674dbbba1f069e"
+    },
+    {
+      "chunk": "sem-011",
+      "expected": 300,
+      "reviewedFindings": 6,
+      "coverageMarkers": 294,
+      "outsideChunk": 0,
+      "missingFromChunk": 0,
+      "sha256": "62b90c0fb859681249545a68ab5a46a1f4111b75627d7cbd81ec5cc4237fc5f3"
+    },
+    {
+      "chunk": "sem-012",
+      "expected": 300,
+      "reviewedFindings": 7,
+      "coverageMarkers": 293,
+      "outsideChunk": 0,
+      "missingFromChunk": 0,
+      "sha256": "d2c6859db58a4123ace7167b78c7a4a720813d84618aa9ecda8ed744a499b2f7"
+    },
+    {
+      "chunk": "sem-013",
+      "expected": 300,
+      "reviewedFindings": 3,
+      "coverageMarkers": 297,
+      "outsideChunk": 0,
+      "missingFromChunk": 0,
+      "sha256": "16243c4141649a9cf1f9b950e77d8cb7bc57c2bfcd84c4a0b3cecd810430c4b7"
+    },
+    {
+      "chunk": "sem-014",
+      "expected": 300,
+      "reviewedFindings": 13,
+      "coverageMarkers": 287,
+      "outsideChunk": 0,
+      "missingFromChunk": 0,
+      "sha256": "1801e352fe8bedcd76305b0c7dfde606ae3c47d5a3eb19e4a56e362d29073950"
+    },
+    {
+      "chunk": "sem-015",
+      "expected": 300,
+      "reviewedFindings": 107,
+      "coverageMarkers": 193,
+      "outsideChunk": 0,
+      "missingFromChunk": 0,
+      "sha256": "829424472eb24593f1b62d19335b78e4518acf6420bd9e19755bc684956e5e90"
+    },
+    {
+      "chunk": "sem-016",
+      "expected": 300,
+      "reviewedFindings": 288,
+      "coverageMarkers": 12,
+      "outsideChunk": 0,
+      "missingFromChunk": 0,
+      "sha256": "c3c31410348a3b1e0eedb4e64d585d1cca4323e6953d2d8edfdf9c4c3ad3d03f"
+    },
+    {
+      "chunk": "sem-017",
+      "expected": 300,
+      "reviewedFindings": 281,
+      "coverageMarkers": 19,
+      "outsideChunk": 0,
+      "missingFromChunk": 0,
+      "sha256": "c0b2ea82eccdd00bb4fc899e9ecd05fbf37fef98a674c06bc232d0ed4ef168c8"
+    },
+    {
+      "chunk": "sem-018",
+      "expected": 300,
+      "reviewedFindings": 202,
+      "coverageMarkers": 98,
+      "outsideChunk": 0,
+      "missingFromChunk": 0,
+      "sha256": "95633abcc4572689e71377539d64642be6678c48478854f1d39be8e2216d1fd1"
+    },
+    {
+      "chunk": "sem-019",
+      "expected": 300,
+      "reviewedFindings": 17,
+      "coverageMarkers": 283,
+      "outsideChunk": 0,
+      "missingFromChunk": 0,
+      "sha256": "5c49b507098428f00de4ea8afa16044d73e23dba024d7b1b6cb9559fd3f0f759"
+    },
+    {
+      "chunk": "sem-020",
+      "expected": 300,
+      "reviewedFindings": 53,
+      "coverageMarkers": 247,
+      "outsideChunk": 0,
+      "missingFromChunk": 0,
+      "sha256": "f832ba37261b377b0a2dc26d9145f8a4290c3db46af84e93f72dbdc32ce154e1"
+    },
+    {
+      "chunk": "sem-021",
+      "expected": 300,
+      "reviewedFindings": 50,
+      "coverageMarkers": 250,
+      "outsideChunk": 0,
+      "missingFromChunk": 0,
+      "sha256": "8e1c09f0cd1e2b871ef008a773faee26d75d0f171928905c88459edd2af40577"
+    },
+    {
+      "chunk": "sem-022",
+      "expected": 300,
+      "reviewedFindings": 99,
+      "coverageMarkers": 201,
+      "outsideChunk": 0,
+      "missingFromChunk": 0,
+      "sha256": "116e50642042d26866e4587352c23a57dca3a05527b47634dc2c0fb9f23b59ec"
+    },
+    {
+      "chunk": "sem-023",
+      "expected": 300,
+      "reviewedFindings": 22,
+      "coverageMarkers": 278,
+      "outsideChunk": 0,
+      "missingFromChunk": 0,
+      "sha256": "2a88afb14bd6cf40f62d8b31ebbcc29cd8280cf19300476eba7be606968df152"
+    },
+    {
+      "chunk": "sem-024",
+      "expected": 300,
+      "reviewedFindings": 21,
+      "coverageMarkers": 279,
+      "outsideChunk": 0,
+      "missingFromChunk": 0,
+      "sha256": "db6319cbf97e094e3746dfc3ae0f033829d3fc7b46e16b83fb5beeab2f1a868c"
+    },
+    {
+      "chunk": "sem-025",
+      "expected": 300,
+      "reviewedFindings": 10,
+      "coverageMarkers": 290,
+      "outsideChunk": 0,
+      "missingFromChunk": 0,
+      "sha256": "614dd5d6bc13931d31aefec1d89e5dfb42c3547cda9c9da0fb1fdd212b36d216"
+    },
+    {
+      "chunk": "sem-026",
+      "expected": 300,
+      "reviewedFindings": 101,
+      "coverageMarkers": 199,
+      "outsideChunk": 0,
+      "missingFromChunk": 0,
+      "sha256": "0ceed4197c243319f4759049036f9afbd8dfab56961c4e8bab43f194bb9af31e"
+    },
+    {
+      "chunk": "sem-027",
+      "expected": 300,
+      "reviewedFindings": 105,
+      "coverageMarkers": 195,
+      "outsideChunk": 0,
+      "missingFromChunk": 0,
+      "sha256": "38c28ca36eb280bd9b5d74ee6c5d8f8d7911a12a455ef0b5f289de106e086a86"
+    },
+    {
+      "chunk": "sem-028",
+      "expected": 300,
+      "reviewedFindings": 2,
+      "coverageMarkers": 298,
+      "outsideChunk": 0,
+      "missingFromChunk": 0,
+      "sha256": "bbf69178f178e8afc018dbcd60f406f068c0a33ccc2df32ae5c51140289c0371"
+    },
+    {
+      "chunk": "sem-029",
+      "expected": 300,
+      "reviewedFindings": 54,
+      "coverageMarkers": 246,
+      "outsideChunk": 0,
+      "missingFromChunk": 0,
+      "sha256": "6c64ee15f1b05c620d3908a9808dc12e8cadca38e43fd0619846ba7d2cb68526"
+    },
+    {
+      "chunk": "sem-030",
+      "expected": 300,
+      "reviewedFindings": 6,
+      "coverageMarkers": 294,
+      "outsideChunk": 0,
+      "missingFromChunk": 0,
+      "sha256": "7c4de8d9e638febccb679bd912f4e3ef1ff5b81d34df893c6fe72d1e5afd12bb"
+    },
+    {
+      "chunk": "sem-031",
+      "expected": 300,
+      "reviewedFindings": 3,
+      "coverageMarkers": 297,
+      "outsideChunk": 0,
+      "missingFromChunk": 0,
+      "sha256": "bf1f2fecb7e645d6e7b399b8c8e1804f055c26c136eb03fa29e62e5cddf752f7"
+    },
+    {
+      "chunk": "sem-032",
+      "expected": 300,
+      "reviewedFindings": 7,
+      "coverageMarkers": 293,
+      "outsideChunk": 0,
+      "missingFromChunk": 0,
+      "sha256": "3074753386002d4b74f63188a5238683a4697dc51b0b806746fbde84bb6950d2"
+    },
+    {
+      "chunk": "sem-033",
+      "expected": 300,
+      "reviewedFindings": 135,
+      "coverageMarkers": 165,
+      "outsideChunk": 0,
+      "missingFromChunk": 0,
+      "sha256": "c73c1037b5d0246f6e6c833ddaa6c376b230238b73a53dfd19ee00b95dccc434"
+    },
+    {
+      "chunk": "sem-034",
+      "expected": 300,
+      "reviewedFindings": 12,
+      "coverageMarkers": 288,
+      "outsideChunk": 0,
+      "missingFromChunk": 0,
+      "sha256": "a376de91e81eb9c434e903b9fea3eab2d4daf98440fa8e0256ccf109c8850f32"
+    },
+    {
+      "chunk": "sem-035",
+      "expected": 300,
+      "reviewedFindings": 10,
+      "coverageMarkers": 290,
+      "outsideChunk": 0,
+      "missingFromChunk": 0,
+      "sha256": "b6d5c3a71bba9e1d036cb61992b69db33c5717c33b3532503d5dd0ea46963b56"
+    },
+    {
+      "chunk": "sem-036",
+      "expected": 300,
+      "reviewedFindings": 15,
+      "coverageMarkers": 285,
+      "outsideChunk": 0,
+      "missingFromChunk": 0,
+      "sha256": "d0a9c67894249242cf47a533ac705323caaa14dc2ea5608a4a7e32b4b47bbdde"
+    },
+    {
+      "chunk": "sem-037",
+      "expected": 300,
+      "reviewedFindings": 21,
+      "coverageMarkers": 279,
+      "outsideChunk": 0,
+      "missingFromChunk": 0,
+      "sha256": "f74f7a3553eacf98bd4249489a9bbbf84b3ec3b77fddc4004b6870328636fe44"
+    },
+    {
+      "chunk": "sem-038",
+      "expected": 300,
+      "reviewedFindings": 17,
+      "coverageMarkers": 283,
+      "outsideChunk": 0,
+      "missingFromChunk": 0,
+      "sha256": "04f4b9d11da372b62764dc93ae84430ed4e5f28a3d501ca2b8df0a97bb329d09"
+    },
+    {
+      "chunk": "sem-039",
+      "expected": 300,
+      "reviewedFindings": 22,
+      "coverageMarkers": 278,
+      "outsideChunk": 0,
+      "missingFromChunk": 0,
+      "sha256": "b051e28b4c00edab538ca1bb2454ec692248159570d8ea1a094fd7de6b80abf7"
+    },
+    {
+      "chunk": "sem-040",
+      "expected": 50,
+      "reviewedFindings": 4,
+      "coverageMarkers": 46,
+      "outsideChunk": 0,
+      "missingFromChunk": 0,
+      "sha256": "20ece45d84f21560633619372f55f9c84d04e6a52834b5b1e468c6d513c37a4a"
+    }
+  ]
+}

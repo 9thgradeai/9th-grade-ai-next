@@ -1,0 +1,2700 @@
+ID 87303 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Lethargy
+  B. Lethargie
+  C. Letharjy
+  D. Letharggy
+STORED ANSWER: A
+EXPLANATION: Lethargy means a state of sluggishness or lack of energy. Its adjective is lethargic.
+---
+ID 87304 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Malevolence
+  B. Malevolance
+  C. Malevolense
+  D. Malevolencee
+STORED ANSWER: A
+EXPLANATION: Malevolence means ill will or the desire to harm others. It is the noun form of malevolent.
+---
+ID 87305 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Nauseous
+  B. Nauseus
+  C. Nauseouss
+  D. Nausious
+STORED ANSWER: A
+EXPLANATION: Nauseous commonly means causing or experiencing nausea, depending on context. The correct ending is -eous.
+---
+ID 87306 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Occult
+  B. Ocult
+  C. Occullt
+  D. Okkult
+STORED ANSWER: A
+EXPLANATION: Occult refers to supernatural, mystical, or hidden practices and knowledge. It contains double c and double l.
+---
+ID 87307 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Pseudonym
+  B. Pseudonim
+  C. Seudonym
+  D. Pseudonymm
+STORED ANSWER: A
+EXPLANATION: A pseudonym is an assumed name used by an author or another person. The initial p is silent.
+---
+ID 87308 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Rendezvous
+  B. Randezvous
+  C. Rendezvous
+  D. Rendevous
+STORED ANSWER: A
+EXPLANATION: Rendezvous means a planned meeting at a particular time or place. The final s is silent; option C duplicates A.
+---
+ID 87309 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Schizophrenia
+  B. Schizophre nia
+  C. Scizophrenia
+  D. Schizofrenia
+STORED ANSWER: A
+EXPLANATION: Schizophrenia is a psychiatric disorder. The spelling begins with sch- and contains ph.
+---
+ID 87310 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Susceptibility
+  B. Susceptability
+  C. Susceptibilty
+  D. Susceptibillity
+STORED ANSWER: A
+EXPLANATION: Susceptibility means the state of being vulnerable to something. It is formed from susceptible by changing the ending to -ibility.
+---
+ID 87311 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Tantamount
+  B. Tantamont
+  C. Tantamound
+  D. Tantamountt
+STORED ANSWER: A
+EXPLANATION: Tantamount means equivalent in value, effect, or significance. It is commonly used in the phrase “tantamount to.”
+---
+ID 87312 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Uncanny
+  B. Uncany
+  C. Uncannie
+  D. Uncanny
+STORED ANSWER: A
+EXPLANATION: Uncanny means strange or mysterious in a way that is difficult to explain. Option D duplicates A.
+---
+ID 87313 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Verisimilitude
+  B. Verisimilatudе
+  C. Verisimilitude
+  D. Verisimilutude
+STORED ANSWER: A
+EXPLANATION: Verisimilitude means the appearance of being true or real, especially in literature. Option C duplicates A.
+---
+ID 87314 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Abhor
+  B. Abhore
+  C. Abhorre
+  D. Abhore
+STORED ANSWER: A
+EXPLANATION: Abhor means to hate or detest intensely. It has one final r and no final e.
+---
+ID 87315 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Belligerence
+  B. Beligerence
+  C. Belligerance
+  D. Belligerense
+STORED ANSWER: A
+EXPLANATION: Belligerence means aggressive or hostile behaviour. It is the noun form of belligerent.
+---
+ID 87316 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Circumlocution
+  B. Circumlocusion
+  C. Circumloquition
+  D. Circumlocutionn
+STORED ANSWER: A
+EXPLANATION: Circumlocution means using more words than necessary to express an idea. It is often used to describe indirect or evasive speech.
+---
+ID 87317 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Disingenuous
+  B. Disingenuos
+  C. Disingenious
+  D. Disingenuus
+STORED ANSWER: A
+EXPLANATION: Disingenuous means not candid or sincere. Do not confuse it with ingenuous, which means innocent or straightforward.
+---
+ID 87318 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Effervescence
+  B. Effervescense
+  C. Effervecence
+  D. Efervescence
+STORED ANSWER: A
+EXPLANATION: Effervescence refers to the formation of bubbles or lively enthusiasm. It contains double f and ends in -escence.
+---
+ID 87319 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Exonerate
+  B. Exhonorate
+  C. Exonerete
+  D. Exoneratte
+STORED ANSWER: A
+EXPLANATION: Exonerate means to clear someone of blame or responsibility. The middle vowel sequence is -oner-.
+---
+ID 87320 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Flamboyant
+  B. Flamboyent
+  C. Flamboyent
+  D. Flamboyantt
+STORED ANSWER: A
+EXPLANATION: Flamboyant means strikingly colourful, confident, or extravagant. It ends in -oyant.
+---
+ID 87321 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Gregarious
+  B. Gregarous
+  C. Gregariouss
+  D. Gregorious
+STORED ANSWER: A
+EXPLANATION: Gregarious describes someone who enjoys the company of others. The ending is -arious.
+---
+ID 87322 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Hypocrisy
+  B. Hypocracy
+  C. Hypocrasy
+  D. Hypocricy
+STORED ANSWER: A
+EXPLANATION: Hypocrisy means pretending to possess beliefs or virtues that one's behaviour contradicts. Its adjective is hypocritical.
+---
+ID 87323 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Intransigent
+  B. Intransigentt
+  C. Intransigent
+  D. Intransigent
+STORED ANSWER: A
+EXPLANATION: Intransigent means unwilling to compromise. Options B, C, and D are not useful distinct distractors as written; C and D duplicate A exactly.
+---
+ID 87324 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Loquacious
+  B. Loquaciouss
+  C. Loquacius
+  D. Loquasious
+STORED ANSWER: A
+EXPLANATION: Loquacious means very talkative. Its spelling contains -quacious.
+---
+ID 87325 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Mendacious
+  B. Mendatious
+  C. Mendaciouss
+  D. Mendecious
+STORED ANSWER: A
+EXPLANATION: Mendacious means dishonest or lying. It is related to mendacity, meaning dishonesty.
+---
+ID 87326 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Nonchalant
+  B. Nonchalent
+  C. Nonchalantt
+  D. Nonchallant
+STORED ANSWER: A
+EXPLANATION: Nonchalant means appearing calm and unconcerned. The correct spelling has one l in the middle.
+---
+ID 87327 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Ostentatious
+  B. Ostentatous
+  C. Ostentatiouss
+  D. Ostentetious
+STORED ANSWER: A
+EXPLANATION: Ostentatious means designed to attract attention through an excessive display of wealth or style. It ends in -tious.
+---
+ID 87328 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Perspicacious
+  B. Perspicatious
+  C. Perspicacous
+  D. Perspicaciouss
+STORED ANSWER: A
+EXPLANATION: Perspicacious means having keen insight or sound judgement. The ending is -cacious.
+---
+ID 87329 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Quintessential
+  B. Quintessencial
+  C. Quintessantial
+  D. Quintessentiall
+STORED ANSWER: A
+EXPLANATION: Quintessential means representing the most typical or perfect example of something. It contains double s and ends in -tial.
+---
+ID 87330 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Reprehensible
+  B. Reprehensable
+  C. Reprehensibel
+  D. Reprehesible
+STORED ANSWER: A
+EXPLANATION: Reprehensible means deserving criticism or condemnation. It ends in -ible.
+---
+ID 87331 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Superfluous
+  B. Superflous
+  C. Superfluos
+  D. Superfluuous
+STORED ANSWER: A
+EXPLANATION: Superfluous means unnecessary or more than required. It contains -flu- followed by -ous.
+---
+ID 87332 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Untenable
+  B. Untenible
+  C. Untenablee
+  D. Untenabel
+STORED ANSWER: A
+EXPLANATION: Untenable means impossible to defend or maintain. It ends in -able.
+---
+ID 87333 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Vicarious
+  B. Vicariuos
+  C. Vicarous
+  D. Vicariouss
+STORED ANSWER: A
+EXPLANATION: Vicarious describes experiencing something through another person's actions or feelings. It is commonly used in the phrase “vicarious pleasure.”
+---
+ID 87334 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Whimsical
+  B. Whimiscal
+  C. Whimssical
+  D. Whimsicle
+STORED ANSWER: A
+EXPLANATION: Whimsical means playfully unusual or fanciful. It is derived from whim.
+---
+ID 87335 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Xenophobia
+  B. Xenaphobia
+  C. Xenophobya
+  D. Zenophobia
+STORED ANSWER: A
+EXPLANATION: Xenophobia means fear or dislike of people perceived as foreign. The prefix xeno- relates to foreigners or strangers.
+---
+ID 87336 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Yearling
+  B. Yearlling
+  C. Yierling
+  D. Yearleng
+STORED ANSWER: A
+EXPLANATION: A yearling is an animal, especially a horse, that is approximately one year old. It is formed from year and -ling.
+---
+ID 87337 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Abysmal
+  B. Abysmall
+  C. Abyssmal
+  D. Abismal
+STORED ANSWER: A
+EXPLANATION: Abysmal means extremely bad or profound. The spelling has one s after y.
+---
+ID 87338 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Conscientious
+  B. Consciencious
+  C. Conscientous
+  D. Conscienctious
+STORED ANSWER: A
+EXPLANATION: Conscientious means diligent, careful, and guided by duty. It is often confused with conscious, which means aware.
+---
+ID 87339 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Incontrovertible
+  B. Incontrovertable
+  C. Incontrovertibel
+  D. Incontrovertibile
+STORED ANSWER: A
+EXPLANATION: Incontrovertible means impossible to dispute or deny. It ends in -ible.
+---
+ID 87340 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Peremptory
+  B. Peremptary
+  C. Peremptoryy
+  D. Peremptary
+STORED ANSWER: A
+EXPLANATION: Peremptory means insisting on immediate obedience or ending discussion. It ends in -ory, not -ary.
+---
+ID 87341 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Rejuvenate
+  B. Rejuvinate
+  C. Rejuvenete
+  D. Rejuvvenate
+STORED ANSWER: A
+EXPLANATION: Rejuvenate means to make young or fresh again. The middle sequence is -ven-.
+---
+ID 87342 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Sacrosanct
+  B. Sacrosanctt
+  C. Sacrosent
+  D. Sacrosanckt
+STORED ANSWER: A
+EXPLANATION: Sacrosanct means regarded as too important or sacred to be interfered with. It ends in -sanct.
+---
+ID 87343 | subject 4959 | topic Spellings | source (none)
+Q: Choose the correctly spelt word.
+  A. Surreptitious
+  B. Surrepticious
+  C. Sureptitious
+  D. Surreptitous
+STORED ANSWER: A
+EXPLANATION: Surreptitious means secretive or done without attracting notice. Remember the double r and the ending -titious.
+---
+ID 87344 | subject 602 | topic Conjunction | source (none)
+Q: Which of the following is a coordinating conjunction?
+  A. Although
+  B. Because
+  C. But
+  D. Unless
+STORED ANSWER: C
+EXPLANATION: Coordinating conjunctions join grammatically equivalent words, phrases or clauses. The seven common coordinating conjunctions are for, and, nor, but, or, yet, and so (FANBOYS).
+---
+ID 87345 | subject 602 | topic Conjunction | source (none)
+Q: Choose the correct conjunction: He is poor ___ honest.
+  A. because
+  B. but
+  C. unless
+  D. since
+STORED ANSWER: B
+EXPLANATION: But expresses contrast between poverty and honesty. It joins two contrasting descriptions of the same person.
+---
+ID 87346 | subject 602 | topic Conjunction | source (none)
+Q: She stayed at home ___ she was ill.
+  A. although
+  B. unless
+  C. because
+  D. whereas
+STORED ANSWER: C
+EXPLANATION: Because introduces a subordinate clause expressing reason. Her illness is the reason she stayed at home.
+---
+ID 87347 | subject 602 | topic Conjunction | source (none)
+Q: Which conjunction expresses a choice between alternatives?
+  A. Nor
+  B. Yet
+  C. So
+  D. Or
+STORED ANSWER: D
+EXPLANATION: Or presents alternatives or choices. Example: “Would you prefer tea or coffee?”
+---
+ID 87348 | subject 602 | topic Conjunction | source (none)
+Q: Identify the subordinating conjunction in the sentence: “Although it was raining, we continued playing.”
+  A. It
+  B. Although
+  C. Continued
+  D. Playing
+STORED ANSWER: B
+EXPLANATION: Although introduces a subordinate clause expressing concession. The main clause, “we continued playing,” remains grammatically independent.
+---
+ID 87349 | subject 602 | topic Conjunction | source (none)
+Q: Which pair is correctly used as correlative conjunctions?
+  A. Either—or
+  B. Although—but
+  C. Because—so
+  D. Unless—or
+STORED ANSWER: A
+EXPLANATION: Correlative conjunctions work in pairs. Common examples include either—or, neither—nor, both—and, and not only—but also.
+---
+ID 87350 | subject 602 | topic Conjunction | source (none)
+Q: Choose the correct option: You must hurry, ___ you will miss the train.
+  A. but
+  B. or
+  C. because
+  D. although
+STORED ANSWER: B
+EXPLANATION: Or can introduce the negative consequence of failing to do something. The sentence means that if you do not hurry, you will miss the train.
+---
+ID 87351 | subject 602 | topic Conjunction | source (none)
+Q: Which conjunction expresses a result?
+  A. Though
+  B. Unless
+  C. So
+  D. While
+STORED ANSWER: C
+EXPLANATION: So can connect a cause or situation with its result. Example: “It was late, so we went home.”
+---
+ID 87352 | subject 602 | topic Conjunction | source (none)
+Q: Select the appropriate conjunction: ___ he is wealthy, he is not happy.
+  A. Because
+  B. Although
+  C. Unless
+  D. So
+STORED ANSWER: B
+EXPLANATION: Although introduces a contrast between wealth and unhappiness. Do not normally add but to the same clause structure: “Although he is wealthy, he is not happy.”
+---
+ID 87353 | subject 602 | topic Conjunction | source (none)
+Q: Which of the following is a subordinating conjunction?
+  A. And
+  B. Yet
+  C. Nor
+  D. Unless
+STORED ANSWER: D
+EXPLANATION: Unless introduces a condition and usually means “if … not.” Example: “You will fail unless you work hard.”
+---
+ID 87354 | subject 602 | topic Conjunction | source (none)
+Q: Choose the correct conjunction: I will wait here ___ you return.
+  A. until
+  B. because
+  C. although
+  D. whereas
+STORED ANSWER: A
+EXPLANATION: Until indicates the endpoint of a period of waiting. The speaker will remain there up to the time the other person returns.
+---
+ID 87355 | subject 602 | topic Conjunction | source (none)
+Q: Which conjunction expresses time?
+  A. Because
+  B. If
+  C. When
+  D. Though
+STORED ANSWER: C
+EXPLANATION: When introduces a time clause. Example: “Call me when you arrive.”
+---
+ID 87356 | subject 602 | topic Conjunction | source (none)
+Q: He neither smokes ___ drinks.
+  A. or
+  B. nor
+  C. but
+  D. and
+STORED ANSWER: B
+EXPLANATION: The standard correlative construction is neither … nor. It connects two negative alternatives.
+---
+ID 87357 | subject 602 | topic Conjunction | source (none)
+Q: Choose the correct conjunction: ___ you work hard, you will succeed.
+  A. If
+  B. Though
+  C. Whereas
+  D. Unless
+STORED ANSWER: A
+EXPLANATION: If introduces a condition. The sentence predicts success on the condition that the person works hard.
+---
+ID 87358 | subject 602 | topic Conjunction | source (none)
+Q: Which conjunction expresses concession?
+  A. Since
+  B. Because
+  C. Though
+  D. Therefore
+STORED ANSWER: C
+EXPLANATION: Though introduces an unexpected contrast or concession. Example: “Though he was tired, he continued working.”
+---
+ID 87359 | subject 602 | topic Conjunction | source (none)
+Q: Select the correct option: He is not only intelligent ___ hardworking.
+  A. and
+  B. but also
+  C. as well
+  D. yet
+STORED ANSWER: B
+EXPLANATION: The correlative pair is not only … but also. It emphasizes the presence of two qualities or facts.
+---
+ID 87360 | subject 602 | topic Conjunction | source (none)
+Q: Which conjunction is used to express an alternative negative idea?
+  A. And
+  B. So
+  C. Nor
+  D. Yet
+STORED ANSWER: C
+EXPLANATION: Nor adds another negative statement or alternative. It commonly follows neither or a preceding negative clause.
+---
+ID 87361 | subject 602 | topic Conjunction | source (none)
+Q: Choose the correct conjunction: Wait here ___ I come back.
+  A. until
+  B. because
+  C. unless
+  D. whereas
+STORED ANSWER: A
+EXPLANATION: Until identifies how long the instruction remains in effect. It is appropriate when an action continues up to a particular time.
+---
+ID 87362 | subject 602 | topic Conjunction | source (none)
+Q: Which sentence contains a coordinating conjunction?
+  A. I left because it was late.
+  B. Although tired, he worked.
+  C. She studied, and she passed.
+  D. If you agree, sign here.
+STORED ANSWER: C
+EXPLANATION: And coordinates two independent clauses. The other options use subordinate clauses or a reduced concessive construction.
+---
+ID 87363 | subject 602 | topic Conjunction | source (none)
+Q: Choose the appropriate conjunction: He ran fast, ___ he missed the bus.
+  A. so
+  B. because
+  C. yet
+  D. since
+STORED ANSWER: C
+EXPLANATION: Yet expresses an unexpected contrast, similar to but. Running fast would normally help someone catch a bus, making the outcome surprising.
+---
+ID 87364 | subject 602 | topic Conjunction | source (none)
+Q: Which conjunction means “provided that”?
+  A. Unless
+  B. As long as
+  C. Although
+  D. Whereas
+STORED ANSWER: B
+EXPLANATION: As long as can introduce a condition equivalent to “provided that.” Example: “You may stay as long as you remain quiet.”
+---
+ID 87365 | subject 602 | topic Conjunction | source (none)
+Q: Select the correct option: No sooner had the bell rung ___ the students rushed out.
+  A. when
+  B. than
+  C. then
+  D. while
+STORED ANSWER: B
+EXPLANATION: The standard construction is no sooner … than. It is usually followed by inversion in the first clause: “No sooner had … than …”.
+---
+ID 87366 | subject 602 | topic Conjunction | source (none)
+Q: Choose the correct conjunction: Scarcely had I reached the station ___ the train departed.
+  A. than
+  B. while
+  C. when
+  D. then
+STORED ANSWER: C
+EXPLANATION: The conventional construction is scarcely … when. Hardly … when is another common pattern, while no sooner … than uses a different pairing.
+---
+ID 87367 | subject 602 | topic Conjunction | source (none)
+Q: Which conjunction expresses comparison or contrast between two facts?
+  A. Whereas
+  B. Therefore
+  C. Because
+  D. Unless
+STORED ANSWER: A
+EXPLANATION: Whereas can contrast two people, things or situations. Example: “Rina likes tea, whereas Mina prefers coffee.”
+---
+ID 87368 | subject 602 | topic Conjunction | source (none)
+Q: Choose the correct conjunction: He cannot attend the meeting ___ he is invited.
+  A. if
+  B. unless
+  C. because
+  D. although
+STORED ANSWER: B
+EXPLANATION: Unless means “if … not.” The sentence means he cannot attend if he is not invited.
+---
+ID 87369 | subject 602 | topic Conjunction | source (none)
+Q: Choose the correct pair: ___ the principal ___ the teachers attended the ceremony.
+  A. Neither—and
+  B. Either—nor
+  C. Both—and
+  D. Whether—nor
+STORED ANSWER: C
+EXPLANATION: Both … and joins two people or things together. Both the principal and the teachers attended.
+---
+ID 87370 | subject 602 | topic Conjunction | source (none)
+Q: Neither Rahim nor his friends ___ present.
+  A. was
+  B. is
+  C. has been
+  D. were
+STORED ANSWER: D
+EXPLANATION: With neither … nor, the verb generally agrees with the nearer subject. Here, friends is plural, so were is correct.
+---
+ID 87371 | subject 602 | topic Conjunction | source (none)
+Q: Either the students or the teacher ___ responsible for the mistake.
+  A. are
+  B. is
+  C. were
+  D. have been
+STORED ANSWER: B
+EXPLANATION: In the standard proximity rule, the verb agrees with the nearer subject, the teacher. Therefore, the singular verb is is correct.
+---
+ID 87372 | subject 602 | topic Conjunction | source (none)
+Q: Not only the manager but also the employees ___ dissatisfied.
+  A. was
+  B. is
+  C. were
+  D. has been
+STORED ANSWER: C
+EXPLANATION: In not only … but also, the verb generally agrees with the nearer subject. Since employees is plural, were is appropriate.
+---
+ID 87373 | subject 602 | topic Conjunction | source (none)
+Q: He is as intelligent ___ his brother.
+  A. than
+  B. like
+  C. as
+  D. so
+STORED ANSWER: C
+EXPLANATION: Equality is expressed by as … as. The standard construction is “as intelligent as his brother.”
+---
+ID 87374 | subject 602 | topic Conjunction | source (none)
+Q: The more you practise, ___ you become.
+  A. better
+  B. the better
+  C. best
+  D. the best
+STORED ANSWER: B
+EXPLANATION: The comparative-correlative structure is the + comparative … the + comparative. It expresses a relationship in which one change accompanies another.
+---
+ID 87375 | subject 602 | topic Conjunction | source (none)
+Q: She is neither a doctor ___ a nurse.
+  A. or
+  B. and
+  C. but
+  D. nor
+STORED ANSWER: D
+EXPLANATION: Neither must be paired with nor in this construction. It indicates that neither of the two alternatives applies.
+---
+ID 87376 | subject 602 | topic Conjunction | source (none)
+Q: He would rather resign ___ accept a bribe.
+  A. than
+  B. to
+  C. instead
+  D. but
+STORED ANSWER: A
+EXPLANATION: Would rather … than expresses preference. The base form of the verb follows would rather: “would rather resign than accept.”
+---
+ID 87377 | subject 602 | topic Conjunction | source (none)
+Q: I do not know whether he will come ___ stay at home.
+  A. nor
+  B. or
+  C. but
+  D. so
+STORED ANSWER: B
+EXPLANATION: Whether … or introduces alternatives or possibilities. It is used when the outcome is uncertain.
+---
+ID 87378 | subject 602 | topic Conjunction | source (none)
+Q: She is not so much lazy ___ careless.
+  A. but
+  B. than
+  C. as
+  D. and
+STORED ANSWER: C
+EXPLANATION: Not so much … as corrects or refines an initial description. The sentence suggests that carelessness, rather than laziness, is the main problem.
+---
+ID 87379 | subject 602 | topic Conjunction | source (none)
+Q: He is both honest ___ diligent.
+  A. but
+  B. or
+  C. nor
+  D. and
+STORED ANSWER: D
+EXPLANATION: The correlative pair both … and combines two parallel qualities. The adjectives honest and diligent have the same grammatical function.
+---
+ID 87380 | subject 602 | topic Conjunction | source (none)
+Q: Choose the correct sentence.
+  A. Either he or his brothers is coming.
+  B. Either he or his brothers are coming.
+  C. Either he nor his brothers are coming.
+  D. Either he and his brothers are coming.
+STORED ANSWER: B
+EXPLANATION: The verb agrees with the nearer subject, brothers, which is plural. The correct pair is either … or.
+---
+ID 87381 | subject 602 | topic Conjunction | source (none)
+Q: The book is not only informative ___ entertaining.
+  A. and
+  B. or
+  C. but also
+  D. nor
+STORED ANSWER: C
+EXPLANATION: Not only … but also emphasizes two qualities. Parallel adjectives—informative and entertaining—follow the paired conjunction.
+---
+ID 87382 | subject 602 | topic Conjunction | source (none)
+Q: No sooner did he arrive ___ it began to rain.
+  A. when
+  B. then
+  C. as
+  D. than
+STORED ANSWER: D
+EXPLANATION: The correct pairing is no sooner … than. When no sooner begins a clause, subject–auxiliary inversion is required: “No sooner did he arrive …”.
+---
+ID 87383 | subject 602 | topic Conjunction | source (none)
+Q: Hardly had the meeting begun ___ the electricity went out.
+  A. when
+  B. than
+  C. then
+  D. that
+STORED ANSWER: A
+EXPLANATION: The standard pattern is hardly … when. It indicates that the second event occurred almost immediately after the first.
+---
+ID 87384 | subject 602 | topic Conjunction | source (none)
+Q: Choose the correct pair: He is ___ a good speaker ___ a good writer.
+  A. either—and
+  B. neither—or
+  C. both—and
+  D. whether—nor
+STORED ANSWER: C
+EXPLANATION: Both … and joins two positive descriptions. The speaker is described as both a good speaker and a good writer.
+---
+ID 87385 | subject 602 | topic Conjunction | source (none)
+Q: You must decide ___ to accept the offer or reject it.
+  A. neither
+  B. whether
+  C. both
+  D. although
+STORED ANSWER: B
+EXPLANATION: Whether … or presents alternatives requiring a decision. The structure is especially common with verbs such as decide, know, and consider.
+---
+ID 87386 | subject 602 | topic Conjunction | source (none)
+Q: The weather was so bad ___ we cancelled the trip.
+  A. because
+  B. although
+  C. than
+  D. that
+STORED ANSWER: D
+EXPLANATION: The result construction is so … that. It links the degree of the bad weather to its consequence.
+---
+ID 87387 | subject 602 | topic Conjunction | source (none)
+Q: She is such a capable leader ___ everyone respects her.
+  A. that
+  B. as
+  C. so
+  D. because
+STORED ANSWER: A
+EXPLANATION: Such … that introduces a result. Compare “such a capable leader that …” with “so capable that …”.
+---
+ID 87388 | subject 602 | topic Conjunction | source (none)
+Q: The sooner we start, ___ we will finish.
+  A. soon
+  B. soonest
+  C. the sooner
+  D. the soonest
+STORED ANSWER: C
+EXPLANATION: The pattern the sooner … the sooner connects two related outcomes. Both clauses use comparative forms.
+---
+ID 87389 | subject 602 | topic Conjunction | source (none)
+Q: He is more diligent ___ his brother.
+  A. as
+  B. than
+  C. then
+  D. to
+STORED ANSWER: B
+EXPLANATION: Comparatives ending in -er or formed with more are generally followed by than. Do not confuse than with then, which usually refers to time or sequence.
+---
+ID 87390 | subject 602 | topic Conjunction | source (none)
+Q: Neither the director nor the secretary ___ available yesterday.
+  A. are
+  B. is
+  C. were
+  D. was
+STORED ANSWER: D
+EXPLANATION: The nearer subject, secretary, is singular, so was is used. The past-time expression yesterday also requires a past-tense verb.
+---
+ID 87391 | subject 602 | topic Conjunction | source (none)
+Q: Choose the correct sentence.
+  A. Both the proposal and the budget were approved.
+  B. Both the proposal as well as the budget were approved.
+  C. Both the proposal nor the budget was approved.
+  D. Both the proposal or the budget were approved.
+STORED ANSWER: A
+EXPLANATION: The correct correlative structure is both … and. Since the two subjects form a plural subject, the plural verb were is appropriate.
+---
+ID 87392 | subject 602 | topic Conjunction | source (none)
+Q: He would sooner die ___ surrender.
+  A. but
+  B. to
+  C. than
+  D. rather
+STORED ANSWER: C
+EXPLANATION: Would sooner … than expresses a strong preference. It is followed by parallel verb forms: die and surrender.
+---
+ID 87393 | subject 602 | topic Conjunction | source (none)
+Q: The question is not whether he is qualified ___ whether he is willing.
+  A. and
+  B. but
+  C. nor
+  D. or
+STORED ANSWER: B
+EXPLANATION: Not whether … but whether contrasts two issues. The question concerns willingness rather than qualification.
+---
+ID 87394 | subject 602 | topic Conjunction | source (none)
+Q: ___ he was exhausted, he continued working.
+  A. Because
+  B. Since
+  C. Although
+  D. Unless
+STORED ANSWER: C
+EXPLANATION: Although introduces a concessive clause. It highlights the contrast between exhaustion and continued work.
+---
+ID 87395 | subject 602 | topic Conjunction | source (none)
+Q: We cancelled the match ___ it was raining heavily.
+  A. because
+  B. although
+  C. unless
+  D. whereas
+STORED ANSWER: A
+EXPLANATION: Because introduces the reason for cancelling the match. It answers the question “Why did we cancel it?”
+---
+ID 87396 | subject 602 | topic Conjunction | source (none)
+Q: ___ you submit the form today, your application will be considered.
+  A. Although
+  B. Unless
+  C. Whereas
+  D. If
+STORED ANSWER: D
+EXPLANATION: If introduces a condition. The application will be considered on the stated condition of submitting the form today.
+---
+ID 87397 | subject 602 | topic Conjunction | source (none)
+Q: You will not pass ___ you study regularly.
+  A. if
+  B. unless
+  C. although
+  D. because
+STORED ANSWER: B
+EXPLANATION: Unless means “if … not.” The sentence means you will not pass if you do not study regularly.
+---
+ID 87398 | subject 602 | topic Conjunction | source (none)
+Q: I will call you ___ I reach Dhaka.
+  A. although
+  B. because
+  C. when
+  D. unless
+STORED ANSWER: C
+EXPLANATION: When introduces a time clause. In a future-time clause, the present simple is normally used: “when I reach,” not “when I will reach.”
+---
+ID 87399 | subject 602 | topic Conjunction | source (none)
+Q: Wait here ___ I return.
+  A. until
+  B. because
+  C. whereas
+  D. although
+STORED ANSWER: A
+EXPLANATION: Until marks the endpoint of waiting. The action continues up to the time the speaker returns.
+---
+ID 87400 | subject 602 | topic Conjunction | source (none)
+Q: ___ you had told me earlier, I could have helped you.
+  A. Unless
+  B. Although
+  C. If
+  D. Because
+STORED ANSWER: C
+EXPLANATION: This is a third conditional sentence about an unreal past situation. The pattern is if + past perfect, could/would have + past participle.
+---
+ID 87401 | subject 602 | topic Conjunction | source (none)
+Q: He speaks as though he ___ everything.
+  A. knows
+  B. knew
+  C. has known
+  D. will know
+STORED ANSWER: B
+EXPLANATION: As though introduces a comparison that may be unreal or contrary to fact. The past form knew can express present-time unreality.
+---
+ID 87402 | subject 602 | topic Conjunction | source (none)
+Q: ___ I was walking home, I met an old friend.
+  A. Because
+  B. Unless
+  C. Though
+  D. While
+STORED ANSWER: D
+EXPLANATION: While indicates that one event occurred during another. The meeting happened during the speaker's walk home.
+---
+ID 87403 | subject 602 | topic Conjunction | source (none)
+Q: Take an umbrella ___ it rains.
+  A. in case
+  B. although
+  C. because
+  D. whereas
+STORED ANSWER: A
+EXPLANATION: In case introduces a precaution against a possible future event. The umbrella is taken as a precaution, not necessarily because rain has already begun.
+---
+ID 87404 | subject 602 | topic Conjunction | source (none)
+Q: ___ he had little money, he helped the poor.
+  A. Because
+  B. Although
+  C. Unless
+  D. Since
+STORED ANSWER: B
+EXPLANATION: Although introduces a contrast between having little money and helping others. The action is unexpected given the stated circumstance.
+---
+ID 87405 | subject 602 | topic Conjunction | source (none)
+Q: The match will continue ___ the rain becomes too heavy.
+  A. if
+  B. because
+  C. unless
+  D. although
+STORED ANSWER: C
+EXPLANATION: Unless means “if … not.” The match will continue if the rain does not become too heavy.
+---
+ID 87406 | subject 602 | topic Conjunction | source (none)
+Q: ___ you finish the assignment, you may leave.
+  A. Once
+  B. Although
+  C. Unless
+  D. Whereas
+STORED ANSWER: A
+EXPLANATION: Once means “as soon as” or “after the point at which.” It indicates that leaving is permitted after the assignment is finished.
+---
+ID 87407 | subject 602 | topic Conjunction | source (none)
+Q: He left early ___ he could catch the first train.
+  A. although
+  B. whereas
+  C. because
+  D. so that
+STORED ANSWER: D
+EXPLANATION: So that introduces purpose. It explains why he left early: to make catching the first train possible.
+---
+ID 87408 | subject 602 | topic Conjunction | source (none)
+Q: ___ you are careful, you may still make mistakes.
+  A. Because
+  B. Even if
+  C. Unless
+  D. Since
+STORED ANSWER: B
+EXPLANATION: Even if introduces a condition whose result remains possible despite that condition. Carefulness does not guarantee freedom from mistakes.
+---
+ID 87409 | subject 602 | topic Conjunction | source (none)
+Q: He waited ___ everyone had left.
+  A. unless
+  B. although
+  C. until
+  D. because
+STORED ANSWER: C
+EXPLANATION: Until indicates the endpoint of waiting. The waiting continued up to the time everyone left.
+---
+ID 87410 | subject 602 | topic Conjunction | source (none)
+Q: ___ the road was narrow, the bus passed safely.
+  A. Although
+  B. Because
+  C. Unless
+  D. Since
+STORED ANSWER: A
+EXPLANATION: Although signals that the narrow road might have made passage difficult, yet the bus passed safely.
+---
+ID 87411 | subject 602 | topic Conjunction | source (none)
+Q: I will not go out ___ the rain stops.
+  A. because
+  B. although
+  C. if
+  D. until
+STORED ANSWER: D
+EXPLANATION: Until indicates that the speaker's decision will remain in force up to the time the rain stops.
+---
+ID 87412 | subject 602 | topic Conjunction | source (none)
+Q: He talks ___ he were an expert.
+  A. because
+  B. as if
+  C. unless
+  D. so that
+STORED ANSWER: B
+EXPLANATION: As if introduces a comparison or appearance. The subjunctive-like form were is conventional in formal English when describing an unreal situation.
+---
+ID 87413 | subject 602 | topic Conjunction | source (none)
+Q: ___ you need assistance, please contact the office.
+  A. Although
+  B. Whereas
+  C. Should
+  D. Because
+STORED ANSWER: C
+EXPLANATION: Should you need assistance is an inverted conditional equivalent to “If you should need assistance.” The conjunction if is omitted when should is placed before the subject.
+---
+ID 87414 | subject 602 | topic Conjunction | source (none)
+Q: He remained calm ___ everyone else was panicking.
+  A. whereas
+  B. because
+  C. unless
+  D. so that
+STORED ANSWER: A
+EXPLANATION: Whereas contrasts two situations. His calmness is contrasted with everyone else's panic.
+---
+ID 87415 | subject 602 | topic Conjunction | source (none)
+Q: ___ the examination was difficult, she performed well.
+  A. Because
+  B. Since
+  C. Unless
+  D. Though
+STORED ANSWER: D
+EXPLANATION: Though introduces concession. Despite the difficulty of the examination, she performed well.
+---
+ID 87416 | subject 602 | topic Conjunction | source (none)
+Q: I will lend you the book ___ you return it tomorrow.
+  A. although
+  B. provided that
+  C. whereas
+  D. because
+STORED ANSWER: B
+EXPLANATION: Provided that introduces a condition, meaning “on the condition that.” Returning the book tomorrow is a requirement for borrowing it.
+---
+ID 87417 | subject 602 | topic Conjunction | source (none)
+Q: ___ the teacher entered the room, the students stood up.
+  A. Unless
+  B. Although
+  C. As soon as
+  D. Because
+STORED ANSWER: C
+EXPLANATION: As soon as means immediately after a particular event. It emphasizes the close timing of the teacher's entrance and the students' response.
+---
+ID 87418 | subject 602 | topic Conjunction | source (none)
+Q: He succeeded ___ he lacked formal qualifications.
+  A. despite the fact that
+  B. because
+  C. unless
+  D. so that
+STORED ANSWER: A
+EXPLANATION: Despite the fact that introduces a concessive clause. Unlike despite alone, it can be followed directly by a subject and verb.
+---
+ID 87419 | subject 602 | topic Conjunction | source (none)
+Q: He is intelligent, ___ he often makes careless mistakes.
+  A. because
+  B. yet
+  C. so
+  D. for
+STORED ANSWER: B
+EXPLANATION: Yet expresses an unexpected contrast. Intelligence would normally be associated with fewer mistakes, so the contrast is appropriate.
+---
+ID 87420 | subject 602 | topic Conjunction | source (none)
+Q: I could not attend the meeting ___ I was ill.
+  A. although
+  B. whereas
+  C. because
+  D. unless
+STORED ANSWER: C
+EXPLANATION: Because introduces the reason for not attending. It connects the illness with the inability to attend the meeting.
+---
+ID 87421 | subject 602 | topic Conjunction | source (none)
+Q: Work hard, ___ you will regret it later.
+  A. or
+  B. and
+  C. because
+  D. although
+STORED ANSWER: A
+EXPLANATION: Or introduces an undesirable consequence if the instruction is ignored. The implied meaning is “If you do not work hard, you will regret it.”
+---
+ID 87422 | subject 602 | topic Conjunction | source (none)
+Q: He studied hard, ___ he failed to secure the position.
+  A. therefore
+  B. so
+  C. because
+  D. but
+STORED ANSWER: D
+EXPLANATION: But contrasts the effort made with the disappointing outcome. Therefore and so would normally suggest a result consistent with the first clause.
+---
+ID 87423 | subject 602 | topic Conjunction | source (none)
+Q: She was absent ___ she had an important appointment.
+  A. though
+  B. because
+  C. unless
+  D. whereas
+STORED ANSWER: B
+EXPLANATION: Because introduces the reason for her absence. It establishes a cause-and-effect relationship.
+---
+ID 87424 | subject 602 | topic Conjunction | source (none)
+Q: You may borrow my laptop ___ you handle it carefully.
+  A. although
+  B. because
+  C. provided that
+  D. whereas
+STORED ANSWER: C
+EXPLANATION: Provided that expresses a condition. Permission is granted on the condition that the laptop is handled carefully.
+---
+ID 87425 | subject 602 | topic Conjunction | source (none)
+Q: He is poor, ___ he is contented.
+  A. yet
+  B. because
+  C. so
+  D. for
+STORED ANSWER: A
+EXPLANATION: Yet expresses a contrast between poverty and contentment. It is similar in meaning to but, though it often emphasizes the unexpected nature of the second clause.
+---
+ID 87426 | subject 602 | topic Conjunction | source (none)
+Q: She worked overtime ___ she could complete the report.
+  A. although
+  B. unless
+  C. whereas
+  D. so that
+STORED ANSWER: D
+EXPLANATION: So that introduces purpose. Her overtime work was intended to enable her to complete the report.
+---
+ID 87427 | subject 602 | topic Conjunction | source (none)
+Q: He will not be promoted ___ he improves his performance.
+  A. if
+  B. unless
+  C. although
+  D. because
+STORED ANSWER: B
+EXPLANATION: Unless means “if … not.” Improvement is a necessary condition for promotion in the sentence.
+---
+ID 87428 | subject 602 | topic Conjunction | source (none)
+Q: I will support your proposal ___ it is financially viable.
+  A. although
+  B. whereas
+  C. if
+  D. because
+STORED ANSWER: C
+EXPLANATION: If introduces a condition under which support will be given. Financial viability determines whether the proposal will receive support.
+---
+ID 87429 | subject 602 | topic Conjunction | source (none)
+Q: He failed ___ he had worked hard.
+  A. although
+  B. because
+  C. since
+  D. so
+STORED ANSWER: A
+EXPLANATION: Although introduces a concession. His failure is contrasted with his hard work.
+---
+ID 87430 | subject 602 | topic Conjunction | source (none)
+Q: The road was blocked, ___ we took another route.
+  A. yet
+  B. because
+  C. although
+  D. so
+STORED ANSWER: D
+EXPLANATION: So introduces the consequence of the road being blocked. Taking another route was the result of the obstruction.
+---
+ID 87431 | subject 602 | topic Conjunction | source (none)
+Q: He is not only a good teacher ___ an excellent researcher.
+  A. and
+  B. but also
+  C. or
+  D. nor
+STORED ANSWER: B
+EXPLANATION: The correct pair is not only … but also. It connects two noun phrases describing the same person.
+---
+ID 87432 | subject 602 | topic Conjunction | source (none)
+Q: You can either submit the report today ___ request an extension.
+  A. nor
+  B. but
+  C. or
+  D. and
+STORED ANSWER: C
+EXPLANATION: Either … or presents two alternatives. The alternatives here are submitting the report and requesting an extension.
+---
+ID 87433 | subject 602 | topic Conjunction | source (none)
+Q: He neither apologised ___ explained his behaviour.
+  A. nor
+  B. or
+  C. and
+  D. but
+STORED ANSWER: A
+EXPLANATION: Neither … nor joins two negative alternatives. Both verbs, apologised and explained, are in the past tense.
+---
+ID 87434 | subject 602 | topic Conjunction | source (none)
+Q: ___ he apologises, I will not forgive him.
+  A. Although
+  B. Because
+  C. Since
+  D. Unless
+STORED ANSWER: D
+EXPLANATION: Unless means “if … not.” The sentence indicates that an apology is required before forgiveness will be considered.
+---
+ID 87435 | subject 602 | topic Conjunction | source (none)
+Q: The committee rejected the proposal ___ it was too expensive.
+  A. although
+  B. because
+  C. whereas
+  D. unless
+STORED ANSWER: B
+EXPLANATION: Because provides the reason for the rejection. The proposal was rejected on financial grounds.
+---
+ID 87436 | subject 602 | topic Conjunction | source (none)
+Q: He speaks English ___ he had lived in London for years.
+  A. because
+  B. unless
+  C. as if
+  D. so that
+STORED ANSWER: C
+EXPLANATION: As if introduces a comparison with an assumed situation. It suggests that his manner of speaking resembles that of someone who has lived in London for years.
+---
+ID 87437 | subject 602 | topic Conjunction | source (none)
+Q: I will finish the work ___ you arrive.
+  A. before
+  B. because
+  C. although
+  D. unless
+STORED ANSWER: A
+EXPLANATION: Before introduces a time clause. The intended sequence is that the work will be finished prior to the other person's arrival.
+---
+ID 87438 | subject 602 | topic Conjunction | source (none)
+Q: ___ the sun had set, the travellers continued their journey.
+  A. Because
+  B. Since
+  C. Unless
+  D. Even though
+STORED ANSWER: D
+EXPLANATION: Even though expresses a strong concession. The travellers continued despite the fact that the sun had set.
+---
+ID 87439 | subject 602 | topic Conjunction | source (none)
+Q: He is taller ___ I expected.
+  A. as
+  B. than
+  C. then
+  D. like
+STORED ANSWER: B
+EXPLANATION: Comparative adjectives are followed by than. The sentence compares his actual height with the speaker's expectation.
+---
+ID 87440 | subject 602 | topic Conjunction | source (none)
+Q: She will succeed ___ she perseveres.
+  A. although
+  B. whereas
+  C. if
+  D. unless
+STORED ANSWER: C
+EXPLANATION: If introduces the condition necessary for the predicted success. The sentence expresses a conditional relationship between perseverance and success.
+---
+ID 87441 | subject 602 | topic Conjunction | source (none)
+Q: ___ he was inexperienced, he handled the task well.
+  A. Although
+  B. Because
+  C. Since
+  D. So
+STORED ANSWER: A
+EXPLANATION: Although contrasts his lack of experience with his successful performance. The sentence highlights an unexpected result.
+---
+ID 87442 | subject 602 | topic Conjunction | source (none)
+Q: The manager spoke slowly ___ everyone could understand the instructions.
+  A. because
+  B. unless
+  C. although
+  D. so that
+STORED ANSWER: D
+EXPLANATION: So that expresses purpose. The manager spoke slowly with the intention of making the instructions understandable.
+---
+ID 87443 | subject 602 | topic Conjunction | source (none)
+Q: I will stay here ___ you need me.
+  A. although
+  B. as long as
+  C. unless
+  D. whereas
+STORED ANSWER: B
+EXPLANATION: As long as can mean “for the period during which” or “provided that.” Here, it indicates how long the speaker will stay.
+---
+ID 87444 | subject 602 | topic Conjunction | source (none)
+Q: Choose the grammatically correct sentence.
+  A. Although he was tired, but he continued working.
+  B. Although he was tired, he continued working.
+  C. Though he was tired, yet but he continued working.
+  D. Despite he was tired, he continued working.
+STORED ANSWER: B
+EXPLANATION: In standard exam grammar, although or though does not normally require but in the same clause structure. Also, despite is followed by a noun phrase or gerund, not directly by a finite clause.
+---
+ID 87445 | subject 602 | topic Conjunction | source (none)
+Q: Choose the correct sentence.
+  A. Because he was ill, so he stayed home.
+  B. Because he was ill, he stayed home.
+  C. Because of he was ill, he stayed home.
+  D. Because he was ill, therefore he stayed home.
+STORED ANSWER: B
+EXPLANATION: Because introduces the reason, so so or therefore is unnecessary in this construction. Use “because he was ill” or “he was ill, so he stayed home.”
+---
+ID 87446 | subject 602 | topic Conjunction | source (none)
+Q: Select the correct sentence.
+  A. Neither Rahim or Karim attended.
+  B. Neither Rahim nor Karim attended.
+  C. Neither Rahim and Karim attended.
+  D. Neither Rahim but Karim attended.
+STORED ANSWER: B
+EXPLANATION: The correct negative correlative pair is neither … nor. The alternatives are both excluded.
+---
+ID 87447 | subject 602 | topic Conjunction | source (none)
+Q: Choose the correct sentence.
+  A. No sooner he arrived than the meeting began.
+  B. No sooner did he arrived than the meeting began.
+  C. No sooner did he arrive than the meeting began.
+  D. No sooner had he arrive when the meeting began.
+STORED ANSWER: C
+EXPLANATION: When no sooner begins the clause, inversion is required. After did, use the base form arrive, and pair no sooner with than.
+---
+ID 87448 | subject 602 | topic Conjunction | source (none)
+Q: Choose the correct sentence.
+  A. Hardly had I reached home when it started raining.
+  B. Hardly had I reached home than it started raining.
+  C. Hardly I had reached home when it started raining.
+  D. Hardly had I reached home then it started raining.
+STORED ANSWER: A
+EXPLANATION: The standard pattern is hardly … when, with subject–auxiliary inversion after the initial negative adverb. This structure describes two events occurring in quick succession.
+---
+ID 87449 | subject 602 | topic Conjunction | source (none)
+Q: Choose the correct sentence.
+  A. Either the manager or the clerks is responsible.
+  B. Either the manager nor the clerks are responsible.
+  C. Either the manager and the clerks are responsible.
+  D. Either the manager or the clerks are responsible.
+STORED ANSWER: D
+EXPLANATION: The standard pair is either … or. The verb agrees with the nearer subject, clerks, which is plural.
+---
+ID 87450 | subject 602 | topic Conjunction | source (none)
+Q: Which sentence is correct?
+  A. He is both intelligent as well as hardworking.
+  B. He is both intelligent and hardworking.
+  C. He is both intelligent but hardworking.
+  D. He is both intelligent nor hardworking.
+STORED ANSWER: B
+EXPLANATION: The correct correlative pair is both … and. The adjectives form a parallel structure.
+---
+ID 87451 | subject 602 | topic Conjunction | source (none)
+Q: Select the correct sentence.
+  A. Unless you do not work hard, you will fail.
+  B. Unless you work hard, you will not fail.
+  C. Unless you work hard, you will fail.
+  D. Unless you will work hard, you will fail.
+STORED ANSWER: C
+EXPLANATION: Unless already carries a negative meaning equivalent to “if … not.” Avoid adding another negative in the conditional clause, and normally use the present simple rather than will there.
+---
+ID 87452 | subject 602 | topic Conjunction | source (none)
+Q: Choose the correct sentence.
+  A. I will call you when I arrive.
+  B. I will call you when I will arrive.
+  C. I call you when I will arrive.
+  D. I will call you when I arrived tomorrow.
+STORED ANSWER: A
+EXPLANATION: In a future-time clause introduced by when, the present simple commonly replaces will. The main clause can still use the future simple.
+---
+ID 87453 | subject 602 | topic Conjunction | source (none)
+Q: Choose the correct sentence.
+  A. He is more wiser than his brother.
+  B. He is wiser as his brother.
+  C. He is most wiser than his brother.
+  D. He is wiser than his brother.
+STORED ANSWER: D
+EXPLANATION: Wiser is already a comparative form, so adding more is redundant. Comparatives are normally followed by than.
+---
+ID 87454 | subject 602 | topic Conjunction | source (none)
+Q: Which sentence is grammatically correct?
+  A. Though he is rich, but he is unhappy.
+  B. Though he is rich, he is unhappy.
+  C. Though he is rich, yet but he is unhappy.
+  D. Though he rich, he unhappy.
+STORED ANSWER: B
+EXPLANATION: Though introduces a concessive clause and does not need but. The subject and verb must also be present in each independent clause.
+---
+ID 87455 | subject 602 | topic Conjunction | source (none)
+Q: Choose the correct sentence.
+  A. Not only he sings but also dances.
+  B. Not only does he sings but also dances.
+  C. Not only does he sing, but he also dances.
+  D. Not only he does sing, but also he dances.
+STORED ANSWER: C
+EXPLANATION: When not only begins a clause, subject–auxiliary inversion is used in formal standard English. After does, the main verb takes the base form sing.
+---
+ID 87456 | subject 602 | topic Conjunction | source (none)
+Q: Select the correct sentence.
+  A. The more you read, the more you learn.
+  B. More you read, more you learn.
+  C. The more you read, more you learn.
+  D. The most you read, the more you learn.
+STORED ANSWER: A
+EXPLANATION: The standard comparative-correlative structure is the + comparative … the + comparative. It expresses a proportional relationship.
+---
+ID 87457 | subject 602 | topic Conjunction | source (none)
+Q: Choose the correct sentence.
+  A. He is so weak that he cannot walk.
+  B. He is so weak so that he cannot walk.
+  C. He is such weak that he cannot walk.
+  D. He is too weak that he cannot walk.
+STORED ANSWER: A
+EXPLANATION: The correct result pattern is so + adjective + that. Such normally modifies a noun phrase, while too typically takes an infinitive in this meaning: “too weak to walk.”
+---
+ID 87458 | subject 602 | topic Conjunction | source (none)
+Q: Choose the correct sentence.
+  A. He stayed home because of he was sick.
+  B. He stayed home because he was sick.
+  C. He stayed home due to he was sick.
+  D. He stayed home owing he was sick.
+STORED ANSWER: B
+EXPLANATION: Because is followed by a clause. Because of and due to are normally followed by a noun phrase or gerund, as in “because of his illness.”
+---
+ID 87459 | subject 602 | topic Conjunction | source (none)
+Q: Select the correct sentence.
+  A. I do not know that whether he will come.
+  B. I do not know whether will he come.
+  C. I do not know whether he will come.
+  D. I do not know whether he comes will.
+STORED ANSWER: C
+EXPLANATION: Whether introduces an indirect question, which follows normal statement word order: subject before auxiliary. Do not use direct-question inversion after whether in this sentence.
+---
+ID 87460 | subject 602 | topic Conjunction | source (none)
+Q: Choose the correct sentence.
+  A. He worked hard lest he should fail.
+  B. He worked hard lest he will fail.
+  C. He worked hard lest he fails.
+  D. He worked hard lest he would failed.
+STORED ANSWER: A
+EXPLANATION: Traditional formal grammar commonly uses lest … should + base verb. Lest means “for fear that” or “so that … not.”
+---
+ID 87461 | subject 602 | topic Conjunction | source (none)
+Q: Which sentence is correct?
+  A. I will wait until you will return.
+  B. I waited until you will return.
+  C. I will wait until you return.
+  D. I wait until you returned tomorrow.
+STORED ANSWER: C
+EXPLANATION: In a future-time clause beginning with until, the present simple is generally used. The future meaning is understood from the main clause.
+---
+ID 87462 | subject 602 | topic Conjunction | source (none)
+Q: Choose the correct sentence.
+  A. He is neither honest nor is reliable.
+  B. He is neither honest nor reliable.
+  C. He is neither honest or reliable.
+  D. He neither is honest nor reliable is.
+STORED ANSWER: B
+EXPLANATION: Neither … nor connects parallel grammatical elements. Here, the two adjectives honest and reliable are coordinated.
+---
+ID 87463 | subject 602 | topic Conjunction | source (none)
+Q: Select the correct sentence.
+  A. Whether you agree nor not, we must proceed.
+  B. If you agree or not, we must proceed.
+  C. Whether you agree and not, we must proceed.
+  D. Whether you agree or not, we must proceed.
+STORED ANSWER: D
+EXPLANATION: The conventional expression is whether … or not. It indicates that the decision remains unchanged regardless of the person's agreement.
+---
+ID 87464 | subject 602 | topic Conjunction | source (none)
+Q: Choose the correct sentence.
+  A. Since he was late, therefore he missed the train.
+  B. Since he was late, he missed the train.
+  C. Since he late, he missed the train.
+  D. Since he was late, so he missed the train.
+STORED ANSWER: B
+EXPLANATION: Since can introduce a reason, making therefore or so unnecessary in this structure. The subordinate clause must also contain a verb.
+---
+ID 87465 | subject 602 | topic Conjunction | source (none)
+Q: Which sentence is correct?
+  A. He is as tall than his father.
+  B. He is so tall as his father.
+  C. He is as tall as his father.
+  D. He is taller as his father.
+STORED ANSWER: C
+EXPLANATION: Equality is expressed with as … as. The construction requires the positive adjective tall, not the comparative taller.
+---
+ID 87466 | subject 602 | topic Conjunction | source (none)
+Q: Select the correct sentence.
+  A. The moment he saw me, he smiled.
+  B. The moment when he saw me, then he smiled.
+  C. The moment he saw me, than he smiled.
+  D. The moment that when he saw me, he smiled.
+STORED ANSWER: A
+EXPLANATION: The moment can function as a time conjunction meaning “as soon as.” Adding then or an unnecessary when makes the construction awkward or redundant.
+---
+ID 87467 | subject 602 | topic Conjunction | source (none)
+Q: Choose the correct sentence.
+  A. He is such intelligent that he solved it.
+  B. He is so intelligent so he solved it.
+  C. He is such an intelligent that he solved it.
+  D. He is so intelligent that he solved it.
+STORED ANSWER: D
+EXPLANATION: Use so + adjective + that to express a result. The alternative such pattern requires a noun phrase, for example, “such an intelligent student that …”.
+---
+ID 87468 | subject 602 | topic Conjunction | source (none)
+Q: Which sentence uses the conjunction correctly?
+  A. He left early in order that catch the train.
+  B. He left early so that he could catch the train.
+  C. He left early so as he could catch the train.
+  D. He left early because to catch the train.
+STORED ANSWER: B
+EXPLANATION: So that introduces a purpose clause, commonly with can, could, or may. Another correct structure is “in order to catch the train,” but that is an infinitive phrase rather than a conjunction clause.
+---
+ID 87469 | subject 602 | topic Conjunction | source (none)
+Q: He had scarcely entered the room ___ the phone rang.
+  A. than
+  B. then
+  C. when
+  D. that
+STORED ANSWER: C
+EXPLANATION: The standard pattern is scarcely … when. It describes two events occurring almost immediately one after the other.
+---
+ID 87470 | subject 602 | topic Conjunction | source (none)
+Q: ___ he may be wealthy, he is not generous.
+  A. As
+  B. Though
+  C. Because
+  D. Unless
+STORED ANSWER: B
+EXPLANATION: Though introduces a concessive clause. The sentence contrasts wealth with a lack of generosity.
+---
+ID 87471 | subject 602 | topic Conjunction | source (none)
+Q: He talks so fast ___ I cannot follow him.
+  A. as
+  B. because
+  C. than
+  D. that
+STORED ANSWER: D
+EXPLANATION: The pattern so + adverb + that expresses a result. His speed of speaking makes it difficult for the listener to follow.
+---
+ID 87472 | subject 602 | topic Conjunction | source (none)
+Q: I shall go ___ you accompany me.
+  A. provided that
+  B. although
+  C. whereas
+  D. because
+STORED ANSWER: A
+EXPLANATION: Provided that means “on the condition that.” The speaker's decision to go depends on being accompanied.
+---
+ID 87473 | subject 602 | topic Conjunction | source (none)
+Q: He acts ___ he owned the entire company.
+  A. because
+  B. unless
+  C. as if
+  D. so that
+STORED ANSWER: C
+EXPLANATION: As if introduces a comparison with an apparent or imagined situation. The past form owned suggests that the supposed ownership is not being asserted as a fact.
+---
+ID 87474 | subject 602 | topic Conjunction | source (none)
+Q: ___ you may say, I will not change my decision.
+  A. Because
+  B. Whatever
+  C. Since
+  D. Unless
+STORED ANSWER: B
+EXPLANATION: Whatever can introduce a concessive meaning equivalent to “no matter what.” The decision remains unchanged regardless of what the other person says.
+---
+ID 87475 | subject 602 | topic Conjunction | source (none)
+Q: He is no less intelligent ___ his brother.
+  A. as
+  B. like
+  C. then
+  D. than
+STORED ANSWER: D
+EXPLANATION: The standard comparison is no less … than. It indicates that the person is at least as intelligent as the person being compared.
+---
+ID 87476 | subject 602 | topic Conjunction | source (none)
+Q: The proposal was rejected, ___ it had several advantages.
+  A. although
+  B. because
+  C. so
+  D. unless
+STORED ANSWER: A
+EXPLANATION: Although introduces a concession. The proposal's advantages contrast with its rejection.
+---
+ID 87477 | subject 602 | topic Conjunction | source (none)
+Q: You should leave now, ___ you will miss the last bus.
+  A. but
+  B. because
+  C. or
+  D. although
+STORED ANSWER: C
+EXPLANATION: Or introduces a negative consequence if the advice is not followed. The implied condition is “If you do not leave now, you will miss the last bus.”
+---
+ID 87478 | subject 602 | topic Conjunction | source (none)
+Q: ___ he tried his best, he could not solve the problem.
+  A. Because
+  B. Even though
+  C. Since
+  D. So that
+STORED ANSWER: B
+EXPLANATION: Even though expresses a strong contrast between effort and outcome. His best efforts did not produce the desired result.
+---
+ID 87479 | subject 602 | topic Conjunction | source (none)
+Q: I will help you ___ you tell me the truth.
+  A. although
+  B. because
+  C. whereas
+  D. as long as
+STORED ANSWER: D
+EXPLANATION: As long as introduces a condition. Truthfulness is the condition on which help is offered.
+---
+ID 87480 | subject 602 | topic Conjunction | source (none)
+Q: He left the office early ___ he was feeling unwell.
+  A. because
+  B. although
+  C. unless
+  D. whereas
+STORED ANSWER: A
+EXPLANATION: Because introduces the reason for leaving early. The subordinate clause explains the cause of the action.
+---
+ID 87481 | subject 602 | topic Conjunction | source (none)
+Q: ___ the difficulties, the team completed the project.
+  A. Although
+  B. Because
+  C. Despite
+  D. Unless
+STORED ANSWER: C
+EXPLANATION: Despite is a preposition, not a conjunction, and is followed here by the noun phrase the difficulties. To introduce a full clause, write “Although the team faced difficulties …”.
+---
+ID 87482 | subject 602 | topic Conjunction | source (none)
+Q: He must apologise, ___ he will lose his position.
+  A. because
+  B. or
+  C. although
+  D. whereas
+STORED ANSWER: B
+EXPLANATION: Or introduces an alternative consequence. In this context, failing to apologise may result in losing the position.
+---
+ID 87483 | subject 602 | topic Conjunction | source (none)
+Q: I could not understand him ___ he spoke too quietly.
+  A. although
+  B. unless
+  C. whereas
+  D. because
+STORED ANSWER: D
+EXPLANATION: Because introduces the reason for not understanding him. Speaking too quietly caused the difficulty.
+---
+ID 87484 | subject 602 | topic Conjunction | source (none)
+Q: ___ he had completed the task, he submitted the report.
+  A. After
+  B. Unless
+  C. Although
+  D. Whereas
+STORED ANSWER: A
+EXPLANATION: After introduces a time clause showing that submission followed completion. The past perfect highlights the earlier completed action.
+---
+ID 87485 | subject 602 | topic Conjunction | source (none)
+Q: He continued to work ___ he was seriously ill.
+  A. because
+  B. since
+  C. even though
+  D. so
+STORED ANSWER: C
+EXPLANATION: Even though introduces an unexpected contrast. The seriousness of the illness would ordinarily be a reason to stop working.
+---
+ID 87486 | subject 602 | topic Conjunction | source (none)
+Q: ___ you finish early, you can help your colleagues.
+  A. Although
+  B. If
+  C. Because
+  D. Whereas
+STORED ANSWER: B
+EXPLANATION: If introduces a condition. Helping colleagues is possible on the condition that the task is completed early.
+---
+ID 87487 | subject 602 | topic Conjunction | source (none)
+Q: The bank will approve the loan ___ all requirements are met.
+  A. although
+  B. because
+  C. unless
+  D. provided that
+STORED ANSWER: D
+EXPLANATION: Provided that specifies a necessary condition. Approval depends on meeting all the requirements.
+---
+ID 87488 | subject 602 | topic Conjunction | source (none)
+Q: ___ he is young, he has considerable experience.
+  A. Although
+  B. Because
+  C. Since
+  D. Therefore
+STORED ANSWER: A
+EXPLANATION: Although introduces a concession. His youth contrasts with his considerable experience.
+---
+ID 87489 | subject 602 | topic Conjunction | source (none)
+Q: He worked carefully ___ he would not make any mistakes.
+  A. although
+  B. because
+  C. so that
+  D. unless
+STORED ANSWER: C
+EXPLANATION: So that expresses purpose. He worked carefully with the intention of avoiding mistakes.
+---
+ID 87490 | subject 602 | topic Conjunction | source (none)
+Q: The child behaved ___ he had done nothing wrong.
+  A. because
+  B. as though
+  C. unless
+  D. so that
+STORED ANSWER: B
+EXPLANATION: As though introduces a comparison with an apparent situation. It suggests that the child's behaviour resembled that of someone who had done nothing wrong.
+---
+ID 87491 | subject 602 | topic Conjunction | source (none)
+Q: You cannot enter the building ___ you show your identity card.
+  A. although
+  B. because
+  C. if
+  D. unless
+STORED ANSWER: D
+EXPLANATION: Unless means “if … not.” Entry is not possible if the identity card is not shown.
+---
+ID 87492 | subject 602 | topic Conjunction | source (none)
+Q: He was tired; ___, he continued working.
+  A. nevertheless
+  B. because
+  C. unless
+  D. so that
+STORED ANSWER: A
+EXPLANATION: Nevertheless is a conjunctive adverb expressing contrast, not a subordinating or coordinating conjunction. It correctly links the contrasting ideas when separated by appropriate punctuation.
+---
+ID 87493 | subject 602 | topic Conjunction | source (none)
+Q: He is not only hardworking ___ honest as well.
+  A. and
+  B. or
+  C. but
+  D. nor
+STORED ANSWER: C
+EXPLANATION: The construction not only … but … as well is correct. It connects the parallel adjectives hardworking and honest.
+---
+ID 87494 | subject 602 | topic Conjunction | source (none)
+Q: Choose the correct conjunction: Do not start the machine ___ the supervisor gives permission.
+  A. although
+  B. until
+  C. because
+  D. whereas
+STORED ANSWER: B
+EXPLANATION: Until indicates the point at which the prohibition ends. The machine should not be started before permission is granted.
+---
+ID 87495 | subject 602 | topic Conjunction | source (none)
+Q: He failed to attend the interview ___ he had received the invitation.
+  A. because
+  B. since
+  C. even though
+  D. so that
+STORED ANSWER: C
+EXPLANATION: Even though introduces a contrast between receiving an invitation and failing to attend. It signals that the outcome is unexpected.
+---
+ID 87496 | subject 602 | topic Conjunction | source (none)
+Q: ___ you work, you will not succeed without discipline.
+  A. Hard as
+  B. Because
+  C. Unless
+  D. So that
+STORED ANSWER: A
+EXPLANATION: Adjective/adverb + as can introduce a concessive clause, as in “Hard as you work …”. It means “Although you work hard …”.
+---
+ID 87497 | subject 602 | topic Conjunction | source (none)
+Q: He is so weak ___ he cannot stand.
+  A. as
+  B. because
+  C. so
+  D. that
+STORED ANSWER: D
+EXPLANATION: So … that expresses a result. His weakness is so great that he cannot stand.
+---
+ID 87498 | subject 602 | topic Conjunction | source (none)
+Q: ___ the facts are examined carefully, the truth may remain hidden.
+  A. Although
+  B. Unless
+  C. Because
+  D. Since
+STORED ANSWER: B
+EXPLANATION: Unless introduces a negative condition. The truth may remain hidden if the facts are not examined carefully.
+---
+ID 87499 | subject 602 | topic Conjunction | source (none)
+Q: The sooner you begin, ___ you will complete the task.
+  A. earliest
+  B. soon
+  C. the sooner
+  D. the soonest
+STORED ANSWER: C
+EXPLANATION: The construction is the sooner … the sooner. It shows that beginning earlier is associated with finishing earlier.
+---
+ID 87500 | subject 602 | topic Conjunction | source (none)
+Q: I shall not leave ___ you come back.
+  A. until
+  B. because
+  C. although
+  D. whereas
+STORED ANSWER: A
+EXPLANATION: Until marks the endpoint of the speaker's staying. The speaker will remain until the other person returns.
+---
+ID 87501 | subject 602 | topic Conjunction | source (none)
+Q: He studied hard ___ he might obtain a scholarship.
+  A. although
+  B. because
+  C. unless
+  D. so that
+STORED ANSWER: D
+EXPLANATION: So that introduces purpose, and might can express a possible or intended result in a past-time context. His study was aimed at obtaining a scholarship.
+---
+ID 87502 | subject 602 | topic Conjunction | source (none)
+Q: He is poor, ___ he is honest and self-respecting.
+  A. because
+  B. but
+  C. so
+  D. for
+STORED ANSWER: B
+EXPLANATION: But contrasts poverty with honesty and self-respect. The qualities are not logically incompatible, but the sentence presents them as a contrast in emphasis.
+---
+ID 87503 | subject 602 | topic Conjunction | source (none)
+Q: ___ he apologised, she refused to speak to him.
+  A. Because
+  B. Since
+  C. Although
+  D. Unless
+STORED ANSWER: C
+EXPLANATION: Although introduces a concession. His apology did not produce the expected reconciliation.
+---
+ID 87504 | subject 602 | topic Conjunction | source (none)
+Q: He will succeed ___ he remains persistent.
+  A. provided that
+  B. although
+  C. unless
+  D. whereas
+STORED ANSWER: A
+EXPLANATION: Provided that introduces a condition. Persistence is presented as the condition for success.
+---
+ID 87505 | subject 602 | topic Conjunction | source (none)
+Q: I do not know ___ he has completed the assignment.
+  A. that
+  B. which
+  C. what
+  D. whether
+STORED ANSWER: D
+EXPLANATION: Whether introduces an indirect yes-or-no question. It is appropriate when the speaker is uncertain about completion.
+---
+ID 87506 | subject 602 | topic Conjunction | source (none)
+Q: You may choose ___ option you prefer.
+  A. unless
+  B. whichever
+  C. although
+  D. because
+STORED ANSWER: B
+EXPLANATION: Whichever means “any one that” and introduces a free-choice relative clause. It allows the person to select any preferred option.
+---
+ID 87507 | subject 602 | topic Conjunction | source (none)
+Q: ___ he is the most qualified candidate, he was not selected.
+  A. Because
+  B. Since
+  C. Although
+  D. Therefore
+STORED ANSWER: C
+EXPLANATION: Although signals a contrast between being the most qualified candidate and not being selected. The outcome contradicts the expected result.
+---
+ID 87508 | subject 602 | topic Conjunction | source (none)
+Q: He spoke loudly ___ everyone could hear him.
+  A. so that
+  B. unless
+  C. whereas
+  D. although
+STORED ANSWER: A
+EXPLANATION: So that introduces purpose. Speaking loudly was intended to ensure that everyone could hear.
+---
+ID 87509 | subject 602 | topic Conjunction | source (none)
+Q: I will lend you the money ___ you promise to repay it.
+  A. although
+  B. because
+  C. whereas
+  D. on condition that
+STORED ANSWER: D
+EXPLANATION: On condition that introduces a requirement that must be met. The loan depends on a promise of repayment.
+---
+ID 87510 | subject 602 | topic Conjunction | source (none)
+Q: He behaves ___ he were the owner of the business.
+  A. because
+  B. as if
+  C. unless
+  D. so that
+STORED ANSWER: B
+EXPLANATION: As if introduces an unreal or assumed comparison. Were is a conventional formal choice for an unreal situation involving a singular subject.
+---
+ID 87511 | subject 602 | topic Conjunction | source (none)
+Q: ___ you have finished your work, you may go home.
+  A. Unless
+  B. Although
+  C. Now that
+  D. Whereas
+STORED ANSWER: C
+EXPLANATION: Now that introduces a reason based on a newly established circumstance. Since the work is finished, going home is permitted.
+---
+ID 87512 | subject 602 | topic Conjunction | source (none)
+Q: He will be punished ___ he tells the truth.
+  A. unless
+  B. because
+  C. although
+  D. provided that
+STORED ANSWER: A
+EXPLANATION: Unless means “if … not.” The sentence implies that telling the truth will prevent punishment.
+---
+ID 87513 | subject 602 | topic Conjunction | source (none)
+Q: ___ he tried repeatedly, he could not unlock the door.
+  A. Because
+  B. Since
+  C. So
+  D. Even though
+STORED ANSWER: D
+EXPLANATION: Even though introduces a strong concession. Repeated attempts did not lead to success.
+---
+ID 87514 | subject 602 | topic Conjunction | source (none)
+Q: He was absent, ___ his brother attended the meeting.
+  A. because
+  B. whereas
+  C. unless
+  D. so that
+STORED ANSWER: B
+EXPLANATION: Whereas contrasts two situations: his absence and his brother's attendance.
+---
+ID 87515 | subject 602 | topic Conjunction | source (none)
+Q: We must leave immediately, ___ we may miss the flight.
+  A. although
+  B. because
+  C. or
+  D. unless
+STORED ANSWER: C
+EXPLANATION: Or introduces an undesirable alternative or consequence. Leaving immediately is necessary to avoid missing the flight.
+---
+ID 87516 | subject 602 | topic Conjunction | source (none)
+Q: She is ___ intelligent ___ diligent.
+  A. both—and
+  B. neither—and
+  C. either—nor
+  D. whether—and
+STORED ANSWER: A
+EXPLANATION: Both … and joins two positive qualities. The adjectives must be grammatically parallel.
+---
+ID 87517 | subject 602 | topic Conjunction | source (none)
+Q: He is not so much a scholar ___ a practical thinker.
+  A. than
+  B. but
+  C. and
+  D. as
+STORED ANSWER: D
+EXPLANATION: Not so much … as contrasts two descriptions and gives greater emphasis to the second. The sentence presents him more as a practical thinker than as a scholar.
+---
+ID 87518 | subject 602 | topic Conjunction | source (none)
+Q: ___ you follow the instructions, you will not make the error.
+  A. Although
+  B. If
+  C. Because
+  D. Whereas
+STORED ANSWER: B
+EXPLANATION: If introduces the condition necessary to avoid the error. The present simple in the conditional clause can refer to a future situation.
+---
+ID 87519 | subject 602 | topic Conjunction | source (none)
+Q: Choose the correct conjunction: He had no sooner finished his speech ___ the audience began applauding.
+  A. when
+  B. then
+  C. than
+  D. while
+STORED ANSWER: C
+EXPLANATION: The standard construction is no sooner … than. It describes an event that occurs immediately after another.
+---
+ID 87520 | subject 602 | topic Conjunction | source (none)
+Q: ___ he is inexperienced, he is capable of handling the responsibility.
+  A. Although
+  B. Because
+  C. Unless
+  D. So that
+STORED ANSWER: A
+EXPLANATION: Although introduces a concession. His lack of experience contrasts with his ability to handle the responsibility.
+---
+ID 87521 | subject 602 | topic Conjunction | source (none)
+Q: The candidate spoke clearly ___ the interviewers could understand every point.
+  A. because
+  B. unless
+  C. whereas
+  D. so that
+STORED ANSWER: D
+EXPLANATION: So that introduces a purpose clause. Speaking clearly was intended to make the points understandable to the interviewers.
+---
+ID 87522 | subject 602 | topic Conjunction | source (none)
+Q: You cannot improve your English ___ you practise regularly.
+  A. although
+  B. unless
+  C. because
+  D. whereas
+STORED ANSWER: B
+EXPLANATION: Unless means “if … not.” The sentence means that improvement is unlikely if regular practice does not take place.
+---
+ID 87523 | subject 602 | topic Conjunction | source (none)
+Q: Choose the correct sentence.
+  A. Either the chairman or the directors has approved the proposal.
+  B. Either the chairman nor the directors have approved the proposal.
+  C. Either the chairman or the directors have approved the proposal.
+  D. Either the chairman and the directors have approved the proposal.
+STORED ANSWER: C
+EXPLANATION: The correct pair is either … or, and the verb generally agrees with the nearer subject, directors. Therefore, the plural verb have is used.
+---
+ID 87524 | subject 602 | topic Conjunction | source (none)
+Q: ___ you agree or disagree, you must respect the final decision.
+  A. Whether
+  B. Unless
+  C. Because
+  D. Since
+STORED ANSWER: A
+EXPLANATION: Whether … or … presents two alternatives. The main clause applies regardless of which alternative is true.
+---
+ID 87525 | subject 602 | topic Conjunction | source (none)
+Q: The manager insisted that the report be revised ___ it contained several inaccuracies.
+  A. although
+  B. unless
+  C. whereas
+  D. because
+STORED ANSWER: D
+EXPLANATION: Because introduces the reason for insisting on revision. The presence of inaccuracies explains why the report needed correction.
+---
+ID 87526 | subject 602 | topic Conjunction | source (none)
+Q: ___ the evidence was incomplete, the investigators reached a conclusion.
+  A. Because
+  B. Although
+  C. Unless
+  D. So that
+STORED ANSWER: B
+EXPLANATION: Although expresses concession. The investigators reached a conclusion despite the incomplete evidence.
+---
+ID 87527 | subject 602 | topic Conjunction | source (none)
+Q: He saves money regularly ___ he can buy a house in the future.
+  A. although
+  B. unless
+  C. so that
+  D. whereas
+STORED ANSWER: C
+EXPLANATION: So that introduces purpose. Regular saving is intended to make the future purchase possible.
+---
+ID 87528 | subject 602 | topic Conjunction | source (none)
+Q: ___ you had informed me of the problem, I would have helped you.
+  A. If
+  B. Unless
+  C. Although
+  D. Because
+STORED ANSWER: A
+EXPLANATION: This is a third conditional sentence describing an unreal past condition and its hypothetical result. The pattern is if + past perfect, would have + past participle.
+---
+ID 87529 | subject 602 | topic Conjunction | source (none)
+Q: The officer was so busy ___ he could not attend the seminar.
+  A. as
+  B. because
+  C. although
+  D. that
+STORED ANSWER: D
+EXPLANATION: So … that expresses a result. The officer's workload prevented attendance at the seminar.
+---
+ID 87530 | subject 602 | topic Conjunction | source (none)
+Q: He is neither interested in politics ___ involved in political activities.
+  A. or
+  B. nor
+  C. but
+  D. and
+STORED ANSWER: B
+EXPLANATION: Neither … nor coordinates two negative elements. The phrases interested in politics and involved in political activities are parallel.
+---
+ID 87531 | subject 602 | topic Conjunction | source (none)
+Q: ___ you may think of him, you must admit that he is hardworking.
+  A. Because
+  B. Unless
+  C. Whatever
+  D. Since
+STORED ANSWER: C
+EXPLANATION: Whatever you may think of him means “regardless of your opinion of him.” It introduces a concessive idea.
+---
+ID 87532 | subject 602 | topic Conjunction | source (none)
+Q: He is taller than ___ in his class.
+  A. any other student
+  B. any student
+  C. all students
+  D. every other students
+STORED ANSWER: A
+EXPLANATION: When comparing one member of a group with the remaining members of that same group, any other + singular noun avoids comparing the person with themselves.
+---
+ID 87533 | subject 602 | topic Conjunction | source (none)
+Q: I would rather you ___ the matter confidential.
+  A. keep
+  B. will keep
+  C. have kept
+  D. kept
+STORED ANSWER: D
+EXPLANATION: Would rather + subject + past simple expresses a preference about another person's present or future action. The past form kept does not necessarily indicate past time here.
+---
+ID 87534 | subject 602 | topic Conjunction | source (none)
+Q: ___ he had been warned several times, he repeated the same mistake.
+  A. Because
+  B. Although
+  C. Since
+  D. Therefore
+STORED ANSWER: B
+EXPLANATION: Although introduces a concession. Repeated warnings did not prevent him from making the mistake again.
+---
+ID 87535 | subject 602 | topic Conjunction | source (none)
+Q: The train had left ___ we reached the station.
+  A. until
+  B. while
+  C. before
+  D. unless
+STORED ANSWER: C
+EXPLANATION: Before introduces a time clause and establishes the sequence of events. The train's departure occurred earlier than the station arrival.
+---
+ID 87536 | subject 602 | topic Conjunction | source (none)
+Q: He will continue working ___ he is physically able to do so.
+  A. as long as
+  B. although
+  C. because
+  D. whereas
+STORED ANSWER: A
+EXPLANATION: As long as indicates duration or a continuing condition. He will continue working for the period during which he remains physically able.
+---
+ID 87537 | subject 602 | topic Conjunction | source (none)
+Q: Choose the correct sentence.
+  A. Not only he completed the task, but also submitted the report.
+  B. Not only did he completed the task, but he also submitted the report.
+  C. Not only he did complete the task, but also submitted the report.
+  D. Not only did he complete the task, but he also submitted the report.
+STORED ANSWER: D
+EXPLANATION: When not only begins the clause, subject–auxiliary inversion is required. After did, use the base verb complete; the second clause maintains a parallel meaning.
+---
+ID 87538 | subject 602 | topic Conjunction | source (none)
+Q: ___ he had little experience, he performed the job efficiently.
+  A. Because
+  B. Despite
+  C. Though
+  D. Unless
+STORED ANSWER: C
+EXPLANATION: Though introduces a concessive clause containing a subject and verb. Despite cannot directly introduce the finite clause “he had little experience.”
+---
+ID 87539 | subject 602 | topic Conjunction | source (none)
+Q: He behaved ___ he had never met us before.
+  A. because
+  B. as if
+  C. unless
+  D. so that
+STORED ANSWER: B
+EXPLANATION: As if introduces a comparison with an apparent situation. The sentence suggests that his behaviour made it seem as though he did not know the speakers.
+---
+ID 87540 | subject 602 | topic Conjunction | source (none)
+Q: ___ the weather improves, the outdoor programme will be cancelled.
+  A. Unless
+  B. Because
+  C. Although
+  D. Since
+STORED ANSWER: A
+EXPLANATION: Unless means “if … not.” The programme will be cancelled if the weather does not improve.
+---
+ID 87541 | subject 602 | topic Conjunction | source (none)
+Q: The more carefully you examine the document, ___ errors you will find.
+  A. fewer
+  B. the fewer
+  C. fewest
+  D. the fewest
+STORED ANSWER: B
+EXPLANATION: The comparative-correlative structure is the more … the fewer. Because errors is a countable plural noun, the comparative fewer is appropriate.
+---
+ID 87542 | subject 602 | topic Conjunction | source (none)
+Q: He is not only responsible for the project ___ accountable for its outcome.
+  A. and
+  B. or
+  C. but also
+  D. nor
+STORED ANSWER: C
+EXPLANATION: Not only … but also connects two parallel complements. The phrases “responsible for the project” and “accountable for its outcome” describe related duties.
+---
+ID 87543 | subject 602 | topic Conjunction | source (none)
+Q: Choose the grammatically correct sentence.
+  A. Although the task was difficult, the team completed it successfully.
+  B. Although the task was difficult, but the team completed it successfully.
+  C. Because the task was difficult, yet the team completed it successfully.
+  D. Unless the task was difficult, the team completed it successfully.
+STORED ANSWER: A
+EXPLANATION: Although correctly introduces a concessive clause without requiring but. The sentence contrasts the difficulty of the task with the team's successful completion.
+---
+ID 87739 | subject 4959 | topic Conjunction | source (none)
+Q: He behaved ___ he had never met us before.
+  A. because
+  B. as if
+  C. unless
+  D. so that
+STORED ANSWER: B
+EXPLANATION: As if introduces a comparison with an apparent situation. The sentence suggests that his behaviour made it seem as though he did not know the speakers.
+---
+ID 87740 | subject 4959 | topic Conjunction | source (none)
+Q: ___ the weather improves, the outdoor programme will be cancelled.
+  A. Unless
+  B. Because
+  C. Although
+  D. Since
+STORED ANSWER: A
+EXPLANATION: Unless means “if … not.” The programme will be cancelled if the weather does not improve.
+---
+ID 87741 | subject 4959 | topic Conjunction | source (none)
+Q: The more carefully you examine the document, ___ errors you will find.
+  A. fewer
+  B. the fewer
+  C. fewest
+  D. the fewest
+STORED ANSWER: B
+EXPLANATION: The comparative-correlative structure is the more … the fewer. Because errors is a countable plural noun, the comparative fewer is appropriate.
+---
+ID 87742 | subject 4959 | topic Conjunction | source (none)
+Q: He is not only responsible for the project ___ accountable for its outcome.
+  A. and
+  B. or
+  C. but also
+  D. nor
+STORED ANSWER: C
+EXPLANATION: Not only … but also connects two parallel complements. The phrases “responsible for the project” and “accountable for its outcome” describe related duties.
+---
+ID 87743 | subject 4959 | topic Conjunction | source (none)
+Q: Choose the grammatically correct sentence.
+  A. Although the task was difficult, the team completed it successfully.
+  B. Although the task was difficult, but the team completed it successfully.
+  C. Because the task was difficult, yet the team completed it successfully.
+  D. Unless the task was difficult, the team completed it successfully.
+STORED ANSWER: A
+EXPLANATION: Although correctly introduces a concessive clause without requiring but. The sentence contrasts the difficulty of the task with the team's successful completion.
+---
+ID 87744 | subject 602 | topic Noun | source (none)
+Q: Which of the following is an abstract noun?
+  A. Chair
+  B. Honesty
+  C. Garden
+  D. Soldier
+STORED ANSWER: B
+EXPLANATION: An abstract noun names a quality, state, idea, or feeling that cannot be physically touched. Honesty, wisdom, courage, and freedom are abstract nouns.
+---
+ID 87745 | subject 602 | topic Noun | source (none)
+Q: Which of the following is a collective noun?
+  A. Member
+  B. Player
+  C. Committee
+  D. Citizen
+STORED ANSWER: C
+EXPLANATION: A collective noun refers to a group considered as a unit. Committee, team, jury, and flock are collective nouns.
+---
+ID 87746 | subject 602 | topic Noun | source (none)
+Q: Identify the proper noun in the following sentence: “The Padma flows through Bangladesh.”
+  A. Flows
+  B. River
+  C. Bangladesh
+  D. Through
+STORED ANSWER: C
+EXPLANATION: A proper noun is the specific name of a person, place, institution, or thing. Bangladesh is a proper noun; river is a common noun.
+---
+ID 87747 | subject 602 | topic Noun | source (none)
+Q: Which of the following is a material noun?
+  A. Kindness
+  B. Gold
+  C. Crowd
+  D. Village
+STORED ANSWER: B
+EXPLANATION: A material noun names a substance from which things may be made. Gold, silver, iron, and cotton are examples.
+---
+ID 87748 | subject 602 | topic Noun | source (none)
+Q: Which word is a common noun?
+  A. Dhaka
+  B. Monday
+  C. Teacher
+  D. Shakespeare
+STORED ANSWER: C
+EXPLANATION: A common noun names a general class of person, place, or thing. Teacher is a common noun, whereas Dhaka and Shakespeare are proper nouns.
+---
+ID 87749 | subject 602 | topic Noun | source (none)
+Q: In the sentence “Wisdom is better than strength,” which words are abstract nouns?
+  A. Better and than
+  B. Wisdom and strength
+  C. Is and better
+  D. Than and strength
+STORED ANSWER: B
+EXPLANATION: Both words name qualities rather than physical objects. Abstract nouns can function as subjects or complements in sentences.
+---
+ID 87750 | subject 602 | topic Noun | source (none)
+Q: Which of the following is a concrete noun?
+  A. Poverty
+  B. Beauty
+  C. Childhood
+  D. Bicycle
+STORED ANSWER: D
+EXPLANATION: A concrete noun denotes something that can be experienced through the senses. A bicycle is a physical object, whereas poverty, beauty, and childhood are abstract concepts or states.
+---
+ID 87751 | subject 602 | topic Noun | source (none)
+Q: Which noun represents a group of cattle?
+  A. Herd
+  B. Fleet
+  C. Pack
+  D. Bouquet
+STORED ANSWER: A
+EXPLANATION: Herd is the collective noun commonly used for cattle and certain other animals. A fleet refers to ships or vehicles, a pack to animals such as wolves, and a bouquet to flowers.
+---
+ID 87752 | subject 602 | topic Noun | source (none)
+Q: Which of the following is an uncountable noun in standard English?
+  A. Chair
+  B. Suggestion
+  C. Furniture
+  D. Coin
+STORED ANSWER: C
+EXPLANATION: Furniture is generally uncountable in standard English. We say some furniture or three pieces of furniture, not three furnitures.
+---
+ID 87753 | subject 602 | topic Noun | source (none)
+Q: Which of the following is a compound noun?
+  A. Happiness
+  B. Toothbrush
+  C. Beautiful
+  D. Quickly
+STORED ANSWER: B
+EXPLANATION: A compound noun consists of two or more elements functioning as one noun. Toothbrush combines tooth and brush.
+---
+ID 87754 | subject 602 | topic Noun | source (none)
+Q: Which word is an abstract noun formed from an adjective?
+  A. Darkness
+  B. Darken
+  C. Darkly
+  D. Dark
+STORED ANSWER: A
+EXPLANATION: Darkness is the noun formed from the adjective dark. The suffix -ness frequently converts adjectives into abstract nouns, as in kindness and weakness.
+---
+ID 87755 | subject 602 | topic Noun | source (none)
+Q: Which of the following is a noun of multitude?
+  A. Army
+  B. Courage
+  C. Copper
+  D. Intelligence
+STORED ANSWER: A
+EXPLANATION: Army denotes a large organized body of people and functions as a collective noun. The other choices denote abstract qualities or a material.
+---
+ID 87756 | subject 602 | topic Noun | source (none)
+Q: Which word is a verbal noun in the sentence “Swimming is good exercise”?
+  A. Is
+  B. Good
+  C. Swimming
+  D. Exercise
+STORED ANSWER: C
+EXPLANATION: Swimming functions as a noun because it names an activity and serves as the subject. The same -ing form can function differently depending on its use in a sentence.
+---
+ID 87757 | subject 602 | topic Noun | source (none)
+Q: Which of the following is a countable noun?
+  A. Advice
+  B. Information
+  C. Luggage
+  D. Recommendation
+STORED ANSWER: D
+EXPLANATION: A recommendation can be counted: one recommendation, two recommendations. Advice, information, and luggage are generally uncountable in standard English.
+---
+ID 87758 | subject 602 | topic Noun | source (none)
+Q: In “The rich should help the poor,” what does “the rich” mean?
+  A. A rich person only
+  B. Rich people as a group
+  C. A rich object
+  D. A rich quality
+STORED ANSWER: B
+EXPLANATION: The definite article the followed by an adjective can represent a whole class of people. Such expressions normally take plural verb agreement: The rich are not always happy.
+---
+ID 87759 | subject 602 | topic Noun | source (none)
+Q: What is the correct plural form of “criterion”?
+  A. Criterions
+  B. Criterias
+  C. Criteria
+  D. Criteriones
+STORED ANSWER: C
+EXPLANATION: Criterion has the irregular plural criteria. Other Greek-derived examples include phenomenon → phenomena and bacterium → bacteria.
+---
+ID 87760 | subject 602 | topic Noun | source (none)
+Q: Choose the correct plural of “phenomenon.”
+  A. Phenomenons
+  B. Phenomena
+  C. Phenomenas
+  D. Phenomenae
+STORED ANSWER: B
+EXPLANATION: The standard plural of phenomenon is phenomena. In formal examination English, remember the pattern -on → -a for these words.
+---
+ID 87761 | subject 602 | topic Noun | source (none)
+Q: What is the plural of “analysis”?
+  A. Analysises
+  B. Analysiseses
+  C. Analysae
+  D. Analyses
+STORED ANSWER: D
+EXPLANATION: Analysis becomes analyses in the plural. Similar patterns include crisis → crises and thesis → theses.
+---
+ID 87762 | subject 602 | topic Noun | source (none)
+Q: Choose the correct plural form of “mouse” when referring to the animal.
+  A. Mouses
+  B. Mice
+  C. Meese
+  D. Mouse
+STORED ANSWER: B
+EXPLANATION: The irregular plural of the animal noun mouse is mice. In computing, mice and mouses are both encountered, but mice is the traditional standard plural.
+---
+ID 87763 | subject 602 | topic Noun | source (none)
+Q: What is the correct plural of “ox”?
+  A. Oxes
+  B. Oxens
+  C. Oxen
+  D. Oxies
+STORED ANSWER: C
+EXPLANATION: Oxen is the established plural of ox. It is an irregular form that does not follow the usual addition of -s or -es.
+---
+ID 87764 | subject 602 | topic Noun | source (none)
+Q: Choose the correct plural of “thief.”
+  A. Thiefs
+  B. Thieves
+  C. Thievs
+  D. Thiefes
+STORED ANSWER: B
+EXPLANATION: Many nouns ending in consonant + y change y to ies, while certain nouns ending in -f or -fe change to -ves. However, not every -f noun follows this pattern; for example, roofs.
+---
+ID 87765 | subject 602 | topic Noun | source (none)
+Q: What is the plural of “chief”?
+  A. Chiefs
+  B. Chieves
+  C. Chiefes
+  D. Chieveses
+STORED ANSWER: A
+EXPLANATION: Chief forms its plural by adding -s: chiefs. Do not apply the -ves rule mechanically to all nouns ending in -f.
+---
+ID 87766 | subject 602 | topic Noun | source (none)
+Q: Which is the correct plural form of “passer-by”?
+  A. Passers-bys
+  B. Passer-bys
+  C. Passers-by
+  D. Passer-bies
+STORED ANSWER: C
+EXPLANATION: In many compound nouns, the principal noun takes the plural ending. In passer-by, passer is the principal noun, so the plural is passers-by.
+---
+ID 87767 | subject 602 | topic Noun | source (none)
+Q: What is the plural of “mother-in-law”?
+  A. Mother-in-laws
+  B. Mothers-in-law
+  C. Mothers-in-laws
+  D. Mother-ins-law
+STORED ANSWER: B
+EXPLANATION: In compounds containing a noun followed by a preposition, the main noun normally takes the plural ending. Thus, mother-in-law becomes mothers-in-law.
+---
+ID 87768 | subject 602 | topic Noun | source (none)
+Q: Choose the correct plural of “commander-in-chief.”
+  A. Commander-in-chiefs
+  B. Commander-ins-chief
+  C. Commanders-in-chiefs
+  D. Commanders-in-chief
+STORED ANSWER: D
+EXPLANATION: The principal noun commander is pluralized, while in-chief remains unchanged. The same principle applies to many titles and compound nouns.
+---
+ID 87769 | subject 602 | topic Noun | source (none)
+Q: Which is the correct plural of “passer-by” when describing several people passing a place?
+  A. Passers-by
+  B. Passer-bys
+  C. Passers-bies
+  D. Passer-by's
+STORED ANSWER: A
+EXPLANATION: The plural ending belongs to passer, the head noun. An apostrophe is not used to form ordinary plurals.
+---
+ID 87770 | subject 602 | topic Noun | source (none)
+Q: What is the correct plural of “deer”?
+  A. Deers
+  B. Deeres
+  C. Deer
+  D. Deeren
+STORED ANSWER: C
+EXPLANATION: Deer has the same singular and plural forms in standard usage. Other examples of unchanged plural forms include sheep and species.
+---
+ID 87771 | subject 602 | topic Noun | source (none)
+Q: Choose the correct plural of “species.”
+  A. Specieses
+  B. Species
+  C. Specie
+  D. Speciess
+STORED ANSWER: B
+EXPLANATION: Species remains unchanged in the plural. Context and verb agreement determine whether it refers to one species or several.
+---
+ID 87772 | subject 602 | topic Noun | source (none)
+Q: What is the plural of “tooth”?
+  A. Tooths
+  B. Toothes
+  C. Toothies
+  D. Teeth
+STORED ANSWER: D
+EXPLANATION: Tooth has the irregular plural teeth. Other common irregular pairs include foot → feet and goose → geese.
+---
+ID 87773 | subject 602 | topic Noun | source (none)
+Q: Choose the correct plural of “datum.”
+  A. Datums only
+  B. Data
+  C. Datumes
+  D. Datas
+STORED ANSWER: B
+EXPLANATION: Data is the traditional plural of datum. In modern English, data is also widely used as a mass noun with singular agreement, especially in general and technical usage.
+---
+ID 87774 | subject 602 | topic Noun | source (none)
+Q: Which sentence uses the plural noun correctly?
+  A. The childs are playing.
+  B. The childrens are playing.
+  C. The children are playing.
+  D. The childrens' are playing.
+STORED ANSWER: C
+EXPLANATION: The plural of child is children, not childs. Since children is already plural, it does not take another plural ending.
+---
+ID 87775 | subject 602 | topic Noun | source (none)
+Q: Choose the correct plural of “lady.”
+  A. Ladys
+  B. Ladies
+  C. Ladyes
+  D. Ladie
+STORED ANSWER: B
+EXPLANATION: A noun ending in consonant + y normally changes y to ies. Therefore, lady → ladies and city → cities.
+---
+ID 87776 | subject 602 | topic Noun | source (none)
+Q: What is the plural of “roof”?
+  A. Roofs
+  B. Rooves
+  C. Roofes
+  D. Roofies
+STORED ANSWER: A
+EXPLANATION: Roof normally forms its plural as roofs. The spelling pattern -f → -ves is not universal, so individual nouns must be learned.
+---
+ID 87777 | subject 602 | topic Noun | source (none)
+Q: Which is the correct plural of “belief”?
+  A. Believes
+  B. Beliefes
+  C. Beliefs
+  D. Believeses
+STORED ANSWER: C
+EXPLANATION: Belief becomes beliefs in the plural. Compare the verb believes, which is a third-person singular present-tense form and not the plural of the noun.
+---
+ID 87778 | subject 602 | topic Noun | source (none)
+Q: What is the plural of “index” in the general sense of alphabetical lists or indicators?
+  A. Indexes only
+  B. Indices only
+  C. Indexen
+  D. Indexes or indices
+STORED ANSWER: D
+EXPLANATION: Both indexes and indices are accepted plurals, though their use may vary by context. In mathematics, indices is particularly common, while indexes is common for books and databases.
+---
+ID 87779 | subject 602 | topic Noun | source (none)
+Q: Choose the grammatically correct sentence.
+  A. She gave me many advice.
+  B. She gave me an advice.
+  C. She gave me a piece of advice.
+  D. She gave me several advices.
+STORED ANSWER: C
+EXPLANATION: Advice is uncountable in standard English. Use a piece of advice or some advice, rather than an advice or advices.
+---
+ID 87780 | subject 602 | topic Noun | source (none)
+Q: Which expression is correct?
+  A. Many informations
+  B. Much information
+  C. An information
+  D. Several information
+STORED ANSWER: B
+EXPLANATION: Information is an uncountable noun and takes much in standard quantity expressions. To count individual items, say pieces of information.
+---
+ID 87781 | subject 602 | topic Noun | source (none)
+Q: Choose the correct sentence.
+  A. The furnitures are expensive.
+  B. We bought three furnitures.
+  C. We bought some furniture.
+  D. We bought a furniture.
+STORED ANSWER: C
+EXPLANATION: Furniture is uncountable and normally does not take a plural ending. Use some furniture or three pieces of furniture.
+---
+ID 87782 | subject 602 | topic Noun | source (none)
+Q: Which quantifier correctly completes the sentence: “There is ___ milk in the refrigerator”?
+  A. Many
+  B. Few
+  C. A few
+  D. Some
+STORED ANSWER: D
+EXPLANATION: Milk is uncountable, so some is suitable in an affirmative statement. Many and a few normally modify plural countable nouns.
+---
+ID 87783 | subject 602 | topic Noun | source (none)
+Q: Choose the correct expression.
+  A. A loaf of bread
+  B. A bread
+  C. Many bread
+  D. Three breads
+STORED ANSWER: A
+EXPLANATION: Bread is usually uncountable when referring to the food generally. To count it, use units such as a loaf of bread or two slices of bread.
+---
+ID 87784 | subject 602 | topic Noun | source (none)
+Q: Which sentence is correct?
+  A. The news are encouraging.
+  B. The news is encouraging.
+  C. The news have encouraging.
+  D. The news were an encouraging.
+STORED ANSWER: B
+EXPLANATION: News ends in -s but is grammatically singular. It takes a singular verb: The news is good.
+---
+ID 87785 | subject 602 | topic Noun | source (none)
+Q: Choose the correct word: “How ___ money do you need?”
+  A. Many
+  B. Few
+  C. Much
+  D. Several
+STORED ANSWER: C
+EXPLANATION: Money is uncountable when used generally, so much is appropriate. Use many with countable plural nouns, such as coins or banknotes.
+---
+ID 87786 | subject 602 | topic Noun | source (none)
+Q: Which sentence is grammatically correct?
+  A. There are fewer traffic today.
+  B. There is less traffic today.
+  C. There are less traffic today.
+  D. There is fewer traffic today.
+STORED ANSWER: B
+EXPLANATION: Traffic is uncountable, so less is normally used. Fewer is used with plural countable nouns, as in fewer vehicles.
+---
+ID 87787 | subject 602 | topic Noun | source (none)
+Q: Choose the correct expression.
+  A. A piece of luggage
+  B. A luggage
+  C. Many luggage
+  D. Two luggages
+STORED ANSWER: A
+EXPLANATION: Luggage is uncountable in standard English. Use a piece of luggage or two pieces of luggage.
+---
+ID 87788 | subject 602 | topic Noun | source (none)
+Q: Which sentence is correct?
+  A. She has many work to do.
+  B. She has much works to do.
+  C. She has a lot of work to do.
+  D. She has several work to do.
+STORED ANSWER: C
+EXPLANATION: Work is generally uncountable when it means tasks or effort collectively. In this sense, use much work or a lot of work; works has other meanings, such as literary or artistic creations.
+---
+ID 87789 | subject 602 | topic Noun | source (none)
+Q: Choose the correct sentence.
+  A. I need a few sugar.
+  B. I need a little sugar.
+  C. I need many sugar.
+  D. I need few sugar.
+STORED ANSWER: B
+EXPLANATION: Sugar is uncountable, so a little is appropriate. A few and few normally modify plural countable nouns.
+---
+ID 87790 | subject 602 | topic Noun | source (none)
+Q: Which word correctly completes the sentence: “There are ___ students in the classroom”?
+  A. Much
+  B. Little
+  C. A little
+  D. Several
+STORED ANSWER: D
+EXPLANATION: Students is a plural countable noun, so several is appropriate. Much and a little are generally used with uncountable nouns.
+---
+ID 87791 | subject 602 | topic Noun | source (none)
+Q: Choose the correct expression.
+  A. Two pieces of equipment
+  B. Two equipments
+  C. An equipment
+  D. Many equipment
+STORED ANSWER: A
+EXPLANATION: Equipment is uncountable in standard English. To refer to individual items, use pieces of equipment or items of equipment.
+---
+ID 87792 | subject 602 | topic Noun | source (none)
+Q: Which sentence is correct?
+  A. The police is investigating the case.
+  B. The police has investigated the case.
+  C. The police are investigating the case.
+  D. A police are investigating the case.
+STORED ANSWER: C
+EXPLANATION: Police normally takes plural agreement when referring to the police force or its members. For one person, use a police officer.
+---
+ID 87793 | subject 602 | topic Noun | source (none)
+Q: Choose the correct word: “Only ___ people attended the meeting.”
+  A. Little
+  B. A few
+  C. Much
+  D. A little
+STORED ANSWER: B
+EXPLANATION: People is plural and countable, so a few is correct. A few suggests a small but positive number, whereas few emphasizes scarcity.
+---
+ID 87794 | subject 602 | topic Noun | source (none)
+Q: Which sentence correctly uses “experience” to mean accumulated knowledge or skill?
+  A. She has many experiences in banking.
+  B. She has much experience in banking.
+  C. She has an experience in banking.
+  D. She has several experience in banking.
+STORED ANSWER: B
+EXPLANATION: Experience is uncountable when it means knowledge or skill gained over time. It can be countable when referring to particular events: She described several unusual experiences.
+---
+ID 87795 | subject 602 | topic Noun | source (none)
+Q: Choose the correct sentence.
+  A. The scenery are beautiful.
+  B. The sceneries are beautiful.
+  C. The scenery is beautiful.
+  D. A scenery is beautiful.
+STORED ANSWER: C
+EXPLANATION: Scenery is an uncountable noun in standard English. Use a beautiful scene or several beautiful scenes when referring to countable views or individual sights.
+---
+ID 87796 | subject 602 | topic Noun | source (none)
+Q: Which expression is correct?
+  A. A pair of scissors
+  B. A scissor
+  C. Two scissor
+  D. A scissors
+STORED ANSWER: A
+EXPLANATION: Scissors is a plural-form noun for the cutting instrument. One instrument is commonly described as a pair of scissors.
+---
+ID 87797 | subject 602 | topic Noun | source (none)
+Q: Choose the correct sentence.
+  A. These trousers is new.
+  B. This trousers are new.
+  C. These trousers are new.
+  D. This trouser are new.
+STORED ANSWER: C
+EXPLANATION: Trousers is normally plural in form and takes a plural verb. For one garment, use a pair of trousers.
+---

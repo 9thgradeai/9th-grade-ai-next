@@ -109,7 +109,7 @@ export async function buildMistakeExam(
 
     // Fetch full question data
     const rows = await prisma.question.findMany({
-      where: { id: { in: questionIds } },
+      where: { id: { in: questionIds }, active: true },
       select: {
         id: true,
         subjectId: true,

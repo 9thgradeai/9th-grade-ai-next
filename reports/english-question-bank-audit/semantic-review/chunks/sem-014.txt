@@ -1,0 +1,2700 @@
+ID 57491 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Soporific.”
+  A. Stimulating
+  B. Invigorating
+  C. Sleep-inducing
+  D. Exciting
+STORED ANSWER: Sleep-inducing
+EXPLANATION: Soporific means causing drowsiness or sleep. A soporific lecture is one that makes listeners feel sleepy.
+---
+ID 57492 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Trenchant.”
+  A. Forceful
+  B. Vague
+  C. Timid
+  D. Indecisive
+STORED ANSWER: Forceful
+EXPLANATION: Trenchant means sharp, incisive, or vigorous in expression. Trenchant criticism identifies weaknesses directly and effectively.
+---
+ID 57493 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Abrogate.”
+  A. Enforce
+  B. Uphold
+  C. Ratify
+  D. Repeal
+STORED ANSWER: Repeal
+EXPLANATION: Abrogate means formally to abolish or annul a law, agreement, or practice. Repeal is commonly used when a legislature formally cancels a law.
+---
+ID 57494 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Diffident.”
+  A. Confident
+  B. Timid
+  C. Assertive
+  D. Bold
+STORED ANSWER: Timid
+EXPLANATION: Diffident means lacking confidence in oneself. A diffident speaker may hesitate to express opinions in public.
+---
+ID 57495 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Insidious.”
+  A. Obvious
+  B. Harmless
+  C. Treacherous
+  D. Benign
+STORED ANSWER: Treacherous
+EXPLANATION: Insidious describes something harmful that develops gradually or operates in a concealed way. An insidious threat may be difficult to detect until considerable damage has occurred.
+---
+ID 57496 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Mitotic.”
+  A. Divisional
+  B. Stationary
+  C. Unchanging
+  D. Inactive
+STORED ANSWER: Divisional
+EXPLANATION: Mitotic relates to mitosis, the process by which a cell divides to produce two daughter cells. In this biological context, divisional is the closest available option.
+---
+ID 57497 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Quixotic.”
+  A. Practical
+  B. Cautious
+  C. Realistic
+  D. Idealistic
+STORED ANSWER: Idealistic
+EXPLANATION: Quixotic describes an impractical pursuit of lofty ideals, often without sufficient regard for reality. It originates from the idealistic and impractical adventures of Don Quixote.
+---
+ID 57498 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Abstain.”
+  A. Refrain
+  B. Indulge
+  C. Desist
+  D. Avoid
+STORED ANSWER: Indulge
+EXPLANATION: Abstain means to deliberately refrain from an activity or pleasure. Indulge means to allow oneself to enjoy or participate in something.
+---
+ID 57499 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Accentuate.”
+  A. Emphasise
+  B. Highlight
+  C. Understate
+  D. Stress
+STORED ANSWER: Understate
+EXPLANATION: Accentuate means to emphasise or make something more noticeable. Understate means to present something as less important or significant than it is.
+---
+ID 57500 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Adept.”
+  A. Incompetent
+  B. Skilled
+  C. Proficient
+  D. Accomplished
+STORED ANSWER: Incompetent
+EXPLANATION: Adept means highly skilled at something. Incompetent means lacking the necessary ability or skill.
+---
+ID 57501 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Assuage.”
+  A. Soothe
+  B. Pacify
+  C. Relieve
+  D. Aggravate
+STORED ANSWER: Aggravate
+EXPLANATION: Assuage means to ease an unpleasant feeling or reduce the severity of a problem. Aggravate means to make it worse.
+---
+ID 57502 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Banal.”
+  A. Trite
+  B. Original
+  C. Commonplace
+  D. Predictable
+STORED ANSWER: Original
+EXPLANATION: Banal means boring because of excessive familiarity or lack of originality. Original describes something novel, distinctive, or creatively new.
+---
+ID 57503 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Chicanery.”
+  A. Deception
+  B. Trickery
+  C. Honesty
+  D. Fraud
+STORED ANSWER: Honesty
+EXPLANATION: Chicanery means deception through trickery or manipulation. Honesty is its opposite because it involves truthfulness and integrity.
+---
+ID 57504 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Complacent.”
+  A. Vigilant
+  B. Self-satisfied
+  C. Smug
+  D. Unconcerned
+STORED ANSWER: Vigilant
+EXPLANATION: Complacent means excessively satisfied with oneself and insufficiently concerned about possible problems. Vigilant means watchful and alert to danger or change.
+---
+ID 57505 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Dearth.”
+  A. Shortage
+  B. Scarcity
+  C. Deficiency
+  D. Surplus
+STORED ANSWER: Surplus
+EXPLANATION: Dearth means a scarcity or inadequate supply of something. Surplus means an amount exceeding what is needed.
+---
+ID 57506 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Deride.”
+  A. Mock
+  B. Praise
+  C. Ridicule
+  D. Scorn
+STORED ANSWER: Praise
+EXPLANATION: Deride means to ridicule or express contempt for someone. Praise means to express approval or admiration.
+---
+ID 57507 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Egregious.”
+  A. Outrageous
+  B. Flagrant
+  C. Admirable
+  D. Heinous
+STORED ANSWER: Admirable
+EXPLANATION: Egregious means remarkably bad or shocking. Admirable means deserving respect or approval, making it an appropriate opposite in evaluative contexts.
+---
+ID 57508 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Enmity.”
+  A. Amity
+  B. Hostility
+  C. Antagonism
+  D. Animosity
+STORED ANSWER: Amity
+EXPLANATION: Enmity means deep-seated hostility or hatred. Amity means friendship and peaceful relations.
+---
+ID 57509 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Extol.”
+  A. Praise
+  B. Commend
+  C. Applaud
+  D. Denigrate
+STORED ANSWER: Denigrate
+EXPLANATION: Extol means to praise someone or something enthusiastically. Denigrate means to unfairly criticise or damage someone's reputation.
+---
+ID 57510 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Fetter.”
+  A. Restrain
+  B. Liberate
+  C. Confine
+  D. Restrict
+STORED ANSWER: Liberate
+EXPLANATION: Fetter means to restrain or restrict freedom, literally or figuratively. Liberate means to set free from confinement or control.
+---
+ID 57511 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Haughty.”
+  A. Arrogant
+  B. Conceited
+  C. Humble
+  D. Supercilious
+STORED ANSWER: Humble
+EXPLANATION: Haughty means arrogantly superior or disdainful. Humble means modest and free from excessive pride.
+---
+ID 57512 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Languid.”
+  A. Vigorous
+  B. Sluggish
+  C. Weary
+  D. Listless
+STORED ANSWER: Vigorous
+EXPLANATION: Languid means lacking energy or moving slowly. Vigorous means strong, energetic, and active.
+---
+ID 57513 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Malleable.”
+  A. Pliable
+  B. Flexible
+  C. Adaptable
+  D. Inflexible
+STORED ANSWER: Inflexible
+EXPLANATION: Malleable means capable of being shaped or influenced. Inflexible means resistant to bending, change, or adjustment.
+---
+ID 57514 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Mollify.”
+  A. Appease
+  B. Antagonise
+  C. Pacify
+  D. Soothe
+STORED ANSWER: Antagonise
+EXPLANATION: Mollify means to calm someone's anger or anxiety. Antagonise means to provoke hostility or make someone angry.
+---
+ID 57515 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Opaque.”
+  A. Obscure
+  B. Cloudy
+  C. Lucid
+  D. Impenetrable
+STORED ANSWER: Lucid
+EXPLANATION: Opaque can mean difficult to understand, whereas lucid means clear and understandable. In a question about physical materials, transparent would be the more exact opposite.
+---
+ID 57516 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Paucity.”
+  A. Abundance
+  B. Scarcity
+  C. Lack
+  D. Deficiency
+STORED ANSWER: Abundance
+EXPLANATION: Paucity means a scarcity or shortage. Abundance means a plentiful supply or a large quantity.
+---
+ID 57517 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Perfidious.”
+  A. Treacherous
+  B. Deceitful
+  C. Disloyal
+  D. Faithful
+STORED ANSWER: Faithful
+EXPLANATION: Perfidious means deceitful and disloyal, especially towards someone who trusts you. Faithful means loyal and dependable.
+---
+ID 57518 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Profligate.”
+  A. Wasteful
+  B. Frugal
+  C. Extravagant
+  D. Dissipated
+STORED ANSWER: Frugal
+EXPLANATION: Profligate describes reckless wastefulness, particularly in spending money or using resources. Frugal means economical and careful about expenditure.
+---
+ID 57519 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Relegate.”
+  A. Demote
+  B. Downgrade
+  C. Promote
+  D. Degrade
+STORED ANSWER: Promote
+EXPLANATION: Relegate means to assign to a lower position, rank, or level of importance. Promote means to advance someone or something to a higher position or status.
+---
+ID 57520 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Sycophant.”
+  A. Critic
+  B. Flatterer
+  C. Fawner
+  D. Yes-man
+STORED ANSWER: Critic
+EXPLANATION: A sycophant flatters influential people to gain favour. A critic evaluates or challenges ideas and actions, making it the best contrast among the options, though the words are not strict dictionary antonyms.
+---
+ID 57521 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Temerity.”
+  A. Audacity
+  B. Rashness
+  C. Foolhardiness
+  D. Timidity
+STORED ANSWER: Timidity
+EXPLANATION: Temerity means excessive boldness or reckless daring. Timidity means a lack of confidence or courage.
+---
+ID 57522 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Tenuous.”
+  A. Weak
+  B. Substantial
+  C. Fragile
+  D. Insignificant
+STORED ANSWER: Substantial
+EXPLANATION: Tenuous means weak, slight, or poorly supported. Substantial means considerable, solid, or strongly supported, depending on the context.
+---
+ID 57523 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the word closest in meaning to “Abate.”
+  A. Intensify
+  B. Diminish
+  C. Prolong
+  D. Accelerate
+STORED ANSWER: Diminish
+EXPLANATION: Abate means to become less intense or severe. Example: The storm began to abate after midnight.
+---
+ID 57524 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: The word “Prudent” means—
+  A. Careless
+  B. Impulsive
+  C. Wise and cautious
+  D. Extravagant
+STORED ANSWER: Wise and cautious
+EXPLANATION: Prudent describes someone who makes sensible decisions after considering possible consequences. A prudent investor evaluates risks before investing.
+---
+ID 57525 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the antonym of “Obsolete.”
+  A. Modern
+  B. Outdated
+  C. Ancient
+  D. Archaic
+STORED ANSWER: Modern
+EXPLANATION: Obsolete means no longer used because something newer exists. Modern expresses the opposite idea.
+---
+ID 57526 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: “Mitigate” most nearly means—
+  A. Magnify
+  B. Prevent completely
+  C. Ignore
+  D. Alleviate
+STORED ANSWER: Alleviate
+EXPLANATION: Mitigate means to make something less severe or harmful. Example: Effective policies can mitigate economic hardship.
+---
+ID 57527 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: A person who is “meticulous” is—
+  A. Reckless
+  B. Extremely careful about details
+  C. Easily distracted
+  D. Unwilling to work
+STORED ANSWER: Extremely careful about details
+EXPLANATION: Meticulous describes great attention to accuracy and detail. A meticulous accountant checks every entry carefully.
+---
+ID 57528 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the closest synonym of “Candid.”
+  A. Secretive
+  B. Dishonest
+  C. Frank
+  D. Hesitant
+STORED ANSWER: Frank
+EXPLANATION: Candid means honest, direct, and open in expressing opinions. A candid discussion addresses problems without concealing the truth.
+---
+ID 57529 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: “Ubiquitous” means—
+  A. Found everywhere
+  B. Extremely rare
+  C. Difficult to understand
+  D. Completely useless
+STORED ANSWER: Found everywhere
+EXPLANATION: Ubiquitous describes something present or encountered almost everywhere. Smartphones have become ubiquitous in modern society.
+---
+ID 57530 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the antonym of “Benevolent.”
+  A. Generous
+  B. Compassionate
+  C. Charitable
+  D. Malevolent
+STORED ANSWER: Malevolent
+EXPLANATION: Benevolent means kind and well-intentioned, whereas malevolent means wishing harm to others.
+---
+ID 57531 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: The word “Ambiguous” means—
+  A. Precise
+  B. Having more than one possible interpretation
+  C. Obviously false
+  D. Easily measurable
+STORED ANSWER: Having more than one possible interpretation
+EXPLANATION: An ambiguous statement can be understood in different ways. In examinations, distinguish ambiguity from vagueness and outright falsehood.
+---
+ID 57532 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the synonym of “Resilient.”
+  A. Fragile
+  B. Passive
+  C. Able to recover quickly
+  D. Permanently damaged
+STORED ANSWER: Able to recover quickly
+EXPLANATION: Resilient describes the ability to recover from difficulties or adapt to adversity. A resilient economy can recover from a financial shock.
+---
+ID 57533 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: “Incessant” is closest in meaning to—
+  A. Continuous
+  B. Occasional
+  C. Temporary
+  D. Uncertain
+STORED ANSWER: Continuous
+EXPLANATION: Incessant means continuing without interruption or relief. Incessant noise can make concentration difficult.
+---
+ID 57534 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the antonym of “Hostile.”
+  A. Aggressive
+  B. Unfriendly
+  C. Antagonistic
+  D. Amicable
+STORED ANSWER: Amicable
+EXPLANATION: Hostile means unfriendly or antagonistic. Amicable means friendly and peaceful, especially when resolving disagreements.
+---
+ID 57535 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: “Pragmatic” most nearly means—
+  A. Theoretical only
+  B. Practical
+  C. Emotional
+  D. Imaginative
+STORED ANSWER: Practical
+EXPLANATION: A pragmatic person focuses on practical results rather than abstract ideals alone. A pragmatic solution is workable under real conditions.
+---
+ID 57536 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the closest meaning of “Eloquent.”
+  A. Confused
+  B. Taciturn
+  C. Fluent and persuasive
+  D. Inarticulate
+STORED ANSWER: Fluent and persuasive
+EXPLANATION: Eloquent means expressing ideas effectively and persuasively. An eloquent speaker communicates complex arguments clearly.
+---
+ID 57537 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: “Ephemeral” means—
+  A. Lasting for a short time
+  B. Permanent
+  C. Ancient
+  D. Repetitive
+STORED ANSWER: Lasting for a short time
+EXPLANATION: Ephemeral refers to something brief or short-lived. Fame can be ephemeral when public attention quickly shifts elsewhere.
+---
+ID 57538 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the antonym of “Frugal.”
+  A. Economical
+  B. Thrifty
+  C. Sparing
+  D. Extravagant
+STORED ANSWER: Extravagant
+EXPLANATION: Frugal means careful with money and resources. Extravagant describes excessive or wasteful spending.
+---
+ID 57539 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: “Complacent” means—
+  A. Deeply anxious
+  B. Self-satisfied and insufficiently concerned
+  C. Highly ambitious
+  D. Critically observant
+STORED ANSWER: Self-satisfied and insufficiently concerned
+EXPLANATION: A complacent person may feel too satisfied with the present situation to recognize risks. Complacency can prevent necessary improvement.
+---
+ID 57540 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the synonym of “Diligent.”
+  A. Negligent
+  B. Indifferent
+  C. Industrious
+  D. Careless
+STORED ANSWER: Industrious
+EXPLANATION: Diligent means hardworking, careful, and persistent. A diligent candidate follows a consistent study routine.
+---
+ID 57541 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: “Cumbersome” means—
+  A. Awkward and difficult to handle
+  B. Compact and convenient
+  C. Swift and efficient
+  D. Light and portable
+STORED ANSWER: Awkward and difficult to handle
+EXPLANATION: Cumbersome describes something unwieldy or inconvenient. A cumbersome administrative process consumes unnecessary time.
+---
+ID 57542 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the antonym of “Scarce.”
+  A. Limited
+  B. Rare
+  C. Insufficient
+  D. Abundant
+STORED ANSWER: Abundant
+EXPLANATION: Scarce means insufficient or difficult to obtain. Abundant means available in large quantities.
+---
+ID 57543 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: “Voracious” most nearly means—
+  A. Reluctant
+  B. Having an enormous appetite
+  C. Easily satisfied
+  D. Indifferent
+STORED ANSWER: Having an enormous appetite
+EXPLANATION: Voracious commonly describes an extremely strong appetite or an insatiable desire for something. A voracious reader reads extensively.
+---
+ID 57544 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the closest meaning of “Austere.”
+  A. Luxurious
+  B. Cheerful
+  C. Strict or severely simple
+  D. Elaborately decorated
+STORED ANSWER: Strict or severely simple
+EXPLANATION: Austere can describe a strict manner or a plain, unadorned lifestyle. An austere office may contain only essential furniture.
+---
+ID 57545 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: “Plausible” means—
+  A. Seemingly reasonable or believable
+  B. Definitely proven
+  C. Obviously impossible
+  D. Entirely irrelevant
+STORED ANSWER: Seemingly reasonable or believable
+EXPLANATION: A plausible explanation appears reasonable, but it is not necessarily true. Plausibility should not be confused with proof.
+---
+ID 57546 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the antonym of “Transient.”
+  A. Brief
+  B. Fleeting
+  C. Temporary
+  D. Permanent
+STORED ANSWER: Permanent
+EXPLANATION: Transient means lasting only briefly. Permanent describes something intended to last indefinitely.
+---
+ID 57547 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: “Pristine” most nearly means—
+  A. Polluted
+  B. Spotlessly clean or in original condition
+  C. Worn out
+  D. Artificially modified
+STORED ANSWER: Spotlessly clean or in original condition
+EXPLANATION: Pristine describes something clean, fresh, or preserved in its original state. A pristine environment has suffered little or no damage.
+---
+ID 57548 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · vocab-collocations
+Q: Choose the synonym of “Arduous.”
+  A. Effortless
+  B. Pleasant
+  C. Laborious
+  D. Superficial
+STORED ANSWER: Laborious
+EXPLANATION: Arduous means requiring considerable effort or endurance. Preparing for a competitive examination can be arduous.
+---
+ID 57549 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · vocab-collocations
+Q: Choose the antonym of “Lucid.”
+  A. Obscure
+  B. Clear
+  C. Intelligible
+  D. Coherent
+STORED ANSWER: Obscure
+EXPLANATION: Lucid means clear and easy to understand. Obscure means unclear or difficult to comprehend.
+---
+ID 57550 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · vocab-collocations
+Q: “Alleviate” is synonymous with—
+  A. Aggravate
+  B. Intensify
+  C. Complicate
+  D. Relieve
+STORED ANSWER: Relieve
+EXPLANATION: Alleviate means to reduce pain, hardship, or severity. Financial assistance may alleviate poverty.
+---
+ID 57551 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · vocab-collocations
+Q: Choose the antonym of “Concur.”
+  A. Agree
+  B. Disagree
+  C. Approve
+  D. Consent
+STORED ANSWER: Disagree
+EXPLANATION: Concur means to agree with an opinion or decision. Its opposite is disagree or dissent.
+---
+ID 57552 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · vocab-collocations
+Q: “Inevitable” means—
+  A. Avoidable
+  B. Uncertain
+  C. Unavoidable
+  D. Improbable
+STORED ANSWER: Unavoidable
+EXPLANATION: Something inevitable cannot be avoided or prevented. If all conditions remain unchanged, a particular outcome may become inevitable.
+---
+ID 57553 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · vocab-collocations
+Q: Choose the synonym of “Ameliorate.”
+  A. Improve
+  B. Deteriorate
+  C. Abandon
+  D. Conceal
+STORED ANSWER: Improve
+EXPLANATION: Ameliorate means to make something better or more satisfactory. Reforms can ameliorate working conditions.
+---
+ID 57554 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · vocab-collocations
+Q: Choose the antonym of “Prolific.”
+  A. Productive
+  B. Fertile
+  C. Abundant
+  D. Unproductive
+STORED ANSWER: Unproductive
+EXPLANATION: Prolific means producing many works, results, or offspring. An unproductive period yields few results.
+---
+ID 57555 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · vocab-collocations
+Q: “Scrutinize” means—
+  A. Overlook
+  B. Examine closely
+  C. Approve automatically
+  D. Summarize briefly
+STORED ANSWER: Examine closely
+EXPLANATION: Scrutinize means to inspect something carefully and critically. Auditors scrutinize financial statements for irregularities.
+---
+ID 57556 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · vocab-collocations
+Q: Choose the antonym of “Brittle.”
+  A. Fragile
+  B. Breakable
+  C. Tough
+  D. Delicate
+STORED ANSWER: Tough
+EXPLANATION: Brittle describes something that breaks easily under stress. Tough suggests strength and resistance to damage.
+---
+ID 57557 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · vocab-collocations
+Q: “Ostensible” most nearly means—
+  A. Apparent or purported
+  B. Secretly planned
+  C. Completely impossible
+  D. Scientifically verified
+STORED ANSWER: Apparent or purported
+EXPLANATION: Ostensible describes what appears to be true or is stated as the reason, though the reality may differ. The ostensible purpose of a meeting may not reveal every underlying motive.
+---
+ID 57558 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · vocab-collocations
+Q: Choose the antonym of “Exonerate.”
+  A. Acquit
+  B. Absolve
+  C. Vindicate
+  D. Incriminate
+STORED ANSWER: Incriminate
+EXPLANATION: Exonerate means to clear someone of blame or responsibility. Incriminate means to make someone appear guilty of an offence.
+---
+ID 57559 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · vocab-collocations
+Q: “Capricious” means—
+  A. Predictable
+  B. Unpredictable and changeable
+  C. Consistently fair
+  D. Carefully planned
+STORED ANSWER: Unpredictable and changeable
+EXPLANATION: A capricious person acts according to sudden or unpredictable changes in mood or desire. Capricious decisions can create uncertainty.
+---
+ID 57560 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · vocab-collocations
+Q: Choose the synonym of “Brevity.”
+  A. Lengthiness
+  B. Complexity
+  C. Conciseness
+  D. Repetition
+STORED ANSWER: Conciseness
+EXPLANATION: Brevity means shortness of expression or duration. In formal writing, brevity is valuable when it preserves clarity.
+---
+ID 57561 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · vocab-collocations
+Q: “Dogmatic” most nearly means—
+  A. Stubbornly asserting beliefs as unquestionably true
+  B. Open to every suggestion
+  C. Unable to form opinions
+  D. Indifferent to principles
+STORED ANSWER: Stubbornly asserting beliefs as unquestionably true
+EXPLANATION: A dogmatic person insists on particular beliefs without sufficient willingness to consider alternatives. The word often carries a negative connotation.
+---
+ID 57562 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · vocab-collocations
+Q: Choose the antonym of “Impartial.”
+  A. Fair
+  B. Neutral
+  C. Unbiased
+  D. Biased
+STORED ANSWER: Biased
+EXPLANATION: Impartial means fair and not favouring one side. Biased means prejudiced in favour of or against someone or something.
+---
+ID 57563 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · vocab-collocations
+Q: “Rescind” means—
+  A. Reinforce
+  B. Revoke
+  C. Establish
+  D. Extend
+STORED ANSWER: Revoke
+EXPLANATION: Rescind means to officially cancel a law, order, agreement, or decision. An authority may rescind a previously issued directive.
+---
+ID 57564 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · vocab-collocations
+Q: Choose the synonym of “Tenuous.”
+  A. Robust
+  B. Substantial
+  C. Weak or slight
+  D. Conclusive
+STORED ANSWER: Weak or slight
+EXPLANATION: Tenuous means thin, weak, or poorly supported. A tenuous argument lacks strong evidence.
+---
+ID 57565 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · vocab-collocations
+Q: “Recalcitrant” describes someone who is—
+  A. Uncooperative and resistant to authority
+  B. Eager to obey
+  C. Easily persuaded
+  D. Generous to others
+STORED ANSWER: Uncooperative and resistant to authority
+EXPLANATION: A recalcitrant person stubbornly resists control or instructions. The word often appears in formal contexts involving discipline or compliance.
+---
+ID 57566 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · vocab-collocations
+Q: Choose the antonym of “Ephemeral.”
+  A. Fleeting
+  B. Momentary
+  C. Short-lived
+  D. Enduring
+STORED ANSWER: Enduring
+EXPLANATION: Ephemeral means short-lived, whereas enduring means lasting for a long time. These are useful opposites in vocabulary questions.
+---
+ID 57567 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · vocab-collocations
+Q: “Prerogative” means—
+  A. Legal punishment
+  B. A special right or privilege
+  C. A public obligation
+  D. An ordinary request
+STORED ANSWER: A special right or privilege
+EXPLANATION: A prerogative is a right or power belonging to a particular person or authority. It is often used in official and constitutional contexts.
+---
+ID 57568 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · vocab-collocations
+Q: Choose the synonym of “Gregarious.”
+  A. Solitary
+  B. Reserved
+  C. Sociable
+  D. Hostile
+STORED ANSWER: Sociable
+EXPLANATION: Gregarious describes someone who enjoys the company of others. A gregarious person generally prefers social interaction to isolation.
+---
+ID 57569 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · vocab-collocations
+Q: “Obdurate” means—
+  A. Stubborn and unwilling to change
+  B. Easily influenced
+  C. Deeply apologetic
+  D. Generously forgiving
+STORED ANSWER: Stubborn and unwilling to change
+EXPLANATION: Obdurate means stubbornly refusing to change one's opinion or behaviour. It is close in meaning to obstinate.
+---
+ID 57570 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · vocab-collocations
+Q: Choose the antonym of “Enhance.”
+  A. Improve
+  B. Strengthen
+  C. Enrich
+  D. Diminish
+STORED ANSWER: Diminish
+EXPLANATION: Enhance means to improve or increase the quality or value of something. Diminish means to reduce it.
+---
+ID 57571 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · vocab-collocations
+Q: “Equivocal” means—
+  A. Unmistakably clear
+  B. Ambiguous or open to different interpretations
+  C. Entirely irrelevant
+  D. Absolutely certain
+STORED ANSWER: Ambiguous or open to different interpretations
+EXPLANATION: An equivocal statement permits more than one interpretation. Clear communication aims to avoid equivocal wording.
+---
+ID 57572 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · vocab-collocations
+Q: Choose the synonym of “Vindicate.”
+  A. Accuse
+  B. Condemn
+  C. Clear from blame
+  D. Conceal evidence
+STORED ANSWER: Clear from blame
+EXPLANATION: Vindicate means to show that someone was right or is free from blame. New evidence may vindicate a wrongly accused person.
+---
+ID 57573 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct meaning of “Disseminate.”
+  A. Spread information widely
+  B. Suppress information
+  C. Collect confidential records
+  D. Distort a message
+STORED ANSWER: Spread information widely
+EXPLANATION: Disseminate means to distribute or spread information, ideas, or knowledge. Government agencies disseminate public notices through official channels.
+---
+ID 57574 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: “Exacerbate” means—
+  A. Resolve completely
+  B. Make less serious
+  C. Examine carefully
+  D. Make worse
+STORED ANSWER: Make worse
+EXPLANATION: Exacerbate means to intensify an existing problem or unpleasant situation. Poor communication can exacerbate a dispute.
+---
+ID 57575 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct meaning of “Apathy.”
+  A. Strong enthusiasm
+  B. Lack of interest or concern
+  C. Sudden anger
+  D. Excessive curiosity
+STORED ANSWER: Lack of interest or concern
+EXPLANATION: Apathy is the absence of interest, enthusiasm, or concern. Public apathy may reduce participation in civic activities.
+---
+ID 57576 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: “Insidious” most nearly means—
+  A. Openly beneficial
+  B. Immediately harmless
+  C. Gradually harmful in a subtle way
+  D. Completely accidental
+STORED ANSWER: Gradually harmful in a subtle way
+EXPLANATION: Insidious describes something harmful that develops or operates gradually and often unnoticed. Insidious corruption can weaken institutions over time.
+---
+ID 57577 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct meaning of “Perfunctory.”
+  A. Done with minimal care or effort
+  B. Completed with exceptional precision
+  C. Conducted with deep enthusiasm
+  D. Deliberately postponed
+STORED ANSWER: Done with minimal care or effort
+EXPLANATION: A perfunctory action is performed routinely without genuine attention or interest. A perfunctory inspection may fail to detect serious defects.
+---
+ID 57578 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: “Quandary” means—
+  A. A definite solution
+  B. A financial reward
+  C. A public celebration
+  D. A difficult situation requiring a choice
+STORED ANSWER: A difficult situation requiring a choice
+EXPLANATION: A quandary is a state of uncertainty or perplexity, especially when choosing between alternatives. The manager faced a quandary over how to allocate limited funds.
+---
+ID 57579 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct meaning of “Anomaly.”
+  A. A common occurrence
+  B. Something that deviates from what is normal
+  C. A universally accepted rule
+  D. A predictable outcome
+STORED ANSWER: Something that deviates from what is normal
+EXPLANATION: An anomaly is an irregularity or exception to an expected pattern. An unusual transaction may be flagged as a financial anomaly.
+---
+ID 57580 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: “Impeccable” means—
+  A. Doubtful
+  B. Incomplete
+  C. Flawless
+  D. Inconsistent
+STORED ANSWER: Flawless
+EXPLANATION: Impeccable means without faults or mistakes. Impeccable documentation helps maintain professional credibility.
+---
+ID 57581 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct meaning of “Reticent.”
+  A. Reserved or reluctant to speak
+  B. Talkative and outgoing
+  C. Aggressive in debate
+  D. Unable to listen
+STORED ANSWER: Reserved or reluctant to speak
+EXPLANATION: A reticent person does not readily reveal thoughts or speak freely. Reticence is not necessarily the same as dishonesty.
+---
+ID 57582 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: “Intransigent” means—
+  A. Flexible in negotiations
+  B. Eager to compromise
+  C. Uncertain about a decision
+  D. Unwilling to compromise
+STORED ANSWER: Unwilling to compromise
+EXPLANATION: An intransigent person refuses to change a position or negotiate. Intransigent attitudes can obstruct dispute resolution.
+---
+ID 57583 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct meaning of “Sporadic.”
+  A. Constant and uninterrupted
+  B. Occurring irregularly or occasionally
+  C. Happening every hour
+  D. Carefully scheduled
+STORED ANSWER: Occurring irregularly or occasionally
+EXPLANATION: Sporadic refers to events that occur at irregular intervals. Sporadic power outages are unpredictable rather than continuous.
+---
+ID 57584 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: “Mundane” means—
+  A. Extraordinary
+  B. Mysterious
+  C. Ordinary and routine
+  D. Highly dangerous
+STORED ANSWER: Ordinary and routine
+EXPLANATION: Mundane describes ordinary, everyday matters. The mundane tasks of administration may still be essential to an organisation.
+---
+ID 57585 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct meaning of “Superfluous.”
+  A. Unnecessary or excessive
+  B. Essential
+  C. Scarce
+  D. Inadequate
+STORED ANSWER: Unnecessary or excessive
+EXPLANATION: Superfluous means more than is needed. Remove superfluous words to make an answer concise.
+---
+ID 57586 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: “Pernicious” means—
+  A. Harmless
+  B. Beneficial
+  C. Temporary
+  D. Highly destructive or harmful
+STORED ANSWER: Highly destructive or harmful
+EXPLANATION: Pernicious describes something that causes serious harm, often gradually. Pernicious rumours can damage public trust.
+---
+ID 57587 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct meaning of “Coerce.”
+  A. Persuade through reason alone
+  B. Force someone through threats or pressure
+  C. Reward voluntary participation
+  D. Permit free choice
+STORED ANSWER: Force someone through threats or pressure
+EXPLANATION: Coerce means to compel someone to act against their will through force, threats, or pressure. It differs from voluntary persuasion.
+---
+ID 57588 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: “Altruistic” means—
+  A. Self-centred
+  B. Greedy
+  C. Concerned with others' welfare
+  D. Indifferent to suffering
+STORED ANSWER: Concerned with others' welfare
+EXPLANATION: Altruistic describes selfless concern for the well-being of others. An altruistic volunteer helps people without expecting personal gain.
+---
+ID 57589 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct meaning of “Dogged.”
+  A. Persistent and determined
+  B. Careless and distracted
+  C. Easily discouraged
+  D. Naturally suspicious
+STORED ANSWER: Persistent and determined
+EXPLANATION: Dogged means showing tenacious determination. Dogged efforts can eventually overcome difficult obstacles.
+---
+ID 57590 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: “Laconic” means—
+  A. Verbose
+  B. Dramatic
+  C. Ambiguous
+  D. Using very few words
+STORED ANSWER: Using very few words
+EXPLANATION: Laconic describes brief expression that uses few words. A laconic reply may be clear but extremely short.
+---
+ID 57591 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct meaning of “Magnanimous.”
+  A. Petty and vindictive
+  B. Generous and forgiving
+  C. Suspicious and cautious
+  D. Proud and arrogant
+STORED ANSWER: Generous and forgiving
+EXPLANATION: A magnanimous person shows generosity of spirit, especially towards a rival or someone who has caused offence. Magnanimity is associated with noble-mindedness.
+---
+ID 57592 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: “Precarious” means—
+  A. Secure
+  B. Predictable
+  C. Unstable or uncertain
+  D. Permanent
+STORED ANSWER: Unstable or uncertain
+EXPLANATION: Precarious describes a situation that is insecure or likely to become dangerous. A precarious financial position leaves little room for unexpected losses.
+---
+ID 57593 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct meaning of “Cursory.”
+  A. Hasty and not thorough
+  B. Comprehensive
+  C. Meticulous
+  D. Prolonged and detailed
+STORED ANSWER: Hasty and not thorough
+EXPLANATION: A cursory review gives only brief attention to a subject. A cursory check is insufficient when accuracy is critical.
+---
+ID 57594 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: “Infallible” means—
+  A. Often mistaken
+  B. Easily deceived
+  C. Uncertain
+  D. Incapable of making mistakes
+STORED ANSWER: Incapable of making mistakes
+EXPLANATION: Infallible means incapable of error or failure. In practice, no human decision-maker should automatically be assumed infallible.
+---
+ID 57595 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct meaning of “Conspicuous.”
+  A. Hidden
+  B. Easily noticeable
+  C. Unimportant
+  D. Difficult to detect
+STORED ANSWER: Easily noticeable
+EXPLANATION: Conspicuous describes something that stands out or attracts attention. A conspicuous error is readily visible.
+---
+ID 57596 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: “Pugnacious” means—
+  A. Peace-loving
+  B. Timid
+  C. Eager to fight or argue
+  D. Cooperative
+STORED ANSWER: Eager to fight or argue
+EXPLANATION: Pugnacious describes a combative or quarrelsome disposition. A pugnacious debater often seeks confrontation.
+---
+ID 57597 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct meaning of “Pristine.”
+  A. Unspoiled and in excellent original condition
+  B. Damaged beyond repair
+  C. Artificially coloured
+  D. Old-fashioned and useless
+STORED ANSWER: Unspoiled and in excellent original condition
+EXPLANATION: Pristine refers to something remarkably clean or untouched. The word can describe natural environments as well as objects.
+---
+ID 57598 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct collocation. The committee will ______ a decision tomorrow.
+  A. Do
+  B. Make up
+  C. Create out
+  D. Make
+STORED ANSWER: Make
+EXPLANATION: The standard collocation is make a decision. English uses make with many decisions, arrangements, and judgments.
+---
+ID 57599 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct word. The bank must ______ an investigation into the suspicious transaction.
+  A. Do
+  B. Conduct
+  C. Build
+  D. Draw
+STORED ANSWER: Conduct
+EXPLANATION: Conduct an investigation is the standard formal collocation. Carry out an investigation is also correct.
+---
+ID 57600 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct collocation. The government aims to ______ poverty.
+  A. Commit poverty
+  B. Perform poverty
+  C. Alleviate poverty
+  D. Execute poverty
+STORED ANSWER: Alleviate poverty
+EXPLANATION: Alleviate poverty means to reduce the hardship associated with poverty. Reduce poverty and combat poverty are also natural combinations.
+---
+ID 57601 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct collocation. All employees must ______ attention to the new instructions.
+  A. Pay
+  B. Give out
+  C. Take
+  D. Draw
+STORED ANSWER: Pay
+EXPLANATION: The established expression is pay attention to. For example, candidates should pay attention to qualifying words in MCQs.
+---
+ID 57602 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct word. The company hopes to ______ a profit this year.
+  A. Win
+  B. Earn out
+  C. Take
+  D. Make
+STORED ANSWER: Make
+EXPLANATION: Make a profit is the standard collocation. Earn a profit is also possible, but make a profit is the usual exam answer.
+---
+ID 57603 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct collocation. The manager will ______ responsibility for the mistake.
+  A. Do
+  B. Take
+  C. Build
+  D. Put
+STORED ANSWER: Take
+EXPLANATION: Take responsibility for means to accept accountability. The related expression assume responsibility is also correct.
+---
+ID 57604 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct word. The central bank seeks to ______ financial stability.
+  A. Do
+  B. Perform
+  C. Maintain
+  D. Execute
+STORED ANSWER: Maintain
+EXPLANATION: Maintain financial stability is a standard institutional collocation. Preserve financial stability is another acceptable expression.
+---
+ID 57605 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct collocation. The officer must ______ a report on the incident.
+  A. Submit
+  B. Commit
+  C. Insist
+  D. Persist
+STORED ANSWER: Submit
+EXPLANATION: Submit a report means to present it formally to the relevant authority. Prepare a report is correct when the emphasis is on writing it.
+---
+ID 57606 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct word. The new policy may have a significant ______ on employment.
+  A. Affect
+  B. Effort
+  C. Resulting
+  D. Impact
+STORED ANSWER: Impact
+EXPLANATION: The collocation is have an impact on something. Impact is a noun here; affect is commonly used as a verb.
+---
+ID 57607 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct collocation. The witness gave ______ evidence in court.
+  A. Powerful
+  B. Compelling
+  C. Heavy
+  D. Strongly
+STORED ANSWER: Compelling
+EXPLANATION: Compelling evidence is evidence that strongly persuades or supports a conclusion. Strong evidence is also correct, but compelling evidence is especially precise here.
+---
+ID 57608 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct word. The two parties finally reached a ______ agreement.
+  A. Heavy
+  B. Solidly
+  C. Mutual
+  D. Deep
+STORED ANSWER: Mutual
+EXPLANATION: Mutual agreement means an agreement shared by the parties concerned. Reach an agreement is the standard verb–noun collocation.
+---
+ID 57609 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct collocation. The authority should ______ strict measures against corruption.
+  A. Take
+  B. Do
+  C. Make
+  D. Perform
+STORED ANSWER: Take
+EXPLANATION: Take measures is a standard collocation. Implement measures and introduce measures are also acceptable in appropriate contexts.
+---
+ID 57610 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct word. The country experienced ______ economic growth.
+  A. Deep
+  B. Tall
+  C. Wide
+  D. Rapid
+STORED ANSWER: Rapid
+EXPLANATION: Rapid economic growth is a common collocation. Strong, sustained, and robust economic growth are also widely used.
+---
+ID 57611 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct collocation. The new rules will ______ effect next month.
+  A. Take to
+  B. Take
+  C. Make
+  D. Bring on
+STORED ANSWER: Take
+EXPLANATION: Take effect means to become operative or legally applicable. Example: The new regulations will take effect on 1 November.
+---
+ID 57612 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct word. The company must ______ with all relevant regulations.
+  A. Agree
+  B. Fulfil to
+  C. Comply
+  D. Obey to
+STORED ANSWER: Comply
+EXPLANATION: The correct construction is comply with regulations. Although obey regulations is correct, obey to regulations is not.
+---
+ID 57613 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct collocation. The bank decided to ______ a loan to the applicant.
+  A. Grant
+  B. Commit
+  C. Deliver out
+  D. Set
+STORED ANSWER: Grant
+EXPLANATION: Grant a loan means to approve or provide a loan. Banks may also extend or issue credit, depending on context.
+---
+ID 57614 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct word. The auditor discovered a ______ error in the accounts.
+  A. Broad
+  B. Spacious
+  C. Lengthy
+  D. Significant
+STORED ANSWER: Significant
+EXPLANATION: Significant error is a natural collocation for an error of considerable importance. In auditing, material misstatement is a more specialised technical term.
+---
+ID 57615 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct collocation. The minister promised to ______ a thorough review of the policy.
+  A. Make
+  B. Undertake
+  C. Commit
+  D. Build
+STORED ANSWER: Undertake
+EXPLANATION: Undertake a review means to begin and carry out a systematic examination. Conduct a review is also correct.
+---
+ID 57616 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct word. The two countries signed a ______ treaty.
+  A. Hard
+  B. Heavy
+  C. Bilateral
+  D. Strongly
+STORED ANSWER: Bilateral
+EXPLANATION: A bilateral treaty is an agreement between two parties, commonly two states. A multilateral treaty involves more than two parties.
+---
+ID 57617 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct collocation. The bank is committed to ______ customer satisfaction.
+  A. Ensuring
+  B. Doing
+  C. Making
+  D. Executing
+STORED ANSWER: Ensuring
+EXPLANATION: Ensure customer satisfaction means to make certain that customers are satisfied. The construction committed to ensuring uses a gerund after the preposition to.
+---
+ID 57618 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct word. The board will ______ a final decision after reviewing the evidence.
+  A. Do
+  B. Set
+  C. Create out
+  D. Reach
+STORED ANSWER: Reach
+EXPLANATION: Reach a decision is a standard collocation, similar to make a decision. Both are grammatically correct.
+---
+ID 57619 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct collocation. The organisation aims to ______ awareness of cybercrime.
+  A. Do
+  B. Raise
+  C. Lift up
+  D. Grow
+STORED ANSWER: Raise
+EXPLANATION: Raise awareness means to increase public knowledge or understanding of an issue. Awareness campaigns commonly use this expression.
+---
+ID 57620 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct word. The bank needs to ______ a balance between risk and profitability.
+  A. Make
+  B. Create out
+  C. Strike
+  D. Hit on
+STORED ANSWER: Strike
+EXPLANATION: Strike a balance between A and B means to achieve a reasonable compromise between competing objectives. Banks balance profitability against risk.
+---
+ID 57621 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct collocation. The authority must ______ action against fraudulent activities.
+  A. Take
+  B. Do
+  C. Make
+  D. Set
+STORED ANSWER: Take
+EXPLANATION: Take action against means to act to stop or address wrongdoing. Take action on a problem is also possible in other contexts.
+---
+ID 57622 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct word. The company suffered a ______ loss during the financial crisis.
+  A. Tall
+  B. Deeply
+  C. Broad
+  D. Heavy
+STORED ANSWER: Heavy
+EXPLANATION: Suffer a heavy loss is a conventional collocation. Suffer substantial losses is another common formal expression.
+---
+ID 57623 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct collocation. The committee will ______ an inquiry into the allegations.
+  A. Make
+  B. Hold
+  C. Do out
+  D. Build
+STORED ANSWER: Hold
+EXPLANATION: Hold an inquiry means to conduct an official investigation or examination. Conduct an inquiry is also acceptable.
+---
+ID 57624 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct word. The manager gave ______ instructions to the staff.
+  A. Hard
+  B. Heavy
+  C. Clear
+  D. Deep
+STORED ANSWER: Clear
+EXPLANATION: Clear instructions are easy to understand and follow. Clear instructions reduce mistakes in the workplace.
+---
+ID 57625 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct collocation. The organisation must ______ its objectives within the given deadline.
+  A. Achieve
+  B. Do
+  C. Make
+  D. Perform out
+STORED ANSWER: Achieve
+EXPLANATION: Achieve objectives means to accomplish intended goals. Meet objectives and fulfil objectives are also possible.
+---
+ID 57626 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct word. The government has introduced measures to ______ inflation.
+  A. Commit
+  B. Conduct
+  C. Fulfil
+  D. Curb
+STORED ANSWER: Curb
+EXPLANATION: Curb inflation means to restrain or reduce the rate at which prices rise. Central banks may use monetary policy to curb inflationary pressure.
+---
+ID 57627 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct collocation. The employee was dismissed for ______ misconduct.
+  A. Doing
+  B. Committing
+  C. Performing
+  D. Making
+STORED ANSWER: Committing
+EXPLANATION: Commit misconduct is possible in formal usage, particularly as commit an act of misconduct. More commonly, English says engage in misconduct or be guilty of misconduct; the best option among those given is B.
+---
+ID 57628 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct word. The new system will ______ efficiency in processing applications.
+  A. Make
+  B. Do
+  C. Improve
+  D. Commit
+STORED ANSWER: Improve
+EXPLANATION: Improve efficiency means to make a process more effective or less wasteful. The phrase is common in business and administrative English.
+---
+ID 57629 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct collocation. The bank must ______ a close eye on suspicious transactions.
+  A. Keep
+  B. Hold
+  C. Make
+  D. Put
+STORED ANSWER: Keep
+EXPLANATION: Keep a close eye on means to monitor something carefully. Banks monitor suspicious transactions to identify potential fraud.
+---
+ID 57630 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct word. The proposal received ______ support from the board.
+  A. Tall
+  B. Heavy
+  C. Deeply
+  D. Widespread
+STORED ANSWER: Widespread
+EXPLANATION: Widespread support means support from many people or groups. The adjective widespread naturally modifies abstract nouns such as support, concern, and opposition.
+---
+ID 57631 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct collocation. The officer was asked to ______ an explanation for the discrepancy.
+  A. Say
+  B. Provide
+  C. Tell out
+  D. Speak
+STORED ANSWER: Provide
+EXPLANATION: Provide an explanation is a standard formal collocation. Give an explanation is equally natural in many contexts.
+---
+ID 57632 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct word. The company must ______ its commitment to ethical practices.
+  A. Do
+  B. Make
+  C. Honour
+  D. Perform
+STORED ANSWER: Honour
+EXPLANATION: Honour a commitment means to fulfil a promise or obligation. In American English, honor is the usual spelling.
+---
+ID 57633 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct collocation. The central bank is responsible for ______ monetary policy.
+  A. Formulating
+  B. Doing out
+  C. Building up
+  D. Saying
+STORED ANSWER: Formulating
+EXPLANATION: Formulate monetary policy means to develop and specify policy measures. Central banks formulate policy to pursue objectives such as price stability.
+---
+ID 57634 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct word. The report provides ______ evidence of financial irregularities.
+  A. Heavy
+  B. Tall
+  C. Deep
+  D. Concrete
+STORED ANSWER: Concrete
+EXPLANATION: Concrete evidence means specific, tangible evidence supporting a claim. The expression is often used in legal, investigative, and administrative writing.
+---
+ID 57635 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct collocation. The authorities must ______ a thorough assessment of the risks.
+  A. Do
+  B. Conduct
+  C. Perform out
+  D. Make up
+STORED ANSWER: Conduct
+EXPLANATION: Conduct an assessment is a formal and widely accepted collocation. Carry out an assessment is also correct.
+---
+ID 57636 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct word. The bank introduced safeguards to ______ potential losses.
+  A. Commit
+  B. Exaggerate
+  C. Minimise
+  D. Fulfil
+STORED ANSWER: Minimise
+EXPLANATION: Minimise potential losses means to reduce them as much as reasonably possible. Minimize is the American spelling.
+---
+ID 57637 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct collocation. The new policy may ______ far-reaching consequences.
+  A. Have
+  B. Do
+  C. Make
+  D. Take
+STORED ANSWER: Have
+EXPLANATION: Have consequences is the standard collocation. Far-reaching consequences are effects that extend widely or have substantial long-term implications.
+---
+ID 57638 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct word. The board expressed ______ concern about the rising default rate.
+  A. Strongly
+  B. Heavily
+  C. Deep
+  D. Grave
+STORED ANSWER: Grave
+EXPLANATION: Grave concern means serious or profound worry. The expression is common in formal reports and official statements.
+---
+ID 57639 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct collocation. The organisation seeks to ______ a competitive advantage.
+  A. Win up
+  B. Gain
+  C. Make out
+  D. Do
+STORED ANSWER: Gain
+EXPLANATION: Gain a competitive advantage means to obtain an edge over competitors. Companies may gain advantages through innovation, efficiency, or better service.
+---
+ID 57640 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct word. The officer was praised for exercising ______ judgment.
+  A. Heavy
+  B. Broad
+  C. Sound
+  D. Deeply
+STORED ANSWER: Sound
+EXPLANATION: Sound judgment means sensible and well-founded judgment. The phrase is common in professional and managerial contexts.
+---
+ID 57641 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct collocation. The authorities need to ______ the root cause of the problem.
+  A. Identify
+  B. Make
+  C. Do
+  D. Perform
+STORED ANSWER: Identify
+EXPLANATION: Identify the root cause means to determine the fundamental reason for a problem. Corrective measures are more effective when they address the root cause.
+---
+ID 57642 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct word. The country must ______ its dependence on imported fuel.
+  A. Do away
+  B. Perform
+  C. Fulfil
+  D. Reduce
+STORED ANSWER: Reduce
+EXPLANATION: Reduce dependence on means to become less reliant on something. Diversifying energy sources can reduce dependence on imported fuel.
+---
+ID 57643 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct collocation. The agreement seeks to ______ closer economic cooperation.
+  A. Do
+  B. Foster
+  C. Commit
+  D. Conduct
+STORED ANSWER: Foster
+EXPLANATION: Foster cooperation means to encourage or promote cooperative relations. The verb foster frequently occurs with development, growth, and understanding.
+---
+ID 57644 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct word. The audit revealed a ______ breach of procedure.
+  A. Tall
+  B. Spacious
+  C. Serious
+  D. Deeply
+STORED ANSWER: Serious
+EXPLANATION: Serious breach is a standard collocation for a significant violation of rules or procedures. Major breach is another acceptable expression.
+---
+ID 57645 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct collocation. The institution is committed to ______ transparency and accountability.
+  A. Promoting
+  B. Doing
+  C. Making
+  D. Executing
+STORED ANSWER: Promoting
+EXPLANATION: Promote transparency and accountability means to encourage openness and responsible conduct. These terms frequently appear together in governance discussions.
+---
+ID 57646 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct word. The committee reached a ______ consensus on the proposal.
+  A. Heavy
+  B. Tall
+  C. Deeply
+  D. Broad
+STORED ANSWER: Broad
+EXPLANATION: Broad consensus means substantial agreement among a group, though not necessarily unanimity. A consensus reflects a shared general position.
+---
+ID 57647 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct collocation. The new rules are designed to ______ compliance with international standards.
+  A. Make
+  B. Ensure
+  C. Do
+  D. Conduct
+STORED ANSWER: Ensure
+EXPLANATION: Ensure compliance with means to make certain that requirements are followed. Organisations use compliance procedures to meet legal and regulatory obligations.
+---
+ID 57648 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct word. The project was delayed due to ______ constraints.
+  A. Spacious
+  B. Tall
+  C. Financial
+  D. Heavyly
+STORED ANSWER: Financial
+EXPLANATION: Financial constraints are limitations caused by insufficient funds or budgetary restrictions. They may delay or reduce the scope of a project.
+---
+ID 57649 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct collocation. The manager must ______ a delicate issue with care.
+  A. Address
+  B. Make
+  C. Do
+  D. Commit
+STORED ANSWER: Address
+EXPLANATION: Address an issue means to deal with or give attention to it. The phrase is common in formal workplace English.
+---
+ID 57650 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct word. The organisation experienced a ______ decline in revenue.
+  A. Deeply
+  B. Broad
+  C. Tall
+  D. Sharp
+STORED ANSWER: Sharp
+EXPLANATION: Sharp decline means a rapid or substantial decrease. The expression is frequently used in economic and financial reporting.
+---
+ID 57651 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct collocation. The bank aims to ______ public confidence in the financial system.
+  A. Do
+  B. Restore
+  C. Make
+  D. Conduct
+STORED ANSWER: Restore
+EXPLANATION: Restore public confidence means to rebuild trust that has weakened. Transparent regulation and effective oversight can help restore confidence.
+---
+ID 57652 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct word. The policy has come under ______ criticism from experts.
+  A. Heavyly
+  B. Tall
+  C. Intense
+  D. Spacious
+STORED ANSWER: Intense
+EXPLANATION: Intense criticism means strong or severe disapproval. Sharp criticism and widespread criticism are also common collocations.
+---
+ID 57653 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct collocation. The government plans to ______ structural reforms.
+  A. Implement
+  B. Make out
+  C. Say
+  D. Do up
+STORED ANSWER: Implement
+EXPLANATION: Implement reforms means to put planned changes into effect. The verb is especially common in policy and administrative contexts.
+---
+ID 57654 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct word. The company must maintain a ______ cash flow to meet its obligations.
+  A. Heavy
+  B. Tall
+  C. Deeply
+  D. Healthy
+STORED ANSWER: Healthy
+EXPLANATION: Healthy cash flow indicates that sufficient money is moving into and through a business to meet its financial needs. The adjective healthy commonly describes financial indicators.
+---
+ID 57655 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct collocation. The institution must ______ stringent standards of accountability.
+  A. Do
+  B. Uphold
+  C. Make
+  D. Perform
+STORED ANSWER: Uphold
+EXPLANATION: Uphold standards means to maintain and defend them. Institutions uphold standards by enforcing rules consistently.
+---
+ID 57656 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct word. The proposal was rejected because it lacked ______ merit.
+  A. Heavy
+  B. Spacious
+  C. Substantial
+  D. Tall
+STORED ANSWER: Substantial
+EXPLANATION: Substantial merit means considerable value or strength. A proposal lacking substantial merit does not offer sufficiently strong reasons for acceptance.
+---
+ID 57657 | subject 4959 | topic Words_Vocabulary | source Bank English · vocab-collocations
+Q: Choose the correct collocation. The company must ______ the implications of the new regulations.
+  A. Assess
+  B. Do
+  C. Make
+  D. Commit
+STORED ANSWER: Assess
+EXPLANATION: Assess the implications means to evaluate the likely effects or consequences. A careful assessment helps organisations plan for regulatory changes.
+---
+ID 57658 | subject 4959 | topic One-Word_Substitutions | source Bank English · vocab-collocations
+Q: Choose the correct word. The new measures may ______ the quality of public services.
+  A. Effect
+  B. Affection
+  C. Effective
+  D. Affect
+STORED ANSWER: Affect
+EXPLANATION: Affect is normally a verb meaning to influence. Effect is commonly a noun meaning result, as in “the effect of the measures.”
+---
+ID 57659 | subject 4959 | topic One-Word_Substitutions | source Bank English · vocab-collocations
+Q: Choose the correct word. The new law will come into ______ next month.
+  A. Affect
+  B. Effect
+  C. Effective
+  D. Affection
+STORED ANSWER: Effect
+EXPLANATION: Come into effect means to become operative. Remember: affect is usually a verb, while effect is usually a noun.
+---
+ID 57660 | subject 4959 | topic One-Word_Substitutions | source Bank English · vocab-collocations
+Q: Choose the correct word. The manager tried to ______ the employees that the change was necessary.
+  A. Assure
+  B. Ensure
+  C. Persuade
+  D. Insure
+STORED ANSWER: Persuade
+EXPLANATION: Persuade someone that something is true or necessary is correct. Assure means to tell someone confidently, ensure means to make certain, and insure relates to insurance.
+---
+ID 57661 | subject 4959 | topic One-Word_Substitutions | source Bank English · vocab-collocations
+Q: Choose the correct word. The bank will ______ that all documents are complete.
+  A. Ensure
+  B. Assure
+  C. Insure
+  D. Reassure
+STORED ANSWER: Ensure
+EXPLANATION: Ensure means to make certain that something happens or is the case. Here, the bank must make certain that all documents are complete.
+---
+ID 57662 | subject 4959 | topic One-Word_Substitutions | source Bank English · vocab-collocations
+Q: Choose the correct word. The auditor examined the ______ records of the company.
+  A. Personnel's
+  B. Personalities
+  C. Personally
+  D. Personnel
+STORED ANSWER: Personnel
+EXPLANATION: Personnel refers to the employees of an organisation. Personal means relating to an individual, as in “personal records.”
+---
+ID 57663 | subject 4959 | topic One-Word_Substitutions | source Bank English · vocab-collocations
+Q: Choose the correct word. The officer's explanation was ______ with the evidence.
+  A. Incompatible to
+  B. Incompatible for
+  C. Incompatible by
+  D. Incompatible with
+STORED ANSWER: Incompatible with
+EXPLANATION: The standard construction is incompatible with. It means unable to exist or work together consistently.
+---
+ID 57664 | subject 4959 | topic One-Word_Substitutions | source Bank English · vocab-collocations
+Q: Choose the correct word. The company must ______ to the new regulations.
+  A. Adopt
+  B. Adapt
+  C. Adept
+  D. Addict
+STORED ANSWER: Adapt
+EXPLANATION: Adapt to means to adjust to new conditions. Adopt means to accept or take up something, such as a policy.
+---
+ID 57665 | subject 4959 | topic One-Word_Substitutions | source Bank English · vocab-collocations
+Q: Choose the correct word. The board decided to ______ a new code of conduct.
+  A. Adapt
+  B. Adept
+  C. Adopt
+  D. Add
+STORED ANSWER: Adopt
+EXPLANATION: Adopt means to formally accept or begin using something. The board adopted a new code of conduct.
+---
+ID 57666 | subject 4959 | topic One-Word_Substitutions | source Bank English · vocab-collocations
+Q: Choose the correct word. The manager's remarks were ______ to the issue under discussion.
+  A. Relevant
+  B. Relative
+  C. Relatively
+  D. Relativity
+STORED ANSWER: Relevant
+EXPLANATION: Relevant to means directly connected with a subject. Relative usually expresses a relationship or comparison.
+---
+ID 57667 | subject 4959 | topic One-Word_Substitutions | source Bank English · vocab-collocations
+Q: Choose the correct word. The bank must ______ with the new reporting requirements.
+  A. Conform to
+  B. Confirm
+  C. Confront
+  D. Comply to
+STORED ANSWER: Conform to
+EXPLANATION: Conform to requirements means to follow or match a specified standard. Note that comply normally takes with, as in “comply with requirements.”
+---
+ID 57668 | subject 4959 | topic One-Word_Substitutions | source Bank English · vocab-collocations
+Q: Choose the correct word. The witness was asked to ______ the accuracy of the statement.
+  A. Conform
+  B. Confirm
+  C. Confine
+  D. Confuse
+STORED ANSWER: Confirm
+EXPLANATION: Confirm means to establish that something is true or accurate. Conform means to comply with a rule or standard.
+---
+ID 57669 | subject 4959 | topic One-Word_Substitutions | source Bank English · vocab-collocations
+Q: Choose the correct word. The new policy will ______ the existing framework.
+  A. Complementary
+  B. Complimentary
+  C. Complement
+  D. Compliment
+STORED ANSWER: Complement
+EXPLANATION: Complement means to complete or enhance something. Compliment means an expression of praise; complimentary can mean free of charge or expressing praise.
+---
+ID 57670 | subject 4959 | topic One-Word_Substitutions | source Bank English · vocab-collocations
+Q: Choose the correct word. The director paid her a ______ on her excellent performance.
+  A. Compliment
+  B. Complement
+  C. Complementary
+  D. Complimentary
+STORED ANSWER: Compliment
+EXPLANATION: A compliment is an expression of praise. The director complimented her on her performance.
+---
+ID 57671 | subject 4959 | topic One-Word_Substitutions | source Bank English · vocab-collocations
+Q: Choose the correct word. The company suffered an ______ loss during the downturn.
+  A. Economic
+  B. Economical
+  C. Economically
+  D. Economy
+STORED ANSWER: Economic
+EXPLANATION: Economic relates to the economy or financial conditions. Economical means cost-saving or efficient, as in “an economical vehicle.”
+---
+ID 57672 | subject 4959 | topic One-Word_Substitutions | source Bank English · vocab-collocations
+Q: Choose the correct word. The new machine is more ______ than the old one.
+  A. Economic
+  B. Economical
+  C. Economy
+  D. Economically
+STORED ANSWER: Economical
+EXPLANATION: Economical means using resources efficiently or costing less to operate. The machine is economical because it reduces expenses.
+---
+ID 57673 | subject 4959 | topic One-Word_Substitutions | source Bank English · vocab-collocations
+Q: Choose the correct word. The chairman will ______ the meeting at 10 a.m.
+  A. Preside
+  B. Precede
+  C. Proceed
+  D. Process
+STORED ANSWER: Preside
+EXPLANATION: Preside over a meeting means to lead or chair it. Precede means to come before, while proceed means to continue.
+---
+ID 57674 | subject 4959 | topic One-Word_Substitutions | source Bank English · vocab-collocations
+Q: Choose the correct word. The introduction will ______ the main discussion.
+  A. Preside
+  B. Proceed
+  C. Precede
+  D. Process
+STORED ANSWER: Precede
+EXPLANATION: Precede means to come before something in time or order. The introduction comes before the main discussion.
+---
+ID 57675 | subject 4959 | topic One-Word_Substitutions | source Bank English · vocab-collocations
+Q: Choose the correct word. The applicant's qualifications are ______ for the position.
+  A. Adequately
+  B. Adequate
+  C. Adequacy
+  D. Adequateness
+STORED ANSWER: Adequate
+EXPLANATION: Adequate is an adjective meaning sufficient or satisfactory. It correctly modifies the implied suitability of the qualifications.
+---
+ID 57676 | subject 4959 | topic One-Word_Substitutions | source Bank English · vocab-collocations
+Q: Choose the correct word. The officer must remain ______ while evaluating both parties.
+  A. Objective
+  B. Objection
+  C. Objectively
+  D. Objectivity
+STORED ANSWER: Objective
+EXPLANATION: Objective as an adjective means impartial and based on facts. Objectively is the corresponding adverb, while objectivity is the noun.
+---
+ID 57677 | subject 4959 | topic Phrasal_Verb | source Bank English · vocab-collocations
+Q: What does “look into” mean?
+  A. Ignore
+  B. Admire
+  C. Postpone
+  D. Investigate
+STORED ANSWER: Investigate
+EXPLANATION: Look into means to examine or investigate a matter. The bank will look into the customer's complaint.
+---
+ID 57678 | subject 4959 | topic Phrasal_Verb | source Bank English · vocab-collocations
+Q: What does “carry out” mean?
+  A. Cancel
+  B. Execute or perform
+  C. Postpone
+  D. Withdraw
+STORED ANSWER: Execute or perform
+EXPLANATION: Carry out means to complete or perform a task, plan, or investigation. The team carried out an audit.
+---
+ID 57679 | subject 4959 | topic Phrasal_Verb | source Bank English · vocab-collocations
+Q: What does “come across” mean in “I came across an old document”?
+  A. Overcome
+  B. Approve
+  C. Find by chance
+  D. Reject
+STORED ANSWER: Find by chance
+EXPLANATION: Come across can mean to encounter or find something unexpectedly. It can also mean to create a particular impression, as in “come across as confident.”
+---
+ID 57680 | subject 4959 | topic Phrasal_Verb | source Bank English · vocab-collocations
+Q: What does “put off” mean?
+  A. Postpone
+  B. Encourage
+  C. Complete
+  D. Discover
+STORED ANSWER: Postpone
+EXPLANATION: Put off means to delay an event or action. The meeting was put off until the following week.
+---
+ID 57681 | subject 4959 | topic Phrasal_Verb | source Bank English · vocab-collocations
+Q: What does “bring about” mean?
+  A. Conceal
+  B. Prevent
+  C. Investigate
+  D. Cause
+STORED ANSWER: Cause
+EXPLANATION: Bring about means to cause something to happen. Policy reforms can bring about significant institutional changes.
+---
+ID 57682 | subject 4959 | topic Phrasal_Verb | source Bank English · vocab-collocations
+Q: What does “rule out” mean?
+  A. Approve
+  B. Exclude as a possibility
+  C. Recommend
+  D. Establish a rule
+STORED ANSWER: Exclude as a possibility
+EXPLANATION: Rule out means to eliminate a possibility from consideration. Investigators could not rule out fraud.
+---
+ID 57683 | subject 4959 | topic Phrasal_Verb | source Bank English · vocab-collocations
+Q: What does “back up” mean in a discussion of evidence?
+  A. Retreat physically
+  B. Delay indefinitely
+  C. Support with evidence
+  D. Withdraw a statement
+STORED ANSWER: Support with evidence
+EXPLANATION: Back up means to support a claim with evidence or information. You should back up your argument with reliable data.
+---
+ID 57684 | subject 4959 | topic Phrasal_Verb | source Bank English · vocab-collocations
+Q: What does “fall through” mean?
+  A. Fail to happen as planned
+  B. Succeed unexpectedly
+  C. Become legally binding
+  D. Receive approval
+STORED ANSWER: Fail to happen as planned
+EXPLANATION: A plan or agreement falls through when it fails to materialise. The proposed merger fell through because the parties could not agree on the terms.
+---
+ID 57685 | subject 4959 | topic Phrasal_Verb | source Bank English · vocab-collocations
+Q: What does “account for” mean in “Inflation accounts for much of the increase”?
+  A. Pay a bill
+  B. Open an account
+  C. Ignore a factor
+  D. Explain or constitute a proportion of
+STORED ANSWER: Explain or constitute a proportion of
+EXPLANATION: Account for can mean to explain something or to form a particular share of a total. Inflation accounts for much of the rise in prices.
+---
+ID 57686 | subject 4959 | topic Phrasal_Verb | source Bank English · vocab-collocations
+Q: What does “cut down on” mean?
+  A. Increase
+  B. Reduce
+  C. Eliminate a person
+  D. Analyse
+STORED ANSWER: Reduce
+EXPLANATION: Cut down on means to consume or use less of something. A company may cut down on unnecessary expenditure.
+---
+ID 57687 | subject 4959 | topic Phrasal_Verb | source Bank English · vocab-collocations
+Q: What does “get around to” mean?
+  A. Avoid permanently
+  B. Move around a building
+  C. Finally find time to do something
+  D. Begin immediately
+STORED ANSWER: Finally find time to do something
+EXPLANATION: Get around to means to do something after delaying it or being occupied with other matters. I finally got around to reviewing the report.
+---
+ID 57688 | subject 4959 | topic Phrasal_Verb | source Bank English · vocab-collocations
+Q: What does “look down on” mean?
+  A. Regard as inferior
+  B. Inspect from above
+  C. Respect greatly
+  D. Search carefully
+STORED ANSWER: Regard as inferior
+EXPLANATION: Look down on means to consider someone inferior or less worthy. Professional respect requires avoiding attitudes that look down on others.
+---
+ID 57689 | subject 4959 | topic Phrasal_Verb | source Bank English · vocab-collocations
+Q: What does “make up for” mean?
+  A. Invent a false story
+  B. Complete a document
+  C. Reconcile two parties
+  D. Compensate for
+STORED ANSWER: Compensate for
+EXPLANATION: Make up for means to compensate for a loss, mistake, or disadvantage. Extra preparation may make up for lost study time.
+---
+ID 57690 | subject 4959 | topic Phrasal_Verb | source Bank English · vocab-collocations
+Q: What does “turn down” mean in “The bank turned down the application”?
+  A. Reduce the volume
+  B. Reject
+  C. Postpone
+  D. Rewrite
+STORED ANSWER: Reject
+EXPLANATION: Turn down means to refuse or reject an offer, proposal, or application. The bank turned down the loan application because the applicant did not meet the criteria.
+---
+ID 57691 | subject 4959 | topic Phrasal_Verb | source Bank English · vocab-collocations
+Q: What does “set aside” mean in a financial context?
+  A. Spend immediately
+  B. Reject permanently
+  C. Reserve for a particular purpose
+  D. Transfer ownership
+STORED ANSWER: Reserve for a particular purpose
+EXPLANATION: Set aside means to reserve something for future use or a specified purpose. A bank may set aside funds to cover potential losses.
+---
+ID 57692 | subject 4959 | topic Phrasal_Verb | source Bank English · vocab-collocations
+Q: What does “brush up on” mean?
+  A. Refresh or improve one's knowledge of
+  B. Criticise severely
+  C. Memorise for the first time
+  D. Abandon a subject
+STORED ANSWER: Refresh or improve one's knowledge of
+EXPLANATION: Brush up on means to review and improve knowledge or skills that one already has. Candidates should brush up on collocations before an exam.
+---
+ID 57693 | subject 4959 | topic Phrasal_Verb | source Bank English · vocab-collocations
+Q: What does “phase out” mean?
+  A. Introduce suddenly
+  B. Expand rapidly
+  C. Repeat regularly
+  D. Gradually discontinue
+STORED ANSWER: Gradually discontinue
+EXPLANATION: Phase out means to stop using or providing something gradually. The organisation plans to phase out its outdated software.
+---
+ID 57694 | subject 4959 | topic Phrasal_Verb | source Bank English · vocab-collocations
+Q: What does “zero in on” mean?
+  A. Ignore
+  B. Focus closely on
+  C. Eliminate completely
+  D. Delay
+STORED ANSWER: Focus closely on
+EXPLANATION: Zero in on means to direct attention towards a particular target or issue. The auditor zeroed in on several unusual transactions.
+---
+ID 57695 | subject 4959 | topic Phrasal_Verb | source Bank English · vocab-collocations
+Q: What does “in the long run” mean?
+  A. Immediately
+  B. During a short break
+  C. Eventually or over an extended period
+  D. Without preparation
+STORED ANSWER: Eventually or over an extended period
+EXPLANATION: In the long run refers to the eventual outcome over a long period. Regular practice is likely to produce better results in the long run.
+---
+ID 57696 | subject 4959 | topic Phrasal_Verb | source Bank English · vocab-collocations
+Q: What does “at stake” mean?
+  A. At risk or liable to be lost
+  B. Already completed
+  C. Fully guaranteed
+  D. Not relevant
+STORED ANSWER: At risk or liable to be lost
+EXPLANATION: Something at stake is at risk or involved in a possible gain or loss. Public confidence was at stake during the investigation.
+---
+ID 57697 | subject 4959 | topic Meanings_of_Idioms | source Bank English · vocab-collocations
+Q: Choose the word that best completes the sentence. The manager's decision was based on ______ evidence rather than speculation.
+  A. Anecdotal
+  B. Arbitrary
+  C. Superficial
+  D. Empirical
+STORED ANSWER: Empirical
+EXPLANATION: Empirical means based on observation, experience, or measurable evidence. Empirical evidence is especially valuable when evaluating policies or testing claims.
+---
+ID 57698 | subject 4959 | topic Meanings_of_Idioms | source Bank English · vocab-collocations
+Q: Choose the word that best completes the sentence. The committee rejected the proposal because its assumptions were ______.
+  A. Tenable
+  B. Flawed
+  C. Sound
+  D. Convincing
+STORED ANSWER: Flawed
+EXPLANATION: Flawed means containing defects or errors. A proposal based on flawed assumptions may lead to unreliable conclusions.
+---
+ID 57699 | subject 4959 | topic Meanings_of_Idioms | source Bank English · vocab-collocations
+Q: Choose the word closest in meaning to “Intransigent.”
+  A. Accommodating
+  B. Flexible
+  C. Uncompromising
+  D. Cooperative
+STORED ANSWER: Uncompromising
+EXPLANATION: Intransigent describes someone unwilling to alter a position or agree to a compromise. It is frequently used in formal discussions of negotiations.
+---
+ID 57700 | subject 4959 | topic Meanings_of_Idioms | source Bank English · vocab-collocations
+Q: Choose the word that best completes the sentence. The auditor discovered a ______ discrepancy between the two statements.
+  A. Substantial
+  B. Negligible
+  C. Trivial
+  D. Insignificant
+STORED ANSWER: Substantial
+EXPLANATION: Substantial discrepancy suggests a significant difference that deserves attention. The adjective should match the seriousness of the discrepancy described.
+---
+ID 57701 | subject 4959 | topic Meanings_of_Idioms | source Bank English · vocab-collocations
+Q: Choose the word closest in meaning to “Impetuous.”
+  A. Cautious
+  B. Deliberate
+  C. Thoughtful
+  D. Rash
+STORED ANSWER: Rash
+EXPLANATION: Impetuous means acting suddenly without considering the consequences. A rash decision is made without adequate thought.
+---
+ID 57702 | subject 4959 | topic Meanings_of_Idioms | source Bank English · vocab-collocations
+Q: Choose the word that best completes the sentence. The official's explanation was so ______ that nobody could determine what had actually happened.
+  A. Lucid
+  B. Evasive
+  C. Explicit
+  D. Transparent
+STORED ANSWER: Evasive
+EXPLANATION: Evasive means avoiding a direct answer or clear commitment. An evasive explanation obscures rather than clarifies the facts.
+---
+ID 57703 | subject 4959 | topic Meanings_of_Idioms | source Bank English · vocab-collocations
+Q: Choose the word closest in meaning to “Perpetuate.”
+  A. Terminate
+  B. Interrupt
+  C. Cause to continue
+  D. Abolish
+STORED ANSWER: Cause to continue
+EXPLANATION: Perpetuate means to make a situation, condition, or belief continue indefinitely. Discriminatory practices can perpetuate inequality.
+---
+ID 57704 | subject 4959 | topic Meanings_of_Idioms | source Bank English · vocab-collocations
+Q: Choose the word that best completes the sentence. The findings are ______ with the hypothesis proposed earlier.
+  A. Consistent
+  B. Contrary
+  C. Incompatible
+  D. Irrelevant
+STORED ANSWER: Consistent
+EXPLANATION: Consistent with means in agreement with or not contradicting something. The findings support the hypothesis if they are consistent with its predictions.
+---
+ID 57705 | subject 4959 | topic Meanings_of_Idioms | source Bank English · vocab-collocations
+Q: Choose the word closest in meaning to “Obviate.”
+  A. Complicate
+  B. Intensify
+  C. Postpone
+  D. Remove a need or difficulty
+STORED ANSWER: Remove a need or difficulty
+EXPLANATION: Obviate means to prevent or eliminate the need for something. Clear procedures may obviate the need for repeated clarification.
+---
+ID 57706 | subject 4959 | topic Meanings_of_Idioms | source Bank English · vocab-collocations
+Q: Choose the word that best completes the sentence. The organisation must remain ______ to changing economic conditions.
+  A. Impervious
+  B. Responsive
+  C. Indifferent
+  D. Resistant
+STORED ANSWER: Responsive
+EXPLANATION: Responsive to means reacting appropriately to a situation or need. A responsive organisation adjusts its approach when circumstances change.
+---
+ID 57707 | subject 4959 | topic Meanings_of_Idioms | source Bank English · vocab-collocations
+Q: Choose the word closest in meaning to “Sanguine.”
+  A. Pessimistic
+  B. Anxious
+  C. Optimistic
+  D. Indifferent
+STORED ANSWER: Optimistic
+EXPLANATION: Sanguine means optimistic, particularly in a difficult situation. A sanguine outlook reflects confidence that circumstances will improve.
+---
+ID 57708 | subject 4959 | topic Meanings_of_Idioms | source Bank English · vocab-collocations
+Q: Choose the word that best completes the sentence. The new policy is intended to ______ the adverse effects of rising prices.
+  A. Counteract
+  B. Intensify
+  C. Perpetuate
+  D. Exacerbate
+STORED ANSWER: Counteract
+EXPLANATION: Counteract means to act against something in order to reduce or neutralise its effects. A policy may counteract some adverse economic effects without eliminating them entirely.
+---
+ID 57709 | subject 4959 | topic Meanings_of_Idioms | source Bank English · vocab-collocations
+Q: Choose the word closest in meaning to “Inimical.”
+  A. Helpful
+  B. Friendly
+  C. Compatible
+  D. Harmful or hostile
+STORED ANSWER: Harmful or hostile
+EXPLANATION: Inimical means harmful, adverse, or unfriendly. Excessive red tape can be inimical to innovation.
+---
+ID 57710 | subject 4959 | topic Meanings_of_Idioms | source Bank English · vocab-collocations
+Q: Choose the word that best completes the sentence. The manager gave a ______ account of the incident, omitting no relevant details.
+  A. Cursory
+  B. Comprehensive
+  C. Superficial
+  D. Fragmentary
+STORED ANSWER: Comprehensive
+EXPLANATION: Comprehensive means complete and covering all or nearly all relevant aspects. A comprehensive account is the opposite of a cursory or fragmentary one.
+---
+ID 57711 | subject 4959 | topic Meanings_of_Idioms | source Bank English · vocab-collocations
+Q: Choose the word closest in meaning to “Recondite.”
+  A. Familiar
+  B. Obvious
+  C. Difficult to understand
+  D. Commonplace
+STORED ANSWER: Difficult to understand
+EXPLANATION: Recondite describes information or knowledge that is obscure or understood by few people. It is often used for specialised or highly complex subjects.
+---
+ID 57712 | subject 4959 | topic Meanings_of_Idioms | source Bank English · vocab-collocations
+Q: Choose the correct collocation. The institution must ______ a concerted effort to improve service quality.
+  A. Make
+  B. Do
+  C. Build
+  D. Perform
+STORED ANSWER: Make
+EXPLANATION: Make a concerted effort means to work together in a determined and coordinated way. The adjective concerted emphasises joint, purposeful action.
+---
+ID 57713 | subject 4959 | topic Meanings_of_Idioms | source Bank English · vocab-collocations
+Q: Choose the correct collocation. The investigation brought ______ evidence of serious irregularities.
+  A. Out
+  B. Up
+  C. Along
+  D. To light
+STORED ANSWER: To light
+EXPLANATION: Bring something to light means to reveal information that was previously hidden or unknown. The investigation brought several irregularities to light.
+---
+ID 57714 | subject 4959 | topic Meanings_of_Idioms | source Bank English · vocab-collocations
+Q: Choose the correct collocation. The management must ______ heed to the auditors' recommendations.
+  A. Make
+  B. Pay
+  C. Give
+  D. Take
+STORED ANSWER: Pay
+EXPLANATION: The standard expression is pay heed to, meaning to pay attention to or take notice of something. The management should pay heed to credible audit findings.
+---
+ID 57715 | subject 4959 | topic Meanings_of_Idioms | source Bank English · vocab-collocations
+Q: Choose the correct collocation. The bank is determined to ______ fraud at the earliest possible stage.
+  A. Make
+  B. Do
+  C. Detect
+  D. Perform
+STORED ANSWER: Detect
+EXPLANATION: Detect fraud means to discover fraudulent activity. Early detection helps institutions limit financial losses and protect customers.
+---
+ID 57716 | subject 4959 | topic Meanings_of_Idioms | source Bank English · vocab-collocations
+Q: Choose the correct collocation. The company must ______ a close relationship with its clients.
+  A. Maintain
+  B. Do
+  C. Commit
+  D. Execute
+STORED ANSWER: Maintain
+EXPLANATION: Maintain a relationship means to preserve or continue it over time. Strong client relationships can support trust and long-term cooperation.
+---
+ID 57717 | subject 4959 | topic Meanings_of_Idioms | source Bank English · vocab-collocations
+Q: Choose the correct expression. The new evidence has ______ doubt on the reliability of the report.
+  A. Put out
+  B. Made
+  C. Taken
+  D. Cast
+STORED ANSWER: Cast
+EXPLANATION: Cast doubt on means to make something appear uncertain or questionable. New evidence may cast doubt on a previously accepted conclusion.
+---
+ID 57718 | subject 4959 | topic Meanings_of_Idioms | source Bank English · vocab-collocations
+Q: Choose the correct collocation. The officer must ______ the deadline for submitting the report.
+  A. Do
+  B. Meet
+  C. Make
+  D. Reach to
+STORED ANSWER: Meet
+EXPLANATION: Meet a deadline means to complete a task by the required time. Effective planning helps employees meet deadlines consistently.
+---
+ID 57719 | subject 4959 | topic Meanings_of_Idioms | source Bank English · vocab-collocations
+Q: Choose the correct expression. The company was on the ______ of bankruptcy before receiving financial assistance.
+  A. Verge for
+  B. Edge for
+  C. Brink
+  D. Margin to
+STORED ANSWER: Brink
+EXPLANATION: On the brink of means very close to a particular event or condition, usually an undesirable one. The company was on the brink of bankruptcy.
+---
+ID 57720 | subject 4959 | topic Meanings_of_Idioms | source Bank English · vocab-collocations
+Q: Choose the correct collocation. The board must ______ a thorough review of the bank's internal controls.
+  A. Undertake
+  B. Do out
+  C. Commit
+  D. Make up
+STORED ANSWER: Undertake
+EXPLANATION: Undertake a review means to begin and carry out a systematic examination. Reviewing internal controls helps identify weaknesses and improve governance.
+---
+ID 57721 | subject 4959 | topic Meanings_of_Idioms | source Bank English · vocab-collocations
+Q: Choose the word that best completes the sentence. Despite considerable opposition, the director remained ______ in his commitment to reform.
+  A. Vacillating
+  B. Indifferent
+  C. Fickle
+  D. Steadfast
+STORED ANSWER: Steadfast
+EXPLANATION: Steadfast means firm, loyal, and unwavering in purpose or belief. A steadfast commitment remains strong despite pressure or opposition. .
+---
+ID 59727 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Select the appropriate preposition: ‘Are you doing’ anything special ____ the weekend?’
+  A. at
+  B. with
+  C. on
+  D. for
+STORED ANSWER: at
+EXPLANATION: সাপ্তাহিক ছুটির দিন বোঝাতে weekend ব্যবহৃত হয়, এর পূর্বে preposition হিসেবে at এবং on দুটোই ব্যবহৃত হতে পারে। American English এ on ব্যবহৃত হয় এবং British English এ at ব্যবহৃত হয়। আমরা যেহেতু, writing এর ক্ষেত্রে British English অনুসরণ করি তাই at হবে সঠিক উত্তর।
+---
+ID 59728 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: What is the plural form of ‘sheep’?
+  A. sheeps
+  B. sheep
+  C. shepes
+  D. sheepses
+STORED ANSWER: sheep
+EXPLANATION: Sheep এর plural ‘sheep’ হবে। কিছু কিছু noun আছে যেগুলোর singular ও plural form একই যেমন: Aircraft, cod, deer, fish, cattle, series ইত্যাদি।
+---
+ID 59729 | subject 602 | topic (missing) | source ৪৪তম বিসিএস
+Q: ‘Sweet are the uses of adversity’ is quoted from Shakespeare’s _______
+  A. Julius Caesar
+  B. Macbeth
+  C. Comedy of Errors
+  D. As You Like It
+STORED ANSWER: As You Like It
+EXPLANATION: This famous line is spoken by Duke Senior in Act II, Scene 1 of Shakespeare's comedy 'As You Like It'.
+---
+ID 59730 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: What is the verb form of the word ‘ability’?
+  A. capable
+  B. inability
+  C. enable
+  D. unable
+STORED ANSWER: enable
+EXPLANATION: Ability একটি noun যার verb form হলো enable এবং adjective form হলো able. সাধারণত ‘en’ prefix যোগে verb গঠিত হয়। যেমন: ensure, enlarge, enforce, enlighten etc.
+---
+ID 59731 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The word ‘equivocation’ refers to-
+  A. stating like an author
+  B. two contradictory things in the same statement
+  C. free expression of opinions
+  D. a true statement
+STORED ANSWER: two contradictory things in the same statement
+EXPLANATION: Equivocation মানে হলো বাকচাতুরী বা ব্যাঙ্গোক্তি সুতরাং এটা হবে Two contradictory things in the same statement.
+---
+ID 59732 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: “Life’s but a walking shadow, a poor player, That struts and frets his hour upon the stage, And then is heard no more.” These memorable lines in Shakespearen tragedy are spoken by-
+  A. Lady Macbeth
+  B. Banquo
+  C. Duncan
+  D. Macbeth
+STORED ANSWER: Macbeth
+EXPLANATION: William Shakespeare রচিত অন্যতম বিখ্যাত ট্রাজেডি Macbeth. এই নাটকের চরিত্র Macbeth উল্লিখিত সংলাপটি বলেন যখন তাঁর স্ত্রী Lady Macbeth আত্মহত্যা করেন।
+---
+ID 59733 | subject 602 | topic (missing) | source ৪৪তম বিসিএস
+Q: Which of the following words is spelled correctly?
+  A. authoratative
+  B. autheritative
+  C. authoritative
+  D. authoritativ
+STORED ANSWER: authoritative
+EXPLANATION: The correct spelling is 'authoritative', meaning commandingly reliable or official.
+---
+ID 59748 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The story of ‘Moby Dick’ centres on-
+  A. a mermaid
+  B. a whale
+  C. a crocodile
+  D. a shark
+STORED ANSWER: a whale
+EXPLANATION: মার্কিন সাহিত্যিক Herman Melville লিখিত কালজয়ী উপন্যাস Moby Dick একটি স্পার্ম তিমিকে নিয়ে, যে উপন্যাসের নায়ক Ahab এর পা হাঁটু থেকে কামড়ে নিয়েছিলো। Ahab এর প্রতিশোধের কাহিনিই বর্ণিত হয়েছে উপন্যাসে।
+---
+ID 59749 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: ‘He prayeth best, who loveth best.’ Who said it?
+  A. John Milton
+  B. John Donne
+  C. Lord Byron
+  D. S.T. Coleridge
+STORED ANSWER: S.T. Coleridge
+EXPLANATION: রোমান্টিক যুগের অন্যতম কবি S.T. Coleridge এর লিখিত বিখ্যাত কবিতা The Rime of the Ancient Mariner. প্রশ্নে উল্লিখিত লাইনটি এই কবিতা থেকেই নেয়া হয়েছে।
+---
+ID 59750 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The controlling sentence of a paragraph is known as-
+  A. content modulator
+  B. terminator
+  C. thesis statement
+  D. topic sentence
+STORED ANSWER: topic sentence
+EXPLANATION: একটি paragraph এর প্রধান idea টি যে বাক্যের দ্বারা প্রকাশিত হয় তাকে বলে Topic sentence. এটি সাধারণত কোন paragraph এর প্রথমে লেখা হয়। এ কারণেই Topic sentence কে মাঝে মাঝে paragraph এর controlling idea হিসেবে অভিহিত করা হয়।
+---
+ID 59751 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the correct comparative form of the sentence: ‘Very few boys are as industrious as Zaman.’
+  A. Zaman is one of the most industrious boys.
+  B. Zaman is more industrious than most other boys.
+  C. Zaman is really industrious like other boys.
+  D. Zaman is as industrious as other boys.
+STORED ANSWER: Zaman is more industrious than most other boys.
+EXPLANATION: Positive degree তে plural অর্থাৎ very few থাকলে comparative form হবে, Sub + Verb + comparative form of the positive form + than most other + extension.
+---
+ID 59752 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Identify the appropriate preposition: Your opinion is identical ____ mine.
+  A. for
+  B. in
+  C. with
+  D. by
+STORED ANSWER: with
+EXPLANATION: Identical with মানে হলো কারো মতামতের সাথে নিজের মতামতের মিল হওয়া। তাই এখানে with হবে।
+---
+ID 59753 | subject 602 | topic (missing) | source ৪৪তম বিসিএস
+Q: ‘Paradise Lost’ attempted to ______
+  A. justify the ways of man to God
+  B. show that Satan and God have equal power
+  C. justify the ways of God to men
+  D. explain why both good and evil are necessary
+STORED ANSWER: justify the ways of God to men
+EXPLANATION: John Milton explicitly states in Book I that the purpose of his epic poem 'Paradise Lost' is to "justify the ways of God to men".
+---
+ID 59754 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: “Oh, lift me as a wave, a leaf, a cloud! I fall upon the thorns of life! I bleed!” The extract is taken from P.B. Shelley’s poem-
+  A. The Cloud
+  B. To a Skylark
+  C. Ode to the West Wind
+  D. Adonais
+STORED ANSWER: Ode to the West Wind
+EXPLANATION: রোমান্টিক যুগের Revolutionary Poet হিসেবে বিখ্যাত P.B. Shelley রচিত Ode to the West Wind কবিতা থেকে প্রদত্ত পঙ্‌ক্তিগুলো চয়িত হয়েছে।
+---
+ID 59755 | subject 602 | topic (missing) | source ৪৪তম বিসিএস
+Q: Who wrote the short story “The Ant and the Grasshopper”?
+  A. Guy de Maupassant
+  B. W. Somerset Maugham
+  C. J.K. Rowling
+  D. O. Henry
+STORED ANSWER: W. Somerset Maugham
+EXPLANATION: W. Somerset Maugham wrote the famous modern short story adaptation 'The Ant and the Grasshopper'.
+---
+ID 59756 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The Word ‘vital’ is a/an-
+  A. noun
+  B. adverb
+  C. adjective
+  D. verb
+STORED ANSWER: adjective
+EXPLANATION: Vital হলো adjective. সাধারণত suffix ‘al’ যোগে শব্দগুলো adjective হয়। যেমন: Political, Special, Social ইত্যাদি।
+---
+ID 59757 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: ‘To get along with’ means-
+  A. to adjust
+  B. to interest
+  C. to accompany
+  D. to walk
+STORED ANSWER: to adjust
+EXPLANATION: To get along with একটি phrasal verb যার অর্থ তাল মিলানো, সুসম্পর্ক করা। তাই সঠিক উত্তর হবে to adjust.
+---
+ID 59758 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The synonym for ‘panoramic’ is-
+  A. scenic
+  B. narrow
+  C. limited
+  D. restricted
+STORED ANSWER: scenic
+EXPLANATION: Panoramic এর বাংলা অর্থ দূর-দৃশ্য বা চিত্র সংক্রান্ত। এটার synonym হলো scenic যার অর্থ দৃশ্য।
+---
+ID 59774 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Find out the active form of the sentence: ‘By whom can our country be saved?’
+  A. Who can save our country?
+  B. Our country has been saved by who?
+  C. Who save our country?
+  D. Who will save our country?
+STORED ANSWER: Who can save our country?
+EXPLANATION: Passive হিসেবে [By whom + aux (tense অনুযায়ী) + subject (object থেকে প্রাপ্ত) + VPP?] structure থাকলে active করার নিয়ম: Who + aux [Tense অনুযায়ী] + verb + object. নিয়ম অনুযায়ী সঠিক উত্তর হবে Who can save our country?
+---
+ID 59775 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: “All changed, changed utterly: A terrible beauty is born.” This extract is taken from W.B. Yeats poem titled-
+  A. No second Troy
+  B. Easter 1916
+  C. The Second Coming
+  D. The Wild Swans at Coole
+STORED ANSWER: Easter 1916
+EXPLANATION: ১৯১৬ সালে আয়ারল্যান্ডে ব্রিটিশ সরকারের বিরুদ্ধে একটি বিদ্রোহ হয়, যার ফলস্বরূপ বেশ কয়েকজন আইরিশ জাতীয়তাবাদীদের মৃত্যুদণ্ড দেওয়া হয়েছিল যাদের Yeats ব্যক্তিগতভাবে জানতেন, তাদেরকে উদ্দেশ্য করে W.B. Yeats কবিতাটি রচিত করেন। উল্লিখিত পঙ্‌ক্তিগুলো এই কবিতা থেকে নেওয়া হয়েছে।
+---
+ID 59776 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The poetic drama ‘Murder in the Cathedral’ was written by-
+  A. Harold Pinter
+  B. G.B. Shaw
+  C. T.S. Eliot
+  D. Samuel Beckett
+STORED ANSWER: T.S. Eliot
+EXPLANATION: T.S. Eliot একজন কবি, প্রাবন্ধিক, প্রকাশক, নাট্যকার, সাহিত্য সমালোচক এবং সম্পাদক ছিলেন। Murder in the Cathedral ছিল T.S. Eliot এর সবচেয়ে সফল Play. T.S. Eliot রচিত আরো কিছু সাহিত্যকর্ম- The Love Song of J. Alfred Prufrock (1915), The Waste Land (1922), Four Quartets (1943), Murder in the Cathedral (1935).
+---
+ID 59777 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: ‘All for Love’ is a drama written by-
+  A. John Dryden
+  B. William Congreve
+  C. John Bunyan
+  D. Francis Bacon
+STORED ANSWER: John Dryden
+EXPLANATION: Father of Modern English Criticism নামে বিখ্যাত ইংরেজ সাহিত্যিক Jhon Dryden এর লিখিত Heroic Tragedy হলো All for Love. ক্লিওপেট্রা ও এন্টনির একে অপরের জন্য প্রাণ দেওয়া নিয়ে এই নাটকের কাহিনি রচিত। ‘Love for Love’ drama টির রচয়িতা William Congreve.
+---
+ID 59778 | subject 602 | topic (missing) | source ৪৪তম বিসিএস
+Q: Sitting happily, the chicken laid eggs. – What kind of phrase/clause element is 'Sitting happily'?
+  A. noun clause
+  B. subordinate clause / participial phrase
+  C. independent clause
+  D. coordinate clause
+STORED ANSWER: subordinate clause / participial phrase
+EXPLANATION: 'Sitting happily' functions as a participial phrase acting as a subordinate modifier describing the chicken.
+---
+ID 59779 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Caliban is an important character from Shakespear’s-
+  A. The Tempest
+  B. Hamlet
+  C. Macbeth
+  D. Othello
+STORED ANSWER: The Tempest
+EXPLANATION: Shakespeare এর রচিত শেষ নাটক The Tempest এর অন্যতম চরিত্র Caliban. এটি একটি অর্ধ-মানব অর্ধ-দানব প্রকৃতির সত্তা। সে Prospero এর ভৃত্য হিসেবে থাকে। এই নাটকের আরোও কিছু চরিত্র- Prospero, Ariel, Miranda, Ferdinand, Alonso.
+---
+ID 59780 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: What kind of noun is ‘river’?
+  A. Material
+  B. Collective
+  C. Proper
+  D. Common
+STORED ANSWER: Common
+EXPLANATION: যেসব noun নির্দিষ্ট কোনো কিছুকে না বুঝিয়ে একটি নির্দিষ্ট শ্রেণির ব্যক্তি বা বস্তুর প্রত্যেকের সাধারণ নাম বোঝায় তাদেরকে common noun বলে। যেমন: Man, flower, girl, bird, fish, river ইত্যাদি।
+---
+ID 59781 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: ‘Caesar and Cleopatra’ is-
+  A. a tragedy by William Shakespeare
+  B. a poem by Lord Byron
+  C. a play by Bernard Shaw
+  D. a novel by S.T. Coleridge
+STORED ANSWER: a play by Bernard Shaw
+EXPLANATION: আধুনিক ইংরেজি সাহিত্যের শ্রেষ্ঠ নাট্যকার George Bernard Shaw রচিত একটি নাটক Caesar and Cleopatra. এ নাটকে রানি ক্লিওপেট্রাও রোমান সম্রাট জুলিয়াস সিজার এর মধ্যে কাল্পনিক সম্পর্ক দেখানো হয়েছে। অপরদিকে ‘Antony and Cleopatra’ drama টি William Shakespeare এর রচিত বিখ্যাত ট্রাজেডি।
+---
+ID 59782 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Identify the right tense: ‘My father ___ before I came’.
+  A. would be leaving
+  B. had been leaving
+  C. had left
+  D. will leave
+STORED ANSWER: had left
+EXPLANATION: অতীতকালের দুটি কাজ সম্পন্ন হয়ে থাকলে তাদের মধ্যে যেটি আগে ঘটেছিল সেটির past perfect tense হয় এবং যেটি পরে হয়েছিল সেটির simple past tense হয়। এক্ষেত্রে, before এবং after conjunction হিসেবে ব্যবহৃত হলে ‘before’ এর পূর্বে past perfect এবং পরে past indefinite হয়। after এর ক্ষেত্রে past perfect পরে এবং past indefinite পূর্বে হয়। Structure: sub + had + v3 + before + sub + v2. Structure: sub + v2 + after + sub + had + v3. সুতরাং সঠিক উত্তর হবে had left.
+---
+ID 59783 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Which of the following words is spelt incorrectly?
+  A. reminescence
+  B. glycerin
+  C. idiosyncrasy
+  D. lexicography
+STORED ANSWER: reminescence
+EXPLANATION: ভুল বানান reminescence. সঠিক বানান হবে reminiscence (স্মৃতিচারণ বা পূর্ব স্মৃতি)।
+---
+ID 59784 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Who wrote the picaresque novel titled ‘Tom Jones’?
+  A. Samuel Richardson
+  B. Horace Walpole
+  C. Henry Fielding
+  D. Laurence Sterne
+STORED ANSWER: Henry Fielding
+EXPLANATION: ইংরেজি সাহিত্যের উপন্যাস এর জনক Henry Fielding রচিত অন্যতম উপন্যাস Tom Jones. একে Picaresque Novel বলা হয়। এ ধরনের উপন্যাসে সমাজের নিচু শ্রেণি থেকে উঠে আসা নায়কের বর্ণনা দেওয়া হয়। যে তার বুদ্ধিমত্তা দিয়ে সমাজে টিকে থাকে।
+---
+ID 59785 | subject 602 | topic (missing) | source ৪৪তম বিসিএস
+Q: Alexander Pope’s ‘Essay on Man’ is a ___
+  A. novel
+  B. treatise / poem
+  C. short story
+  D. drama
+STORED ANSWER: treatise / poem
+EXPLANATION: Alexander Pope's 'An Essay on Man' is a philosophical poem/treatise written in heroic couplets.
+---
+ID 59786 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: ‘By and large’ means-
+  A. everywhere
+  B. very large
+  C. mostly
+  D. far away
+STORED ANSWER: mostly
+EXPLANATION: By and Large একটি Idioms and phrase যার english meaning হয় Mostly যার বাংলা অর্থ প্রধানত/ সাধারণত।
+---
+ID 59793 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Francis Bacon is an illustrious-
+  A. essayist
+  B. dramatist
+  C. novelist
+  D. journalist
+STORED ANSWER: essayist
+EXPLANATION: Francis Bacon ছিলেন Elizabethan যুগের একজন ইংরেজ রাজনীতিবিদ, দার্শনিক ও সরকারি আইনজীবী। সাহিত্য রচনার ক্ষেত্রে তিনি ছিলেন গদ্য সাহিত্যিক। তিনি Essay বা প্রবন্ধ রচনার ক্ষেত্রে খ্যাতি অর্জন করেন। তাঁকে ‘Father of English Essay’ বলা হয়। তাঁর অধিকাংশ প্রবন্ধের শুরুতে ‘of’ শব্দটি আছে। Of Truth, Of Death, Of Marriage and Single life ইত্যাদি তাঁর কিছু বিখ্যাত Essay.
+---
+ID 59794 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: ‘He could not win but learnt a lot’ Which part of speech is the word ‘but’?
+  A. an adverb
+  B. a verb
+  C. an adjective
+  D. a conjunction
+STORED ANSWER: a conjunction
+EXPLANATION: And, or, but, yet, however, only etc. হলো coordinating conjunction যা দুই বা ততোধিক সমশ্রেণির clause কে যুক্ত করে। সে অনুযায়ী প্রশ্নে but হবে a conjunction.
+---
+ID 59795 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The antonym for ‘slothful’ is-
+  A. playful
+  B. sluggish
+  C. energetic
+  D. quarrelsome
+STORED ANSWER: energetic
+EXPLANATION: Slothful এর বাংলা অর্থ অলস যার antonym হবে energetic এর অর্থ কর্মঠ।
+---
+ID 59929 | subject 602 | topic (missing) | source ৪৬তম বিসিএস
+Q: Which of the following words can be used as a verb?
+  A. mobile
+  B. sugar
+  C. media
+  D. sand
+STORED ANSWER: sugar
+EXPLANATION: 'sugar' এবং 'sand' উভয় শব্দই ক্ষেত্রবিশেষে ক্রিয়া (verb) হিসেবে ব্যবহৃত হতে পারে।
+---
+ID 59930 | subject 602 | topic (missing) | source ৪৬তম বিসিএস
+Q: In which sentence ‘like’ is used as a preposition?
+  A. He likes to eat fish
+  B. He laughs like his father does
+  C. He climed the tree like a cat.
+  D. Like minded people are necessary to start a business
+STORED ANSWER: He climed the tree like a cat.
+EXPLANATION: এই বাক্যে 'like' শব্দটি 'a cat' নাউন ফ্রেজের পূর্বে বসে প্রেপজিশন হিসেবে কাজ করছে।
+---
+ID 59931 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: He died following_ the incident The underlined word is a/an–
+  A. adjective
+  B. adverb
+  C. noun
+  D. preposition
+STORED ANSWER: preposition
+EXPLANATION: এই বাক্যে "following" শব্দটি preposition হিসেবে ব্যবহৃত হয়েছে। এটি noun “incident” কে verb "died" এর সাথে সংযুক্ত করে সময় পরম্পরা নির্দেশ করছে।
+---
+ID 59932 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Writing a diary_ is a very good practice to develop the writing skill. The underlined word is a/an--
+  A. noun phrase
+  B. verbal phrase
+  C. adjective phrase
+  D. adverbial phrase
+STORED ANSWER: noun phrase
+EXPLANATION: যে phrase বাক্যে ব্যবহৃত হয়ে noun এর মতো কাজ করে তাকে noun phrase বলে। এখানে Writing a diary_ বাক্যটিতে সাবজেক্ট হিসেবে ব্যবহৃত হয়ে noun এর কাজ করছে। সুতরাং এটি noun phrase।
+---
+ID 59933 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Fill in the blank with the correct word. ______ he lay on the ground groaning
+  A. Injured
+  B. Injuring
+  C. having injured
+  D. Be injured
+STORED ANSWER: Injured
+EXPLANATION: সঠিক উত্তর Injured (ক)। 'Injured, he lay on the ground groaning.' — reduced adverbial clause: 'As he was injured, he lay on the ground groaning.' এখানে 'Being' উহ্য রেখে past participle 'Injured' ব্যবহৃত হয়েছে।
+---
+ID 59934 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Which of the following is a correct simple sentence?
+  A. All that glitters is not gold
+  B. All’s well that ends well
+  C. Do or die
+  D. I saw an old man walking past me
+STORED ANSWER: I saw an old man walking past me
+EXPLANATION: একটি মাত্র subject এবং একটি মাত্র finite verb নিয়ে গঠিত sentence কে simple sentence বলে। এই বাক্যে "I saw an old man walking past me," subject ("I") এবং একটি verb ("saw") পূর্ণাঙ্গ অর্থ প্রকাশ করছে।
+---
+ID 59935 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Which is the correct complex form of the sentence? ‘A corrupt man cannot win the respect of others’
+  A. A man who is corrupt cannot respect others
+  B. A man does not respect others who are corrupt.
+  C. A man who is corrupt cannot win the respect of others.
+  D. A man who can win the respect of others cannot be corrupt.
+STORED ANSWER: A man who is corrupt cannot win the respect of others.
+EXPLANATION: A complex sentence consists of an independent clause and at least one dependent clause. In this sentence, "A man who is corrupt" is the dependent clause, providing additional information about the type of man being discussed. The independent clause is "cannot win the respect of others," which expresses the main idea or assertion of the sentence. Together, they form a complex sentence where the dependent clause "A man who is corrupt" modifies the main clause "cannot win the respect of others." This structure creates a complex relationship between the two clauses, making it a complex sentence. তাছাড়া অন্যান্য অপশনে দেয়া উত্তরগুলো গ্রহণযোগ্য নয়। তাই সঠিক উত্তর অপশন গ।
+---
+ID 59936 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The submarine dipped to avoid ______ by the enemy plane.
+  A. see
+  B. seeing
+  C. being seen
+  D. seen
+STORED ANSWER: being seen
+EXPLANATION: বাক্যটি passive অর্থ প্রকাশ করায় being seen সঠিক উত্তর হবে।
+---
+ID 59937 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: In fear of _____ he escaped elsewhere.
+  A. arresting
+  B. arrested
+  C. being arrested
+  D. having arrested
+STORED ANSWER: being arrested
+EXPLANATION: "Being arrested" একটি gerund phrase যেটি noun হিসেবে কাজ করেছে। Preposition এর object হিসেবে gerund/ gerund phrase ব্যবহৃত হয়।
+---
+ID 59938 | subject 602 | topic (missing) | source ৪৬তম বিসিএস
+Q: Identify the correct sentences:
+  A. The room was darkened by switching off all the lights.
+  B. The room was darkened switching off all the lights.
+  C. The room was darkened to switch off all the lights.
+  D. Switching off all the lights the room was darkened.
+STORED ANSWER: The room was darkened by switching off all the lights.
+EXPLANATION: মাধ্যম বোঝাতে 'by + gerund' এর সঠিক ব্যবহার বাক্যে রয়েছে।
+---
+ID 59939 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The antonym of ‘boisterous’ is --
+  A. noisy
+  B. quit
+  C. unruly
+  D. cheerful
+STORED ANSWER: quit
+EXPLANATION: boisterous অর্থ কোলাহলপূর্ণ/হৈচৈপূর্ণ; এর বিপরীত quiet (শান্ত)। প্রদত্ত অপশনের 'quit' শব্দটি 'quiet'-এর বানান ত্রুটি; উদ্দেশ্য অর্থ অনুযায়ী সঠিক উত্তর খ (quit = quiet)।
+---
+ID 59940 | subject 602 | topic (missing) | source ৪৬তম বিসিএস
+Q: ‘Plagiarism means-
+  A. the act of using someone else’s idea as one’s own.
+  B. the act of planning everything beforehand.
+  C. the act of playing a musical instrument.
+  D. the art of dealing with forgery.
+STORED ANSWER: the act of using someone else’s idea as one’s own.
+EXPLANATION: Plagiarism অর্থ গ্রন্থচৌর্য বা অন্যের লেখা বা চিন্তা নিজের নামে চালানো।
+---
+ID 59941 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The two cities in A Tale of Two Cities_ are -
+  A. London and Manchester
+  B. London and Paris
+  C. Paris and New York
+  D. Paris and Geneva
+STORED ANSWER: London and Paris
+EXPLANATION: ১৮৫৯ সালে প্রকাশিত A Tale of Two Cities একটি Historical Novel. Dickens এখানে ফরাসি বিপ্লবের পূর্ব সময়কার লন্ডন এবং প্যারিস শহরের বর্ণনা দিয়েছেন। এখানে লন্ডন শহর লন্ডন অষ্টাদশ শতকের ইংল্যান্ডের স্থিতিশীলতা, শৃঙ্খলা এবং নিপীড়নমূলক সামাজিক কাঠামোর প্রতিনিধিত্ব করে। অন্যদিকে প্যারিস বিশৃঙ্খলা, বিপ্লব এবং অত্যাচারের বিরুদ্ধে লড়াইয়ের প্রতীক। এটি ফরাসি বিপ্লবের কেন্দ্রস্থল, যেখানে নির্যাতিত নাগরিকরা অভিজাততন্ত্রের বিরুদ্ধে জেগে ওঠে, যার ফলে তীব্র রাজনৈতিক উত্থান ও সহিংসতা দেখা দেয়।
+---
+ID 59942 | subject 602 | topic (missing) | source ৪৬তম বিসিএস
+Q: The line ‘Frailty, thou name is woman’ occurs in Shakespeare’s play-
+  A. Hamlet
+  B. Macbeth
+  C. Othello
+  D. King Lear
+STORED ANSWER: Hamlet
+EXPLANATION: শেক্সপিয়ারের বিখ্যাত ট্র্যাজেডি 'Hamlet'-এ রাজকুমার হ্যামলেট এই উক্তিটি করেন।
+---
+ID 59943 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Who of the following compiled an English Dictionary?
+  A. Samuel Johnson
+  B. T.S. Eliot
+  C. John Dryden
+  D. William Congreve
+STORED ANSWER: Samuel Johnson
+EXPLANATION: Samuel Johnson ছিলেন English writer, poet, and lexicographer, compiled the first comprehensive English dictionary. তিনি ৯ বৎসর কঠিন পরিশ্রমের পর ১৭৫৫ সালে "A Dictionary of the English Language" প্রকাশ করেন। T.S. Eliot, John Dryden, William Congreve এর সবাই ছিলেন বিখ্যাত poet এবং playwright. এদের কেউ Dictionary তে অবদান রাখেননি।
+---
+ID 59944 | subject 602 | topic (missing) | source ৪৬তম বিসিএস
+Q: Which is not a poetry form?
+  A. Sonnet
+  B. Ballad
+  C. Tale
+  D. Epic
+STORED ANSWER: Tale
+EXPLANATION: Tale (গল্প) হলো গদ্যের একটি রূপ, এটি কবিতার কোনো রূপ (Poetry form) নয়।
+---
+ID 59945 | subject 602 | topic (missing) | source ৪৬তম বিসিএস
+Q: ‘I am a man more sinned against than sinning’. This is uttered by-
+  A. Horatio
+  B. Hamlet
+  C. King Lear
+  D. Macbeth
+STORED ANSWER: King Lear
+EXPLANATION: শেক্সপিয়ারের 'King Lear' নাটকের ৩য় অঙ্কে কিং লিয়ার এই বিখ্যাত উক্তিটি করেন।
+---
+ID 59951 | subject 602 | topic (missing) | source ৪৬তম বিসিএস
+Q: Which event influenced the literature of the Romantic period?
+  A. French Revolution
+  B. Industrial Revolution
+  C. Russian Revolution
+  D. Hundred Years’ War
+STORED ANSWER: French Revolution
+EXPLANATION: ১৭৮৯ সালের ফরাসি বিপ্লব রোমান্টিক যুগের সাহিত্যকে ব্যাপকভাবে প্রভাবিত করেছিল।
+---
+ID 59952 | subject 602 | topic (missing) | source ৪৬তম বিসিএস
+Q: The author of A Farewell to Arms is-
+  A. Somerset Maugham
+  B. Ernest Hemingway
+  C. D. H. Lawrence
+  D. Jane Austen
+STORED ANSWER: Ernest Hemingway
+EXPLANATION: প্রথম বিশ্বযুদ্ধের পটভূমিতে লিখিত 'A Farewell to Arms' উপন্যাসটির লেখক আর্নেস্ট হেমিংওয়ে।
+---
+ID 59953 | subject 602 | topic (missing) | source ৪৬তম বিসিএস
+Q: Who is the most famous satirist in English literature?
+  A. Alexander Pope
+  B. Jonathan Swift
+  C. John Dryden
+  D. William Wordsworth
+STORED ANSWER: Jonathan Swift
+EXPLANATION: জোনাথন সুইফট ইংরেজি সাহিত্যের সর্বশ্রেষ্ঠ ব্যঙ্গ লেখক (satirist) হিসেবে পরিচিত।
+---
+ID 59954 | subject 602 | topic (missing) | source ৪৬তম বিসিএস
+Q: Which period is known as “The Golden Age of English Literature”?
+  A. The Victorian Age
+  B. The Elizabethan Age
+  C. The Eighteen Century
+  D. The Restoration period
+STORED ANSWER: The Elizabethan Age
+EXPLANATION: রানি ১ম এলিজাবেথের শাসনকালকে ইংরেজি সাহিত্যের "সুবর্ণ যুগ" বলা হয়।
+---
+ID 59955 | subject 602 | topic (missing) | source ৪৬তম বিসিএস
+Q: Which novel is written by an Indian novelist?
+  A. The Ministry of Utmost Happiness
+  B. The Return of the Native
+  C. Things Fall Apart
+  D. Heart of Darkness
+STORED ANSWER: The Ministry of Utmost Happiness
+EXPLANATION: উপন্যাসটি ভারতীয় লেখিকা অরুন্ধতী রায় কর্তৃক লিখিত।
+---
+ID 59959 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Find out the meaning of the following phrase: By and large
+  A. very large
+  B. on the whole
+  C. far away
+  D. the largest one
+STORED ANSWER: on the whole
+EXPLANATION: By and large একটি phrase যা সম্পূর্ণ (whole) অর্থ বোঝাতে ব্যবহৃত হয়।
+---
+ID 59960 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the best alternative for the underlined. He went back_ on his promise of voting for me
+  A. withdrew
+  B. forgot
+  C. reinforced
+  D. support
+STORED ANSWER: withdrew
+EXPLANATION: বাক্যটিতে went back অঙ্গীকার ভঙ্গ করা/ অঙ্গীকার থেকে সরে আসা (withdraw) অর্থে ব্যবহৃত হয়েছে।
+---
+ID 59961 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: ‘Let the cat out of the bag’ means ––
+  A. bring out a cat from a bag
+  B. let a cat move at large
+  C. reveal a secret carelessly
+  D. take a pre-caucious steps
+STORED ANSWER: reveal a secret carelessly
+EXPLANATION: ‘Let the cat out of the bag’ এটি একটি idiom যার অর্থ গোপন কিছু বলে ফেলা বা গুপ্ত বিষয় প্রকাশ করা।
+---
+ID 59962 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: He is a man to depend on_. The underlined part is ______ .
+  A. a noun phrase
+  B. an adjective phrase
+  C. an adverbial phrase
+  D. a prepositional phrase
+STORED ANSWER: an adjective phrase
+EXPLANATION: এখানে, Underlined করা phrase টি Noun (man) কে modify করেছে, তাই এটি Adjective phrase. এছাড়া উল্লেখিত Phrase টিতে to হচ্ছে infinitive marker, Preposition নয়। তাই এটি Prepositional phrase হবে না।
+---
+ID 59963 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: His dream that he will be a B.C.S cadre_ finally came true. The underlined part is ---
+  A. a noun clause
+  B. an adjective clause
+  C. an independent clause
+  D. a co-ordinate clause
+STORED ANSWER: a noun clause
+EXPLANATION: Noun এর পরে that+sub+verb বিশিষ্ট clause টি noun clause এবং adjective clause দুটোই হতে পারে। যদি adjective clause হয় সেক্ষেত্রে that কে উঠিয়ে দেয়া যায় কিন্তু noun clause এর ক্ষেত্রে that কে উঠিয়ে দেয়া যায় না। The news that you heard yesterday_ is false. (adjective clause). The news that he had married_ is false. (noun clause).
+---
+ID 59969 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: I didn’t follow who passed by me. It____ Shajib.
+  A. were
+  B. must be
+  C. might be
+  D. was
+STORED ANSWER: might be
+EXPLANATION: "Might be" indicates a possibility, and as the sentence says that I didn’t follow who passed by me, the subject “It” is assuming a possibility that it might be Shajib.
+---
+ID 59970 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Samin is my colleague. I ___ him for ten years.
+  A. know
+  B. knew
+  C. have known
+  D. have been known
+STORED ANSWER: have known
+EXPLANATION: The sentence refers to a relationship that has existed for ten years and continues to the present. "Have known" is the present perfect tense of the verb "to know," which indicates an experience that began in the past and continues up to the present.
+---
+ID 59971 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The snow swirls _____ the valley.
+  A. up
+  B. in
+  C. down
+  D. through
+STORED ANSWER: down
+EXPLANATION: কোন কিছুর গতিপথ নিচের দিকে হলে Verb এর পরে Adverb হিসেবে down ব্যবহৃত হয়। এখানে, Snow এর গতিপথ নিচের দিকে হওয়ায় down ব্যবহৃত হবে। উদাহরণস্বরূপ Marjorie Kinnan Rawlings এর A Mother in Mannville গল্পের একটি লাইন আমরা লক্ষ করতে পারি। Fog hides the mountain peaks, the snow swirls down the valleys.
+---
+ID 59972 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: There is a coffee shop ____ the street.
+  A. at
+  B. on
+  C. before
+  D. across
+STORED ANSWER: across
+EXPLANATION: "Across" indicates location on the opposite side of the street. In the context of finding a coffee shop, "across" suggests it's in a position directly opposite you on the other side of the street.
+---
+ID 60129 | subject 602 | topic (missing) | source ৪৮তম বিসিএস
+Q: Doctor Faustus is ____
+  A. a comedy
+  B. a tragedy
+  C. a historical novel
+  D. an absurd play
+STORED ANSWER: a tragedy
+EXPLANATION: Christopher Marlowe রচিত 'Doctor Faustus' একটি বিখ্যাত রেনেসাঁস যুগের ট্র্যাজেডি নাটক।
+---
+ID 60130 | subject 602 | topic (missing) | source ৪৮তম বিসিএস
+Q: John keats wrote ___
+  A. Ode to the West Wind
+  B. Ode on a Grecian urn
+  C. Tinter Abbey
+  D. The Accient Mariner
+STORED ANSWER: Ode on a Grecian urn
+EXPLANATION: 'Ode on a Grecian Urn' রোমান্টিক কবি John Keats-এর বিখ্যাত কবিতা।
+---
+ID 60131 | subject 602 | topic (missing) | source ৪৮তম বিসিএস
+Q: The passive form of the sentence, “Who did the work” is-
+  A. By whom the work was done?
+  B. Whom had the work done by?
+  C. By whom was the work done?
+  D. Who was the work done?
+STORED ANSWER: By whom was the work done?
+EXPLANATION: Interrogative sentence-এ 'Who' থাকলে passive করার সময় 'By whom' বসে, এরপর auxiliary verb (was) + subject (the work) + V3 (done) ব্যবহৃত হয়।
+---
+ID 60133 | subject 602 | topic (missing) | source ৪৮তম বিসিএস
+Q: She succeeded ____ her good work.
+  A. because
+  B. since
+  C. because of
+  D. as
+STORED ANSWER: because of
+EXPLANATION: 'because of' একটি prepositional phrase যা noun/noun phrase-এর আগে কারণ দর্শাতে ব্যবহৃত হয়।
+---

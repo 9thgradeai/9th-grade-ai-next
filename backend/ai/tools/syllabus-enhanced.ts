@@ -230,8 +230,8 @@ export const getSyllabusWithCounts: ToolDefinition = {
     // 3. Global eligibility breakdown
     // Since Question model has no 'verified' field, practice = paperId IS NULL, all = all questions in ecosystem
     const [practiceTotal, allTotal] = await Promise.all([
-      prisma.question.count({ where: { ...where, paperId: null } }),
-      prisma.question.count({ where: { ecosystemId } }),
+      prisma.question.count({ where: { ...where, paperId: null, active: true } }),
+      prisma.question.count({ where: { ecosystemId, active: true } }),
     ]);
 
     const verifiedTotal = 0; // Cannot mechanically filter verified on Question model

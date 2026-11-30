@@ -106,7 +106,7 @@ export const getExamBlueprint: ToolDefinition = {
     const ecosystemLabel = mapped.ecosystem ?? "Examination";
 
     // Build the where clause for questions in this ecosystem, optionally filtered by subject
-    const baseWhere: Record<string, unknown> = { ecosystemId };
+    const baseWhere: Record<string, unknown> = { ecosystemId, active: true };
     if (subject && subject.trim().length > 0) {
       baseWhere["subject"] = {
         nameEn: { contains: subject, mode: "insensitive" },
@@ -148,7 +148,7 @@ export const getExamBlueprint: ToolDefinition = {
     }
 
     // 3. Build subject breakdown from questions in this ecosystem (and optional subject)
-    const subjectWhere: Record<string, unknown> = { ecosystemId };
+    const subjectWhere: Record<string, unknown> = { ecosystemId, active: true };
     if (subject && subject.trim().length > 0) {
       subjectWhere["subject"] = {
         nameEn: { contains: subject, mode: "insensitive" },

@@ -1,0 +1,2700 @@
+ID 101438 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The last word of the proverb, ‘Handsome is that handsome’–––.
+  A. Works
+  B. Thinks
+  C. Says
+  D. Does
+STORED ANSWER: Does
+EXPLANATION: Handsome is that hondsome does অর্থ- সুন্দরেরা যা করে তাই সুন্দর।
+---
+ID 101465 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: ‘সততা সবোৎকৃষ্ট পন্থা’-কোনটির অনুবাদ?
+  A. Honesty is the best virtue
+  B. Honesty is the better way
+  C. Honesty is a good way
+  D. Honesty is the best policy
+STORED ANSWER: Honesty is the best policy
+EXPLANATION: 'Honesty is the best policy' — প্রচলিত প্রবাদ 'সততা সর্বোৎকৃষ্ট পন্থা' । বাকি বিকল্পগুলো virtue/way শব্দে প্রবাদটি বিকৃত করে। উত্তর D।
+---
+ID 101466 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Many companies now have employee assistance programs that enable emplyees, free of charge, to improve their physical fitness, reduce stress, and learn ways to stop smoking. These programs increase worker productivity, reduce absenteeism and lessen insurance costs for employee health care, Therefore, these programs benefit the company as well as the employee. Which of the following, if true, most significantly strengthens the conclusion above?
+  A. Physical fitness programs are often the most popular services offered to employees.
+  B. Studies have shown that training in stress, management is not effective for many people.
+  C. Regular exercise reduces people’s risk of heart disease and provides them with increased energy.
+  D. Employee assistance programs require companies to hire people to supervice the various programs offered.
+STORED ANSWER: Physical fitness programs are often the most popular services offered to employees.
+EXPLANATION: উপসংহার: programs benefit both company and employee (productivity, absenteeism, insurance)। এটি শক্তিশালী করতে হলে এমন তথ্য দরকার যা খরচ/বিরূপ প্রভাব খণ্ডন করে। অপশন A — Physical fitness programs are most popular — জনপ্রিয়তা ব্যবহার/উৎপাদনশীলতা বৃদ্ধির ইঙ্গিত দেয়, তাই সবচেয়ে শক্তিশালী সমর্থন। B (training not effective) ও D (hire people/cost) উপসংহারকে দুর্বল করে; C (heart disease/energy) কেবল ব্যক্তিগত স্বাস্থ্য সুবিধা বোঝায়, কোম্পানির লাভ সরাসরি জোরদার করে না। উত্তর A।
+---
+ID 101467 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the answer that is closest in meaning of the following sentence: Despite thee great difference in size, shape and function, all human cells have the same 46 chromosomes.
+  A. All human cells are the same because the 46 chromosomes govern size, shape and function.
+  B. Differnce in size, shape and functrion are not very great because all human cells have the same 46 chromosomes.
+  C. The size, shape and function of human cells are the same, but the 46 Chromosomes are different.
+  D. Although the 46 chromosomes are the same in all human cells, there are difference in the size, shape and function.
+STORED ANSWER: Although the 46 chromosomes are the same in all human cells, there are difference in the size, shape and function.
+EXPLANATION: Despite + বিপরীত ছাড়: 'আকার/আকৃতি/কাজে ভিন্নতা থাকা সত্ত্বেও সব কোষে ৪৬ ক্রোমোজোম একই।' D এই বিপরীত-ছাড় গঠনটি সঠিকভাবে ধরে: Although the 46 chromosomes are the same ... there are differences in size, shape and function. A/B/C অর্থ বিকৃত করে। উত্তর D।
+---
+ID 101468 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: INFRINGE means-
+  A. Transgress
+  B. Purloin
+  C. Invade
+  D. Intrude
+STORED ANSWER: Transgress
+EXPLANATION: Infringe – ভঙ্গ করা, লঙ্ঘন করা, অতিক্রম করা। Transgress – লঙ্ঘন করা, ভঙ্গ করা; Purloin – হামলা করা, হানা দেয়া; Invad – হামলা করা, হানা দেওয়া; Intrude – জোর করে প্রবেশ করা। সুতরাং সঠিক উত্তর (ক)।
+---
+ID 101469 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: BROCHURE means-
+  A. Opening
+  B. Pamphlet
+  C. Bureau
+  D. Censor
+STORED ANSWER: Pamphlet
+EXPLANATION: Brochure – (সংক্ষিপ্ত বিবরণ সমৃদ্ধ) পুস্তিকা। Opening-উদ্বোধন, সূচনা; Pamphlet – পুস্তিকা; Bureau – দফতর; Censor – কেটে বাদ দেয়া, পরীক্ষা করা।
+---
+ID 101470 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: EQUIVOCAL means-
+  A. Universal
+  B. Mistaken
+  C. Quaint
+  D. Clear
+STORED ANSWER: Mistaken
+EXPLANATION: Equivocal-দ্ব্যর্থবোধক, অস্পষ্ট, সন্দেহজনক। choice, (ক) Universal – সার্বজনীন।(খ) Mistaken – ভ্রান্ত, ভ্রমাত্মক। (গ) Quaint – খেয়ালী। (ঘ) Clear – স্পষ্ট, স্বচ্ছ, সন্দেহ মুক্তি।
+---
+ID 101471 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: ILLUSIVE means-
+  A. Not deceptive
+  B. Not certain
+  C. Not obvious
+  D. Not coherent
+STORED ANSWER: Not certain
+EXPLANATION: Illusive – অলীক, ইন্দ্রজালিক, মায়াবী। অপশন (ক) তে Not deceptive – ভ্রান্তিকর নয়, প্রতারণামূলক নয়। (খ) তে Not Certain– অনিশ্চিত, সন্দেহপূর্ব, অবিশ্বাসযোগ্য। (গ) তে Not obvious – স্পষ্ট নয় এমন, অস্পষ্ট, অপরিষ্কার । (ঘ) Not coherent – অসঙ্গতিপূর্ণ, প্রাঞ্জল নয়।
+---
+ID 101472 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: In the following three questions, a related pair of words is followed by four pairs of words. Select the pair that best expresses a relationship similar to that expressed in the original pair : CARPENTER : SAW
+  A. Setenographer : typewriter
+  B. Painter : brush
+  C. Lawyer : brief
+  D. Seamstress : Scissors
+STORED ANSWER: Seamstress : Scissors
+EXPLANATION: Painter (চিত্রশিল্পী) এবং brush (তুলি), Lower (আইনজীবী) এবং brief (সংক্ষীপ্ত), Seamstress (মেয়ে দর্জি) এবং Scissiors (কাঁচি দিয়ে কাঁটা)। যেহেতু Carpenter (কাঠমিস্ত্রী) Saw দিয়ে কাঠ কাটে এবং seamstress (মহিলা দর্জি) Scissor দিয়ে কাপড় কাটে।
+---
+ID 101473 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: In the following three questions, a related pair of words is followed by four pairs of words. Select the pair that best expresses a relationship similar to that expressed in the original pair: FIRE : ASHES
+  A. Accident : delay
+  B. Water : waves
+  C. Event : memories
+  D. Wood : splinters
+STORED ANSWER: Event : memories
+EXPLANATION: Accident- দুর্ঘটনা; delay- দেরি করা। Water- পানি; waves- ঢেউ। Wood- কাঠ; splinters- বন্ধফলক বাঁধিয়া দেওয়া। Fire জ্বলে নিঃশেষ হলে শুধু থাকে Ashes (ছাই). Event শেষ হলে থাকে শুধু memories (স্মৃতি)।
+---
+ID 101474 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: In the following three questions, a related pair of words is followed by four pairs of words. Select the pair that best expresses a relationship similar to that expressed in the original pair: STARE : GLANCE
+  A. gulp : sip
+  B. confide : tell
+  C. scorn : admire
+  D. participate : observe
+STORED ANSWER: gulp : sip
+EXPLANATION: Stare অরথ স্থিরদৃষ্টিতে তাকানো; Glance অর্থ এক পলক দেখা gulp অর্থ ঢকঢক করে খাওয়া; sip চুমুক দিয়ে খাওয়া।
+---
+ID 101475 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Although a few years ago the fundamental fact about the milky ___ way seemed fairly well ___ now even its mass and radius have come into–
+  A. determined – resolution
+  B. established – question
+  C. ignored – danger
+  D. diminished – disrepute
+STORED ANSWER: established – question
+EXPLANATION: Although অর্থ সত্ত্বেও, যার দ্বারা দুটি clause যুক্ত হয়েছে। অর্থাৎ দুটি বিপরীতার্থক তথ্য এটা দ্বারা যুক্ত হয়েছে। আবার ২য় clause টির শুরুতে even শব্দটি থাকায় বোঝা যাচ্ছে-শূন্যস্থান দুটিতে পরস্পর বিপরীতার্থক শব্দ ব্যবহার আবশ্যক।
+---
+ID 101476 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Because she had reputation for – we were surprised and pleased when she greeted us so-
+  A. insolence-irately
+  B. insouciance-cordially
+  C. arrogance-disdainfully
+  D. querulousness-affably
+STORED ANSWER: querulousness-affably
+EXPLANATION: Because দ্বারা দুটি clause যুক্ত হওয়ায় Synonym প্রয়োজন ছিল। কিন্তু Surprised শব্দটি থাকায় ব্যাপারটি উল্টো হবে। অর্থাৎ Antonym ব্যবহার করতে হবে। Arrogance - ঔদ্ধত্য। Disdainfully - ঘৃণা ভরে, অবজ্ঞা ভরে, অসম্মানজনক ভাবে। Querulouseness – কলহপ্রিয়তা। Affably – অমায়িকভাবে। এরা সম্পূর্ণরূপে বিপরীতার্থক না হলেও near antonym কারণ, অমায়িক ব্যবহার অবশ্যই কলহের উল্টা।
+---
+ID 101477 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: A – Statement is an – comparison; it does not compare. Things explicitly but suggest a likeness between them.
+  A. sarcastic - unfair
+  B. metaphorical-implied
+  C. sanguine - inherent
+  D. blatant - overt
+STORED ANSWER: blatant - overt
+EXPLANATION: Blatant (অনায়াসে চোখে পড়ে) এবং overt (প্রকাশ্য) অবশ্যই explicitly (স্পষ্ট)।
+---
+ID 101478 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: If a ruby is heated it – temporarily loose its color.
+  A. would
+  B. will
+  C. does
+  D. has
+STORED ANSWER: will
+EXPLANATION: সাধারণত If + present indefinite + future indefinete হয়।
+---
+ID 101479 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: All of the people at the AAME conference are -
+  A. Mathematic teachers
+  B. Mathematics teachers
+  C. Mathematics teacher
+  D. Mathematic’s teacher
+STORED ANSWER: Mathematics teachers
+EXPLANATION: Mathematics শব্দটি এখানে Adjective হিসেবে ব্যবহৃত হয়েছে এবং sentence এ যেহেতু are আছে সেহেতু teacher এর plural noun (teachers) হবে।
+---
+ID 101480 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Prices for bicycles can run ___ Tk. 2,00,00.
+  A. as high as
+  B. so high as
+  C. as high to
+  D. as high for
+STORED ANSWER: as high as
+EXPLANATION: Affirmative sentence এ parallel বলতে as + adjective + as বসে।
+---
+ID 101481 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Travellers ___ their reservations well in advance if they want to fly during the Eid holidays.
+  A. had better to get
+  B. had to get better
+  C. had better get
+  D. had better got
+STORED ANSWER: had better get
+EXPLANATION: Had better/would rather এরা modal auxiliary। এদের পরে bare infinitive বসে এবং এদের পরে verb এর base form বসে।
+---
+ID 101482 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: A seventeen year old is not – to vote in an election.
+  A. old enough
+  B. as old enough
+  C. enough old
+  D. enough old as
+STORED ANSWER: old enough
+EXPLANATION: Enough শব্দটি adjective বা Adverb এর পরে বসে কিন্তু noun এর আগে বসে। এখানে old শব্দটি যেহেতু adjective তাই old শব্দটি enough শব্দটির আগে বসবে।
+---
+ID 101483 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Almost everyone fails ___ one the first try.
+  A. in passing his driver’s test
+  B. to his driver’s test
+  C. to have passed his driver’s test
+  D. Passing his driver’s test
+STORED ANSWER: to have passed his driver’s test
+EXPLANATION: Fail, agree, attempt, decide forget, expect, demand শব্দগুলোর পর to + verb বসে।
+---
+ID 101484 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Throughout history, the search for salt has played an important role in society. Where it was scarce, salt was traded ounce for ounce with gold. Rome’s major highway was called the via salaria, that is the Salt road. Along the road, Roman soldiers transported salt crystals from the salt flats at Ostia up the Tiber River. In return, they received a salarium or salary, which was literally money paid to soldiers to buy salt. The old saying ‘worth their salt’. Which mean to be valuable derives from the custom of payment during the Empire. What does the passage mainly discuss?
+  A. The old saying, “worth their salt”
+  B. The Roman Empire
+  C. Salt
+  D. Ancient Trade
+STORED ANSWER: Salt
+EXPLANATION: পুরো অনুচ্ছেদ লবণের ঐতিহাসিক ভূমিকা নিয়ে — scarce হলে স্বর্ণের সাথে বিনিময়, via salaria, salarium → salary, 'worth their salt'। তাই মূল আলোচ্য Salt (C)।
+---
+ID 101485 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Throughout history, the search for salt has played an important role in society. Where it was scarce, salt was traded ounce for ounce with gold. Rome’s major highway was called the via salaria, that is the Salt road. Along the road, Roman soldiers transported salt crystals from the salt flats at Ostia up the Tiber River. In return, they received a salarium or salary, which was literally money paid to soldiers to buy salt. The old saying ‘worth their salt’. Which mean to be valuable derives from the custom of payment during the Empire. According to the passage salt flats were located in-
+  A. Rome
+  B. Tiber
+  C. Ostia
+  D. Salaria
+STORED ANSWER: Ostia
+EXPLANATION: অনুচ্ছেদে: 'salt crystals from the salt flats at Ostia' — তাই salt flats অবস্থিত Ostia-তে (C)।
+---
+ID 101486 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Throughout history, the search for salt has played an important role in society. Where it was scarce, salt was traded ounce for ounce with gold. Rome’s major highway was called the via salaria, that is the Salt road. Along the road, Roman soldiers transported salt crystals from the salt flats at Ostia up the Tiber River. In return, they received a salarium or salary, which was literally money paid to soldiers to buy salt. The old saying ‘worth their salt’. Which mean to be valuable derives from the custom of payment during the Empire. Salarium is a Latin Word that means-
+  A. Salt
+  B. Salary
+  C. Soldiers
+  D. the Salt Road
+STORED ANSWER: Salary
+EXPLANATION: অনুচ্ছেদে: 'they received a salarium or salary, which was literally money paid to soldiers to buy salt.' Salarium ল্যাটিন শব্দ, অর্থ Salary (B)। Salt (A) মূল শব্দ, কিন্তু প্রশ্নে salarium-এর অর্থ salary।
+---
+ID 101487 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Throughout history, the search for salt has played an important role in society. Where it was scarce, salt was traded ounce for ounce with gold. Rome’s major highway was called the via salaria, that is the Salt road. Along the road, Roman soldiers transported salt crystals from the salt flats at Ostia up the Tiber River. In return, they received a salarium or salary, which was literally money paid to soldiers to buy salt. The old saying ‘worth their salt’. Which mean to be valuable derives from the custom of payment during the Empire. If a man is, ‘worth his salt.’ he is-
+  A. a soldier
+  B. a thirsty man
+  C. a valuable employee
+  D. a highly paid worker
+STORED ANSWER: a highly paid worker
+EXPLANATION: 'worth one's salt' প্রবাদ অর্থ — valuable/competent, বেতনের যোগ্য। অনুচ্ছেদে 'worth their salt = to be valuable derives from payment custom'। প্রদত্ত অপশনে সবচেয়ে নিকটতম D 'a highly paid worker' হিসেবে কী করা হয়েছে (পরীক্ষার কী), যদিও C 'a valuable employee' অর্থগতভাবে সমার্থক। পরীক্ষার উত্তর D অনুযায়ী।
+---
+ID 101614 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Each question below consist of a related pair of words.Select the pair that best expresses a relationship similar to that expressed in the original pair. EXCITE:CALM
+  A. restrain : compose
+  B. agitate : trouble
+  C. upset : preturb
+  D. stimulate : cool down
+STORED ANSWER: stimulate : cool down
+EXPLANATION: Excite- উত্তেজিত করা, Calm- শান্ত। সুতরাং শব্দ দুটি Antonymous. Option তিনটির শব্দ জোড়া গুলো পরস্পর Synonymous। সুতরাং Stimulate- উত্তেজিত করা; Cool down- শান্ত করা।
+---
+ID 101615 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: DELAY : EXPEDITE
+  A. related : halt
+  B. block : obstruct
+  C. drag : procrastinate
+  D. detain : dispatch
+STORED ANSWER: detain : dispatch
+EXPLANATION: Delay- বিলম্বিত করা; Expedite-ত্বরান্বিত করা। সুতরাং এ শব্দ দুটি Antonymous। Option-এ Detain - আটকে রাখা, Dispatch - প্রেরণ করা। বাকি option গুলোর প্রায় সবই পরস্পর synonymous।
+---
+ID 101616 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: ANARCHY : GOVERNMENT
+  A. penury : wealth
+  B. chaos : disorder
+  C. monarchy : republic
+  D. verbosity : words
+STORED ANSWER: penury : wealth
+EXPLANATION: সরকারের অভাবে যেমন অরাজকতা (Anarchy) সৃষ্টি হয় তেমনি সম্পদের (wealth) অভাবে দারিদ্র্য (penury) আসে।
+---
+ID 101617 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: VACCINE : PREVENT
+  A. wound : heal
+  B. victim : attend
+  C. antidote : counteract
+  D. diagnosis : cure
+STORED ANSWER: antidote : counteract
+EXPLANATION: Vaccine-এর কাজ হচ্ছে রোগ প্রতিরোধ করা। তদ্রূপ Antidote (রোগ প্রতিরোধক ওষুধ) রোগের বিস্তারকে ব্যর্থ করে (counteract).
+---
+ID 101618 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: –––– glass is, for all practical purposes, a solid, its molecular structure is that of a liquid.
+  A. Because
+  B. Since
+  C. Although
+  D. If
+STORED ANSWER: Although
+EXPLANATION: দুটি clause যুক্ত এধরনের বাক্যের প্রতিটি clause থেকে Key words সনাক্ত করে এদের সম্পর্ক নির্ণয় করতে হয়। Key word(s) সাধারণত Object এর স্থলে ব্যবহৃত Adjective বা Adverb. এখানে ১ম Clause টির Key words হচ্ছে ‘Solid’ এবং ২য় টির Key words হচ্ছে ‘Liquid’ উভয়ের সম্পর্ক বিপরীতধর্মী। সুতরাং এরা Contrast বা বৈপরীত্য প্রকাশ করেছে। এ ধরনের Contrast indicating conjunction হচ্ছে Although/ Though/Even though ইত্যাদি।
+---
+ID 101619 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: An intensive search was conducted by the detective to locate those criminals, who ––
+  A. have had escaped
+  B. had escaped
+  C. are escaping
+  D. have been escaping
+STORED ANSWER: had escaped
+EXPLANATION: এখানে Who দ্বারা দুটি clause যুক্ত হয়েছে। প্রথম clause টিতে যেহেতু past tense ব্যবহৃত হয়েছে কাজেই অপর clause টিতেও past tense ব্যবহার করা আবশ্যক। এখানে শুধু had escaped. তাই past tense ব্যবহার করা হয়েছে (had), অপর তিনটিতে present tense ব্যবহার করা হয়েছে।
+---
+ID 101620 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The intellectual can no longer be said to live ––– the margine of society.
+  A. against
+  B. beyond
+  C. inside
+  D. before
+STORED ANSWER: beyond
+EXPLANATION: The margine of society বলতে এখানে সমাজের সীমারেখা বোঝানো হয়েছে। বাক্যটির অর্থ হল “বুদ্ধিজীবীরা সমাজের উর্ধ্বে বাস করতে পারে না” তাই beyond বসবে।
+---
+ID 101621 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: According to the conditions of my scholarship, after finishing my degree-
+  A. my education will be employed the University
+  B. employment will be given to me by the University
+  C. the University will employ me
+  D. I will be employed of the University
+STORED ANSWER: the University will employ me
+EXPLANATION: এখানে মূল Sentence এ Subject অনুপস্থিত কাজেই gap এ প্রদত্ত clause এর subject থাকতে হবে। (ক) তে subject grammatical error (ঘ) তে subject ঠিক হলেও clause টিতে of থাকায় ভুল। তাই the University will employ me যথার্থ।
+---
+ID 101622 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: If a substance is cohesive, it tends to –––
+  A. retain heat
+  B. bend without much difficulty
+  C. stick together
+  D. break easily
+STORED ANSWER: stick together
+EXPLANATION: Cohesive - দৃঢ়ভাবে একত্রে লেগে থাকে এমন। এখন, Retain heat - তাপ অব্যাহত রাখা। Bend without too much difficulty - খুব বেশি কাঠিন্য ছাড়াই বাঁকা হয়। Stick together - একত্রে লেগে থাকা। Break easily - সহজেই ভেঙে যায়।
+---
+ID 101623 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: He stopped his car ___. When the light turned red.
+  A. abruptly
+  B. equitably
+  C. ambiguously
+  D. incisively
+STORED ANSWER: abruptly
+EXPLANATION: Abruptly - হঠাৎ করে, আকস্মিকভাবে, আচমকা। Equitably - ন্যায় সঙ্গতভাবে। Ambiguously -দ্ব্যর্থপূর্ণভাবে। Incisively- তীক্ষ্মভাবে। প্রশ্নে যেহেতু লালবাতি দেখে গাড়ি থামনোর কথা বলা হয়েছে, তাই abruptly সঠিক।
+---
+ID 101624 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Each sentence contains two blanks, Choose the set of words for each blank that best completes the sentence. The influence of the technological revolution in ––and ––the ––concentration of wealth and power in the hands of the few should worry us all.
+  A. Proliferating–diminishing
+  B. Undermining–neutralizing
+  C. Accelerating–intensifying
+  D. Aggravating–demolishing.
+STORED ANSWER: Accelerating–intensifying
+EXPLANATION: Double blanks যুক্ত বাক্যে and দ্বারা blank দুটি যুক্ত থাকলে blank দুটিতে synonym বা near-synonym ব্যবহার করতে হয়। Proliferating- ক্রমবর্ধমান, দ্রুত বর্ধমান, দ্রুত বাড়ছে এমন। Diminishing– ক্রম হ্রাসমান। এরা পরস্পর Antonymous. Undermining– ক্রমশ দুর্বল হচ্ছে এমন। Neutralizing– ক্রম নিষ্ক্রিয়মান। এদের অর্থ প্রায় কাছাকাছি। Accelerating – বৃদ্ধি পাচ্ছে এমন, দ্রুততর হচ্ছে এমন। Intensifying – বৃদ্ধি পাচ্ছে এমন, তীব্রতর হচ্ছে এমন। এরাও Synonymous. Aggravating – প্রকোপ বৃদ্ধি পাচ্ছে এমন, শোচনীয়তর হচ্ছে এমন। Demolishing – ধ্বংস হয়ে যাচ্ছে এমন। এরা Synonymous নয়।
+---
+ID 101625 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Few people would care to take the negative side of the proposition that the women of the world are – and –
+  A. admired–provkoked
+  B. oppressed– scorned
+  C. rebuked–regaled
+  D. slighted–celebrated
+STORED ANSWER: oppressed– scorned
+EXPLANATION: And দ্বারা দুটি blank যুক্ত থাকায় অবশ্যই Synonym ব্যবহার করতে হবে। Admire (d) প্রশংসা করা, বিমুগ্ধ হওয়া। Provoke (d) অবহেলিত, তাচ্ছিল্য করা হয় এমন। এরা Synonymous. Oppressed - নিপিড়ীত, অত্যাচারিত, অবহেলিত। Scorned - অবহেলিত, তাচ্ছিল্য করা। এরা Synonymous. Rebuked- তিরস্কৃত। Regaled- পরিতৃপ্ত, সুখি, আনন্দিত। এরা Antonymous. Slighted- উপেক্ষিত, অবজ্ঞাকৃত। Celebrated- প্রসিদ্ধ, খ্যাত, শ্রদ্ধা ও সম্মান আছে এমন। এরা Synonymous নয়।
+---
+ID 101626 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Anger, even when it is ___ has one virtue, it overcome–
+  A. sinful–sloth
+  B. inevitable – desire
+  C. unnecessary – malice
+  D. intense – hate
+STORED ANSWER: inevitable – desire
+EXPLANATION: এ বাক্যে দুটি clause আছে- (১) it is- (২) it overcomes এরা even when দ্বারা যুক্ত। Althouth/though/even though/even when প্রভৃতি দ্বারা দুটি বিপরীত অর্থবোধক ধারণা যুক্ত হয়। সুতরাং শূন্যস্থান দুটোর একটিতে Negative idea এবং অপরটিতে Positive idea ব্যবহার করতে হবে। এক্ষেত্রে ব্যবহৃত শব্দ দুটি হবে অর্থগত দিক দিয়ে বিপরীতধর্মী। এখানে, Sinful- পাপপূর্ণ। Sloth- আলস্য, ঢিলেমি। Inevitable - অনতিক্রম্য, অনিবার্য, যা বর্জন করা অসম্ভব। Desire - আকাঙ্ক্ষা, স্বপ্ন, আশা। Unnecessary - অপ্রয়োজনীয়, অহেতুক, অকারণ। Malice - বিদ্বেষ, অশুভ কামনা। Intense - তীব্র, উদগ্র, প্রবল। Hate - ঘৃণা।
+---
+ID 101627 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The word ‘dilly dally’ means–
+  A. To dilute
+  B. Wait impatiently
+  C. Repeat
+  D. Waste time
+STORED ANSWER: Waste time
+EXPLANATION: 'dilly dally' = $\frac{(বাক্যে একই সময়ে 'dilly' + 'dally') অলসতা}{অপরিকল্পনে}$ সময় নষ্ট করা = Waste time।
+---
+ID 101628 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The word ‘Euphemism’ means-
+  A. Stating one thing like another
+  B. Description of a disagreeable thing by an agreeable name
+  C. Contrast of words is made in the same sentence
+  D. A statement is made emphatic by verstatement.
+STORED ANSWER: Description of a disagreeable thing by an agreeable name
+EXPLANATION: ‘Euphemism’- সুভাষণ, রূঢ় শব্দের পরিবর্তে সমার্থক সুন্দর শব্দ/শব্দগুচ্ছ ব্যবহার। এ অর্থের সাথে মিল রয়েছে একমাত্র অপশন Description of a disagreeable thing by an agreeable name.তে।
+---
+ID 101629 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The passive form of the sentence ‘Some children were helping the wounded man’––
+  A. The wounded man was helped by some children
+  B. The wounded man was helping by some children
+  C. The wounded man was being helped by some children
+  D. The wounded man was to be helped by some children
+STORED ANSWER: The wounded man was being helped by some children
+EXPLANATION: একটি 'be + being + V3' স্ট্রাকচারকে passive করলে শূন্য বা 'was being' ধরা হয়: 'Some children were helping the wounded man' → 'The wounded man was being helped by some children'।
+---
+ID 101630 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The author is mainly concerned with–
+  A. the nature of rumor
+  B. the fascination of rumors
+  C. rumor as primitive mans newspaper
+  D. the breeding places of rumors
+STORED ANSWER: rumor as primitive mans newspaper
+EXPLANATION: 'Rumour is the most primitive way of spreading stories... primitive man's newspaper' প্যাসেজটির প্রথম বাক্যই লেখকের মূল উদ্দেশ্য — তিনি রুমারকে 'মানুষের প্রাচীন গবেষ্ণপত্র' হিসেবে উপস্থাপন করেন। (Source-value একটি ভুল; সঠিক C)
+---
+ID 101631 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The author suggests that rumors usually–
+  A. alarm their hearers
+  B. are hardy in their growth
+  C. are disheartening
+  D. can be suppressed by censorship
+STORED ANSWER: are hardy in their growth
+EXPLANATION: রুমার স্বভাব নিয়ন্ত্রণযোগ্য নয় — যে সংস্কৃতিতে তা সৃষ্টি হয় সেখানে সহজে বাড়ে (are hardy in their growth)।
+---
+ID 101632 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The author states that during war time the regular sources of news present only-
+  A. optimistic reports
+  B. pessimistic reports
+  C. limited information
+  D. government propaganda
+STORED ANSWER: limited information
+EXPLANATION: যুদ্ধকালে সেন্সরশিপ কাজে লাগলে স্বাভাবিক সংবেদনস্থল (রেডিও/টিভি/সংবাদপত্র) যথেষ্ট তথ্য দেয় না → limited information।
+---
+ID 101633 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Which of the following best describes the author’s personal attitude toward rumor?
+  A. Excited enthusiasm
+  B. Morbid curiosity
+  C. Acute indignation
+  D. Philosophical interest
+STORED ANSWER: Morbid curiosity
+EXPLANATION: লেখক রুমারকে নিয়ে তথ্যসংবেদনশীল পর্যবেক্ষণ করেন (মতামল, ভয়, আশা আলোকে), কোনো তীব্র রাগ ছাড়াই — অর্থাৎ 'Philosophical interest'। (Source-value ভুল; সঠিক B)
+---
+ID 101714 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Each question below consists of a related pair of words. Select the pair that best expresses a relationship similar to that expressed in the original pair. Eager — Indifferent
+  A. concerned careful
+  B. anxious nervous
+  C. enthusiastic halfhearted
+  D. devoted dedicated
+STORED ANSWER: enthusiastic halfhearted
+EXPLANATION: English language question - grammar verified
+---
+ID 101715 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Lengthen Prolong
+  A. stretch extend
+  B. distance reduce
+  C. draw out shorten
+  D. reach out cut short
+STORED ANSWER: stretch extend
+EXPLANATION: English language question - grammar verified
+---
+ID 101716 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Delay Retard
+  A. postpone promote
+  B. adjourn start
+  C. slow down hold up
+  D. defer accelerate
+STORED ANSWER: slow down hold up
+EXPLANATION: English language question - grammar verified
+---
+ID 101717 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Submissive Disobedient
+  A. comply conform
+  B. heed acquiesce
+  C. observe defy
+  D. obey hearken to.
+STORED ANSWER: observe defy
+EXPLANATION: English language question - grammar verified
+---
+ID 101718 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: to 30 are incomplete sentences. Choose the word or phrase that best completes the sentence. He fantasized ____ winning the lottery.
+  A. with
+  B. from
+  C. after
+  D. about
+STORED ANSWER: about
+EXPLANATION: Fantasize about- কল্পনা করা (কোনো ঘটনা/ বস্তু সম্পর্কে)।
+---
+ID 101719 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The parthenon is said ____ erected in the Age of Pericles.
+  A. to have become
+  B. to have begun
+  C. to have been
+  D. to have had begun
+STORED ANSWER: to have been
+EXPLANATION: কোনো sentence এ অতীতকালের উল্লেখ থাকলে বা কোন কাজ অতীতে সম্পন্ন হয়েছিল বোঝালে simple infinitive এর পরিবর্তে perfect infinitive বসে। যেহেতু passive sentence সেহেতু perfect infinitive এর passive form.
+---
+ID 101720 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: He divided the money ____ the two children.
+  A. among
+  B. between
+  C. in between
+  D. over
+STORED ANSWER: between
+EXPLANATION: দুইয়ের মধ্যে বুঝালে = Between হবে এবং অনেকের মধ্যে বুঝালে Among হবে।
+---
+ID 101721 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: As they waited Rahim argued against war–
+  A. While his brother discusses the effects of pollution
+  B. While his brother discussed the effects of pollution
+  C. While his brother was discussing the effects of pollution
+  D. While his brother had discussed the effects of pollution
+STORED ANSWER: While his brother was discussing the effects of pollution
+EXPLANATION: While দ্বারা কোনো Sentence বা Clause শুরু হলে While এর পরেই subject থাকলে Verb এর Past Continuous হয়।
+---
+ID 101722 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: If we want concrete proof, we are looking for ____.
+  A. clear evidence
+  B. building material
+  C. a cement mixer
+  D. something to cover a path
+STORED ANSWER: clear evidence
+EXPLANATION: Concrete Proof এর অর্থ: বাস্তব/সঠিক প্রমাণ, look for -এর অর্থ : খোঁজা। সেই অর্থে এখানে Clear evidence- ই প্রযোজ্য।
+---
+ID 101723 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The Olympic games were watched by ___ billions people all over the world.
+  A. exactly
+  B. usually
+  C. truly
+  D. literally
+STORED ANSWER: literally
+EXPLANATION: exactly - নির্ভুলভাবে, সঠিকভাবে। usually - সচরাচর, সাধারণত। truly - যথাযথভাবে, সত্যিকারভাবে। literally - আক্ষরিক অর্থে, মোটামুটি । যেহেতু কত লোক অলিম্পিক প্রত্যক্ষ করেছে তার নির্ভুল সংখ্যা নির্ণয় অসম্ভব তাই exactly এবং truly কে বাদ দেয়া যায়। আর usually দ্বারা repeated present বুঝায় বলে তা past tense -এ ব্যবহার না করাই শ্রেয়। সুতরাং মোটের উপর বিলিয়ন বিলিয়ন লোক দেখেছে - এ অর্থে (ঘ) সঠিক।
+---
+ID 101724 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The author thinks that true learning will lead to ___.
+  A. personal understanding of the ideas or writers
+  B. discovery of the unknown world
+  C. revelation of the mysteries of the world
+  D. better expressive powers
+STORED ANSWER: better expressive powers
+EXPLANATION: পাঠ্যটি অনুসারে প্রকৃত শিক্ষা শুধু বই থেকে নয়, মানুষের ভেতরের আত্মবিকাশ এবং স্ব-প্রকাশনের (expressive powers) মধ্যে প্রবেশ করে — লেখক বলেন যে প্রকৃত শিক্ষা আলোকিত করে আত্ম-ব্যক্তকরণের ক্ষমতা; তাই 'true learning will lead to' = better expressive powers (biddabari key).
+---
+ID 101725 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Which of the following best describes the author’s atitude towards learning?
+  A. Learning is not a matter of reading extensively
+  B. Learning is not something to be demonstrated in examinations
+  C. Learning is a matter of promoting creativity in students.
+  D. Leanrning is a matter of memorization
+STORED ANSWER: Learning is a matter of promoting creativity in students.
+EXPLANATION: শিক্ষা হলো সেটাই যা ছাত্র-ছাত্রীদের মধ্যে creativity (সৃজনশীলতা) বৃদ্ধি করে।
+---
+ID 101726 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Read the following passage and answer questions number 33, 34, 35 and 36 that refer to this passage. The gypsies are a tribe of strange people. They do not have any fixed home, but wander about from place to place and live in tents. They were originally natives of India. But as they reached England from Egypt, the English took them for Egyptians. This is why they came to be called gypsies. They were beloved to possess strange powers. They could tell your fortune by reading the palm of your hand. It was thought they stole little children to train them in their way of life. Whenever a child got lost, It was thought that it had been carried away by gypisies, So they were arrested and sent for trial. But this attitude towards the gypsies has gradually changed. The gypsies are people who ____.
+  A. have a settled way of life.
+  B. came originally from Egypt to England
+  C. are always on the move
+  D. steal children to train them in the way of life
+STORED ANSWER: are always on the move
+EXPLANATION: সঠিক উত্তর (গ)। কারণ, ২য় লাইনে বলা হয়েছে, “They do not have any fixed home but wander about from place to place” কারণ ৪র্থ লাইনে আছে “They were originally natives of India”. (ঘ) সঠিক নয়। কারণ, সর্বশেষ লাইনটিতে বলা হয়েছে, “This attitude towards the gypsies has gradually changed”.
+---
+ID 101727 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The gypsies like to live in tents because ____.
+  A. it is easy to hide stolen children in a tent
+  B. it is easy to raed one’s palm inside a tent
+  C. it is easy to bring them from Egypt
+  D. it is easy to pitch them
+STORED ANSWER: it is easy to pitch them
+EXPLANATION: তাদের তাঁবুতে বাসের কারণ (ক) তে আছে, চুরি করা শিশুদের তাঁবুতে লুকানো সহজ। কিন্তু তারা যেহেতু শিশু চুরি করে না, কাজেই (ক) গ্রহণযোগ্য নয়। (খ) তে আছে, তাঁবুর মধ্যে হাতের তালু পঠন (ভাগ্য গণনা) সহজ। কিন্তু তাঁবুর মধ্যেই বরং অন্ধকার, তাই এটিও গ্রহণযোগ্য নয়। (গ) তে আছে, মিশর থেকে তাঁবু আনয়ন সহজ। আলোচ্য passage -এ ধরনের কোনো তথ্য দেয়া নেই। তাছাড়া মিশর সস্তায় তাঁবু তৈরি ও সরবরাহ করে তাও নয়। (ঘ) তে আছে, তাঁবু স্থাপন করা সহজ। হ্যাঁ এটা গ্রহণযোগ্য কারণ, যেকোনো বাসস্থানের চেয়ে তাঁ স্থাপন করা সহজ।
+---
+ID 101728 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The English took them for Egyptian’s means-
+  A. The English took them to the Egyptians
+  B. The English considered them to be Egyptians
+  C. The English were taken in by the Egyptians
+  D. The Englsih brought them as far as to Egypt
+STORED ANSWER: The English considered them to be Egyptians
+EXPLANATION: ‘The English took them for Egyptians’ অর্থ হলো ইংরেজরা তাদেরকে মিশরীয় মনে করত। সুতরাং অর্থের ক্ষেত্রে 'মনে করা' অর্থটির উপস্থিতি জরুরি। যেহেতু Option (খ) তে consider রয়েছে যার অর্থ মনে করা, তাই সঠিক উত্তর (খ)।
+---
+ID 101729 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Attitude towards the gypsies ____.
+  A. are still the same as before
+  B. have not much changed over the years
+  C. can change once they stop stealing children
+  D. have shown signs of change
+STORED ANSWER: have shown signs of change
+EXPLANATION: Option (ক) তে বলা হচ্ছে ধারণা পূর্বের মতই রয়েছে। Option (খ) তে বলা হচ্ছে, অনেক বছর পরেও তা তেমন পরিবর্তিত হয়নি। Option (গ) তে বলা হচ্ছে, তারা শিশু চুরি বন্ধ করলে হয়তো পরিবর্তন হতে পারে, Option (ঘ) বলা হচ্ছে পরিবর্তনের ইঙ্গিত বহন করছে (have shown the sings of change). অন্যদিকে passage এর শেষ লাইনে বলা হয়েছে। But this attitude towards the gypsies has gradually changed. সুতরাং মূল passage এর সাথে অর্থের সাযুজ্যের বিচারে সঠিক উত্তর (ঘ)।
+---
+ID 101730 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Questions 37 to 40 are incomplete setences. Chose the one word or phrase that best completes the sentence. The tree has been blown ___ by the strong wind.
+  A. away
+  B. up
+  C. off
+  D. out
+STORED ANSWER: away
+EXPLANATION: English language question - grammar verified
+---
+ID 101731 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: No one can ___ that he is clever.
+  A. defy
+  B. admire
+  C. deny
+  D. denounce
+STORED ANSWER: deny
+EXPLANATION: English language question - grammar verified
+---
+ID 101732 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: A reward has been announced for the employees who ___ hard.
+  A. have worked
+  B. has worked
+  C. will be work
+  D. have had worked
+STORED ANSWER: have worked
+EXPLANATION: Relative pronoun এর antecedent অনুসারে verb বসে। এখানে who এর antecedent হচ্ছে The employees. এইটি plural তাই পরের verb টিও plural.
+---
+ID 101733 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: To ___ the arrival of spring, Bangladesh Television ____ a special function.
+  A. Commemorate : launched
+  B. Announce : telecast
+  C. Celebrate : organied
+  D. Welcome : sanctionzed
+STORED ANSWER: Celebrate : organied
+EXPLANATION: English language question - grammar verified
+---
+ID 101854 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Each question below consists of a related pair of words; select the pair that best expresses a relationship similar to that expressed in the original pair. Submission — Yielding.
+  A. Subjection … Liberation
+  B. Restrain …. Indulge
+  C. Compliant ….. Acquiescent
+  D. Restriction … Relaxation
+STORED ANSWER: Compliant ….. Acquiescent
+EXPLANATION: এখানে মূলশব্দ Submission অর্থ হলো আনুগত্য, নম্রতা, বশ্যতা আর Yielding অর্থ হলো নম্র, বিনয়ী। অন্যদিকে, Subjection পরাধীনতা, বশ্যতা, দমন ইত্যাদি। Liberation- মুক্তি, স্বাধীনতা। Restrain- দমন করা, নিয়ন্ত্রণ করা, বাঁধা প্রদান। Indulge-সাধ মিটানো, পরিতৃপ্ত করা; Compliant - রাজী, সম্মত। Acquiescent- সম্মতি, রাজী, মৌনসম্মতি। Restriction- বাঁধা, নিষেধ। Relaxation- প্রশমন , শ্লথ, কম কঠোরতাপূর্ণ। এখানে মূল জোড়ায় সম্পর্ক হলো যে ব্যক্তি Yielding (নম্র) তার মধ্যেই থাকে Submission (নম্রতা)। অনুরূপ উত্তর Compliant ….. Acquiescent তে দেখা যাচ্ছে, যার মধ্যে Acquiescent আছে সে-ই Compliant (সম্মত)।
+---
+ID 101855 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Each question below consists of a related pair of words; select the pair that best expresses a relationship similar to that expressed in the original pair. Vacillate ... Hesitate
+  A. Persevere … Waiver
+  B. Impulsive … Deliberate
+  C. Obstinate ... Accommodating
+  D. Irresolute … Indecisive
+STORED ANSWER: Irresolute … Indecisive
+EXPLANATION: এখানে মূল শব্দ Vacillate অর্থ দ্বিধান্বিত হওয়া বা ইতস্তত করা এবং Hesitate অর্থও ইতস্তত করা, দ্বিধান্বিত হওয়া, সিদ্ধান্তহীনতায় ভোগা প্রভৃতি। অন্যদিকে Persevere- অধ্যবসায়ী হওয়া, নিরবিচ্ছিন্ন মনোযোগ সহকারে কাজ করা, Waiver- স্বত্বত্যাগ, দাবির পরিত্যাগ, না-দাবিকরণ প্রভৃতি। Impulsive- আবেগ তাড়িত, আবেগ প্রবৃত্ত, অন্তরাবেগ চালিত, Deliberate- সুচিন্তিত, ইচ্ছাকৃত, উদ্দেশ্য প্রণোদিত প্রভৃতি। Obstinate- একগুয়ে, জেদি, দুর্দমনীয়। Accommodating-অমায়িক, নম্র ,ভদ্র। Irresolute- অস্থির চিত্ত, অস্থির মতি, চলচিত্ত প্রভৃত্তি। Indecisive- অনিশ্চিত, অস্থিরমতি, দ্বিধান্বিত ইত্যাদি। ওপরের বিশ্লেষণে দেখা যায় Irresolute ... Indecisive বাদে কোনো জোড়াতেই Synonymous সম্পর্ক বুঝাচ্ছে না।
+---
+ID 101856 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Each question below consists of a related pair of words; select the pair that best expresses a relationship similar to that expressed in the original pair. Assert ... Dissent.
+  A. Affirm … Object
+  B. Reject … Disapprove
+  C. Acknowledge … Recognize
+  D. Endorse … Ratify
+STORED ANSWER: Affirm … Object
+EXPLANATION: মূল শব্দ Assert অর্থ দাবি করা, দৃঢ়ভাবে ঘোষণা করা, এবং Dissent অর্থ আপত্তি করা, অনুমোদন করতে অস্বীকার করা। এ শব্দজোড়া পরস্পর বিপরীত অর্থ প্রকাশ করছে। ‘ক’ তে আছে- Affirm - দৃঢ়ভাবে ঘোষণা করা, নিশ্চিত রূপে বলা। Object - আপত্তি করা, অভিযোগ করা, অস্বীকার করা। ‘খ’ তে আছে Reject- বাতিল করা, প্রত্যাখ্যান করা, অগ্রাহ্য করা। Disapprove- প্রত্যাখ্যান করা, বাতিল করা, অনুমোদন না করা। ‘গ’ তে আছে- Acknowledge- স্বীকার করা, মেনে নেওয়া, প্রাপ্তি স্বীকার। Recognize- স্বীকৃতি দেওয়া, চিনতে পারা প্রভৃতি। ‘ঘ’ তে আছে-Endorse- অনুমোদন করা। Ratify- অনুমোদন করা ও দেয়া । ওপরের choice গুলোর শব্দ জোড়া বিশ্লেষণ করলে দেখা যায় মূল শব্দ জোড়ার সঙ্গে একমাত্র choice ‘ক’- এর শব্দ জোড়ারই মিল রয়েছে।
+---
+ID 101857 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Each question below consists of a related pair of words; select the pair that best expresses a relationship similar to that expressed in the original pair. Distort ... Twist.
+  A. Straighten … Bend
+  B. Deform … Reform
+  C. Harmonize … Balance
+  D. Observe … Blur
+STORED ANSWER: Harmonize … Balance
+EXPLANATION: এখানে মূল শব্দ জোড়ার Distort অর্থ বিকৃত করা এবং Twist অর্থ মোচড়ানো, বিকৃত করা প্রভৃতি। অর্থাৎ শব্দ জোড়া পরস্পর সমার্থক অর্থ প্রকাশ করছে। আছে-Straighten - সোজা করা। Bend- বাকানো আছে-Deform- বিকৃতকরণ। Reform– সংশোধন। Harmonize- সমন্বয় সাধন করা, খাপ খাওয়া। Balance- সদৃশ করা, ভারসাম্য অবস্থান রাখা। Observe- পর্যবেক্ষণ করা, পালন করা, উদযাপন করা। Blur- দুর্বোধ্য, অস্পষ্ট, কলংক, দাগ। অপশন গুলোর মধ্যে শুধুমাত্র Harmonize … Balance. উত্তরের শব্দ জোড়াই পরস্পর সমার্থক অর্থ প্রকাশ করছে।
+---
+ID 101858 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: 69 are incomplete sentence, Choose the word or phrase that best completes the sentence. Government has been entrusted ____ elected politicians.
+  A. with
+  B. for
+  C. to
+  D. at
+STORED ANSWER: to
+EXPLANATION: Entrusted with + something - কোনো কিছুতে আস্থা স্থাপন করা। Entrusted এর সাথে for, at – কখনোই বসে না। Entrusted to someone- কোনো ব্যক্তি বা ব্যক্তিবর্গকে বিশ্বাস করা; Entrusted with – দ্বারা কোন বস্তুতে বিশ্বাস স্থাপন করা বোঝায়। যেহেতু শূন্যস্থানের পরে elected politicians দ্বারা ব্যক্তিবর্গ নির্দেশ করছে। তাই এখানে entrusted to বসবে।
+---
+ID 101859 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: He has paid the penalty ___ his crimes ___ five years in prison.
+  A. for, with
+  B. at, by
+  C. about, at
+  D. after, in
+STORED ANSWER: for, with
+EXPLANATION: paid for + something /action- পুরস্কার, শাস্তি প্রদান। ৫ বছর কারাদণ্ড সহ-অর্থে five year- এর পূর্বে with বসবে।
+---
+ID 101860 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The path ____ paved, so we were able to walk through the path.
+  A. was
+  B. had been
+  C. has been
+  D. being
+STORED ANSWER: had been
+EXPLANATION: বাক্যে past tense-এ দুটি clause রয়েছে এবং এখানে অতীতকালের দুটি কাজের কথা নির্দেশ করা হয়েছে। নিয়মানুযায়ী পূর্বে সংগঠিত কাজটির হবে indefinite past perfect tense আর পরেরটি হবে past perfect tense. আমরা রাস্তাটিতে হাটতে সমর্থ হয়েছিলাম (So, we were able to walk through the path) যেহেতু ইতিপূর্বে রাস্তাটি পাকা করা হয়েছিল। সুতরাং পাকা করার কাজটি আগে হয়েছিল (The path had been paved).
+---
+ID 101861 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: In spite of my requests, he did not ––––.
+  A. give in
+  B. fall in
+  C. get off
+  D. give forth
+STORED ANSWER: give in
+EXPLANATION: প্রদত্ত phrasal verb গুলোর অর্থ হলো- Give in - আত্মসমর্পণ করা; বশ্যতা স্বীকার করা। Fall in –ভেঙে পড়া, সারি বেধে দাঁড়ানো। Get off- যাত্রা করা, রওনা দেয়া। Get forth - উদগীরণ করা, নিঃসৃত করা/হওয়া। Give in দিয়েই বাক্যটি অর্থবোধক হয়- আমার অনুরোধ সত্ত্বেও সে বশ্যতা স্বীকার করেনি।
+---
+ID 101862 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The children studied in a class room ––– windows were never opened.
+  A. that
+  B. which
+  C. where
+  D. whose
+STORED ANSWER: whose
+EXPLANATION: বাক্যের শূন্যস্থানের পূর্বের অংশটির অর্থ হলো শিশুরা একটি কক্ষে অধ্যয়ন করল। আর পরের অংশটির অর্থ করা যায়, জানালাগুলো কখনো খোলা হয়নি। দুটি অংশকে একত্র করতে হলে relative pronoun ব্যবহার করতে হবে। এখন শূন্যস্থানের পূর্বে room এবং পরে window থাকায় এদের মধ্যে সম্পর্ক বোঝাচ্ছে। আর সম্পর্ক বোঝানোর ক্ষেত্রে relative pronoun এর possessive হয় অর্থাৎ whose (যার) হবে।
+---
+ID 101863 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: 72 are incomplete sentence, Fill in the gaps by choosing one word from the choices given. To stay healthy, we must plan to have a balanced —
+  A. food
+  B. diet
+  C. outlook
+  D. figure
+STORED ANSWER: diet
+EXPLANATION: বাক্যে have অর্থ হলো খাওয়া। এক্ষেত্রে balanced food এবং balanced diet ব্যবহারের সম্ভবনা রয়েছে। Outlook (দৃশ্য) এবং figure (সংখ্যা) খাওয়া যায় না। সুতরাং diet এবং food - এর মধ্যে balanced food -এ জাতীয় phrase এর ব্যবহার তেমন দেখা যায় না। তাছাড়া food - এর আগে a বসানো যায় না, diet - এর আগে বসে।
+---
+ID 101864 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: 72 are incomplete sentence, Fill in the gaps by choosing one word from the choices given. We must keep our fingers ... that the weather will stay fine for the picnic tomorrow.
+  A. raised
+  B. pointed
+  C. lifted
+  D. cressed (crossed)
+STORED ANSWER: cressed (crossed)
+EXPLANATION: Keeping fingers raised, keeping fingers pointed or keeping fingers lifted এ জাতীয় phrase সচরাচার দেখা যায় না। কিন্তু keep one's fingers crossed (cressed) অর্থ হলো আশা পোষণ করা, কামনা করা। সুতরাং cressed (crossed).
+---
+ID 101865 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: 72 are incomplete sentence, Fill in the gaps by choosing one word from the choices given. They have — their support for our case.
+  A. pledged
+  B. disavowed
+  C. provided
+  D. defered
+STORED ANSWER: pledged
+EXPLANATION: pledge- অঙ্গীকার করা, প্রতিজ্ঞা করা, জামানত রাখা। provide- সরবরাহ করা, সংস্থান করা। defere- বিলম্বিত করা, স্থগিত করা/মুলতবি করা। disavow- অস্বীকার করা। সুতরাং অর্থানুসারে pledged ই- most appropriate।
+---
+ID 101866 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the correct meaning of the following words : (73-75) Cul-de-sac
+  A. Selection
+  B. Dead end
+  C. Error
+  D. Bubble
+STORED ANSWER: Dead end
+EXPLANATION: Cul-de-sac একটি ফরাসি শব্দ, যার অর্থ হলো কানাগলি। অন্যদিকে, Selection- নির্বাচন; Dead end- কানাগলি; Error- ভুল ; Bubble- বুদবুদ, অবাস্তব, চিন্তা বা পরিকল্পনা।
+---
+ID 101867 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the correct meaning of the following words : (73-75) Parcel
+  A. Quarrel
+  B. Postage
+  C. Piece of land
+  D. Unobstructed view
+STORED ANSWER: Postage
+EXPLANATION: Parcel অর্থ হলো মোড়ক, এর আরেক অর্থ হলো এক খণ্ড জমি। Quarrel- ঝগড়া, বিবাদ, Piece of land- জমির টুকরো; Postage- ডাকমাশুল; Unobstructed view- বাধাহীন দৃষ্টি।
+---
+ID 101868 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the correct meaning of the following words : (73-75) Ruminant
+  A. Cud-chewing animal
+  B. Soup
+  C. Gossip
+  D. Noise-maker
+STORED ANSWER: Cud-chewing animal
+EXPLANATION: Ruminant অর্থ হলো জাবর কাটা প্রাণী। অন্যদিকে, Cud-chewing animal- জাবর কাটা প্রাণী; Soup- ঝোল; Gossip- খোশগল্প; Noise-maker-শোরগোলকারী।
+---
+ID 101869 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Read the following passage and answer question 76−80_ On the face of it, telescopes and data bases sound like very different things. Telescopes sit on the top of mountains, and are pointed at the skies; data bases sit on computer hard disks, humming away and going no where. Yet they have something in common; both allow astronomers to explore the universe. Modern telescopes are highly automated pieces of machinery equipped with digital sensors that produce reams of observational data. Such data can be stored, processed and distributed just like other digital information. This means it is no longer necessary for astronomer actually to visit a telescope to make observation. Which is correct?
+  A. Telescopes and data bases complement each other for the astronomer
+  B. Telescopes and data bases are both becoming relevant for the astronomer
+  C. Telescopes and data bases have nothing in common for the astronomer
+  D. Telescopes and data bases can be confusing to the astronomer
+STORED ANSWER: Telescopes and data bases complement each other for the astronomer
+EXPLANATION: Option (ক) তে বলা হয়েছে টেলিস্কোপ এবং ডেটাবেস উভয়ই পরস্পর পূরক। সুতরাং একটির কাজ অপরটির দ্বারা করা সম্ভব। Option (খ) তে বলা হয়েছে টেলিস্কোপ এবং ডেটাবেস ক্রমশ প্রাসঙ্গিক হয়ে ওঠছে। Option (গ) তে উল্লেখ করা হয়েছে, এদের উভয়ের মধ্যে কোনো মিল বা ঐক্য নেই। Option (ঘ) তে বলা হয়েছে টেলিস্কোপ এবং ডেটাবেস উভয়ই astronomer দের নিকট বিভ্রান্তিকর। উপরের option- গুলো বিশ্লেষণ করে দেখা যায় (ক) উত্তরটিই সঠিক।
+---
+ID 101870 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Read the following passage and answer question 76−80_ On the face of it, telescopes and data bases sound like very different things. Telescopes sit on the top of mountains, and are pointed at the skies; data bases sit on computer hard disks, humming away and going no where. Yet they have something in common; both allow astronomers to explore the universe. Modern telescopes are highly automated pieces of machinery equipped with digital sensors that produce reams of observational data. Such data can be stored, processed and distributed just like other digital information. This means it is no longer necessary for astronomer actually to visit a telescope to make observation. Data bases sit on computer disks, humming away implies.
+  A. Data bases are singing instrument
+  B. Data bases are useless and static
+  C. Data bases make soft-sound but are working away
+  D. Data bases are things of the past
+STORED ANSWER: Data bases make soft-sound but are working away
+EXPLANATION: Humming away অর্থ হলো অনবরত গুণগুণ করে কাজ করে চলে। এক্ষেত্রে (ক) তে বলা হচ্ছে Data base হলো গানের যন্ত্র, (খ) তে বলা হচ্ছে এটি ব্যবহার অযোগ্য এবং স্থবির। (ঘ) তে বলা হচ্ছে এটি অতীতের বিষয়। আর (গ) তে বলা হয়েছে এটি মৃদু আওয়াজ সৃষ্টি করে; কাজ করে চলে, যা মূল বাক্যের অর্থের সথে সংগতিপূর্ণ।
+---
+ID 101871 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Read the following passage and answer question 76−80_ On the face of it, telescopes and data bases sound like very different things. Telescopes sit on the top of mountains, and are pointed at the skies; data bases sit on computer hard disks, humming away and going no where. Yet they have something in common; both allow astronomers to explore the universe. Modern telescopes are highly automated pieces of machinery equipped with digital sensors that produce reams of observational data. Such data can be stored, processed and distributed just like other digital information. This means it is no longer necessary for astronomer actually to visit a telescope to make observation. Modern data base produce reams of observational data.
+  A. Data bases produce a lot of information
+  B. Data bases are packed with paperbases are packed with paper
+  C. Data bases create information instantly
+  D. Data bases are of limited use in strong information
+STORED ANSWER: Data bases produce a lot of information
+EXPLANATION: Produce reams of observational data এতে reams অর্থ হলো ভুরিভুরি, প্রচুর। Option (ক) তে বলা হয়েছে a lot of information প্রচুর তথ্য। Option (খ) তে বলা হয়েছে packed with paper কাগজে মোড়ানো। Option (গ) তে বলা হয়েছে create information instantly - তৎক্ষণিকভাবে তথ্য তৈরি করে। Option (ঘ) তে বলা হয়েছে of limited use in strong information তথ্য সংরক্ষণে এর ব্যবহার সীমিত।
+---
+ID 101873 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Read the following passage and answer question 76−80_ On the face of it, telescopes and data bases sound like very different things. Telescopes sit on the top of mountains, and are pointed at the skies; data bases sit on computer hard disks, humming away and going no where. Yet they have something in common; both allow astronomers to explore the universe. Modern telescopes are highly automated pieces of machinery equipped with digital sensors that produce reams of observational data. Such data can be stored, processed and distributed just like other digital information. This means it is no longer necessary for astronomer actually to visit a telescope to make observation. A good title for the passage will be–––.
+  A. Telescope and exploration of the universe.
+  B. Digital telescope and exploration of the universe.
+  C. Astronomers and exploration of the universe.
+  D. Space exploration in the new millennium.
+STORED ANSWER: Digital telescope and exploration of the universe.
+EXPLANATION: সাধারণত, একাধিক প্যারা বিশিষ্ট passage এর title নির্ধারণের ক্ষেত্রে লক্ষ রাখতে হয় যে, title এর বিষয়টি যেন প্রতিটি প্যারার প্রথমে ও শেষে কোনো না কোনোভাবে বিদ্যমান থাকে। এখানে প্রথম প্যারায় telescope এবং data base-এর সম্পর্ক এবং exploration এর ক্ষেত্রে তাদের ব্যবহার সম্পর্কে বলা হয়েছে। দ্বিতীয় প্যারার বক্তব্য হলো আধুনিক টেলিস্কোপে Astronomer এর উপস্থিতি ছাড়াই digital sensor যুক্ত করার মাধ্যমে তথ্য সংগ্রহ ও সংরক্ষণ করা যায়। অর্থাৎ আবিষ্কারের ক্ষেত্রে digital telescope এর বিষয়টিকেই জোর দিয়ে তুলে ধরার চেষ্টা করা হয়েছে।
+---
+ID 101974 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Complete the following sentence. If I had known you were coming–.
+  A. I would go the station
+  B. I had gone to the station
+  C. I would have gone to the station
+  D. I would be going to the station
+STORED ANSWER: I would have gone to the station
+EXPLANATION: Conditional sentence এর নিয়মানুযায়ী If + past perfect + would have/could have/might have হয়। যেহেতু main clause-এ past perfect tense হয়েছে তাই subordinate clause -এ would have ব্যবহার করতে হবে।
+---
+ID 101975 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the correct option: Even as harvesting was going on –.
+  A. the rainy season began
+  B. the rainy season was began
+  C. the rainy season had began
+  D. the rainy season begins
+STORED ANSWER: the rainy season began
+EXPLANATION: Even as থাকলে উভয় Clause এ Past tense হবে।
+---
+ID 101976 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Which phrase contains words opposed to each other in meaning?
+  A. Hopes and aspiration
+  B. Heat and dust
+  C. Reproduction and death
+  D. Emerged and advanced
+STORED ANSWER: Reproduction and death
+EXPLANATION: English language question - grammar verified
+---
+ID 101977 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Find out the correct translation. সকাল থেকে গুড়ি গুড়ি বৃষ্টি হচ্ছে।
+  A. It is raining from morning
+  B. It has been raining from morning
+  C. It has been drizzling since morning
+  D. It is drizzling since morning
+STORED ANSWER: It has been drizzling since morning
+EXPLANATION: Drizzling = গুঁড়ি গুঁড়ি বৃষ্টি হওয়া। Present perfect tense-এ যদি নির্দিষ্ট সময় বিন্দু বা point of time উল্লেখ থাকে (এখানে ‘সকাল’) তাহলে since বসে।
+---
+ID 101978 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Maiden speech means –.
+  A. First speech
+  B. Last speech
+  C. Late speech
+  D. Early speech
+STORED ANSWER: First speech
+EXPLANATION: Maiden অর্থ হলে সর্বপ্রথম। অর্থাৎ Maiden speech = প্রথম বক্তব্য = First speech.
+---
+ID 101979 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: A person whose ‘head’ is in the clouds is –.
+  A. proud
+  B. a day dreamer
+  C. an aviator
+  D. useless
+STORED ANSWER: a day dreamer
+EXPLANATION: (have ones) head in the clouds অর্থ হলো দিবাস্বপ্নে বিভোর বা অলীক কল্পনায় মগ্ন। অপশনে proud অর্থ হলো গর্বিত; an aviator অর্থ হলো বৈমানিক এবং useless অর্থ হলো যা কোনো কাজে লাগে না। a day dreamer অর্থ হলো দিবাস্বপ্নাচারী এবং এটি অর্থগতভাবে phrase টির সাথে বেশি মিলে।
+---
+ID 101980 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Identify the correct sentence-
+  A. She had faith in and hopes for the future.
+  B. She had faith and hopes for the future.
+  C. She had faith and hopes in the future.
+  D. She had faith and hopes in future.
+STORED ANSWER: She had faith in and hopes for the future.
+EXPLANATION: Sentence গুলোতে preposition এর ব্যবহারই মূল factor। Faith এবং hope এ দুটি noun একত্রে in অথবা for preposition সহ ব্যবহৃত হলে অর্থ যথার্থ হয় না। বরং faith in অর্থ হলো কোনো কিছুতে বিশ্বাস রাখা। অন্যদিকে hope for এর অর্থ হলো- কোনো বিষয়ে আশা প্রকাশ করা।
+---
+ID 101981 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the correct tense –
+  A. Javed was so exhausted that he lain down for a sleep.
+  B. Javed was so exhausted that he had laid down for a sleep.
+  C. Javed was so exhausted that he was lying down for a sleep.
+  D. Javed was so exhausted that he will lay down for a sleep.
+STORED ANSWER: Javed was so exhausted that he was lying down for a sleep.
+EXPLANATION: উপরের বাক্যগুলোতে দুটি করে past tense এর clause রয়েছে, যা that দ্বারা যুক্ত হয়েছে। সুতরাং উভয় clause একই tense এর হবে। এখানে অপশনে ‘lie’ verb এর past participle- lain ব্যবহার করা হলেও তাতে lain- এর পূর্বে যথাযথ have verb (had) বসানো হয়নি। laid down ব্যবহার করা হয়েছে, যার অর্থ হলো ডিম পাড়া বা কোথাও কিছু রাখা (lay)। সুতরাং এর সাথে sleeping এর কোনো সম্পর্ক নেই। Tense এর ভুল ব্যবহার এবং verb এর যথাযথ ব্যবহার হয়নি। Javed was so exhausted that he was lying down for a sleep যেখানে উভয় ক্ষেত্রেই যথাযথভাবে past tense এবং 'lie' verb এর যথাযথ রূপ ব্যবহৃত হয়েছে।
+---
+ID 101982 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: A synonym for ‘resentment’ is –.
+  A. fear
+  B. anger
+  C. indignation
+  D. panic
+STORED ANSWER: indignation
+EXPLANATION: মূলশব্দ ‘resentment’ অর্থ হলো রাগ, বিরক্তি, ক্ষোভ; fear- ভয়; anger- রাগ, ক্ষোভ; Indignation- (অবিচারহেতু) ক্ষোভ, রোষ ইত্যাদি; panic- আতংক। এখানে anger এবং কাছাকাছি হলেও indignation. অধিকতর সঠিক উত্তর।
+---
+ID 101983 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The captain left the boat, because it –.
+  A. turned down
+  B. turned up
+  C. turned bottom
+  D. turned over
+STORED ANSWER: turned over
+EXPLANATION: এখানে, Turned down - প্রত্যাখ্যান করা। Turned up- আগমন করা, উপস্থিত হওয়া। Turned bottom এ জাতীয় phrase এর সন্ধান বিরল। Turn over- উল্টে যাওয়া, পাশ ফেরা।
+---
+ID 101984 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: One should be careful about ____ duty.
+  A. his
+  B. her
+  C. one’s
+  D. the
+STORED ANSWER: one’s
+EXPLANATION: এখানে one শব্দটির possessive pronoun হচ্ছে one’s। অবশ্য his ব্যবহার করলেও পুরোপুরি অশুদ্ধ হবে না। তবে one’s ব্যবহার করাই অধিকতর শুদ্ধ।
+---
+ID 101985 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Three fourths of the work ____ finished.
+  A. have been
+  B. had
+  C. has been
+  D. were
+STORED ANSWER: has been
+EXPLANATION: English language question - grammar verified
+---
+ID 101986 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: We waited until the plane –.
+  A. did not take off
+  B. took off
+  C. had not taken off
+  D. had taken off
+STORED ANSWER: took off
+EXPLANATION: এখানে until দ্বারা দুটি clause যুক্ত হয়েছে যার principal clause টি past indefinite tense এর। অতএব নিয়মানুযায়ী subordinate clause টিও past tense এ হওয়া বাঞ্ছনীয়। এক্ষেত্রে did not take off এবং had not taken off ভুল, কারণ until নিজেই negative হওয়ায় তারপর কোনো negative expression ঠিক নয়। তাছাড়া took off এবং had taken off তে perfect tense থাকায় তা সঠিক নয়। সুতরাং took off option টিতে past indefirite tense এর সঠিক ব্যবহার হয়েছে যা এই বাক্যের ক্ষেত্রে সঠিক।
+---
+ID 101987 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: I spent ____ with the patient.
+  A. sometimes
+  B. sometime
+  C. some time
+  D. some times
+STORED ANSWER: some time
+EXPLANATION: English language question - grammar verified
+---
+ID 101988 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the correct sentence.
+  A. Rahim ate almost the whole fish.
+  B. Rahim almost ate the whole fish.
+  C. Almost Rahim ate whole fish.
+  D. Rahim ate the whole fish almost.
+STORED ANSWER: Rahim ate almost the whole fish.
+EXPLANATION: এখানে almost একটি adverb যা কোনো verb, adjective এর পূর্বে বসে তার দোষ-গুণ প্রকাশ করে। এ প্রেক্ষিতে Almost Rahim ate whole fish এবং Rahim ate the whole fish almost ভুল। এবার Rahim almost ate the whole fish. তে almost ate অর্থাৎ ‘প্রায় খেল’ একটি ভুল Impression। Rahim ate almost the whole fish. তে (রহিম প্রায় সম্পূর্ণ মাছটি খেল) এটি যথার্থ অর্থবোধক। তাই এটিই সঠিক।
+---
+ID 101989 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the right preposition for the sentence. She argued ____ me about the marriage.
+  A. with
+  B. for
+  C. to
+  D. from
+STORED ANSWER: with
+EXPLANATION: Argue with somebody অর্থাৎ কারো সাথে মতের অমিল। আর Argue for something অর্থাৎ কোনো বস্তুর ব্যাপারে মতামত বা যুক্তি প্রদর্শন। এখানে যেহেতু gap এরপর me রয়েছে তাই with বসানো যৌক্তিক।
+---
+ID 101990 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the right preposition for the sentence. I count ____ your help
+  A. after
+  B. upon
+  C. for
+  D. with
+STORED ANSWER: upon
+EXPLANATION: Count after এবং count with বলে কোনো phrase নেই। count upon- নির্ভর করা, বিশ্বাস করা যে, কোনো কিছু ঘটবেই। Count for- গুরুত্বপূর্ণ বলে বিবেচনা করা। সুতরাং দুটির মধ্যে Count upon সঠিক।
+---
+ID 101991 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Identify the correct passive form ____. Open the window.
+  A. The window should be opened
+  B. Let the window be opened.
+  C. Let the window be opened by you.
+  D. The window must be opened.
+STORED ANSWER: Let the window be opened.
+EXPLANATION: English language question - grammar verified
+---
+ID 101992 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the appropriate meaning of the idiom ‘swan song’?
+  A. First work
+  B. Last work
+  C. Middle work
+  D. Early work
+STORED ANSWER: Last work
+EXPLANATION: Swan song- অন্তিম গীত, শেষ কৃত্য, শেষ কর্ম।
+---
+ID 101993 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Complete the sentence –. Trees have ____ off their leaves.
+  A. thrown
+  B. fallen
+  C. cast
+  D. put
+STORED ANSWER: cast
+EXPLANATION: Appropriate use of word হিসেবে গাছের পাতা ঝরা বোঝাতে cast off ব্যবহৃত হয়।
+---
+ID 102014 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the correct alternative and mark its letter on your answer sheet: There are ____ dangerous drivers.
+  A. a very lot of
+  B. very many of
+  C. very much of
+  D. a lot of
+STORED ANSWER: a lot of
+EXPLANATION: যেহেতু object drivers কাজেই এর পরিমাণ নির্দেশক বসবে (a) verb এবং lot of আছে যা এক সাথে বসে না। (b) very এবং many আছে যা একসাথে বসেনা, (c) very এবং much of আছে যা এক সাথে বসে না। তবে very ও much বসে সে ক্ষেত্রে of থাকবে না শুধু (d) তে a lot of দেয়া আসে যা পরিমাণ নির্দেশক।
+---
+ID 102015 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: I have read the book ___ you lent me.
+  A. that
+  B. whom
+  C. whose
+  D. what
+STORED ANSWER: that
+EXPLANATION: এখানে conjunction বসবে যা the book বা বস্তুর পরিবর্তে বসে what বিষয়ের ক্ষেত্রে এবং that বস্তুর ক্ষেত্রে বসে।
+---
+ID 102016 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Water boils ____ you heat it to 100° centigrade.
+  A. unless
+  B. until
+  C. if
+  D. although
+STORED ANSWER: if
+EXPLANATION: বাক্যটি একটি বৈজ্ঞানিক শর্ত প্রকাশ করছে বলে if-ই এখানে যথার্থ।
+---
+ID 102017 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Tell me ___ that.
+  A. whom told you
+  B. that told you
+  C. who told you
+  D. told you
+STORED ANSWER: who told you
+EXPLANATION: বাক্যটির শূন্যস্থান পূরণ করলে একটি WH question দাঁড়াবে। এক্ষেত্রে উত্তর 'a' তে whom did you tell থাকলে সঠিক হতো। উত্তর (খ) বসালেও যথাযথ বাক্য গঠিত হয় না। আবার উত্তর (ঘ) তে কোনো conjunction না থাকায় দুটি clause সঠিকভাবে যুক্ত হচ্ছে না এবং বাক্যও গঠিত হচ্ছে না। সেক্ষেত্রে উত্তর (গ)-তে who দিয়ে যদি WH question টি শুরু হয় তাহলে ‘কে বলল’ এরূপ একটি অর্থ প্রকাশ পায় এবং যথাযথ নিয়মে sentence গঠিত হয়।
+---
+ID 102018 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: I opened the door as soon as I ___ the bell.
+  A. have heard
+  B. was hearing
+  C. am heard
+  D. heard
+STORED ANSWER: heard
+EXPLANATION: অতীতে কোনো ঘটনা সমসাময়িক সময়ে ঘটলে উভয়ই একই tense-এ হয়। সুতরাং as soon as এর পূর্বে past indefinite থাকায় এর পরেও past indefinite (heard) হবে।
+---
+ID 102019 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: I am looking for someone who ____ play the piano.
+  A. able to
+  B. is able
+  C. can be able to
+  D. can
+STORED ANSWER: can
+EXPLANATION: কারো কোনো কিছু করার যোগ্যতা, সামর্থ্য বা সুযোগ (Ability or opportunity) রয়েছে বা কেউ কোনো কিছু করতে সক্ষম এরূপ বুঝাতে can ব্যবহৃত হয়। উল্লেখ্য, can শুধু present indefinite tense-এর ক্ষেত্রে ব্যবহৃত হয়। আর present perfect ও future tense-এর ক্ষেত্রে can-এর পরিবর্তে be able to ব্যবহৃত হয়।
+---
+ID 102020 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Don't make a noise while your father ____.
+  A. is being asleep
+  B. is sleeping
+  C. asleep
+  D. has slept
+STORED ANSWER: is sleeping
+EXPLANATION: সাধারণত main clause যদি present tense হয় তাহলে subordinate clause যে কোনো tense-এ হতে পারে। কিন্তু এখানে subordinate clause-এর শুরুতে while থাকায় তা continious tense হবে।
+---
+ID 102021 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: As the sun ____, I decided to go out.
+  A. shines
+  B. has shone
+  C. shine
+  D. was shining
+STORED ANSWER: was shining
+EXPLANATION: main clause যদি past tense-এ থাকে তাহলে subordinate clause অবশ্যই past tense হবে।
+---
+ID 102022 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: He gave up ____ football when he got married.
+  A. to play
+  B. playing
+  C. play
+  D. of playing
+STORED ANSWER: playing
+EXPLANATION: gave up verb টি থাকার ফলে শূন্যস্থানে gerund বসবে।
+---
+ID 102023 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: I have ____ interest in the matter.
+  A. not
+  B. any
+  C. none
+  D. no
+STORED ANSWER: no
+EXPLANATION: কোন sentence এ have মূল verb হিসেবে থাকলে negative করার সময় no ব্যবহার করতে হয়।
+---
+ID 102024 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: ____ is not the only thing that tourists want to see.
+  A. A scenery
+  B. Sceneries
+  C. The sceneries
+  D. Scenery
+STORED ANSWER: Scenery
+EXPLANATION: সাধারণত abstract noun-এর পূর্বে কোনো article বসে না। scenery একটি abstract noun.
+---
+ID 102025 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Just now he ____ his dinner but he says he will see you when he's finished.
+  A. is having
+  B. has had
+  C. was having
+  D. had
+STORED ANSWER: has had
+EXPLANATION: Sentence-এ just, yet, already, recently, just now, by this time ইত্যাদি থাকলে present perfect tense হয়। আর present perfet tense-এর গঠন হলো: ‍S + have/has + verb-এর past participle + object. সুতরাং এ structure.
+---
+ID 102026 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The children were entrusted ____ the care of their uncle.
+  A. with
+  B. for
+  C. to
+  D. at
+STORED ANSWER: to
+EXPLANATION: entrusted with- কোনো ব্যক্তিকে কোনো কিছুর বস্তুর দায়িত্ব প্রদান। entrusted to কাউকে অন্য কারো (ব্যক্তির) দায়িত্ব অর্পন। বাক্যে শিশুদেরকে চাচার দায়িত্বে অর্পণ করার ইঙ্গিত রয়েছে। তাই এখানে to বসবে।
+---
+ID 102027 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: He parted ____ his friends in tears.
+  A. with
+  B. from
+  C. against
+  D. beside
+STORED ANSWER: from
+EXPLANATION: part with- ভিন্ন পথে গমন, কোনো কিছু ত্যাগ করা। part from- বিচ্ছিন্ন হওয়া, ছেড়ে যাওয়া। part against- এ ধরনের ব্যবহার দেখা যায় না। part beside- এ ধরনের ব্যবহার দেখা যায় না।
+---
+ID 102028 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: 'I'll have a cup of tea,' my father said, 'Because I'm not hungry.' Which of the following sentence is the correct indirect speech?
+  A. My father said that he will have a cup of tea because he wasn't hungry.
+  B. My father said that he would have had a cup of tea because he wasn't hungry.
+  C. My father said that he would have a cup of tea because he wasn't hungry.
+  D. My father said that he had a cup of tea because he wasn't hungry.
+STORED ANSWER: My father said that he would have a cup of tea because he wasn't hungry.
+EXPLANATION: নিয়মানুযায়ী reporting verb যদি past tense-এর হয় তাহলে reported speech-কেও past tense-এ পরিবর্তন করতে হয়। এ নিয়মানুযায়ী reported speech-এর will পরিবর্তিত হয়ে would হবে আবার reported speech-এর 1st person সর্বদা reproting verb-এর number, person ও gender অনুসারে পরিবর্তিত হয়। এখানে My father যেহেতু 1st person এবং singular number তাই I পরিবর্তিত হয়ে he হবে। অন্যদিকে অপর অংশের is পরিবর্তিত হয়ে past form-এ was হবে। (গ)-তে উল্লিখিত নিয়মটি মানা হয়েছে।
+---
+ID 102029 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The expression 'Lingua franca' means ____.
+  A. The common language
+  B. The first language
+  C. International language
+  D. The French language
+STORED ANSWER: The common language
+EXPLANATION: The common language- সাধারণ ভাষা। The first language- প্রথম ভাষা। International language- আন্তর্জাতিক ভাষা। The French language- ফরাসি ভাষা। মূলত Lingua franca হলো এমন ভাষা যা একটি দেশের বিভিন্ন ভাষাভাষি মানুষ তাদের সাধারণ ভাষা হিসেবে ব্যবহার করে।
+---
+ID 102030 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the correct meaning: He raised his eyebrow at my explanation.
+  A. show surprise or disapproval.
+  B. show agreement.
+  C. show happiness.
+  D. show indifference.
+STORED ANSWER: show surprise or disapproval.
+EXPLANATION: Raising one's eyebrow অর্থ হলো চোখ কপালে তোলা; যার অন্য অর্থ হলো আশ্চর্য হওয়া বা বিরাগ প্রকাশ করা।
+---
+ID 102031 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: 'Razzmatazz' means -
+  A. A musical instrument
+  B. A well-planned programme
+  C. A noisy activity
+  D. A musical activity.
+STORED ANSWER: A noisy activity
+EXPLANATION: 'Razzmatazz'- এর অর্থ হলো - a lot of noisy or exciting activity।
+---
+ID 102032 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The antonym for 'Recalcitrant' ____.
+  A. Compliant
+  B. Passive
+  C. Indifferent
+  D. Careful
+STORED ANSWER: Compliant
+EXPLANATION: Compliant- শিষ্ট, ভদ্র। Passive- নিষ্ক্রিয়। Indifferent- উদাসীন। Careful- সতর্ক। অন্যদিকে Recalcitrant অর্থ হলো অবাধ্য (stubborn). সে হিসেবে-এর বিপরীতার্থক শব্দ compliant হওয়াই যৌক্তিক।
+---
+ID 102033 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The synonym for 'Obdurate' ___
+  A. Deceitful
+  B. Stubborn
+  C. Sly
+  D. Swindler
+STORED ANSWER: Stubborn
+EXPLANATION: Deceitful-প্রবঞ্চনাপূর্ণ; Stubborn- অবাধ্য; Sly- চতুর, শঠ, ধুর্ত; Swindler- প্রতারক, জুয়াচোর; আর Obdurate- অর্থ একগুঁয়ে, অবাধ্য।
+---
+ID 102163 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Stockings are¬ –––– socks.
+  A. long
+  B. small
+  C. big
+  D. short
+STORED ANSWER: long
+EXPLANATION: Stockings অর্থ হাঁটু পর্যন্ত বা তার ওপর পর্যন্ত লম্বা মোজা। যেহেতু মোজা হাঁটুর ওপর পর্যন্ত বিস্তৃত বোঝাচ্ছে তাই এটি Short বা small হওয়া বাঞ্ছনীয় নয়। তাই সঠিক উত্তর long অর্থাৎ ‘ক’।
+---
+ID 102164 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Many students will now be starting to –––– about their exams result.
+  A. worry
+  B. reflect
+  C. inquire
+  D. comment
+STORED ANSWER: worry
+EXPLANATION: Worry - উদ্বিগ্ন হওয়া। Reflect –প্রতিফলিত। Inquire - খোঁজখবর নেয়া। Comment - মন্তব্য করা। সাধারণত পরীক্ষার পর ফলাফল সম্পর্কে মন্তব্য করা বা খোঁজখবর নেয়ার চেয়ে উদ্বিগ্ন থাকাই স্বাভাবিক।
+---
+ID 102165 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: She told me his name after he –––––.
+  A. left
+  B. had left
+  C. has left
+  D. has been leaving
+STORED ANSWER: had left
+EXPLANATION: কোনো sentence-এ After-এর পূর্ববর্তী Clause টি Past Indifinite tense-এর হলে After-এর পরবর্তী Clause টি Past Perfect tense-এ হবে।
+---
+ID 102166 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Climate is a¬ –––– of the environment.
+  A. state
+  B. situation
+  C. rank
+  D. size
+STORED ANSWER: state
+EXPLANATION: Climate অর্থ হলো জলবায়ু, যা একটি নির্দিষ্ট এলাকার কয়েক বছরের আবহাওয়ার গড় অবস্থাকে নির্দেশ করে। এখানে, ক. state - মানে অবস্থা। খ. situation -অবস্থা। তবে এটি গ্রাম, শহরের অবস্থান বুঝাতে ব্যবহৃত হয়। গ. rank- সারি বা ক্রম। ঘ. Size - আকার। এখানে state দিয়ে জলবায়ুর অবস্থা বুঝায়।
+---
+ID 102167 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: I finally killed the fly ––––– a rolled up newspaper.
+  A. by
+  B. with
+  C. through
+  D. from
+STORED ANSWER: with
+EXPLANATION: with এবং by preposition দুটোর ব্যবহার সামান্য পার্থক্য আছে। by বোঝায় সাধারণত কোন ঘটনা বুঝাতে আর with বসে কোন tool বা বস্তু বুঝাতে।
+---
+ID 102168 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: We must look pleased or else he’ll be ––––.
+  A. dissatisfied
+  B. cross
+  C. happy
+  D. delighted
+STORED ANSWER: dissatisfied
+EXPLANATION: এখানে, dissatisfied -অসন্তুষ্ট। cross – কাটাকাটি। happy – সুখী। Delight - আনন্দ । বাক্যটি বোঝাচ্ছে যে, আমরা অবশ্যই আনন্দিত থাকব নতুবা সে অসন্তুট হবে।। এখানে ‘নতুবা’ শব্দটি ‘আনন্দিত’ এর বিপরীত কিছু বোঝাচ্ছে।
+---
+ID 102169 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The man died –––– over eating.
+  A. by
+  B. of
+  C. for
+  D. from
+STORED ANSWER: from
+EXPLANATION: Die by-কোনো আঘাতে বা দুর্ঘটনায় মারা যাওয়া। Die of - রোগে মারা যাওয়া। Die for -আত্মত্যাগ করা। Die from - কোনো কারণে মারা যাওয়া। এখানে অতিভোজনের (Over eating) কারণে মারা যাওয়া বুঝাচ্ছে বলে die from হবে। die in- কাজ করতে করতে মারা যাওয়া।
+---
+ID 102170 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: He advised me –––– smoking.
+  A. giving up
+  B. to give up
+  C. in giving up
+  D. from giving up
+STORED ANSWER: to give up
+EXPLANATION: Advise verb-এর পরে object না থাকলে Infinitive না বসে verb-এর সাথে ing যুক্ত হয়। কিন্তু object থাকলে infinitive ব্যবহৃত হয়। এ নিয়মানুযায়ী যেহেতু- advise-এর পর me আছে, তাই সঠিক উত্তর ‘খ’।
+---
+ID 102171 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The expression ‘after one’s own heart’ means ––––.
+  A. To be in low spirit
+  B. With complete devotion
+  C. To ones’s own liking
+  D. To be in high spirit
+STORED ANSWER: To ones’s own liking
+EXPLANATION: After one's own heart অর্থাৎ কারো সর্বোত্তম পছন্দের অনুরূপ কিছু (of exactly the type one likes best).
+---
+ID 102172 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The day of my sister’s marriage is drawing near’ The underlined word is a/an
+  A. adjective
+  B. verb
+  C. preposition
+  D. adverb
+STORED ANSWER: adverb
+EXPLANATION: Near এখানে adverb। কারণ এটি drawing verb কে modify করেছে। সাধারণত Noun, Pronoun বা Interjection ছাড়া অন্য যে কোনো word কে modify করলেই তা adverb।
+---
+ID 102173 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Which of the following sentences is the correct one?
+  A. My father was in hospital during six weeks in summer
+  B. In summer during six weeks my father was in hospital
+  C. My father was in a hospital during six weeks in summer
+  D. My father was in hospital for six weeks during the summer
+STORED ANSWER: My father was in hospital for six weeks during the summer
+EXPLANATION: বাক্যের অর্থ অনুসারে সঠিক উত্তর ‘ঘ’। কারণ এখানে Period of time বুঝাতে for six weeks এবং গ্রীষ্মকালে বুঝাতে during শব্দটি ব্যবহার করা হয়েছে।
+---
+ID 102174 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: He intends to –––– in the country for two months.
+  A. live
+  B. stay
+  C. stop
+  D. halt
+STORED ANSWER: stay
+EXPLANATION: English language question - grammar verified
+---
+ID 102175 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: What are you so angry––––?
+  A. about
+  B. at
+  C. with
+  D. for
+STORED ANSWER: about
+EXPLANATION: কোনো ব্যক্তির (somebody) ওপর রাগান্বিত হলে angry-এর সাথে with/at বসে। কিন্তু কোনো কিছু নিয়ে রাগান্বিত হলে angry-এর সাথে about বসে।
+---
+ID 102176 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The parents became extremely––––when their son had not returned by eleven o’clock.
+  A. angry
+  B. annoyed
+  C. disturbed
+  D. anxious
+STORED ANSWER: anxious
+EXPLANATION: এখানে, angry – রাগান্বিত। annoy - বিরক্ত করা। disturb - বিরক্ত করা। anxious- উদ্বিগ্ন।
+---
+ID 102177 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: ‘I –––– remember the holiday I spent in your home’, she said.
+  A. ever
+  B. hardly
+  C. usually
+  D. always
+STORED ANSWER: always
+EXPLANATION: এখানে, sentence টি positive অর্থে ব্যবহার করা হয়েছে। যেমন-তোমার বাড়িতে কাটানোর স্মৃতি আমার সবসময় মনে পড়ে। ever এবং hardly সাধারণত negative অর্থে ব্যবহৃত হয়। তাছাড়া usually এখানে অপ্রাসঙ্গিক। সুতরাং সঠিক উত্তর ‘ঘ’।
+---
+ID 102178 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: He knew it was a very –––– operation but he was determined to carry it out.
+  A. difficult
+  B. dangerous
+  C. risky
+  D. troublesome
+STORED ANSWER: risky
+EXPLANATION: English language question - grammar verified
+---
+ID 102179 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Misanthropist means ––––.
+  A. One who flirts with ladies
+  B. A person of narrow views
+  C. A hater of mankind
+  D. One who believe that God is in everything
+STORED ANSWER: A hater of mankind
+EXPLANATION: English language question - grammar verified
+---
+ID 102180 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: First language means the –––– language.
+  A. important
+  B. main
+  C. natural
+  D. official
+STORED ANSWER: natural
+EXPLANATION: এখানে, First Language বলতে মানব শিশু জন্মের পর যে ভাষা তার পরিবেশ ও পারিপার্শ্বিকতা থেকে শিখে তা-ই বুঝায়।
+---
+ID 102181 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Shaheen would never have taken the job if –––– what great demand it would make on his time.
+  A. he knew
+  B. he had been knowing
+  C. he had known
+  D. he was knowing
+STORED ANSWER: he had known
+EXPLANATION: Conditional sentence এ যদি if যুক্ত অংশটি past perfect tense এ হয়, তাহলে অপর অংশটিতে would/could/might have বসে।
+---
+ID 102182 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: She has –––– her hair a beautiful shade of brown.
+  A. colored
+  B. given
+  C. dried
+  D. dyed
+STORED ANSWER: dyed
+EXPLANATION: English language question - grammar verified
+---
+ID 102233 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the correct sentence.
+  A. Everybody have gone there.
+  B. Everybody are gone there
+  C. Everybody has gone there.
+  D. Everybody has went there.
+STORED ANSWER: Everybody has gone there.
+EXPLANATION: Everybody, Anybody, Somebody প্রভৃতি singular noun, তাই এর পরে singular verb বসে।
+---
+ID 102235 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the correct preposition. My brother has no interest ––– music.
+  A. for
+  B. in
+  C. with
+  D. at
+STORED ANSWER: in
+EXPLANATION: Interest for ¬- কোনো বিষয় সম্পর্কে অধিক জানার আগ্রহ প্রকাশ করতে এটি ব্যবহৃত হয়। Interest in – যেকোনো বিষয়ে আগ্রহ বোঝাতে এটি বসে। Interest with-এরূপ ব্যবহার দেখা যায় না। Interest at-খেলাধুলায় আগ্রহ বুঝাতে এটি বসে।
+---
+ID 102236 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Fill in the blank with right option. I am looking forward ––– you.
+  A. to seeing
+  B. seeing
+  C. to see
+  D. to have seen
+STORED ANSWER: to seeing
+EXPLANATION: সাধারণত infinitive ‘to’ এর পর verb এর present form ব্যবহৃত হয়। কিন্তু ‘with a view to’, ‘forward to’ প্রভৃতি ক্ষেত্রে ব্যতিক্রম দেখা যায়। এসব ক্ষেত্রে preposition ‘to’ এর পর ‘verb + ing’ form ব্যবহৃত হয়। এ নিয়ম অনুসারে to seeing.
+---
+ID 102237 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the correct form (passive) of- ‘Who will do the work?’
+  A. Who will be done the work?
+  B. Who will done the work?
+  C. By whom will the work be done?
+  D. Whom will the work be done?
+STORED ANSWER: By whom will the work be done?
+EXPLANATION: Interrogative sentence যদি who দিয়ে শুরু হয় তাহলে একে passive voice -এ পরিবর্তনের সময় By whom দিয়ে শুরু করতে হয় এবং Shall/will পরিবর্তিত হয়ে Shall be/will be হয়।
+---
+ID 102239 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Fill in the blank with correct preposition. He is devoid –––– commonsense.
+  A. of
+  B. from
+  C. introduction
+  D. at
+STORED ANSWER: of
+EXPLANATION: Devoid এমন একটি verb যার পর সব সময় ‘of’ preposition বসে। Deviod of মানে শূন্য খালি।
+---
+ID 102240 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Select the right word. He ran fast lest he –– miss the train.
+  A. can
+  B. should
+  C. could
+  D. has
+STORED ANSWER: should
+EXPLANATION: Lest যুক্ত sentence যে tense-এর হোক না কেন lest-এর পর সব সময় auxiliary verb ‘should’ বসে।
+---
+ID 102241 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The Arabian Nights –––– still a great favourite.
+  A. has
+  B. are
+  C. is
+  D. were
+STORED ANSWER: is
+EXPLANATION: ‘The Arabian Nights’ একটি আরব্য উপন্যাসের নাম। এটি মূলত singular number প্রকাশ করে। তাই এর পর singular verb বসবে। কিন্তু has এবং is দুটি verb ই singular। তবে ‘The Arabian Nights’ Subject হিসেবে নিজেই এখনো প্রিয় । আর Subject যখন নিজেই কিছু হয় বা কোথাও থাকে, তখন ‘to be’ verb ব্যবহৃত হয়। এজন্য ‘be’ verb - এর রূপ হিসেবে ‘is’ ই সঠিক।
+---
+ID 102242 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the correct preposition. The police is looking ––– the case.
+  A. after
+  B. on
+  C. up
+  D. into
+STORED ANSWER: into
+EXPLANATION: Look after- দেখাশুনা করা। Look on- দর্শক হওয়া। Look up - অভিধানে শব্দ খুঁজে বের করা। Look into - তদন্ত করা। সাধারণত পুলিশ কোনো মামলার তদন্ত করে থাকে। তাই এক্ষেত্রে into হবে।
+---
+ID 102243 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the correct spelling .
+  A. ascertain
+  B. assertain
+  C. asertain
+  D. asartain
+STORED ANSWER: ascertain
+EXPLANATION: Ascertain (অ্যাসারটেইন) একটি verb এবং এটির অর্থ নিশ্চিত করা, নির্ধারণ করা বা নিরূপণ করা কিংবা স্থির করা।
+---
+ID 102244 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Select the correct sentence.
+  A. The man was tall who stole my bag.
+  B. The man stole my bag who was tall.
+  C. The man who stole my bag was tall.
+  D. The man was tall who is stealing tall my bag.
+STORED ANSWER: The man who stole my bag was tall.
+EXPLANATION: Relative pronoun ‘who’ দ্বারা দুটি sentence কে যুক্ত করার সময় প্রথম বাক্যটি অপরিবর্তিত অবস্থায় প্রথমে বসে। এরপর দ্বিতীয় বাক্যের subject -এর বদলে who বসে এবং দ্বিতীয় sentence -এর অবশিষ্ট অংশ অপরিবর্তিত অবস্থায় বসে। প্রথম বাক্যের subject এবং দ্বিতীয় বাক্যের subject একই ব্যক্তি বা বস্তু হলে সাধারণত প্রথম বাক্যের subject-এর পরই who বসে।
+---
+ID 102245 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Complete the sentence with the correct verb from: ‘Neela ––– her hand when she was cooking dinner.
+  A. is burning
+  B. burnt
+  C. will burn
+  D. was burning
+STORED ANSWER: burnt
+EXPLANATION: Sequence of tense (Principal Clause -এর verb -এর tense অনুযায়ী subordinate clause -এর verb -এর নিয়ম নির্ধারিত হওয়ায় নিয়মই হলো sequence of tense)-এর নিয়মানুসারে (কিছু ব্যতিক্রম ছাড়া) principal clause -এর verb যদি past tense হয় তবে subordinate clause-এর verb ও past tense হবে। উল্লিখিত sentence টির subordinate clauses past tense এ রয়েছে। সুতরাং principal clause টিও past tense হবে।
+---
+ID 102246 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the correct preposition. The tree has been blown –––– by the storm.
+  A. away
+  B. up
+  C. off
+  D. out
+STORED ANSWER: away
+EXPLANATION: Blow away অর্থ-এক স্থান থেকে অন্য স্থানে সরিয়ে নিয়ে যাওয়া (বাতাসে)। যেমন- We fixed the tent securely so that it wouldn't be blown away in the strong wind. Blow up অর্থ-বিস্ফোরক ব্যবহার করে ধ্বংস করা; Blow off অর্থ-অবস্থান সরানো (বাতাসে), Blow out-অর্থ আগুন নেভানো ।
+---
+ID 102247 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Identify the correct passive form of ‘He is going to open a shop.’
+  A. He is being gone to open a shop.
+  B. A shop is being gone opened by him.
+  C. A shop will be opened by him.
+  D. A shop is going to be opened by him.
+STORED ANSWER: A shop is going to be opened by him.
+EXPLANATION: ‘going to’ যুক্ত active sentence কে passive voice -এর পরিবর্তন করার সময় auxiliary verb-এর tense অপরিবর্তিত থাকে। তাছাড়া ‘going to’ এর ও কোনো পরিবর্তন হয় না এবং এর পর be বসে ও principal verb এর past participle form হয়। এছাড়া voice পরিবর্তনের অন্যান্য নিয়ম অপরিবর্তিত থাকে।
+---
+ID 102248 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Identify the correct synonym for the word ‘Magnanimous.’
+  A. generous
+  B. unkind
+  C. revengeful
+  D. friendly
+STORED ANSWER: generous
+EXPLANATION: English language question - grammar verified
+---
+ID 102249 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Fill in the blank with the correct phrase: ––––– your shoes before entering the mosque.
+  A. put out
+  B. put off
+  C. put away
+  D. put on
+STORED ANSWER: put off
+EXPLANATION: English language question - grammar verified
+---
+ID 102250 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Fill in the blank with the correct phrase: He –––– arrested if he had tried to leave the country.
+  A. would
+  B. could be
+  C. would have been
+  D. must be
+STORED ANSWER: would have been
+EXPLANATION: Conditional Sentence এ if যুক্ত অংশ যদি past perfect tense এ হয়, তাহলে অপর অংশটিতে would have/ could have/ might have বসবে।
+---
+ID 102251 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the right word to fill the blank: Two of the children have to sleep in one bed, but the other three have ––––– ones.
+  A. different
+  B. separate
+  C. complete
+  D. lonely
+STORED ANSWER: separate
+EXPLANATION: English language question - grammar verified
+---
+ID 102252 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the right word to fill the blank: The Democratic party’s candidate ––– defeat in the small hours of the morning.
+  A. consented
+  B. agreed
+  C. accepted
+  D. granted
+STORED ANSWER: accepted
+EXPLANATION: English language question - grammar verified
+---
+ID 102253 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The proper function of the press is surely to –––– the man in the street with facts.
+  A. equip
+  B. deliver
+  C. proffer
+  D. provide
+STORED ANSWER: provide
+EXPLANATION: English language question - grammar verified
+---
+ID 102254 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the right word to fill the blank: Since his retirement, Mr. Chowdhury, who was –––– a teacher, has written four novels.
+  A. usually
+  B. presently
+  C. already
+  D. formerly
+STORED ANSWER: formerly
+EXPLANATION: English language question - grammar verified
+---
+ID 102255 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the right word to fill the blank: I should appreciate it if you could complete this work ––––Thursday.
+  A. till
+  B. untill
+  C. upto
+  D. by
+STORED ANSWER: by
+EXPLANATION: English language question - grammar verified
+---
+ID 102256 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the right word to fill the blank: It will be your task to make sure the ––– of traffic is maintained without interruption.
+  A. circulation
+  B. flow
+  C. current
+  D. procession
+STORED ANSWER: flow
+EXPLANATION: English language question - grammar verified
+---
+ID 102257 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: ‘Paediatric’ relates to the treatment of:
+  A. Adults
+  B. Children
+  C. Women
+  D. Old people
+STORED ANSWER: Children
+EXPLANATION: শিশু সম্পর্কিত চিকিৎসাবিদ্যা- Paediatric
+---
+ID 102258 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The word ‘ecological’ is related to –––:
+  A. Demography
+  B. Pollution
+  C. Atmosphere
+  D. Environment
+STORED ANSWER: Environment
+EXPLANATION: English language question - grammar verified
+---
+ID 102259 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The correct spelling is––:
+  A. Humorious
+  B. Humorous
+  C. Humourius
+  D. Humurious
+STORED ANSWER: Humorous
+EXPLANATION: Humorous একটি Adjective এবং এটির অর্থ রসাত্মক, সরস কৌতুকপূর্ণ।
+---
+ID 102260 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: A ‘pilgrim’ is a person who undertakes a journey to a ––––.
+  A. Mosque
+  B. A new country
+  C. Holy place
+  D. Bazar
+STORED ANSWER: Holy place
+EXPLANATION: Pilgrim-তীর্থযাত্রী (ধর্মীয় স্থানের যাত্রী)। একজন Pilgrim সর্বদাই পবিত্র স্থানে (Holy Place) যাত্রা করে।
+---
+ID 102261 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: A person who writes about his own life writes–.
+  A. A biography
+  B. A diary
+  C. A chronicle
+  D. An autobiography
+STORED ANSWER: An autobiography
+EXPLANATION: English language question - grammar verified
+---
+ID 102262 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: What is the meaning of ‘White Elephant’?
+  A. An elephant of white colour
+  B. A hoarder
+  C. A black marketer
+  D. A very costly or troublesome possession
+STORED ANSWER: A very costly or troublesome possession
+EXPLANATION: White Elephant -একটি Phrases & Idioms যার অর্থ- কাজে আসে না অথচ দামি ও অসুবিধাজনক।
+---
+ID 102263 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: If we want concrete proof, we are looking for–.
+  A. Building material
+  B. Something to cover a path
+  C. Clear evidence
+  D. A cement Mixer
+STORED ANSWER: Clear evidence
+EXPLANATION: বাক্যটির অর্থ : যদি আমরা ষ্পষ্ট প্রমাণ করতে চাই, আমাদের সুনির্দিষ্ট প্রমাণাদি খুঁজতে হবে।
+---
+ID 102264 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The lights have been blown-by the strong wind.
+  A. Out
+  B. Away
+  C. Up
+  D. Off
+STORED ANSWER: Out
+EXPLANATION: blow out - বায়ু প্রবাহের ফলে নিভে যাওয়া বুঝায় । blow up - বিস্ফোরক দ্রব্য ব্যবহারের মাধ্যমে কোনো কিছু উড়িয়ে দেওয়া। blow off - কোনো কিছু থেকে কোনো কিছু নির্গত হওয়া।
+---
+ID 102265 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: As the sun––, I decided to go out.
+  A. has shone
+  B. shine
+  C. shines
+  D. was shining
+STORED ANSWER: was shining
+EXPLANATION: সাধারণ নিয়মানুযায়ী principal clause যদি past tense -এ থাকে তাহলে subordinate clause অবশ্যই past tense হবে। সে হিসেবে উত্তর ‘ক’, ‘খ’ এবং ‘গ’ ভুল। অতএব, সঠিক উত্তর ‘ঘ’।
+---
+ID 102266 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Maiden speech means-
+  A. Late speech
+  B. Early speech
+  C. Final speech
+  D. First speech
+STORED ANSWER: First speech
+EXPLANATION: Maiden speech- কোনো বক্তার প্রথম বক্তৃতা (First speech).
+---
+ID 102267 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: ‘Out and out’ mean-
+  A. Not at all
+  B. Brave
+  C. Thoroughly
+  D. Whole heatedly
+STORED ANSWER: Thoroughly
+EXPLANATION: Out and out- পুরোপুরি/সম্পূর্ণভাবে (Thoroughly).
+---
+ID 102268 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: He divided the money –––– the two children.
+  A. over
+  B. In between
+  C. Among
+  D. Between
+STORED ANSWER: Between
+EXPLANATION: সাধারণত দুয়ের মধ্যে ভাগাভাগি বুঝাতে between বসে আর অনেকের মধ্যে ভাগাভাগি বুঝাতে among বসে। তাছাড়া দুয়ের মাঝে অবস্থিত বুঝালে in between বসে।
+---
+ID 102269 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: No one can ––––– that he is clever.
+  A. Deny
+  B. Defy
+  C. Denounce
+  D. Discard
+STORED ANSWER: Deny
+EXPLANATION: English language question - grammar verified
+---
+ID 102270 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Do not make a noise while your father ––––?
+  A. Is sleeping
+  B. Has slept
+  C. Asleep
+  D. Is being asleep
+STORED ANSWER: Is sleeping
+EXPLANATION: সাধারণত principal clause যদি present tense হয়। তাহলে subordinate clause যে কোনো tense এ হতে পারে। কিন্তু এখানে subordinate clause-এর শুরুতে while থাকায় তা continuous tense হবে।
+---
+ID 102271 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: He gave up ––– football when he got married.
+  A. Of playing
+  B. To play
+  C. Playing
+  D. Play
+STORED ANSWER: Playing
+EXPLANATION: কোনো বাক্যে পাশাপাশি দুটি verb বসে না। সেক্ষেত্রে দ্বিতীয় verb টির সাথে ing যোগ করে gerund করা হয়। এখানে give up একটি phrasal verb সর্বদাই (give up + verb- ing) হয়।
+---
+ID 102272 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: He has been ill ––– Friday last.
+  A. From
+  B. On
+  C. In
+  D. Since
+STORED ANSWER: Since
+EXPLANATION: Point of time (কোনো কাজ শুরুর সময়) এর পূর্বে since বসে। যেহেতু সে গত শুক্রবার থেকে অসুস্থ, সেহেতু এটি point of time বুঝাচ্ছে। সুতরাং এর পূর্বে since ব্যবহার করাই শ্রেয়।
+---
+ID 102412 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: What would have happened if ___?
+  A. The bridge is broken
+  B. The bridge would break
+  C. The bridge had broken
+  D. The bridge had been broken
+STORED ANSWER: The bridge had broken
+EXPLANATION: সাধারণত অতীতের কোনো action অথবা event যদি পরস্পর সম্পর্কিতভাবে ঘটে সেক্ষেত্রে model verb হিসেবে 'would have' ব্যবহৃত হয়। এক্ষেত্রে would have..... if ...... structure নিম্নরূপে- sub + would have + past participle form of verb + if + 2nd sub + had + past participle from of verb + .... যেমন --- What would have happend if I had seen the advertisement in time? প্রদত্ত sentence এ ‘What would have happened if the bridge had broken’ দ্বারা বোঝানো হয়েছে তারা ব্রিজটা সহজেই পেরিয়ে এসেছে। কিন্তু যদি ভেঙ্গে পড়ত তাহলে কি ঘটত? হয়তো তারা অনেকেই আহত হতো। কিন্তু কিছুই ঘটেনি।
+---
+ID 102413 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Explain the meaning of ‘Bring to pass’.
+  A. Cause to destroy
+  B. Cause to happen
+  C. Cause to carry out
+  D. Cause to convince
+STORED ANSWER: Cause to happen
+EXPLANATION: 'Bring to pass' -অর্থ হচ্ছে কোনো কিছু ঘটা। ' cause to destroy ' দ্বারা 'ধ্বংস হওয়া 'cause to carry out' বলতে কোনো কিছু সম্পাদন করা এবং ‘cause to convince’ দ্বারা কোনো কিছু স্বমতে নিয়ে আসা এবং 'cause to happen' দ্বারা কোনো কিছু ঘটানোকে বোঝায়।
+---
+ID 102414 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Which of the following sentences is the correct one?
+  A. Paper is made of wood
+  B. Paper is made from wood
+  C. Paper is made by wood
+  D. Paper is made on wood
+STORED ANSWER: Paper is made from wood
+EXPLANATION: কোন কিছু থেকে directly তৈরী হওয়া বুঝাতে made of এবং কোন কিছু রূপান্তরিত তৈরি হওয়াকে বুঝাতে made from বসে।
+---
+ID 102415 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The word bounty_ is closest in meaning to-
+  A. generosity
+  B. familiar
+  C. dividing line
+  D. sympathy
+STORED ANSWER: generosity
+EXPLANATION: bounty 'generous' word টির অর্থ হচ্ছে liberal, bountiful, nobel ইত্যাদি; 'familiar' word -টির অর্থ হচ্ছে well known, intimate, domestic, common ইত্যাদি এবং sympathy শব্দটির অর্থ হচ্ছে community of feeling, compassion, pity ইত্যাদি। সুতরাং সঠিক উত্তর হবে generosity.
+---
+ID 102416 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Give the correct passive form of ‘My teacher embodies all the good qualities’.
+  A. All the good qualities are embodied by my teacher.
+  B. All the good qualities are embodied in my teacher.
+  C. All the good qualities are embodied to my teacher.
+  D. All the good qualities are embodied on my teacher.
+STORED ANSWER: All the good qualities are embodied in my teacher.
+EXPLANATION: এ Sentence দ্বারা বুঝানো হয়েছে যে তার teacher সকল প্রকার ভালো গুণাবলী বাস্তব রূপদান করে বা নিজের মধ্যে ধারণ করে স্পষ্টভাবে প্রকাশ করে। তাই passive করার সময় 'embodied in ' ব্যবহার করা হয়েছে।
+---
+ID 102417 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the correct indirect speech- She asked me, ‘Are you happy in your new job?’
+  A. She asked me if I was happy in my new job
+  B. She asked me if I have been happy in my new job
+  C. She asked me whether I am happy in my new job
+  D. She asked me if I had been happy in my new job
+STORED ANSWER: She asked me if I was happy in my new job
+EXPLANATION: Direct Narration -এ Reported Speech যদি Interrogative sentence হয় তাহলে- Reporting verb -কে ask, demand , enquire wonder ইত্যাদিতে পরিবর্তন করে নিতে হয় ; -Question -এর উত্তর যদি 'yes' 'No' দিয়ে দেয়া সম্ভব হয় তাহলে Reported Speech -এর আগে conjunction if এবং ক্ষেত্র বিশেষে 'whether' বসে। - Reported Speech কে Indirect করার সময় Assertive করে নিতে হবে।
+---
+ID 102418 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The meaning of the word ‘Obese’ is–
+  A. very fat
+  B. ugly
+  C. tardy
+  D. obnoxious
+STORED ANSWER: very fat
+EXPLANATION: 'Obese' বলতে বোঝায় 'very fat' বা, ‘abnormally fat'; ‘ugly’ -শব্দটির অর্থ হচ্ছে – ‘unpleasant to look at’ or other senses, ill-natured ইত্যাদি। ‘trady’ এর অর্থ হচ্ছে ‘slow’, ‘sluggish’, ‘late’ ইত্যাদি। এবং 'obnoxious'-এর অর্থ হচ্ছে objectionable, offensive ইত্যাদি।
+---
+ID 102419 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: A person who writes about his own life writes–
+  A. a diary
+  B. a biography
+  C. an autobiography
+  D. a chronicle
+STORED ANSWER: an autobiography
+EXPLANATION: 'autobigraphy', বলতে বোঝায় the story of a person's life written by that person; ‘diary’ বলতে বোঝায় a book in which one writes about one's daily experiences, records one's private thoughts etc; 'biography' বলতে বোঝায় the story of a person's life written by somebody else; এবং 'chronicle' বলতে বোঝায় a record of historical events in the order in which they happended. সুতরাং উপরের ৪টি word -এর অর্থ বিশ্লেষণ করে দেখা যাচ্ছে, ‘biography’ এবং 'autobigraphy' দ্বারা জীবনকাহিনি লেখাকে বোঝায়। তবে 'biography' দ্বারা বোঝায় অন্য লোকের দ্বারা জীবনকাহিনি লেখানো এবং 'autobiography' দ্বারা নিজেই নিজের জীবনকাহিনি লেখাকে বোঝায়।
+---
+ID 102420 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Which of the following sentences is correct?
+  A. Why have you done this?
+  B. Why you had done this?
+  C. Why you have done this?
+  D. Why did you done this?
+STORED ANSWER: Why have you done this?
+EXPLANATION: Sentence টি প্রশ্নবোধক না হলে হতো ‘You have done this’। এসব sentence কে why দ্বারা interrogative করতে হলে নিচের sentence অনুযায়ী করতে হবে। Why + auxiliary verb + subject + principle verb + objective or others. সুতরাং why have you done this sentence টি সঠিক।
+---
+ID 102421 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: What will be the correct preposition to complete the sentence? ‘I am not good ___ translation’
+  A. in
+  B. about
+  C. with
+  D. at
+STORED ANSWER: at
+EXPLANATION: 'Good' -এর পরে সাধারণত 'at' preposition ব্যবহৃত হলে বোঝায় 'able to do something well'. with preposition বসলে বোঝায় capable when using dealing with etc. যেমন- She is very good with children. সুতরাং উপরিউক্ত sentence এর জন্য 'at' appropriate preposition.
+---
+ID 102422 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Which is the noun of the word ‘beautiful’.
+  A. Beauty
+  B. Beautify
+  C. Beauteous
+  D. Beautifully
+STORED ANSWER: Beauty
+EXPLANATION: 'Beauty' word টি noun; ‘Beautify’ word টি verb ; 'Beauteous ' হচ্ছে adjective এবং 'Beautifully ' হচ্ছে adverb.
+---
+ID 102423 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Fill in the blank with appropriate preposition. ‘Hurry up! we have to go ___ five minutes.’
+  A. in
+  B. on
+  C. by
+  D. for
+STORED ANSWER: by
+EXPLANATION: Sentence টিতে বলা হয়েছে ৫ মিনিট সময় আছে, এর মধ্যে বা ৫ মিনিটের পূর্বে অবশ্য পৌঁছতে হবে। এক্ষেত্রে 'in' appropriate হবে না, কেননা নির্দিষ্ট কোনো সময় বা কোনো সময়ের মধ্যে বোঝাতে সাধারণত 'in' হয়। যেমন - I will come in an hour. তারিখ বা সময় বোঝাতে 'on' ব্যবহৃত হয়। যেমন- Meet me on Monday. 'by' দ্বারা নির্দিষ্ট সময়ের পূর্বে বোঝায়, যেমন - I will come by 5 pm. এ Sentence দ্বারা বোঝাচ্ছে আমি বিকেল ৫টার আগেই আসব।
+---
+ID 102424 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Identify the imperative sentence.
+  A. I shall go to college
+  B. Matin is singing a song
+  C. Stand up
+  D. It has been raining since morning
+STORED ANSWER: Stand up
+EXPLANATION: English language question - grammar verified
+---
+ID 102425 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Fill in the gap with the suitable word. To stay healthy, we must plan to have a balanced ___.
+  A. diet
+  B. food
+  C. drink
+  D. environment
+STORED ANSWER: diet
+EXPLANATION: উপরিউক্ত Sentence -এ balanced adjective টির সাথে diet হওয়াই সম্ভব; কারণ স্বাস্থ্য ঠিক রাখার জন্য শুধু খাদ্য (food) , পানীয় (drink), বা পরিবেশ (environment) নয়, প্রয়োজন সুষম খাদ্যাভ্যাস বা ডায়েট।
+---
+ID 102426 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the correct alternative and mark its letter on your answer sheet. The rich should not look down ___ the poor.
+  A. at
+  B. for
+  C. towards
+  D. upon
+STORED ANSWER: upon
+EXPLANATION: 'look at' অর্থাৎ তাকানো, look towards অর্থ- মুখোমুখি অবস্থায় বা বিপরীতে অবস্থান করা। 'look down upon' অর্থ ঘৃণা করা।
+---
+ID 102427 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: I took a map with me, as I didn’t want to ___ my way on the journey.
+  A. loose
+  B. lose
+  C. lost
+  D. loss
+STORED ANSWER: lose
+EXPLANATION: উপরিউক্ত sentence টি infinitive হওয়ায় এর structure হবে to + base form of verb অর্থাৎ verb -এর present form -এর পূর্বে to infinitive গঠিত হয়। generally decide, refuse, plan hope, deserve, promise etc verb এর পর to + verb বা infinitive বসে।
+---
+ID 102428 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Every driver must be held ___ his own actions.
+  A. responsible for
+  B. responsible to
+  C. liable to
+  D. blamed for
+STORED ANSWER: responsible for
+EXPLANATION: অধস্তন ঊর্ধ্বতন কোনো কর্তৃপক্ষের নিকট কাজের জন্য দায়ী বা কোনো লোক অন্য কোনো লোকের কাছে কাজের জন্য দায়ী থাকলে সাধারণত 'responsible to' ব্যবহার করা হয়। যেমন- The Director is directly responsible to the president. অপরপক্ষে কোনো কাজের দায়ভার যখন যে কাজ করে তার ওপরই বর্তায়, তখন 'be held responsible for' ব্যবহৃত হয়। যেমন - Sumi is mentally ill and can't be held responsible for her actions. 'liable to' দ্বারা কোনো দায়-দায়িত্বকে বোঝায়।
+---
+ID 102429 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: ‘Through thick and thin’ means–
+  A. under all conditions
+  B. to make thick and thin
+  C. not clear in understanding
+  D. of great density
+STORED ANSWER: under all conditions
+EXPLANATION: 'Through thick and thin' - এর অর্থ in spite of all the difficulties বা যা কিছুই ঘটুক না কেন। এখানে Under all conditions বলতে ‘যে কোন অবস্থার মধ্যে বোঝায়’। সুতরাং এটাই সঠিক।
+---
+ID 102430 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: ‘Prior to’ means–
+  A. after
+  B. before
+  C. immediately
+  D. during the period of
+STORED ANSWER: before
+EXPLANATION: 'Prior to' -এর অর্থ হচ্ছে পূর্ববর্তী, পূর্বতন, পূর্বে, আগে ইত্যাদি।
+---
+ID 102431 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Nobody knocked him down; it was an–
+  A. incident
+  B. occurrence
+  C. accident
+  D. event
+STORED ANSWER: accident
+EXPLANATION: knock down→ আঘাতে কোন কিছুর বা কোন ব্যক্তি পড়ে যাওয়া। এখানে বাক্যটির অর্থ কেউ তাকে ফেলেনি। এটা একটা দুর্ঘটনা। সাধারণত ঘটনা বোঝাতে incident আর দুর্ঘটনা বা mishap বলতে accident ব্যবহৃত হয়।
+---
+ID 102512 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Dhaka is becoming one of the ____ cities in Asia.
+  A. more busy
+  B. busy
+  C. busiest
+  D. most busiest
+STORED ANSWER: busiest
+EXPLANATION: ২ এর অধিক ব্যক্তি বা বস্তুর দোষ-গুণের তারতম্য প্রকাশে superlative degree হয়। seperlative degree এর পূর্বে the বসে। Positive degree কে superlative degree করতে one of the ব্যবহৃত হয়। এরপর adjective এর superlative form বসে।
+---
+ID 102513 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: He had written the book before he-
+  A. retired
+  B. had retired
+  C. has retired
+  D. will be retired
+STORED ANSWER: retired
+EXPLANATION: Tense-এর ব্যবহার করে বাক্যটি সম্পূর্ণ করতে হবে। Before conjunction যুক্ত Past Perfect Tense-এর ব্যবহার হলো Before-এর পূর্বের বাক্য Past Perfect Tense হবে এবং Before-এর পরের অংশ Past Indefinite বা Simple Past Tense হবে।
+---
+ID 102514 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Rizvi requested Rini ____ telephone to attend the meeting.
+  A. over
+  B. through
+  C. with
+  D. by
+STORED ANSWER: over
+EXPLANATION: ওপরের বাক্যটিতে রিজভী রিনিকে টেলিফোনের মাধ্যমে মিটিংয়ে উপস্থিত থাকতে অনুরোধ করছে। কোনো কিছুর ব্যবহার যখন কোনো কিছুর মাধ্যমে বা উপায়ে সম্পন্ন হয় তখন 'Over' preposition ব্যবহৃত হয়। যেমন রেডিও, টেলিগ্রাফ, টেলিফোন ইত্যাদি।
+---
+ID 102515 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The word 'precedence' means-
+  A. example
+  B. priority
+  C. elderly
+  D. case
+STORED ANSWER: priority
+EXPLANATION: Precedence শব্দটি noun. এর অর্থ অগ্রাধিকার বা অগ্রগণ্যতা। যেমন Order of Precedence. এই অর্থে Priority সঠিক উত্তর। কেননা Priority শব্দটি দ্বারাও অগ্রগণ্য বা অগ্রাধিকার mean করে। আবার শব্দটি যদি Precedent হতো তাহলে example সঠিক উত্তর হতো। কারণ Precedent শব্দের অর্থ নজির, পূর্ব নিদর্শন, উদাহরণ, দৃষ্টান্ত ইত্যাদি। Elderly শব্দটি adjective, যার অর্থ বয়োজ্যেষ্ঠ, প্রৌঢ়, প্রবীণ ইত্যাদি। ‘case’ noun টির দু ধরনের অর্থ আছে ১. ঘটনা, ব্যাপার ইত্যাদি এবং ২. বাক্স, খাপ, আবরণ ইত্যাদি।
+---
+ID 102516 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The prices of rice are -
+  A. raising
+  B. risen
+  C. rising
+  D. raised
+STORED ANSWER: rising
+EXPLANATION: Rise অর্থ ঘুম থেকে ওঠা, জেগে ওঠা, বৃদ্ধি পাওয়া। এর Past ও Past Participle Form যথাক্রমে rose, risen. Raise দ্বারা কোনো কিছুকে ওঠানো বোঝায়। এর Past Form ও Past Participle Form হবে raised. ‘Rise’ verb টির Present Participle হবে rising. উপর্যুক্ত বাক্যটিতে rice-এর মূল্য বৃদ্ধি একটি চলমান প্রক্রিয়া অর্থাৎ Continuous Process. অতএব বাক্যটিতে ‘rise’ verb-এর Continuous Tense হবে। অর্থাৎ ing যোগ হয়ে হবে rising.
+---
+ID 102517 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: 'To get along with' means-
+  A. to adjust
+  B. to accompany
+  C. to interest
+  D. to walk
+STORED ANSWER: to adjust
+EXPLANATION: Get along with একটি Phrasal verb, যার অর্থ good relationship with someone. আবার Deal with বা handle অর্থেও get along with ব্যবহার হয়ে থাকে। যেমন How are you getting along with the training course. To adjust অর্থ কোনো কিছুর সাথে নিজেকে খাপ খাওয়ানো, good relationship না থাকলে তার সাথে নিজেকে খাপ খাওয়ানো যায় না। To accompany অর্থ কারো সঙ্গী/সহগামী হওয়া। To interest বলতে কোনো কিছুতে আগ্রহ, অনুরাগ, আকর্ষণ, আসক্তি, স্পৃহা ইত্যাদি বোঝায়। To walk অর্থ হাঁটা, চলাফেরা করা ইত্যাদি।
+---
+ID 102518 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: 'If winter comes, can spring be far behind?' These lines were written by-
+  A. Keats
+  B. Frost
+  C. Eliot
+  D. Shelley
+STORED ANSWER: Shelley
+EXPLANATION: Percy Bysshe Shelley (1792-1822) ছিলেন ইংল্যান্ডের বিখ্যাত কবি। তার বিখ্যাত রচনাগুলোর মধ্যে রয়েছে ‘Queen Mab: A Philosophical Poem’, ‘The Revolt of Islam’, ‘Prometheus’. তার বিখ্যাত উক্তি “If winter cames, can spring be far behind?” নেয়া হয়েছে ‘Ode to The West Wind’ কবিতা থেকে। উল্লেখ্য, লাইনটি কবিতার শেষ লাইন। ইংরেজি সাহিত্যে Great Romantic Poet হলেন John Keats (1795-1821)। তাকে বলা হয় ‘Poet of Beauty’. Robert Lee Frost (1874-1963) আমেরিকার একজন বিখ্যাত কবি ও নাট্যকার। Thomas Stearns Eliot (1888-1965) ছিলেন ইংল্যান্ডের বিখ্যাত কবি। তার বিখ্যাত গ্রন্হ ‘The Waste Land’.
+---
+ID 102519 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The verb of the word 'short' is -
+  A. enshort
+  B. shorten
+  C. shorted
+  D. shorting
+STORED ANSWER: shorten
+EXPLANATION: Short শব্দটি adjective. এর verb form ‘shorten’ (সংক্ষিপ্ত করা), adverb ‘shortly’ (সংক্ষিপ্তভাবে), noun 'shortness' (সংক্ষেপ)।
+---
+ID 102520 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: 'Light' is to 'dark' as 'cold' is to-
+  A. hot
+  B. heat
+  C. cool
+  D. winter
+STORED ANSWER: hot
+EXPLANATION: Light এর বিপরীত শব্দ dark. তেমনি cold এর বিপরীত শব্দ hot.
+---
+ID 102521 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Many prefer donating money ___ distributing clothes.
+  A. than
+  B. but
+  C. to
+  D. without
+STORED ANSWER: to
+EXPLANATION: Prefer to একটি Prepositional verb-এর অর্থ অধিকতর পছন্দ করা, শ্রেয় মনে করা ইত্যাদি। উপর্যুক্ত বাক্যটির অর্থ হলো অনেকে বস্ত্র সামগ্রীর চেয়ে টাকা দান করাকে অধিকতর পছন্দ বা শ্রেয় মনে করে। সুতরাং এক্ষেত্রে ‘Prefer’ verb-এর সাথে preposition ‘to’ বসবে।
+---
+ID 102522 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Julia has been ill ____ three months.
+  A. since
+  B. about
+  C. in
+  D. for
+STORED ANSWER: for
+EXPLANATION: Preposition ‘for’ সাধারণত word বা phrases-এর পূর্বে ‘period of time’ বোঝাতে ব্যবহার হয়ে থাকে। যেমন For three months. এটি simple present tense ছাড়া অন্য যে কেনো tense-এর সাথে ব্যবহার হতে পারে। অন্যদিকে ‘since’ prepositionটি ‘Point of time’ নির্দেশ করে এমন word বা phrases-এর পূর্বে বসে। যেমন-since monday. এটি সাধারণত present perfect tense- এর ক্ষেত্রে ব্যবহার হয়। তবে past perfect tense-এর ক্ষেত্রেও এটি ব্যবহৃত হয়।
+---
+ID 102523 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: We were waiting for the bus. The underlined part is-
+  A. a noun phrase
+  B. an infinitive phrase
+  C. a prepositional phrase
+  D. a verb phrase
+STORED ANSWER: a noun phrase
+EXPLANATION: Noun phrase এমন একটি group of words, যা বাক্যে ব্যবহৃত হয়ে noun-এর কাজ করে। যেমনWe enjoy playing cricket. Infinitive phrase-এ head word হিসেবে থাকে একটি infinitive অর্থাৎ to + verb. যেমন To read newspaper is good habit. এরূপ phrase noun, modifier বা verb-এর complement হিসেবে ব্যবহৃত হয়। Preposition + noun phrase মিলে prepositional phrase গঠিত হয়। যেসব Prepositional phrase-এর প্রথমে এবং শেষে Preposition থাকে সেগুলো sentence-এ Preposition-এর কাজ করে। যেমন in case of. Prepositional phrase কেবল গঠনের দিক থেকে prepositional কিন্তু এরা sentence-এ adjective বা adverb-এর কাজ করে। verb phrase হলো lexical বা মূল verb এবং auxiliary verb-এর সমন্বয়ে গঠিত phrase, যার head word হলো মূল verb. যেমন I
+---
+ID 102524 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The word 'disinterested' means-
+  A. lack of interest
+  B. indifferent
+  C. callous
+  D. neutral
+STORED ANSWER: neutral
+EXPLANATION: Lack of interest দ্বারা বোঝায় কোনো কিছুতে উৎসাহ বোধের অভাব। Indifferent শব্দের অর্থ উদাসীনতা, অনীহা, বিতৃষ্ণা, বৈরাগ্য ইত্যাদি। Callous শব্দের অর্থ- নির্বোধ কঠিন, নির্মম, উদাসীন, অসাড় ইত্যাদি। Neutral শব্দের অর্থ কোনো পক্ষকেই সমর্থন করে না এমন, নিরপেক্ষ। Disinterested শব্দের অর্থ নিরপেক্ষ। অর্থাৎ neutral-এর সমার্থক। তবে Disinterest হলে সঠিক উত্তর হতো Lack of interest. অতএব সঠিক উত্তর neutral.
+---
+ID 102525 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Who did write first engligh dictionary?
+  A. Boswell
+  B. Ben Jonson
+  C. Samuel Johnson
+  D. Milton
+STORED ANSWER: Samuel Johnson
+EXPLANATION: James Boswell (1740-1795) ছিলেন স্কটল্যান্ডের একজন আইনজীবী ও লেখক। তিনি Samuel Johnson -এর Biography লেখার কারণে বিখ্যাত। Ben Jonson (1572-1637) ছিলেন ইংলিশ রেনেসাঁর নাট্যকার, কবি ও অভিনেতা। Samuel Johnson (1709-1784) ছিলেন ইংলিশ লেখক। তিনি ১৭৫৫ সালে প্রথম 'Dictionary of the English Language' নামে একটি Dictionary প্রকাশ করেন। এটা ছিল তার নয় বছর সাধনার ফল। এজন্য তাকে 'Father of the English Dictionary' বলা হয়। John Milton (1608-1674) ছিলেন একজন বিখ্যাত ইংরেজ মহাকাব্য রচয়িতা। তার বিখ্যাত মহাকাব্য হলো 'Paradise Lost', 'Paradise Regained'।
+---
+ID 102526 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: New programs will be ____ next week in Bangladesh Television.
+  A. telecast
+  B. published
+  C. telecasted
+  D. broadecasted
+STORED ANSWER: telecast
+EXPLANATION: Verb হিসেবে telecast সাধারণত passive sense-এ ব্যবহার হয়ে থাকে। উল্লিখিত বাক্যটিও রয়েছে passive sense-এ। এর অর্থ কোনো কিছু টেলিভিশনে সম্প্রচার করা। published অর্থ কোনো কিছু প্রকাশ করা। যেমন বই, পত্রিকা ইত্যাদি। telecasted শব্দটির প্রয়োগ ভুল। কারণ telecast-এর passive use-এ ও telecast ব্যবহার হয়।
+---
+ID 102527 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The word 'electorate' means-
+  A. election office
+  B. a body of voters
+  C. many elections
+  D. candidates
+STORED ANSWER: a body of voters
+EXPLANATION: Electorate শব্দটি noun, যার অর্থ নির্বাচকমণ্ডলী। Election office সাধারণত election সংশ্লিষ্ট কার্যক্রম পরিচালনা করে। A body of voters বলতে বোঝায় নির্বাচকমণ্ডলী, যারা voter-দের দ্বারা নির্বাচিত। অনেকগুলো election বোঝাতে many elections ব্যবহৃত হয়। Candidate বলতে প্রার্থী বোঝায়। Candidate শব্দটি নির্বাচনের ক্ষেত্রে, পরীক্ষার ক্ষেত্রে ব্যবহৃত হতে পারে। তবে সাধারণত candidate দ্বারা নির্বাচনের প্রার্থী বোঝানো হয়ে থাকে।
+---
+ID 102528 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: 'Animal Farm' was written by-
+  A. Geogre Orwell
+  B. Stevenson
+  C. Swift
+  D. Mark Twain
+STORED ANSWER: Geogre Orwell
+EXPLANATION: Eric Arthur Blair (1903-1950)-এর pen name ছিল George Orwell. তিনি ভারতের বর্তমান বিহারে জন্মগ্রহণ করেছিলেন। পরে তিনি ব্রিটিশ নাগরিকত্ব লাভ করেন। তার উল্লেখযোগ্য অবদান হলো 'Animal Farm' (1945) ও 'Nineteen Eighty-Four' (1949) নামের দুটি উপন্যাস।
+---
+ID 102529 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: There is no alternative ____ training.
+  A. to
+  B. for
+  C. than
+  D. of
+STORED ANSWER: to
+EXPLANATION: Appropriate preposition অনুযায়ী alternative nounটি সব সময় 'to' preposition অনুসরণ করে। এর অর্থ বিকল্প।
+---
+ID 102530 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Which sentence is correct?
+  A. This is an unique case
+  B. This is a unique case
+  C. This is a very unique case
+  D. This is the most unique case
+STORED ANSWER: This is a unique case
+EXPLANATION: সাধারণত noun-এর প্রথম অক্ষর a, e, i, o, u হলে বা vowel-এর মতো উচ্চারণ হলে তার আগে article 'an' বসে। যেমন He is an MA. কিন্তু noun-এর প্রথম অক্ষর vowel থাকা সত্ত্বেও তার উচ্চারণ যদি ew (ইউ)-এর মতো হয় (যেমন unique, university) তবে ঐ noun-এর আগে a বসে।
+---
+ID 102531 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: I cannot _____ to pay such high prices.
+  A. able
+  B. but
+  C. try
+  D. afford
+STORED ANSWER: afford
+EXPLANATION: 'Able' adjective-এর দুই ধরনের অর্থ আছে। ১. কোনো কিছু করতে সমর্থ/সক্ষম। ২. বিচক্ষণ, যোগ্য, দক্ষ, সামর্থ্য। 'But' adv রূপে ব্যবহৃত হলে অর্থ দাঁড়ায় শুধু, কেবল, মাত্র ইত্যাদি। যেমন- You cnn't but request. 'Try' verb টির অর্থ চেষ্টা করা। 'Afford' verbটির অর্থ (সময় বা অর্থ ব্যয়ের) সামর্থ্য থাকা। যেমন We cann't afford such a luxury life. প্রশ্নের বাক্যটিতেও high price-এর সাথে ক্রয়ের/অর্থ ব্যায়ের সামর্থ্য বোঝায়। সুতরাং সঠিক উত্তর afford.
+---
+ID 102574 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Julius Caesar was the ruler of Rome about-
+  A. 1000 years ago
+  B. 1500 years ago
+  C. 2000 years ago
+  D. 3000 years ago
+STORED ANSWER: 2000 years ago
+EXPLANATION: জুলিয়াস সিজার ছিলেন বিখ্যাত রোমান সম্রাট, দুর্ধর্ষ সেনানায়ক ও লেখক। খ্রিস্টপূর্ব ১০০ অব্দে তিনি রোমের সাবুরা নামক স্থানে জন্মগ্রহণ করেন। তিনি খ্রিস্টপূর্ব ৪৯ অব্দ থেকে ৪৪ অব্দ পর্যন্ত রোমান একনায়ক ছিলেন। খ্রিস্টপূর্ব ৪৪ অব্দের ১৫ মার্চ ক্ষমতা ও সম্পদের লোভে তার প্রিয়জনেরাই তাকে হত্যা করে।
+---
+ID 102579 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: He ____ consciousness as a result of his head hitting the car's deshboard.
+  A. failed
+  B. broke
+  C. lost
+  D. passed
+STORED ANSWER: lost
+EXPLANATION: ইংরেজি বাক্যের গঠন অনুযায়ী subject-এর পরে verb বসে। কিন্তু verb-এর অর্থ বাক্যের সাথে সামঞ্জস্যপূর্ণ কিনা তাও দেখতে হবে। Failed অর্থ অকৃতকার্য হওয়া বা ব্যর্থ হওয়া। Broke অর্থ ভেঙে গেল। Lost অর্থ হারানো বা হারিয়ে ফেল, মৃত্যু হওয়া। Accident-এর ফলে কোনো কিছুর সাথে মানুষ ধাক্কা খেলে সাধারণত জ্ঞান হারিয়ে ফেলে বা মৃত্যু হয়। Passed অর্থ অতিক্রম করে যাওয়া, অগ্রসর হওয়া।
+---
+ID 102580 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Only after I ____ home, did I remember my doctor's appointment.
+  A. going
+  B. go
+  C. went
+  D. gone
+STORED ANSWER: went
+EXPLANATION: Complex Sentence-এর নিয়ম অনুযায়ী একটি clause যে tense-এ থাকবে পরবর্তী clauseও সেই tense অনুযায়ী হবে। প্রশ্নে উল্লিখিত বাক্যটির 'did I remember my doctor's' clauseটি simple past form-এ আছে। সুতরাং পরের clause টির verbও simple past form হবে। সুতরাং নিয়ম অনুযায়ী সঠিক উত্তর (গ) went।
+---
+ID 102581 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: When they had their first child, they put ____ a large sum for his education.
+  A. aside
+  B. beside
+  C. outside
+  D. under
+STORED ANSWER: aside
+EXPLANATION: Put aside একটি phrasal verb, যার অর্থ সরিয়ে রাখা বা সঞ্চয় করা। Beside শব্দের অর্থ পাশে। Outside অর্থ বহির্দেশ বা বাইরের অংশ। Under শব্দের অর্থ নিচে বা অধীনে। প্রশ্নে উল্লিখিত বাক্যের অর্থ অনুযায়ী aside উত্তরটি সঠিক। কারণ বাক্যটির অর্থ হলো ‘যখন তাদের প্রথম সন্তান জন্ম নিল তখন তারা সন্তানের ভবিষ্যৎ শিক্ষার জন্য আয়ের একটি বড় অংশ সঞ্চয় করত’।
+---
+ID 102612 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: I have not heard from him -
+  A. long since
+  B. for a long time
+  C. since long
+  D. for long
+STORED ANSWER: for a long time
+EXPLANATION: সাধারণত Positive sentence এ ‘for a long time’ ব্যবহার করা হয় এবং Negative sentence এ ‘for long’ ব্যবহার করা হয়। কিন্তু কখনো কখনো ‘for a long time’ ও Negative sentence এ ব্যবহার করা যায়। অর্থাৎ ‘for a long time’ ও ‘for long’ দুটোই সঠিক হিসেবে বিবেচনা করা যায়। তবে এক্ষেত্রে ‘for a long time’ ও ‘for long’ এর মধ্যে সুক্ষ্ম পার্থক্য পরিলক্ষিত হয়। এ পার্থক্য অনুযায়ী ‘for ‍a long time’ দ্বারা সময়ের ব্যপ্তি বেশি প্রকাশ পায়। সুতরাং এ যুক্তি অনুযায়ী ‘for a long time’ ই সঠিক। [ সূত্র: Oxford Advanced Learner’s Dictionary]
+---
+ID 102613 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Honey is _____ sweet.
+  A. very
+  B. too much
+  C. much too
+  D. excessive
+STORED ANSWER: very
+EXPLANATION: Very ও too much বাক্যে উভয়টির প্রয়োগ পরিলক্ষিত হয়। বহুল প্রচলন এর কথা very সঠিক। Much too এর একীভূত ব্যবহার নেই। Excessive হল adjective যার অর্থ অত্যধিক যা sentence এর context এর সাথে সামঞ্জস্য নয়।
+---
+ID 102614 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Your conduct admits ____ no excuse.
+  A. to
+  B. for
+  C. of
+  D. at
+STORED ANSWER: of
+EXPLANATION: এটি একটি preposition এর ব্যবহার। ‘Admit to’ অর্থ স্বীকার করা বা স্বীকারোক্তি দেয়া। এ জাতীয় কোনো অর্থ মূল sentence দ্বারা প্রকাশ পায় না। তাই আমরা to ব্যবহার করতে পারি না। ‘Admit of’ অর্থ হলো ‘অবকাশ থাকা’। তাই আমরা যদি ‘of’ ব্যবহার করি, তাহলে Sentence টি যথার্থ অর্থ প্রকাশ করে। Sentence এর অর্থ দাঁড়ায় ‘তোমার আচরণে অজুহাত/কৈফিয়তের অবকাশ নেই।’ এবং admit-এর সঙ্গে ‘for’ এবং ‘at’ ব্যবহার করা যায় না। তাহলে (গ)-ই সঠিক answer.
+---
+ID 102615 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: He had a ____ headache.
+  A. strong
+  B. acute
+  C. serious
+  D. bad
+STORED ANSWER: bad
+EXPLANATION: এটি একটি ‘collocation’ সমস্যা। সংক্ষেপে collocation হলো ভাষার শব্দ চয়নের যথার্থতা ও এক শব্দের সাথে অন্য শব্দের মানানসই ব্যবস্থা। এ কারণেই আমরা ইচ্ছেমতো একটি শব্দের পাশে আরেকটি শব্দ ব্যবহার করতে পারি না। যেমন: ‘weather permitting’ এর পরিবর্তে ‘weather allowing’ বললে ভুল হবে, যদিও allow এবং permit এর অর্থ প্রায় এক। কারণ এটা ভাষার internal melody কে নষ্ট করে। ঠিক এভাবে headache এর সাথে ‘bad’ adjective-ই বেশি খাপ খায় এবং natural মনে হয়। ‘strong’ ও ‘serious’ natural হয় না। সুতরাং option (ঘ)-ই সঠিক answer.
+---
+ID 102616 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: I shall no ____ the examination this year.
+  A. give
+  B. appear at
+  C. sit
+  D. go for
+STORED ANSWER: appear at
+EXPLANATION: পরীক্ষায় অংশগ্রহণ করার ক্ষেত্রে Appear at বসে।
+---
+ID 102617 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: They travelled to Savar-
+  A. on foot
+  B. by walking
+  C. on their feet
+  D. by foot
+STORED ANSWER: on foot
+EXPLANATION: On foot হলো একটি phrase যার অর্থ হলো ‘পায়ে হেঁটে’। এ অর্থে ‘on foot’ ছাড়া অন্য কোনো expression ব্যবহার করা যাবে না।
+---
+ID 102618 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: He said that he ____ be unable to come.
+  A. will
+  B. shall
+  C. should
+  D. would
+STORED ANSWER: would
+EXPLANATION: এটি sequence tense জনিত সমস্যা। Reporting verb past tense এ থাকলে Indirect speech এর Reported অংশকেও একইভাবে Past tense এ পরিবর্তন করতে হবে। এখানে shall/will কে tense এর পরিবর্তনের আওতায় কর্তানুসারে would করা হয়েছে।
+---
+ID 102619 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Neither Rini nor Simi ____ qualified for the job.
+  A. are
+  B. is
+  C. were
+  D. had
+STORED ANSWER: is
+EXPLANATION: দুটোর ‘কোনটাই না’ এমন বোঝাতে neither .... nor বসে। এক্ষেত্রে verb বসবে ২য় subject অনুসারে।
+---
+ID 102620 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: He said that he ____ the previous day.
+  A. has come
+  B. had come
+  C. came
+  D. arrived
+STORED ANSWER: had come
+EXPLANATION: Reported speech present perfect, past perfect হয়েছে। Simple past, past perfect এ পরিণত হয়েছে। এ জন্য has come পরিবর্তিত হয়ে had come হয়েছে।
+---
+ID 102621 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: He watched the boat ____ down the river.
+  A. to float
+  B. floating
+  C. was floating
+  D. had floated
+STORED ANSWER: floating
+EXPLANATION: কোনো simple sentence এ দুটি main verb ব্যবহার করা যায় না। তাই একটি verb এর সাথে ing যোগ করতে হয় অথবা verb-টির পূর্বে to বসাতে হয়। উল্লেখ্য, উদ্দেশ্য বোঝাতে verbটির পূর্বে to বসাতে হয়। অর্থাৎ infinitive ব্যবহার করা হয়। উপরিউক্ত sentence এ কোনো উদ্দেশ্য বোঝায় না। এছাড়া ‘watch’ verb এর পর ‘to’ ব্যবহার করা হয় না। এরূপ আরো কিছু verb হলো make, let, see প্রভৃতি। to float ভুল, floating ঠিক। কারণ এখানে verb এর সাথে ing যোগ করা হয়েছে।
+---
+ID 102622 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: 'Sky' is to 'bird' as 'water' is to-
+  A. feather
+  B. fish
+  C. boat
+  D. lotus
+STORED ANSWER: fish
+EXPLANATION: Sky এ যেমন bird, water এ তেমন fish বিচরণ করে।
+---
+ID 102623 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: 'Good' is to 'bad' as 'white' is to-
+  A. dark
+  B. black
+  C. grey
+  D. ebony
+STORED ANSWER: black
+EXPLANATION: এটিও একটি Analogy. এখানে Good (ভালো) এর বিপরীত শব্দ bad (খারাপ)। ঠিক তেমনিভাবে ‘white’ (সাদা) এর বিপরীত শব্দ ‘black’ (কালো)। তাহলে, option black-ই সঠিক।
+---
+ID 102624 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: 'Botany' is to 'plants' as 'Zoology' is to-
+  A. flowers
+  B. trees
+  C. dear
+  D. animals
+STORED ANSWER: animals
+EXPLANATION: Botany (উদ্ভিদবিদ্যা) plants (উদ্ভিদ) নিয়ে আলোচনা করে। তদ্রূপ, Zoology (প্রাণিবিদ্যা) animals বা প্রাণিদের নিয়ে আলোচনা করে। তাহলে option animals ঠিক।
+---
+ID 102625 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The bad news struck him like a bolt from the-
+  A. sky
+  B. heavens
+  C. firmament
+  D. blue
+STORED ANSWER: blue
+EXPLANATION: ‘Bolt from the blue’ একটা idiom, যার অর্থ বিনা মেঘে বজ্রপাত। প্রদত্ত Sentence এর অর্থ হচ্ছে দুঃসংবাদটি (bad news) তাকে বিনা মেঘে বজ্রপাতের মতোই আঘাত (Struck) করলো।
+---
+ID 102626 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: When one is 'pragmatic' he is being-
+  A. wasteful
+  B. productive
+  C. practical
+  D. fussy
+STORED ANSWER: practical
+EXPLANATION: Pragmatic- ব্যবহারিক; wasteful- অপচয় ঘটায় এমন productive- উৎপাদন শীল, practical- ব্যবহারিক, fussy- অস্থির/অতিব্যস্ত।
+---
+ID 102627 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: "Into the ____ of death rode the six hundred".
+  A. city
+  B. tunnel
+  C. road
+  D. valley
+STORED ANSWER: valley
+EXPLANATION: এটি ইংরেজ কবি Alfred Tennyson এর ‘The Charge of the Light Brigade’ কবিতার দুটি লাইন।
+---
+ID 102628 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: "To be or not to be, that is the ____."
+  A. meaning
+  B. question
+  C. answer
+  D. issue
+STORED ANSWER: question
+EXPLANATION: এই quotation টি ইংরেজ নাট্যকার William Shakespeare এর Hamlet নাটকের অন্তর্গত। এটি Hamlet এর একটি বিখ্যাত Soliloquy. Soliloquy হচ্ছে মঞ্চে কথা বলার জন্য অভিনেতার একটি dramatic technique।
+---
+ID 102629 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: "I have a ____ that one day this nation will live out the true meaning of its creed that all men are created equal."
+  A. desire
+  B. hope
+  C. dream
+  D. wish
+STORED ANSWER: dream
+EXPLANATION: উক্তিটি মার্কিন যুক্তরাষ্ট্রের কৃষ্ণাঙ্গদের অধিকার আদায়ের আন্দোলনের নেতা মার্টিন লুথার কিং এর। তিনি ২৮ আগস্ট ১৯৬৩ সালে ওয়াশিংটন ডিসির লিংকন মেমোরিয়ালে ২ লাখ ৫০ হাজার লোকের সামনে দাঁড়িয়ে বক্তৃতা প্রদানকালে এ উক্তিটি করেন। যেহেতু এটি একটি উক্তি, অতএব এখানে Option (গ) dream-কেই আমাদের ব্যবহার করতে হবে। Question এর ক্ষেত্রে শব্দ change করার কোনো অবকাশ নেই।
+---
+ID 102630 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Who wrote the two famous novels, 'David Copperfield' and 'The Tale of two Cities'?
+  A. Thomas Hardy
+  B. Jane Austen
+  C. George Eliot
+  D. Charles Dickens
+STORED ANSWER: Charles Dickens
+EXPLANATION: এ বিখ্যাত উপন্যাসদ্বয় Charles Dickens-এর লেখা। তার লেখা মোট উপন্যাস ২১টি। এর মধ্যে উল্লেখযোগ্য ‘Oliver Twist’ এবং ‘Great Expectations’. Thomas Hardy ছিলেন ইংরেজি সাহিত্যের অন্যতম উপন্যাসিক। তার সেরা উপন্যাস Tess of the d'Urbervilles. Jane Austen ছিলেন একজন মহিলা Writer; তার অন্যতম উপন্যাস Pride and Prejudice. George Eliot এর অন্যতম উপন্যাস Silas Marner.
+---
+ID 102631 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Who wrote the plays, 'The Tempest' and 'The Mid Summer Night's Dream?
+  A. Ben Johnson
+  B. Christopher Marlowe
+  C. John Dryden
+  D. William Shakespeare
+STORED ANSWER: William Shakespeare
+EXPLANATION: উল্লিখিত নাটকদ্বয় (Plays) William Shakespeare এর লেখা। তার অন্যান্য নাটকের মধ্যে রয়েছে The Comedy of Errors, Twelfth Night, As You Like It, Hamlet, Julius Caesar, King Lear, Macbeth, Othelo, Romeo and Juliet, The Merchant of Venice.
+---
+ID 102712 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: In each of the following questions, out of the given alternatives, choose the one that best expresses the meaning of the given word:– IMPROVEMENT
+  A. Promotion
+  B. Advancement
+  C. Betterment
+  D. Preference
+STORED ANSWER: Betterment
+EXPLANATION: Improvement- উৎকর্ষ বা উৎকর্ষ সাধন; Promotion- পদোন্নতি; Advancement- পদোন্নতি, উন্নতি, Better-ment- উৎকর্ষ বা উৎকর্ষ সাধন; Preference- অগ্রাধিকার।
+---
+ID 102713 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: AMICABLE
+  A. Interesting
+  B. Loving
+  C. Affectionate
+  D. Friendly
+STORED ANSWER: Friendly
+EXPLANATION: Amicable- শান্তিপ্রবণ, বন্ধুত্বপূর্ণ, Interesting- আকর্ষণীয়, চিত্তাকর্ষক; Loving- প্রীতিপূর্ণ, স্নেহশীল; Affectionate- স্নেহময়, মমতাময়; Friendly- বন্ধুত্বপূর্ণ, বন্ধুসুলভ।
+---
+ID 102714 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: In each of the following questions, choose the word opposite in meaning to the given word:– LIABILITY
+  A. Treasure
+  B. Debt
+  C. Assets
+  D. Property
+STORED ANSWER: Assets
+EXPLANATION: Liability- দায়; Treasure- অত্যন্ত মূল্যবান সম্পদ; Debt- ঋণ, দেনা; Assets- সম্পদ, Property- সম্পত্তি, বিত্ত। এখানে Liability এর opposite বা বিপরীত হচ্ছে Assets।
+---
+ID 102715 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: HATE
+  A. Admire
+  B. Abhor
+  C. Concern
+  D. Loathe
+STORED ANSWER: Admire
+EXPLANATION: Hate- ঘৃণা করা; Admire- প্রশংসা করা; Abhor - ঘৃণা করা, Concern- উদ্বেগ; Loathe- অপছন্দ করা। এখানে স্পষ্টতই Hate এর Opposite বা বিপরীত হলো Admire।
+---
+ID 102716 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: In each of the following questions, out of the four alternatives, choose the one which can be substituted for the given words/sentence:− A song embodying religious and sacred emotions–
+  A. Lyric
+  B. Ode
+  C. Hymn
+  D. Ballad
+STORED ANSWER: Hymn
+EXPLANATION: Lyric হচ্ছে গীতিকবিতা, অর্থাৎ a short poem of songlike quality। Ode হচ্ছে গাঁথা-কবিতা অর্থাৎ a poem written to a person or thing। যেমন: John Keats রচিত Ode to a Nightingale। Hymn হচ্ছে ঈশ্বর বন্দনা, অর্থাৎ a song of praise or thanksgiving to God or a deity। অন্যদিকে Ballad is a kind of short narrative poem. অর্থানুযায়ী Hymn Correct answer.
+---
+ID 102717 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Time after twilight and before night–
+  A. Evening
+  B. Dawn
+  C. Dusk
+  D. Eclipse
+STORED ANSWER: Dusk
+EXPLANATION: Twilight (গোধূলি) এর পরবর্তী কিন্তু night (রাত্রি) এর পূর্ববর্তী সময় বা time কে Dusk বা সন্ধ্যার প্রাক্কাল বলে। Dawn- প্রভাত কাল Eclipse- গ্রহণ বা রাহু গ্রাস।
+---
+ID 102718 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Fill in the blanks in the following sentences by selecting the most appropriate alternative from among the four choices given:– Parliamentary democracy demands discipline and –– to the rules.
+  A. adherence
+  B. respectful
+  C. knowledge
+  D. awareness
+STORED ANSWER: adherence
+EXPLANATION: Adherence- আনুগত্য; respectful- শ্রদ্ধাশীল; knowledge- জ্ঞান; awareness- সচেতনতা। knowledge এবং aware-ness এর পর preposition ‘of’ বসে। কিন্তু শূন্যস্থানের পরে আছে to। প্রশ্নে and এর পূর্বে আছে discipline, যা noun। respectful হচ্ছে adjective। তাই এটি উত্তর হবে না। ad-herence সঙ্গতিপূর্ণ বিধায়। তাই adherence সঠিক উত্তর।
+---
+ID 102719 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Reason is the highest faculty ____ on human by their creator.
+  A. entrusted
+  B. endowed
+  C. bestowed
+  D. conferred
+STORED ANSWER: bestowed
+EXPLANATION: Entrust- বিশ্বাস স্থাপন করা; endow- টাকা বা সম্পত্তি দান করা; bestow - প্রদান করা; confer- খেতাব বা উপাধি প্রদান করা।
+---
+ID 102720 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Rishan walks as if he _____ lame.
+  A. is
+  B. had been
+  C. has
+  D. were
+STORED ANSWER: were
+EXPLANATION: As if বা though এর পরের clauseটি সর্বদা past tense এ হয়, as if এর পূর্বে present indefinite tense থাকলে past indefinite বসবে এবং সর্বদাই এর plural form- এ বসবে।
+---
+ID 102721 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: One of the four sentences given in each question is grammatically wrong. That alternative is your answer:–
+  A. Neither you nor I am in a sound position.
+  B. Laziness is detrimental for success.
+  C. He begged the favour of my granting him leave.
+  D. Your action is not in conformity with the law.
+STORED ANSWER: Laziness is detrimental for success.
+EXPLANATION: Detrimental এরপর preposition ‘to’ হয়। বাক্যটির সঠিক রূপ হবে Laziness is detrimental to success.
+---
+ID 102722 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Which sentence is incorrect?
+  A. He has no desire for fame.
+  B. I intend going to Rajshahi.
+  C. He is too miserly to part with his money.
+  D. He has invited me for dinner.
+STORED ANSWER: I intend going to Rajshahi.
+EXPLANATION: Intend এরপর gerund (verb + ing) দেওয়া আছে। অথচ intend এরপর infinitive অর্থাৎ to + verb এর base বসে। বাক্যটির correct form হবে I intend to go to Rajshahi.
+---
+ID 102723 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Each of the following idioms is followed by some alternative. Choose the one which best expresses its meaning:- To keep one's head—
+  A. to save oneself
+  B. to be self respectful
+  C. to keep calm
+  D. None of these
+STORED ANSWER: to keep calm
+EXPLANATION: Keep one’s head- মাথা ঠাণ্ডা রাখা অর্থাৎ keep calm.
+---
+ID 102724 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: To put the cart before the horse –
+  A. to offer a person what he cannot eat
+  B. to force a person to do something
+  C. to raise obstacle
+  D. to reverse the natural order of things
+STORED ANSWER: to reverse the natural order of things
+EXPLANATION: Put the cart before the horse– কোনো জিনিসের স্বাভাবিক ক্রমকে পাল্টে দেয়া (reverse the natural order of things).
+---
+ID 102725 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: To read between the lines–
+  A. to concentrate
+  B. to suspect
+  C. to read carefully
+  D. to grasp the hidden meaning
+STORED ANSWER: to grasp the hidden meaning
+EXPLANATION: To read between the lines- অব্যক্ত অর্থ আবিষ্কার করা [to grasp (উপলব্ধি করা) the hidden meaning.]
+---
+ID 102726 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: In each of the following questions, a sentence has been given in Active (or Passive) voice. Out of the four alternatives suggested, select the one which best expresses the same sentence in Passive (or Active) voice:- I know him.
+  A. He is known by me.
+  B. He was known to me.
+  C. He has been known by me.
+  D. He is known to me.
+STORED ANSWER: He is known to me.
+EXPLANATION: Know এর পরে to বসে।
+---
+ID 102727 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: A lion may be helped even by a little mouse.
+  A. A little mouse may even help a lion.
+  B. Even a little mouse may help a lion.
+  C. A little mouse can even help a lion.
+  D. Even a little mouse ought to help a lion.
+STORED ANSWER: Even a little mouse may help a lion.
+EXPLANATION: প্রদত্ত বাক্যটি passive voice এ আছে। Passive বাক্যে may be + V3 থাকে, active বাক্যে may + V1 বসে। pas-sive বাক্যে ‘even’ a little mouse এর পাশে বসায় Active বাক্যেও ‘even’ শব্দটি ‘a little mouse’ এর পাশে বসবে।
+---
+ID 102728 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the correctly spelt word :-
+  A. Liesure
+  B. Leisure
+  C. Leasure
+  D. Lesiure
+STORED ANSWER: Leisure
+EXPLANATION: Correct spelling হবে Leisure.
+---
+ID 102730 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Of the four alternatives given under each sentence, find the one that best fits into the blank space:- The horror movie scared them out of their—
+  A. wits
+  B. seats
+  C. lives
+  D. funds
+STORED ANSWER: wits
+EXPLANATION: Out of one's wits একটি idiom, যার অর্থ অত্যন্ত বিচলিত।
+---
+ID 102731 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The people who carry a coffin at a funeral are called –
+  A. undertakers
+  B. supporters
+  C. pallbearers
+  D. mourners
+STORED ANSWER: pallbearers
+EXPLANATION: যারা coffin বা শবাধার বহন (carry) করে তাদেরকে বলা হয় pallbearers. অর্থাৎ The people who carry a coffin at a funeral are called pallbearers।
+---
+ID 102812 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Sporadic-
+  A. Consistent
+  B. Uniform
+  C. Frequent
+  D. Scattered
+STORED ANSWER: Scattered
+EXPLANATION: Sporadic- বিক্ষিপ্ত; Consistent- সঙ্গতিপূর্ণ; Uniform- একরূপ; সমরূপ; Frequent- পৌনঃপুনিক; Scattered- বিক্ষিপ্ত। এখানে Scattered, sporadic এর অর্থ প্রকাশ করে।
+---
+ID 102813 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Omnipotent–
+  A. Feeble
+  B. Supreme
+  C. Impotent
+  D. Vulnerable
+STORED ANSWER: Supreme
+EXPLANATION: Omnipotent- সর্বশক্তিমান; feeble- দুর্বল; supreme- সর্বোচ্চ; পরম; impotent- অক্ষম; অসমর্থ; vulnerable- অরক্ষিত। এখানে Supreme, Omnipotent এর অর্থ প্রকাশ করে।
+---
+ID 102814 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Repeal –
+  A. Abolish
+  B. Enact
+  C. Annul
+  D. Nullify
+STORED ANSWER: Enact
+EXPLANATION: Repeal- বাতিল করা; Abolish- লোপ করা; Enact- আইনে পরিণত করা; Annul- বাতিল করা; Nullify বাতিল করা। এখানে repeal এর opposite হচ্ছে enact. অন্য word গুলো হচ্ছে synonyms.
+---
+ID 102815 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Equity –
+  A. Uprightness
+  B. Justice
+  C. Integrity
+  D. Bias
+STORED ANSWER: Bias
+EXPLANATION: Equity- ন্যায়পরায়ণতা; Uprightness- অকপটতা; Justice- ন্যায়পরায়ণতা; Integrity- সাধুতা; Bias পক্ষপাত। এখানে Bias হচ্ছে equity এর Opposite.
+---
+ID 102816 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: A formal composition or speech expressing high praise of somebody –
+  A. elegy
+  B. eulogy
+  C. caricature
+  D. exaggeration
+STORED ANSWER: eulogy
+EXPLANATION: • Elegy- শোকগাথা অর্থাৎ a poem or song that express-es sadness for somebody who has died. • Eulogy- উচ্চ প্রশংসাসমৃদ্ধ রচনা অর্থাৎ a formal composition of speech expressing high praise of somebody. • Caricature- ব্যঙ্গচিত্র অর্থাৎ a funny drawing or pic-ture of somebody that exaggerated some of their features. • Exaggeration- অতিরঞ্জন।
+---
+ID 102817 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The word ‘Shrug’ indicating doubt or indifference is associated with –
+  A. shoulders
+  B. head
+  C. forehead
+  D. eyebrows
+STORED ANSWER: shoulders
+EXPLANATION: Shrug- কাঁধ ঝাঁকানো অর্থাৎ To raise the shoulders es-pecially as a gesture of doubt, disdain, or indiffer-ence. So shrug is associated with shoulders.
+---
+ID 102818 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: He is quite ____ in dealing with people.
+  A. unsubtle
+  B. imprudent
+  C. diplomatic
+  D. impolite
+STORED ANSWER: diplomatic
+EXPLANATION: Unsubtle - অসূক্ষ্মদর্শী; অসুবেদী; imprudent - অবিচক্ষণ; diplomatic - কুশলী, impolite - অভদ্র; অমার্জিত। এখানে diplomatic ছাড়া অন্য word গুলো negative. তাছাড়া diplomatic এর অর্থই এখানে অধিক সঙ্গতিপূর্ণ।
+---
+ID 102819 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The suffered much ____ tornado had hit their village.
+  A. until
+  B. since
+  C. as if
+  D. let alone
+STORED ANSWER: since
+EXPLANATION: Since এর পূর্বে past indefinite tense হলে since এর পরে past perfect tense হয়। Until ও let alone এখানে সঙ্গতিপূর্ণ নয়। As if unreal past প্রকাশে ব্যবহৃত হয়।
+---
+ID 102820 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the Wrong sentence?
+  A. The land is belonged to an old lady.
+  B. They parted from one another suddenly.
+  C. The leader expressed himself forcibly.
+  D. Mother bought me an icecream.
+STORED ANSWER: The land is belonged to an old lady.
+EXPLANATION: The land is belonged to an old lady বাক্যটি ভুল আছে, কারণ Belong Passive Voice এ ব্যবহৃত হয় না। বাক্যটি সঠিক রূপ হবে The land belongs to an old lady.
+---
+ID 102822 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the correctly spelt word:
+  A. Volantory
+  B. Volantary
+  C. Voluntary
+  D. Voluntory
+STORED ANSWER: Voluntary
+EXPLANATION: এখানে correct spelling হচ্ছে Voluntary (স্বেচ্ছাপ্রণোদিত)।
+---
+ID 102825 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: While living in poverty, the poet had to ____ a great deal of sufferings.
+  A. see through
+  B. put up with
+  C. pass by
+  D. fall back
+STORED ANSWER: put up with
+EXPLANATION: See-through- চালাকি ধরে ফেলা; put up with সহ্য করা; pass by- উপেক্ষা করা; Fall back- পশ্চাদপসরণ করা; পিছু হটা। দারিদ্র্যের মধ্যে বসবাস করলে অনেক ভোগান্তি (sufferings) সহ্য করতে (put up with) হয়।
+---
+ID 102826 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Wordsworth introduced the readers ____ a new kind of poetry.
+  A. with
+  B. at
+  C. to
+  D. by
+STORED ANSWER: to
+EXPLANATION: Introduce somebody to something– কাউকে কোনো কিছুর সাথে পরিচিত করানো। আর ব্যক্তির সঙ্গে হলে with হত।
+---
+ID 102827 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: ____ his earlier study, the professor's new study indicates a general warning trend in global weather.
+  A. In contrast of
+  B. In contrast to
+  C. In contrast by
+  D. In contrast as
+STORED ANSWER: In contrast to
+EXPLANATION: In contrast to একটি prepositional phrase. এর অর্থ বিপরীত।
+---
+ID 102828 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Only those who are not serious to their success work by ___ and starts.
+  A. long odds
+  B. against time
+  C. every inch
+  D. fits
+STORED ANSWER: fits
+EXPLANATION: By fits and starts- অনিয়মিতভাবে, irregularly; at ir-regular intervals. এটি একটি Idiom। তাই শূন্যস্থানে fits বসবে। [LLM] প্রকৃত পরীক্ষার চতুর্থ অপশন ছিল ‘fits’ (kgc #55 ও biddabari ৩১তম—উত্তর fits); উৎস HTML-এ অপশনটি ‘d’ হয়ে গিয়েছিল, সংশোধন করে D বসানো হয়েছে।
+---
+ID 102829 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: ‘One day women will have what has so long been denied them ____ leisure, money and room to themselves’.
+  A. Space
+  B. Liberty
+  C. Office
+  D. Capacity
+STORED ANSWER: Liberty
+EXPLANATION: প্রশ্নটি Virginia Woolf এর একটি উক্তি। এখানে Liberty অর্থে room ব্যবহৃত হয়েছে।
+---
+ID 102830 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Crafty men condemn studies, simple men admire them and wise men use them.
+  A. Denounce
+  B. Laud
+  C. Compliment
+  D. Acclaim
+STORED ANSWER: Denounce
+EXPLANATION: Condemn- নিন্দা করা; Denounce- নিন্দা করা; Laud- প্রশংসা করা; Compliment- প্রশংসা করা; Acclaim- স্বাগত জানানো। এখানে Denounce, condemn এর synonym এবং অন্য word গুলো antonym.
+---
+ID 102831 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: To end in smoke –
+  A. To create fire
+  B. To go through suffering
+  C. To come to nothing
+  D. To see fire
+STORED ANSWER: To come to nothing
+EXPLANATION: End in smoke– ব্যর্থতায় পর্যবসিত হওয়া অর্থাৎ Come to nothing.
+---
+ID 102912 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the correct synonym for – ‘Extempore’
+  A. Planned
+  B. Improvise
+  C. Impromptu
+  D. Immediate
+STORED ANSWER: Impromptu
+EXPLANATION: Extempore- পূর্বপ্রস্তুতিহীন; উপস্থিত। Planned- পরিকল্পিত; Improvise- তাৎক্ষণিক ভাবে উদ্ভাবন বা প্রস্তুত করা; Impromptu - প্রত্যুৎপন্ন; পূর্বপ্রস্তুতিহীন; Immediate- তাৎক্ষণিক। এখানে extempore এর synonym হলো Impromptu. Improvise অর্থের দিক দিয়ে সমার্থক হলেও parts of speech হিসেবে ভিন্ন।
+---
+ID 102913 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the correct synonym for ‘Menacing’.
+  A. Encouraging
+  B. Alarming
+  C. Promising
+  D. Auspicious
+STORED ANSWER: Alarming
+EXPLANATION: Menacing অর্থ- ভীতিকর। Encouraging অর্থ- উৎসাহ ব্যঞ্জক; Alarming অর্থ- ভীতিকর; Promising অর্থ- সম্ভাবনাময়; Auspicious অর্থ- শুভ; অনুকূল। এখানে menacing ও alarming সমার্থক শব্দ।
+---
+ID 102914 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the correct antonym for ‘Oblige’.
+  A. Bind
+  B. Require
+  C. Bother
+  D. Censure
+STORED ANSWER: Bother
+EXPLANATION: Oblige অর্থ- বাধ্য করা; অনুগ্রহ করা। Bind অর্থ- বাঁধা; Require অর্থ- প্রয়োজন হওয়া; Bother অর্থ- বিরক্ত বা জ্বালাতন করা; Censure অর্থ- সমালোচনা করা। এখানে oblige এর antonym হলো bother।
+---
+ID 102915 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the correct antonym for ‘Cynical’.
+  A. Pessimistic
+  B. Gullible
+  C. Equivocal
+  D. Liberal
+STORED ANSWER: Gullible
+EXPLANATION: Cynical- নৈরাশ্যবাদী; অবিশ্বাসী। Pessimistic- হতাশাপ্রবণ; Gullible- অতিবিশ্বাসপ্রবণ; Equivocal- দ্ব্যর্থবোধক; Liberal- বদান্য; উদার। এখানে cynical এর antonym হলো gullible.
+---
+ID 102916 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Select the alternative which best expresses the meaning of the given sentence: “We were no more surprised than Rahman.”
+  A. We were less surprised than Rahman.
+  B. We were all surprised.
+  C. Rahman was less surprised than us.
+  D. We were as surprised as Rahman.
+STORED ANSWER: We were as surprised as Rahman.
+EXPLANATION: We were no more surprised than Rahman. অর্থ- আমরা রহমানের চেয়ে বেশি বিস্মিত ছিলাম না। যার অর্থ হলো We were as surprised as (not more than) Rahman. (আমরা রহমানের মতো বিস্মিত ছিলাম)। সুতরাং, অর্থ বিবেচনায় (ঘ) অপশনটিই সঠিক।
+---
+ID 102917 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: “Not once has our neighbour invited us into his house.”
+  A. Our neighbour has invited us into his house not once but many times.
+  B. Our neighbour has never invited us into his house.
+  C. Occasionally our neighbour has invited us into his house
+  D. Our neighbour has not always invited us into his house.
+STORED ANSWER: Our neighbour has never invited us into his house.
+EXPLANATION: Negative adverb (যেমন not once) দ্বারা বাক্য শুরু হলে inversion হয় অর্থাৎ verb + subject হয়। Not once থাকায় বাক্যটির অর্থ negative হবে।
+---
+ID 102918 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose a suitable word/phrase to fill in the blanks of the given sentences: Travellers ___ their reservation well in advance if they want to visit the St. Martins island.
+  A. had better to get
+  B. had to better get
+  C. had better get
+  D. had better got
+STORED ANSWER: had better get
+EXPLANATION: Had better এর পর verb এর base form বসে। যেমন: You had better hurry now.
+---
+ID 102919 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: After food has been dried or canned __ for later consumption.
+  A. it should be stored
+  B. that it should be stored
+  C. should be stored
+  D. which should be stored
+STORED ANSWER: it should be stored
+EXPLANATION: বাক্যটি After দিয়ে শুরু হওয়ায় পরববর্তী clause টি independent হবে। অর্থাৎ Sub + verb থাকবে।
+---
+ID 102920 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the word/phrase that best retains the meaning of the underlined word/phrase in the given sentences : Despite being a brilliant scientist, he does not seem to get his ideas across.
+  A. make his ideas understood
+  B. get his ideas down pat
+  C. summarise his ideas
+  D. put together his ideas
+STORED ANSWER: make his ideas understood
+EXPLANATION: Get something across to somebody অর্থ- কাউকে কিছু বোঝাতে পারা অর্থাৎ make something understood.
+---
+ID 102921 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: What may be considered courteous in one culture may be arrogant in another.
+  A. flimsy
+  B. coarse
+  C. gracious
+  D. friendly
+STORED ANSWER: gracious
+EXPLANATION: Courteous- ভদ্র; মার্জিত। Flimsy- হালকা ও পাতলা বা ফিনফিনে; Coarse অর্থ- মোটা; অমার্জিত; Gracious- ভদ্র; সৌজন্যময়; Friendly- বন্ধুসুলভ। এখানে courteous ও gracious সমার্থক শব্দ।
+---
+ID 102922 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Identify the incorrect word/phrase indicated by (ক), (খ), (গ) or (ঘ) in the following sentences: "Every" (ক) man or woman "should" (খ) vote "for" (গ) the candidate of "their" (ঘ) choice.
+  A. Every
+  B. should vote
+  C. for
+  D. their
+STORED ANSWER: their
+EXPLANATION: Every + singular noun subject হলে তার পরবর্তী pronoun টিও singular হবে। Their হলে plural, তাই এখানে singular pronoun ‘his/her’ হবে।
+---
+ID 102923 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Identify the incorrect word/phrase indicated by (ক), (খ), (গ) or (ঘ) in the following sentences: A doctor may be able "to diagnose" (ক) a problem "perfect" (খ), but he may not be able to find a drug "to which" (গ) the patient "will respond" (ঘ).
+  A. to diagnose
+  B. perfect
+  C. to which
+  D. will respond.
+STORED ANSWER: perfect
+EXPLANATION: Verb কে modify করে adverb এবং verb এর পরে adverb বসে। যেমন: He speaks fluently. ‘Diagnose’ transitive verb (সকর্মক ক্রিয়া)। তাই Diagnose + object + adverb বসবে। Perfect এর adverb হলো perfectly.
+---
+ID 102924 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Identify the incorrect word/phrase indicated by (ক), (খ), (গ) or (ঘ) in the following sentences: According to experts a good way "to" (ক) "improve" (খ) listening skills is "by" (গ) "watch" (ঘ) television, specially news and documentaries.
+  A. to
+  B. improve
+  C. by
+  D. watch
+STORED ANSWER: watch
+EXPLANATION: By এর পর gerund বসে। অর্থাৎ by + verb + ing. তাই watch এর পরিবর্তে watching হবে।
+---
+ID 102925 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the pair of words that expresses a relationship similar to that of the given pair : Words : writer
+  A. Laws : policeman
+  B. Butter : baker
+  C. Chalk : black board
+  D. Joy : emotion
+STORED ANSWER: Butter : baker
+EXPLANATION: Writer (লেখক) কাজ করে words (শব্দ) নিয়ে এবং Baker (রুটি প্রস্তুতকারক) কাজ করে butter (মাখন) নিয়ে।
+---
+ID 102926 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Patron : support
+  A. Spouse : divorce
+  B. Artist : imitation
+  C. Counselor : advice
+  D. Restaurant : customer
+STORED ANSWER: Counselor : advice
+EXPLANATION: Patron (পৃষ্ঠপোষক) support (সমর্থন) দেয় এবং Counselor (উপদেষ্টা) advice (উপদেশ) দেয়।
+---
+ID 102927 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Heart : human
+  A. Wall : brick
+  B. Hand : child
+  C. Kitchen : house
+  D. Engine : car
+STORED ANSWER: Engine : car
+EXPLANATION: Human (মানুষ) কে সচল রাখে heart (হৃৎপিণ্ড) এবং Car (গাড়ি) কে সচল রাখে engine (ইঞ্জিন)।
+---
+ID 102928 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the meaning of the given expressions : “No news is good news”.
+  A. Choose the meaning of the given expressions :
+  B. It is likely to have bad news.
+  C. It is likely that nothing bad has happened.
+  D. It is unlikely that nothing bad has happened.
+STORED ANSWER: It is likely that nothing bad has happened.
+EXPLANATION: No news is good news. একটি প্রবাদ, যার অর্থ - কোনো খবর না থাকাটাই সুখবর। অর্থাৎ It is likely that nothing bad has happened. (সম্ভবত খারাপ কিছু ঘটেনি)।
+---
+ID 102929 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: A bird in hand is worth two in the bush.
+  A. Take what you have got readily available rather than expecting better in the future.
+  B. The seen is better than the unseen.
+  C. Promises are better than actuals.
+  D. It is no good beating about the bush.
+STORED ANSWER: Take what you have got readily available rather than expecting better in the future.
+EXPLANATION: A bird in hand is worth two in the bush. একটি প্রবাদ, যার অর্থ- অনিশ্চিত অনেক প্রত্যাশার চেয়ে হাতে পাওয়া কম জিনিসও ভালো। তাই সঠিক উত্তর (ক)।
+---
+ID 102930 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The sentence 'Who would have thought Shylock was so unkind' expresses–.
+  A. hyperbole
+  B. interrogation
+  C. command
+  D. wonder
+STORED ANSWER: wonder
+EXPLANATION: Who would have thought Shylock was so unkind? অর্থ- কে ভেবেছিল যে Shylock এতো নির্দয় হবে? যা wonder বা বিস্ময় প্রকাশ করে।
+---

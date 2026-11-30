@@ -68,7 +68,7 @@ export async function getEcosystemInventory(
       select: { id: true, nameBn: true },
       orderBy: { sortOrder: "asc" },
     }),
-    prisma.question.groupBy({ by: ["subjectId", "path"], _count: { _all: true } }),
+    prisma.question.groupBy({ by: ["subjectId", "path"], _count: { _all: true }, where: { active: true } }),
   ]);
 
   const rows: SubjectQuestionRow[] = countRows.map((r) => ({

@@ -81,6 +81,9 @@ function buildPracticeWhere(
 
   // Always scope by ecosystem to avoid cross-ecosystem collisions (same subject names)
   conditions.push({ ecosystemId });
+  // Soft-deactivated rows are retained for history but are not part of any
+  // practice-eligible pool or count.
+  conditions.push({ active: true });
 
   // Filter by subject name if provided
   // We search both nameBn and nameEn; the caller may have already resolved subjectId,

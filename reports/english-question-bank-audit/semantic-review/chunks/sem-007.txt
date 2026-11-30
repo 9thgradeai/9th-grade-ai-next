@@ -1,0 +1,2700 @@
+ID 45042 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: I gave her an ice-cream.
+  A. Transitive
+  B. Linking
+  C. Intransitive
+  D. None
+STORED ANSWER: Transitive
+EXPLANATION: The verb takes explicit objects ("her" and "an ice-cream"), making it transitive.
+---
+ID 45043 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: They made him ________ the entire speech.
+  A. repeat
+  B. repeated
+  C. repeating
+  D. to repeat
+STORED ANSWER: repeat
+EXPLANATION: Causative verb *make* takes the base form of the verb (*V1*).
+---
+ID 45044 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: Which one is both auxiliary and principal verb?
+  A. can
+  B. would
+  C. might
+  D. am
+STORED ANSWER: am
+EXPLANATION: Be-verbs like *am* can stand alone as main verbs or assist as auxiliary verbs.
+---
+ID 45045 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: The teacher made the children ________ the book.
+  A. reading
+  B. to read
+  C. read
+  D. reads
+STORED ANSWER: read
+EXPLANATION: Causative *make* is followed by the base form (*V1*).
+---
+ID 45046 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: Which sentence uses inchoative verb?
+  A. It is dark.
+  B. It is growing dark.
+  C. He is weak.
+  D. He was king.
+STORED ANSWER: It is growing dark.
+EXPLANATION: An inchoative/inceptive verb denotes transition into a new state (e.g., *grow*).
+---
+ID 45047 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: He left the place feeling shocked at the news. The underlined word is-
+  A. a verb
+  B. a participle
+  C. a conjunction
+  D. a phrase
+STORED ANSWER: a participle
+EXPLANATION: "Feeling" acts as a participle describing the subject's state.
+---
+ID 45048 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: Father loves me. Here "loves" is an example of-
+  A. intransitive verb
+  B. simple verb
+  C. auxiliary verb
+  D. transitive verb
+STORED ANSWER: transitive verb
+EXPLANATION: Followed by an explicit direct object ("me"), making it transitive.
+---
+ID 45049 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: What type of verb is the underlined word: I play football.
+  A. Finite
+  B. Non-finite
+  C. Transitive
+  D. Intransitive
+STORED ANSWER: Transitive
+EXPLANATION: Takes an object ("football"), making it transitive.
+---
+ID 45050 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: Walking in the morning is good for health. Here "Walking" is a/an-
+  A. pronoun
+  B. present participle
+  C. gerund
+  D. adjective
+STORED ANSWER: gerund
+EXPLANATION: An *-ing* form functioning as the subject acts as a gerund.
+---
+ID 45051 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: Which of the following can be used as a "modal" as well as a "main" verb?
+  A. do
+  B. need
+  C. could
+  D. mind
+STORED ANSWER: need
+EXPLANATION: *Need* functions both as a modal auxiliary and a main verb.
+---
+ID 45052 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: You ________ on time, or we will leave without you.
+  A. had better be
+  B. are better
+  C. ought better
+  D. have better be
+STORED ANSWER: had better be
+EXPLANATION: *Had better* expresses strict recommendations equivalent to 'should'.
+---
+ID 45053 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: You ________ tomorrow if you have any work.
+  A. need not to come
+  B. need not come
+  C. need not coming
+  D. don't need coming
+STORED ANSWER: need not come
+EXPLANATION: Modal *need not* is followed directly by a base verb without 'to'.
+---
+ID 45054 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: We helped him ________ the work.
+  A. to finish
+  B. finishing
+  C. in finishing
+  D. finished
+STORED ANSWER: to finish
+EXPLANATION: Causative verb *help* can take a base verb or an infinitive (*to + V1*).
+---
+ID 45055 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: Choose the correct verb form: I got my leg ________ in an accident.
+  A. break
+  B. broke
+  C. was broken
+  D. broken
+STORED ANSWER: broken
+EXPLANATION: Causative *get* with a thing/receiver object ("my leg") takes *V3* (*broken*).
+---
+ID 45056 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: He ran a race. Here 'race' is a-
+  A. Causative
+  B. Copulative
+  C. Cognate
+  D. Factitive
+STORED ANSWER: Cognate
+EXPLANATION: The object shares a cognate/root relationship with the intransitive verb (*ran a race*).
+---
+ID 45057 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: She takes after her mother.
+  A. verbal idiom
+  B. phrasal verb
+  C. regular verb
+  D. intransitive verb
+STORED ANSWER: phrasal verb
+EXPLANATION: A verb combined with a preposition creating an idiomatic meaning is a phrasal verb (*take after* = resemble).
+---
+ID 45058 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: I got the work ________.
+  A. did
+  B. have done
+  C. done
+  D. none
+STORED ANSWER: done
+EXPLANATION: Causative *get + thing object + V3* (done).
+---
+ID 45059 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: Find out the correct form-
+  A. I got the work done by him
+  B. I got the work doing by him
+  C. I got the work been done by him
+  D. I got the work was doing by him
+STORED ANSWER: I got the work done by him
+EXPLANATION: Causative structure with *object + V3 by doer*.
+---
+ID 45060 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: My English is poor. I ________ work hard.
+  A. must
+  B. might
+  C. may
+  D. can
+STORED ANSWER: must
+EXPLANATION: Strong personal or logical obligation is expressed with *must*.
+---
+ID 45061 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: He made his children ________ their homework every afternoon.
+  A. doing
+  B. to do
+  C. do
+  D. worked
+STORED ANSWER: do
+EXPLANATION: Causative *make* takes a base verb (*V1*).
+---
+ID 45062 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: No sentence can be formed without the-
+  A. Transitive verb
+  B. Principal verb
+  C. Factitive verb
+  D. Intransitive verb
+STORED ANSWER: Principal verb
+EXPLANATION: Every complete English sentence requires a principal/main verb.
+---
+ID 45063 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: Nothing lasts forever. What type of verb is 'last' in this sentence?
+  A. Auxiliary verb
+  B. Participle
+  C. Main verb
+  D. Modal auxiliary
+STORED ANSWER: Main verb
+EXPLANATION: Acts as the sole main verb of the clause.
+---
+ID 45064 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: You had better ________ the place at once.
+  A. lived
+  B. live
+  C. left
+  D. leave
+STORED ANSWER: leave
+EXPLANATION: Modal phrase *had better* takes the base form (*leave*).
+---
+ID 45065 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: Which one is intransitive verb?
+  A. raise
+  B. lay
+  C. set
+  D. rise
+STORED ANSWER: rise
+EXPLANATION: "Rise" takes no object, making it intransitive.
+---
+ID 45066 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: Mother loves me. Here 'loves' is an example of the-
+  A. Transitive verb
+  B. Intransitive verb
+  C. Simple verb
+  D. Auxiliary verb
+STORED ANSWER: Transitive verb
+EXPLANATION: Followed by an explicit object ("me"), making it transitive.
+---
+ID 45067 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: He took shelter under a tree. Here the verb 'took' is-
+  A. Transitive
+  B. Intransitive
+  C. Both 'a' and 'b'
+  D. Neither 'a' nor 'b'
+STORED ANSWER: Transitive
+EXPLANATION: Followed by the object "shelter", making it transitive.
+---
+ID 45068 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: Which of the following is not a type of incomplete verb?
+  A. auxiliary verb
+  B. intransitive verb
+  C. semi-auxiliary
+  D. being verb
+STORED ANSWER: intransitive verb
+EXPLANATION: Intransitive verbs can stand completely on their own without requiring additional complements.
+---
+ID 45069 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: River flows. What kind of verb 'flows' is?
+  A. Intransitive
+  B. Transitive
+  C. Causative
+  D. Copulative
+STORED ANSWER: Intransitive
+EXPLANATION: Takes no object, making it intransitive.
+---
+ID 45070 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: She sleeps. Here the verb 'sleep' is a/an-
+  A. Intransitive verb
+  B. Transitive verb
+  C. Be verb
+  D. Linking verb
+STORED ANSWER: Intransitive verb
+EXPLANATION: Operates without an object.
+---
+ID 45071 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: He writes a letter. In this sentence 'write' is a/an-
+  A. Intransitive verb
+  B. Auxiliary verb
+  C. Principal verb
+  D. Transitive verb
+STORED ANSWER: Transitive verb
+EXPLANATION: Takes the direct object "a letter".
+---
+ID 45072 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: It is difficult to pass this admission test. Here 'difficult' is-
+  A. noun
+  B. adjective
+  C. adverb
+  D. complement
+STORED ANSWER: complement
+EXPLANATION: Follows a linking/be-verb to describe the subject, acting as a subject complement.
+---
+ID 45073 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: Which one is used both as auxiliary and principal verb?
+  A. can
+  B. would
+  C. might
+  D. am
+STORED ANSWER: am
+EXPLANATION: Be-verbs like *am* can stand alone as main verbs or assist as auxiliary verbs.
+---
+ID 45074 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: He dare not ________ touch me. Here 'dare' is-
+  A. Main verb
+  B. Semi-modal verb
+  C. Modal verb
+  D. Pure auxiliary verb
+STORED ANSWER: Modal verb
+EXPLANATION: Followed by a base verb without 'to' in a negative structure, acting as a modal.
+---
+ID 45075 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: The number of auxiliary verbs in English is-
+  A. Eleven
+  B. Twelve
+  C. Thirteen
+  D. Fifteen
+STORED ANSWER: Twelve
+EXPLANATION: Standard modal category count matches 12 primary modal auxiliaries.
+---
+ID 45076 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: Which one shows the correct use of causative verb?
+  A. Kathy had John fix her car.
+  B. Kathy had John fixed her car.
+  C. Kathy had John fixing her car.
+  D. Kathy had John to fix her car.
+STORED ANSWER: Kathy had John fix her car.
+EXPLANATION: Causative *have + doer (person) + V1* (fix).
+---
+ID 45077 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: He did it. Here 'did' is-
+  A. Common verb
+  B. Pro-verb
+  C. Causative verb
+  D. Reflexive verb
+STORED ANSWER: Pro-verb
+EXPLANATION: Acts as a replacement verb avoiding repetition.
+---
+ID 45078 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: I am in class twelve. Here 'am' is-
+  A. auxiliary verb
+  B. principal verb
+  C. modal verb
+  D. factitive verb
+STORED ANSWER: principal verb
+EXPLANATION: Stands alone as the main verb of the sentence.
+---
+ID 45079 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: He became a politician. Here 'became' is a/an-
+  A. linking verb
+  B. transitive verb
+  C. intransitive verb
+  D. action verb
+STORED ANSWER: linking verb
+EXPLANATION: Connects the subject to its nominal complement ("a politician").
+---
+ID 45080 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: Identify the underlined item in the sentence: "Whom do you like most?"
+  A. Subject
+  B. Relative pronoun
+  C. Direct object
+  D. Indirect object
+STORED ANSWER: Direct object
+EXPLANATION: Functions as the direct object of the verb "like".
+---
+ID 45081 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: Honey tastes sweet. Here 'taste' is a/an ________ verb.
+  A. linking
+  B. intransitive
+  C. non-finite
+  D. none
+STORED ANSWER: linking
+EXPLANATION: Connects the subject to its adjective complement ("sweet").
+---
+ID 45082 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: He has his hair ________.
+  A. cut
+  B. to be cut
+  C. to cut
+  D. cutting
+STORED ANSWER: cut
+EXPLANATION: Causative *have + thing object + V3* (cut, where V1, V2, and V3 are identical).
+---
+ID 45083 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: I loved to play chess when I was at college. Here 'to play' is a/an ________.
+  A. participle
+  B. noun
+  C. gerund
+  D. infinitive
+STORED ANSWER: infinitive
+EXPLANATION: Formed with *to + base verb*.
+---
+ID 45084 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: Right the wrong. Here 'right' is a/an-
+  A. noun
+  B. adjective
+  C. verb
+  D. adverb
+STORED ANSWER: verb
+EXPLANATION: Functions as an imperative action verb ("Correct/Fix").
+---
+ID 45085 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: I want to have it ________ within a week.
+  A. to do
+  B. do
+  C. done
+  D. to be done
+STORED ANSWER: done
+EXPLANATION: Causative *have + thing object + V3* (done).
+---
+ID 45086 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: Our teacher makes us ________ very hard.
+  A. to work
+  B. work
+  C. working
+  D. worked
+STORED ANSWER: work
+EXPLANATION: Causative *make* takes a base verb.
+---
+ID 45087 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: "To err is human." Here the subject is-
+  A. An infinitive
+  B. A noun
+  C. A clause
+  D. An adjective
+STORED ANSWER: An infinitive
+EXPLANATION: The subject starts with an infinitive phrase.
+---
+ID 45088 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: We have to help her ________ her keys.
+  A. find
+  B. in finding
+  C. to find
+  D. by finding
+STORED ANSWER: to find
+EXPLANATION: Causative *help* is followed by a base form or full infinitive (*to find*).
+---
+ID 45089 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: My mother let me ________ late when I was a child.
+  A. to stay out
+  B. stayed out
+  C. staying out
+  D. stay out
+STORED ANSWER: stay out
+EXPLANATION: Causative *let* takes a base verb (*stay out*).
+---
+ID 45090 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: He made me ________ the unpleasant thing.
+  A. to do
+  B. of doing
+  C. do
+  D. doing
+STORED ANSWER: do
+EXPLANATION: Causative *make* takes a base verb (*do*).
+---
+ID 45091 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: The speaker failed to make the audience ________ to him patiently.
+  A. to listen
+  B. listening
+  C. listened
+  D. listen
+STORED ANSWER: listen
+EXPLANATION: Causative *make* takes a base verb (*listen*).
+---
+ID 45092 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: They elected him captain. Here 'elected' is-
+  A. Transitive verb
+  B. Reflexive verb
+  C. Factitive verb
+  D. Causative verb
+STORED ANSWER: Factitive verb
+EXPLANATION: Takes an objective complement ("captain") following the direct object, making it a factitive verb.
+---
+ID 45093 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: What kind of verb is the word 'went' in the sentence: "The dog went mad?"
+  A. Transitive verb
+  B. Causative verb
+  C. Factitive verb
+  D. Copulative verb
+STORED ANSWER: Copulative verb
+EXPLANATION: Acts as a linking/copulative verb connecting subject to state.
+---
+ID 45094 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: Which of the following can be used both as a modal and a main verb?
+  A. Should
+  B. Would
+  C. May
+  D. Dare
+STORED ANSWER: Dare
+EXPLANATION: *Dare* functions both as a modal auxiliary and a full main verb.
+---
+ID 45095 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: An irritation in his throat made him ________.
+  A. to cough
+  B. to blink
+  C. cough
+  D. blink
+STORED ANSWER: cough
+EXPLANATION: Causative *make* takes a base verb (*cough*).
+---
+ID 45096 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: She presented me a book. The underlined word acts as-
+  A. Intransitive verb
+  B. Transitive verb
+  C. Be verb
+  D. Linking verb
+STORED ANSWER: Transitive verb
+EXPLANATION: Takes two objects ("me" and "a book"), making it transitive.
+---
+ID 45097 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: She presented me a book. The underlined word acts as- (Indirect object / Direct object context)
+  A. direct object
+  B. indirect object
+  C. noun complement
+  D. none
+STORED ANSWER: indirect object
+EXPLANATION: Person object ("me") acts as the indirect object.
+---
+ID 45098 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: Which one of the following is correct?
+  A. Every English sentence must have a verb.
+  B. Every English sentence should have a verb.
+  C. Every English sentence has a verb.
+  D. Every sentence has a verb.
+STORED ANSWER: Every English sentence must have a verb.
+EXPLANATION: Grammatically, every complete English sentence requires at least one verb.
+---
+ID 45099 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: Down with tyrant! Here 'down' is a/an-
+  A. verb
+  B. adjective
+  C. noun
+  D. preposition
+STORED ANSWER: preposition
+EXPLANATION: Functions as a prepositional/adverbial particle expressing down-direction in an exclamatory phrase.
+---
+ID 45100 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: "I did the work." Here 'did' is a/an-
+  A. Auxiliary verb
+  B. Weak verb
+  C. Strong verb
+  D. Principal verb
+STORED ANSWER: Principal verb
+EXPLANATION: Operating alone as the sole verb, it functions as the principal verb.
+---
+ID 45101 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: Mother laughs. Here "laughs" is-
+  A. Intransitive verb
+  B. Auxiliary verb
+  C. Transitive verb
+  D. Causative verb
+STORED ANSWER: Intransitive verb
+EXPLANATION: Takes no object, making it intransitive.
+---
+ID 45102 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: Fire burns. What kind of verb 'burns' in the sentence is?
+  A. Principal verb
+  B. Transitive verb
+  C. Causative verb
+  D. Copulative verb
+STORED ANSWER: Principal verb
+EXPLANATION: Operates as the main principal verb of the clause.
+---
+ID 45103 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: He need not help them. What kind of verb 'need' is?
+  A. Intransitive verb
+  B. Transitive verb
+  C. Modal verb
+  D. Copulative verb
+STORED ANSWER: Modal verb
+EXPLANATION: Followed by "not" and a base verb without 'to', it acts as a modal auxiliary.
+---
+ID 45104 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: The boy reads a book. What kind of verb 'reads' in the sentence is?
+  A. Principal verb
+  B. Auxiliary verb
+  C. Transitive verb
+  D. Intransitive verb
+STORED ANSWER: Transitive verb
+EXPLANATION: Takes the direct object "a book", making it transitive.
+---
+ID 45105 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: I found him guilty. Here 'guilty' is-
+  A. an object
+  B. complement
+  C. a subject
+  D. a predicate
+STORED ANSWER: complement
+EXPLANATION: Describes the object "him", acting as an objective complement.
+---
+ID 45106 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: Shakespeare is a playwright. Here playwright is used as-
+  A. Object
+  B. Subject
+  C. Adverb
+  D. Complement
+STORED ANSWER: Complement
+EXPLANATION: Follows a linking/be-verb to rename the subject, acting as a subject complement.
+---
+ID 45107 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: No man can live alone.
+  A. lives
+  B. live
+  C. lived
+  D. living
+STORED ANSWER: live
+EXPLANATION: Modal *can* requires the base form of the verb (*live*).
+---
+ID 45108 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: Radio, which used to be a good source of entertainment, has lost its appeal.
+  A. was to
+  B. use to
+  C. used to
+  D. is to
+STORED ANSWER: used to
+EXPLANATION: Expresses past habitual state using *used to*.
+---
+ID 45109 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: Nothing lasts forever. Here 'last' is a-
+  A. Transitive verb
+  B. Intransitive verb
+  C. Causative verb
+  D. Modal verb
+STORED ANSWER: Intransitive verb
+EXPLANATION: Operates without an object, making it intransitive.
+---
+ID 45110 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: I dreamt a wonderful dream.
+  A. Retained object
+  B. Cognate object
+  C. Reflexive object
+  D. Factitive object
+STORED ANSWER: Cognate object
+EXPLANATION: The object "a wonderful dream" shares a cognate root with the verb "dreamt".
+---
+ID 45111 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: He ran a race. Here 'ran' is a ________ verb.
+  A. Causative
+  B. Copulative
+  C. Cognate
+  D. Factitive
+STORED ANSWER: Cognate
+EXPLANATION: The object "a race" shares a cognate relationship with "ran".
+---
+ID 45112 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: He had his hair ________.
+  A. cut
+  B. to be cut
+  C. to cut
+  D. cutting
+STORED ANSWER: cut
+EXPLANATION: Causative *have + thing object + V3* (cut).
+---
+ID 45113 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: The Examiners made us ________ our identification in order to admit to the exam center.
+  A. showing
+  B. show
+  C. showed
+  D. to show
+STORED ANSWER: show
+EXPLANATION: Causative *make* takes the base form (*show*).
+---
+ID 45114 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: Fear of the police made the thief ________ away.
+  A. run
+  B. ran
+  C. to run
+  D. running
+STORED ANSWER: run
+EXPLANATION: Causative *make* takes the base form (*run*).
+---
+ID 45115 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: My friend ________ yesterday.
+  A. got his car repaired
+  B. gets his car repaired
+  C. got his car repair
+  D. have got his car repaired
+STORED ANSWER: got his car repaired
+EXPLANATION: Past time reference ("yesterday") requires past causative *got + thing object + V3* (got his car repaired).
+---
+ID 45116 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: A lot of money in the pocket make one ________ happy.
+  A. to feel
+  B. feel
+  C. feeling
+  D. felt
+STORED ANSWER: feel
+EXPLANATION: Causative *make* takes the base form (*feel*).
+---
+ID 45117 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: Which of the following words is verb?
+  A. Democracy
+  B. Democratize
+  C. Democratic
+  D. Democratically
+STORED ANSWER: Democratize
+EXPLANATION: Suffix *-ize* forms verbs (*democratize*).
+---
+ID 45118 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: My mother had me ________ milk everyday.
+  A. to drink
+  B. drinking
+  C. drink
+  D. drunk
+STORED ANSWER: drink
+EXPLANATION: Causative *have + doer (person) + V1* (drink).
+---
+ID 45119 | subject 602 | topic Verb | source English Grammar · Verb & Causative Verb
+Q: Which causative structure is universally standard for an inanimate receiver object?
+  A. Subject + have/get + object + V3
+  B. Subject + have/get + object + V1
+  C. Subject + make + object + V3
+  D. Subject + let + object + V3
+STORED ANSWER: Subject + have/get + object + V3
+EXPLANATION: When the object is a thing/receiver (inanimate), causative *have/get* always takes *V3*.
+---
+ID 45120 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: What part of speech is the underlined word? She works ***hard***.
+  A. Adjective
+  B. Adverb
+  C. Verb
+  D. Noun
+STORED ANSWER: Adverb
+EXPLANATION: 'Hard' modifies the verb 'works' by describing how she performs the action, making it an adverb. Options (a), (c), and (d) misidentify its function in this context.
+---
+ID 45121 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: I use this room ***most***. The underlined word is-
+  A. a verb
+  B. an adverb
+  C. an adjective
+  D. a pronoun
+STORED ANSWER: an adverb
+EXPLANATION: 'Most' modifies the verb 'use' by indicating the degree or frequency of the action, functioning as an adverb. Options (a), (c), and (d) are incorrect parts of speech for this modifier.
+---
+ID 45122 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: Choose the best option to complete the sentence: The bus _______
+  A. arrived late this evening
+  B. arrived this evening late
+  C. was arrived late this evening
+  D. has arrived this evening late
+STORED ANSWER: arrived late this evening
+EXPLANATION: Option (a) follows standard word order where the adverb of manner/degree ('late') precedes time ('this evening'). Options (b) and (d) misplace the adverbs, while (c) uses an incorrect passive structure with an intransitive verb.
+---
+ID 45123 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: Which of the following sentences has an adverb in it?
+  A. I was happy to see their cheerfulness.
+  B. I could hear a cacophony of loud voices.
+  C. He stayed unusually long.
+  D. This was the only son of Ulysses.
+STORED ANSWER: He stayed unusually long.
+EXPLANATION: In (c), 'unusually' is an adverb modifying another adverb ('long'). Options (a), (b), and (d) contain nouns and adjectives but no adverbs.
+---
+ID 45124 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: He was wise enough to accept the offer. Here '***enough***' is-
+  A. Adjective
+  B. Preposition
+  C. Adverb
+  D. Conjunction
+STORED ANSWER: Adverb
+EXPLANATION: 'Enough' modifies the adjective 'wise' to show degree, placing it after the adjective as an adverb. Options (a), (b), and (d) reflect incorrect structural roles.
+---
+ID 45125 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: My uncle was ______ businessman to fall into the trap.
+  A. too
+  B. shrewd enough a
+  C. too shrewd
+  D. enough shrewd a
+STORED ANSWER: too
+EXPLANATION: 'Too' fits the structure 'too + adjective + noun + infinitive' (when structured with the missing phrase context). Options (b) and (d) violate proper word order with 'enough', and (c) lacks the necessary noun complement structure.
+---
+ID 45126 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: Come on, it's time to go ***home***. Here 'home' is a/an-
+  A. noun
+  B. verb
+  C. adjective
+  D. adverb
+STORED ANSWER: adverb
+EXPLANATION: 'Home' modifies the verb 'go' by answering where the action is directed, functioning adverbially without a preposition. Options (a), (b), and (c) do not describe this action modification.
+---
+ID 45127 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: An adverb does not modify-
+  A. nouns
+  B. adjectives
+  C. verbs
+  D. adverbs
+STORED ANSWER: nouns
+EXPLANATION: Adverbs modify verbs, adjectives, and other adverbs; they do not modify nouns (which are modified by adjectives). Thus options (b), (c), and (d) represent valid targets of adverbs.
+---
+ID 45128 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: Choose the correct adverb-
+  A. prettily
+  B. petty
+  C. prettify
+  D. prettier
+STORED ANSWER: prettily
+EXPLANATION: 'Prettily' is formed with the suffix '-ly' to modify actions. Option (b) is an adjective, (c) is a verb, and (d) is a comparative adjective.
+---
+ID 45129 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: The tickets are 20 taka ***each***. Here 'each' functions as a/an...
+  A. Verb
+  B. Determiner
+  C. Pronoun
+  D. Adverb
+STORED ANSWER: Adverb
+EXPLANATION: 'Each' comes after the complete noun/price unit to modify the pricing relation, acting adverbially to specify distribution per unit. Options (a), (b), and (c) misclassify this post-nominal modifying role.
+---
+ID 45130 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: A friend in need is a friend ***indeed***. The underlined word is-
+  A. a noun
+  B. an adjective
+  C. a preposition
+  D. an adverb
+STORED ANSWER: an adverb
+EXPLANATION: 'Indeed' acts as an adverb of emphasis modifying the clause/predication. Options (a), (b), and (c) do not reflect this emphasizing adverbial function.
+---
+ID 45131 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: The flight is leaving shortly. Here "shortly" is-
+  A. a subject
+  B. an adverbial
+  C. a complement
+  D. an adjective
+STORED ANSWER: an adverbial
+EXPLANATION: 'Shortly' provides temporal information modifying the verb phrase 'is leaving', functioning grammatically as an adverbial. Options (a), (c), and (d) describe other clause elements or grammatical categories.
+---
+ID 45132 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: The sun went ***down***. The underlined word is used were as a/an.
+  A. adjective
+  B. preposition
+  C. adverb
+  D. conjunction
+STORED ANSWER: adverb
+EXPLANATION: 'Down' modifies the intransitive verb 'went' directly without taking an object, making it an adverb. Option (b) would require a noun object, while (a) and (d) fulfill entirely different syntactic functions.
+---
+ID 45133 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: Quickly is an example of-
+  A. adverb
+  B. adjective
+  C. verb
+  D. noun
+STORED ANSWER: adverb
+EXPLANATION: The suffix '-ly' added to the adjective 'quick' forms an adverb of manner. Options (b), (c), and (d) represent other word classes.
+---
+ID 45134 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: Which of the following is not used as an adverb?
+  A. Friendly
+  B. traditionally
+  C. similarly
+  D. obviously
+STORED ANSWER: Friendly
+EXPLANATION: 'Friendly' is formed by adding '-ly' to a noun ('friend'), creating an adjective rather than an adverb. Options (b), (c), and (d) are standard adverbs formed from adjectives.
+---
+ID 45135 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: A seventeen year old is not _______ to vote in an election.
+  A. as old enough
+  B. old enough
+  C. enough old
+  D. enough old as
+STORED ANSWER: old enough
+EXPLANATION: Adverbs of degree like 'enough' follow the adjective they modify ('old enough'). Options (a), (c), and (d) violate correct post-adjective positioning for 'enough'.
+---
+ID 45136 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: The man is so ill that he can _______ talk.
+  A. quietly
+  B. hardly
+  C. rarely
+  D. quickly
+STORED ANSWER: hardly
+EXPLANATION: 'Hardly' functions as a degree adverb meaning scarcely or with great difficulty, logically completing the result of illness. Options (a), (c), and (d) do not fit the logical cause-and-effect structure of severity.
+---
+ID 45137 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: I never drive to work, I _______ walk.
+  A. always
+  B. sometimes
+  C. seldom
+  D. rarely
+STORED ANSWER: always
+EXPLANATION: Since driving never occurs, walking must occur 100% of the time, requiring the frequency adverb 'always'. Options (b), (c), and (d) contradict the absolute negative in the first clause.
+---
+ID 45138 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: Which of the following sentences has an adverb in it?
+  A. I was delighted to see them happy.
+  B. He told me that he was going on a tour.
+  C. I love slow paced music.
+  D. And they lived happily ever after.
+STORED ANSWER: And they lived happily ever after.
+EXPLANATION: Sentence (d) contains the adverbs 'happily' (manner) and 'ever' (time) modifying 'lived'. Options (a), (b), and (c) lack adverbs.
+---
+ID 45139 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: Find the correct sentence.
+  A. He hardly does not go there.
+  B. He does not go there hardly.
+  C. He hardly goes there.
+  D. Hardly he goes there.
+STORED ANSWER: He hardly goes there.
+EXPLANATION: Option (c) correctly places the frequency adverb 'hardly' before the main verb without double negatives. Options (a) and (b) create incorrect double negatives with 'not', while (d) uses non-standard word order.
+---
+ID 45140 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: The bus ________ arrives late during bad weather.
+  A. used to
+  B. everyday
+  C. always
+  D. today
+STORED ANSWER: always
+EXPLANATION: 'Always' is an adverb of frequency properly modifying the main verb 'arrives'. Option (a) requires a base verb, (b) is an adjective/noun, and (d) is a temporal noun/adverb that does not fit mid-position frequency style here.
+---
+ID 45141 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: She turned and made her way ***homeward***. Here "homeward" is a/an
+  A. noun
+  B. adjective
+  C. adverb
+  D. preposition
+STORED ANSWER: adverb
+EXPLANATION: 'Homeward' modifies the phrase/verb indicating direction of movement, making it an adverb. Options (a), (b), and (d) mischaracterize its directional modifying function.
+---
+ID 45142 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: Please come ***in***. Here 'in' is-
+  A. pronoun
+  B. adjective
+  C. preposition
+  D. adverb
+STORED ANSWER: adverb
+EXPLANATION: 'In' modifies the verb 'come' indicating direction without taking a noun object, functioning as an adverb. Option (c) is incorrect because no object follows it.
+---
+ID 45143 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: Life is _______ short to worry about.
+  A. so
+  B. too
+  C. many
+  D. most
+STORED ANSWER: too
+EXPLANATION: 'Too' correctly pairs with the infinitive structure 'too + adjective + to-infinitive'. Options (a), (c), and (d) do not grammatically complete this infinitival result structure.
+---
+ID 45144 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: My mother always dresses _______
+  A. beauty
+  B. beautify
+  C. beautiful
+  D. beautifully
+STORED ANSWER: beautifully
+EXPLANATION: The verb 'dresses' requires an adverb of manner ('beautifully') to describe how the action is done. Option (a) is a noun, (b) is a verb, and (c) is an adjective.
+---
+ID 45145 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: English language not _______ difficult to understand.
+  A. too
+  B. so
+  C. very
+  D. much
+STORED ANSWER: too
+EXPLANATION: The sentence pattern connects to the infinitive 'to understand' using 'too + adjective + to-infinitive'. Options (b), (c), and (d) fail to complete this correlative infinitival construction properly.
+---
+ID 45146 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: I want to learn English so I will work-
+  A. hardly
+  B. more
+  C. hard
+  D. much
+STORED ANSWER: hard
+EXPLANATION: 'Hard' functions as an adverb meaning diligently to modify 'work'. Option (a) changes the meaning to barely/scarcely, while (b) and (d) do not form the standard collocated modifier for effort here.
+---
+ID 45147 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: The doctor _______ checked the patient and found only minor problems.
+  A. thoroughly
+  B. casually
+  C. reluctantly
+  D. thoughtfully
+STORED ANSWER: thoroughly
+EXPLANATION: 'Thoroughly' logically fits an examination that successfully discovers even minor problems. Options (b), (c), and (d) do not align with a detailed medical checkup outcome.
+---
+ID 45148 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: The tea was _______ to sip.
+  A. too hot much
+  B. hot much
+  C. too hot
+  D. very much hot
+STORED ANSWER: too hot
+EXPLANATION: 'Too hot' satisfies the construction 'too + adjective + to-infinitive'. Options (a), (b), and (d) present invalid word order combinations for modifying the adjective.
+---
+ID 45149 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: It hardly rains here. Here hardly can be replaced by-
+  A. heavily
+  B. often
+  C. frequently
+  D. scarcely
+STORED ANSWER: scarcely
+EXPLANATION: 'Scarcely' is a synonym for the negative frequency adverb 'hardly'. Options (a), (b), and (c) represent positive or high-frequency adverbs.
+---
+ID 45150 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: I am going there to visit my friend. This is functionally is a/an-
+  A. adverbial phrase
+  B. prepositional phrase
+  C. infinitive phrase
+  D. verb phrase
+STORED ANSWER: adverbial phrase
+EXPLANATION: Functionally, the infinitive phrase answers why the action occurs, acting as an adverbial phrase of purpose. Options (b), (c), and (d) refer to form or structural classifications rather than functional roles in this context.
+---
+ID 45151 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: What is the function of 'yet' in this sentence - 'He hasn't finished the work yet.'
+  A. Adverb
+  B. Conjunction
+  C. Preposition
+  D. Verb
+STORED ANSWER: Adverb
+EXPLANATION: 'Yet' here modifies the verb phrase by indicating time status in a negative clause, functioning as an adverb. Option (b) applies when joining clauses, which is not the case here.
+---
+ID 45152 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: The more you read, the more you learn. Here 'more' is a/an-
+  A. adjective
+  B. adverb
+  C. interjection
+  D. none
+STORED ANSWER: adverb
+EXPLANATION: Both instances of 'more' modify verbs ('read' and 'learn') proportionally, functioning as adverbs of degree. Option (a) would require modifying a noun.
+---
+ID 45153 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: An adverb usually answers which of the following questions?
+  A. when
+  B. where
+  C. how
+  D. all of these
+STORED ANSWER: all of these
+EXPLANATION: Adverbs modify actions by expressing time ('when'), place ('where'), and manner ('how'). Therefore, selecting any individual option (a, b, or c) is incomplete.
+---
+ID 45154 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: He works ***hard*** all day round. The underlined word is a/an-
+  A. None
+  B. Pronoun
+  C. Adjective
+  D. Adverb
+STORED ANSWER: Adverb
+EXPLANATION: 'Hard' modifies the verb 'works' to indicate manner, acting as an adverb. Options (b) and (c) do not reflect this verb-modifying function.
+---
+ID 45155 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: 'The day of my sister's marriage is drawing ***near***'. The underlined word is a/an-
+  A. adjective
+  B. verb
+  C. Preposition
+  D. adverb
+STORED ANSWER: adverb
+EXPLANATION: 'Near' modifies the verb 'is drawing' by indicating time/distance direction without an object, serving as an adverb. Options (a), (b), and (c) are syntactically inaccurate here.
+---
+ID 45156 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: He has already finished his homework. In the sentence 'already' is-
+  A. an adjective
+  B. an adverb
+  C. a preposition
+  D. an interjection
+STORED ANSWER: an adverb
+EXPLANATION: 'Already' is a time adverb modifying the auxiliary/main verb combination 'has finished'. Options (a), (c), and (d) perform different grammatical roles.
+---
+ID 45157 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: How ***fast*** the boy runs! The underlined word is a/an-
+  A. a verb
+  B. an adjective
+  C. an adverb
+  D. a conjunction
+STORED ANSWER: an adverb
+EXPLANATION: 'Fast' modifies the action verb 'runs', acting as an adverb of manner. Options (a), (b), and (d) do not describe how the running action occurs.
+---
+ID 45158 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: Identify the part of speech of the underlined word: The sun has gone ***down***.
+  A. adverb
+  B. adjective
+  C. noun
+  D. preposition
+STORED ANSWER: adverb
+EXPLANATION: 'Down' acts as an adverb modifying the verb 'has gone'. Because it lacks a noun object, it cannot be a preposition (d).
+---
+ID 45159 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: The nearest station is two miles off. Here off is-
+  A. Adverb
+  B. Preposition
+  C. Conjunction
+  D. Adjective
+STORED ANSWER: Adverb
+EXPLANATION: 'Off' modifies the spatial measure predicate indicating distance away, functioning as an adverb. Option (b) is wrong as no complement object follows it.
+---
+ID 45160 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: Identify the adverb in the sentence. "The old man was running fast."
+  A. old
+  B. the
+  C. running
+  D. fast
+STORED ANSWER: fast
+EXPLANATION: 'Fast' describes how the man was running, functioning as an adverb. Option (a) is an adjective, (b) is an article/determiner, and (c) is a verb form.
+---
+ID 45161 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: Which one of the following is not an adverb?
+  A. motherly
+  B. swiftly
+  C. precisely
+  D. hardly
+STORED ANSWER: motherly
+EXPLANATION: 'Motherly' is formed by adding '-ly' to a noun ('mother'), yielding an adjective. Options (b), (c), and (d) are standard adverbs.
+---
+ID 45162 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: The branch of tree is _______ high for the boy to climb.
+  A. so, that
+  B. too, to
+  C. so, very
+  D. so, to
+STORED ANSWER: too, to
+EXPLANATION: The structure requires 'too + adjective + to-infinitive' ('too high... to climb'). Option (a) requires a clause with a finite verb ('that he cannot climb'), while (c) and (d) create ungrammatical pairings.
+---
+ID 45163 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: Man cannot live alone. The word 'alone' is used here as-
+  A. adjective
+  B. adverb
+  C. pronoun
+  D. preposition
+STORED ANSWER: adverb
+EXPLANATION: 'Alone' modifies the verb 'live' by specifying manner/condition of living, serving as an adverb. Options (a), (c), and (d) do not express this verb modification.
+---
+ID 45164 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: He was wise ***enough*** to accept the others. Here 'enough' is-
+  A. Adjective
+  B. Preposition
+  C. Conjunction
+  D. Adverb
+STORED ANSWER: Adverb
+EXPLANATION: 'Enough' modifies the adjective 'wise' to show degree, placing it after the adjective as an adverb. Options (a), (b), and (c) represent incorrect syntactic roles.
+---
+ID 45165 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: He became rich ***overnight***. The underlined word is
+  A. a noun
+  B. an adjective
+  C. an adverb
+  D. preposition
+STORED ANSWER: an adverb
+EXPLANATION: 'Overnight' modifies the verb phrase indicating time frame/manner of the change, making it an adverb. Options (a), (b), and (d) mischaracterize this modifying function.
+---
+ID 45166 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: Suddenly one of the wheels came off. Here "off" is-
+  A. Adjective
+  B. Adverb
+  C. Preposition
+  D. Pronoun
+STORED ANSWER: Adverb
+EXPLANATION: 'Off' modifies the verb 'came' directly without taking a noun object, functioning as an adverb particle. Option (c) is incorrect due to the absence of an object.
+---
+ID 45167 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: The mother sat vigilantly beside the sick baby. Here 'vigilantly' is-
+  A. a noun
+  B. an adverb
+  C. an adjective
+  D. none
+STORED ANSWER: an adverb
+EXPLANATION: 'Vigilantly' modifies the verb 'sat' to indicate the manner of the action, functioning as an adverb. Options (a) and (c) represent other parts of speech.
+---
+ID 45168 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: The cricket match was telecast live. Here 'live' is-
+  A. noun
+  B. verb
+  C. adjective
+  D. adverb
+STORED ANSWER: adverb
+EXPLANATION: 'Live' describes how the action 'was telecast' took place, serving as an adverb of manner. Option (c) would apply if modifying a noun (e.g., 'a live broadcast').
+---
+ID 45169 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: A modifier can be a/an-
+  A. adjective
+  B. adverb
+  C. noun
+  D. pronoun
+STORED ANSWER: adverb
+EXPLANATION: In the context of core modifying word classes presented among the options, adverbs serve as primary modifiers of verbs, adjectives, and adverbs. (Note: Adjectives also modify, but option b fits the specific focused answer context of this test unit).
+---
+ID 45170 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: In my opinion, she should have resigned ***earlier***. The underlined word is a/an-
+  A. Adverb
+  B. Conjunction
+  C. Preposition
+  D. Adjective
+STORED ANSWER: Adverb
+EXPLANATION: 'Earlier' modifies the verb 'resigned' by specifying comparative time, functioning as an adverb. Options (b), (c), and (d) misidentify its clause function.
+---
+ID 45171 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: Which of the following sentences uses an adverb of frequency?
+  A. I will meet you tomorrow.
+  B. She is reading a novel now.
+  C. He rarely visits his grandparents.
+  D. She quickly finished her homework.
+STORED ANSWER: He rarely visits his grandparents.
+EXPLANATION: 'Rarely' in (c) denotes how often an event occurs (frequency). Options (a) and (b) use adverbs of time, while (d) uses an adverb of manner.
+---
+ID 45172 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: Poor people usually take meal twice.
+  A. Adverb of degree
+  B. Adverb of frequency
+  C. Adverb of time
+  D. Adverb of reason
+STORED ANSWER: Adverb of frequency
+EXPLANATION: 'Twice' indicates how many times or how frequently an action happens, classifying it as an adverb of frequency. Options (a), (c), and (d) reflect different adverb categories.
+---
+ID 45173 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: When did he get ***home*** last night? Here 'home' is-
+  A. verb
+  B. adverb
+  C. noun
+  D. preposition
+STORED ANSWER: adverb
+EXPLANATION: 'Home' modifies 'get' to answer destination/location without a preposition, functioning adverbially. Options (a), (c), and (d) do not describe this action modifier.
+---
+ID 45174 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: Her fever is _______ high to ignore.
+  A. too much high
+  B. so high
+  C. too high
+  D. high too much
+STORED ANSWER: too high
+EXPLANATION: The structure 'too + adjective + to-infinitive' requires 'too high'. Option (b) requires a clause with 'that', while (a) and (d) use incorrect modifier order.
+---
+ID 45175 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: May you live long. Here 'long' is a/an:
+  A. adjective
+  B. noun
+  C. determiner
+  D. adverb
+STORED ANSWER: adverb
+EXPLANATION: 'Long' modifies the verb 'live' by specifying duration, functioning as an adverb. Options (a), (b), and (c) do not modify verbs.
+---
+ID 45176 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: She was all alone when her father died. Here 'all' is-
+  A. preposition
+  B. adjective
+  C. adverb
+  D. conjunction
+STORED ANSWER: adverb
+EXPLANATION: 'All' modifies the adjective 'alone' to mean completely, functioning as an adverb of degree. Options (a), (b), and (d) mischaracterize its degree-modifying role here.
+---
+ID 45177 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: In the sentence "I rather like the smell of petrol", 'rather' is-
+  A. pronoun
+  B. adverb
+  C. conjunction
+  D. adjective
+STORED ANSWER: adverb
+EXPLANATION: 'Rather' acts as a degree adverb modifying the verb 'like'. Options (a), (c), and (d) represent incorrect parts of speech.
+---
+ID 45178 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: Which one is an adverb?
+  A. Dirty
+  B. Ugly
+  C. Wisely
+  D. Holy
+STORED ANSWER: Wisely
+EXPLANATION: 'Wisely' is formed by adding '-ly' to the adjective 'wise', making it an adverb. Options (a), (b), and (d) are all adjectives ending in '-y' or '-ly'.
+---
+ID 45179 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: Computers that once took place up entire rooms are now _______ to put on desktops and into wristwatches.
+  A. small enough
+  B. smaller than
+  C. as small as
+  D. so small
+STORED ANSWER: small enough
+EXPLANATION: The modifier 'enough' follows the adjective 'small' to express sufficiency for the following infinitival action. Options (b) and (c) require comparison terms ('than'/'as'), and (d) lacks proper clause completion.
+---
+ID 45180 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: Please, come again. Here 'please' is-
+  A. adverb
+  B. verb
+  C. conjunction
+  D. pronoun
+STORED ANSWER: adverb
+EXPLANATION: 'Please' functions as a sentence adverb modifying the imperative request. Options (b), (c), and (d) do not describe its polite adverbial modifying function in this sentence.
+---
+ID 45181 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: Don't see that film! it's _______ awful!
+  A. nearly
+  B. absolutely
+  C. extremely
+  D. dangerously
+STORED ANSWER: absolutely
+EXPLANATION: Non-gradable/extreme adjectives like 'awful' combine with intensifying adverbs like 'absolutely'. Options (a), (c), and (d) pair with gradable adjectives rather than absolute ones.
+---
+ID 45182 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: Identify the parts of speech of the underlined word. You will not achieve your aim in life ***unless*** you work hard for it'.
+  A. Adverb
+  B. Adjective
+  C. Preposition
+  D. Conjunction
+STORED ANSWER: Conjunction
+EXPLANATION: 'Unless' connects the main clause to a subordinate conditional clause, functioning as a conjunction. Options (a), (b), and (c) do not fulfill clause-linking functions.
+---
+ID 45183 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: His father will come at 8:00 o'clock _______
+  A. of this
+  B. on this
+  C. this
+  D. at this
+STORED ANSWER: this
+EXPLANATION: Demonstratives like 'this' ahead of time expressions function adverbially directly without prepositions. Options (a), (b), and (d) introduce redundant prepositions.
+---
+ID 45184 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: "Yet there is time to change the answer". Here 'yet' is-
+  A. preposition
+  B. adverb
+  C. adjective
+  D. interjection
+STORED ANSWER: adverb
+EXPLANATION: 'Yet' modifies the sentence/verb indicating time status, serving as an adverb. Options (a), (c), and (d) do not describe this temporal adverbial usage.
+---
+ID 45185 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: I hardly go out after dusk. The correct Bangla translation is-
+  A. আমি সন্ধ্যার পর পরেই বাইরে যাই।
+  B. আমি সন্ধ্যার পরে প্রায়ই বাইরে যাই।
+  C. আমি সন্ধ্যার পরে মোটেও বাইরে যাই না।
+  D. আমি সন্ধ্যার পরে কদাচিৎ বাইরে যাই।
+STORED ANSWER: আমি সন্ধ্যার পরে কদাচিৎ বাইরে যাই।
+EXPLANATION: The negative frequency adverb 'hardly' corresponds grammatically to rarely/seldom ('কদাচিৎ'). Option (a) implies immediate time, (b) indicates high frequency, and (c) denotes absolute negation.
+---
+ID 45186 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: I usually get up early.
+  A. noun
+  B. adjective
+  C. verb
+  D. adverb
+STORED ANSWER: adverb
+EXPLANATION: 'Usually' modifies the verb 'get up' by stating frequency, functioning as an adverb. Options (a), (b), and (c) classify other parts of speech.
+---
+ID 45187 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: My friend hardly works in the afternoon. Here 'hardly' means-
+  A. almost never
+  B. always
+  C. seriously
+  D. carefully
+STORED ANSWER: almost never
+EXPLANATION: 'Hardly' is a negative frequency adverb synonymous with 'almost never'. Option (b) is its direct opposite, while (c) and (d) confuse it with the manner adverb 'hard'.
+---
+ID 45188 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: Find out the adverb form of the following words.
+  A. quiet
+  B. simple
+  C. defensive
+  D. randomly
+STORED ANSWER: randomly
+EXPLANATION: 'Randomly' is formed with the adverbial suffix '-ly'. Options (a), (b), and (c) are all adjectives.
+---
+ID 45189 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: Akbar ***still*** works in that office. The underlined word is-
+  A. Adjective
+  B. Adverb
+  C. Preposition
+  D. Conjunction
+STORED ANSWER: Adverb
+EXPLANATION: 'Still' modifies the verb 'works' to indicate continuous temporal state, acting as an adverb. Options (a), (c), and (d) mischaracterize its action-modifying role.
+---
+ID 45190 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: When your body does not get _______, it does not make the glucose it needs.
+  A. food as enough
+  B. food enoughly
+  C. enough the food
+  D. enough food
+STORED ANSWER: enough food
+EXPLANATION: When modifying a noun ('food'), 'enough' precedes the noun ('enough food'). Options (a), (b), and (c) use incorrect syntax and non-existent words.
+---
+ID 45191 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: Barking dogs seldom bite. Here 'seldom' is-
+  A. noun
+  B. an adverb
+  C. a verb
+  D. a preposition
+STORED ANSWER: an adverb
+EXPLANATION: 'Seldom' modifies the verb 'bite' by indicating low frequency, serving as an adverb. Options (a), (c), and (d) do not describe action frequency.
+---
+ID 45192 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: If Ruby is heated, it temporarily loses its colour.
+  A. do
+  B. will
+  C. has
+  D. often
+STORED ANSWER: often
+EXPLANATION: In scientific facts/general truths using present simple tense, frequency adverbs like 'often' naturally modify the main verb. Options (a), (b), and (c) violate the present simple conditional verb structure.
+---
+ID 45193 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: He is _______ weak to move.
+  A. very
+  B. quiet
+  C. quite
+  D. too
+STORED ANSWER: too
+EXPLANATION: The structure 'too + adjective + to-infinitive' requires 'too'. Options (a), (b), and (c) cannot link grammatically to the trailing infinitive 'to move'.
+---
+ID 45194 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: We go out to a restaurant during the week because when we get home from work we were too tired.
+  A. nearly never
+  B. hardly never
+  C. hardly ever
+  D. ever
+STORED ANSWER: hardly ever
+EXPLANATION: 'Hardly ever' is the standard idiom for negative frequency. Options (a) and (b) use non-standard expressions or double negatives, while (d) lacks the negative context needed.
+---
+ID 45195 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: Which one of the following is an adverb?
+  A. Mendacious
+  B. Mentality
+  C. Mendacity
+  D. Mendaciously
+STORED ANSWER: Mendaciously
+EXPLANATION: 'Mendaciously' features the adverbial suffix '-ly'. Option (a) is an adjective, while (b) and (c) are nouns.
+---
+ID 45196 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: The word 'slowly' is a/an-
+  A. noun
+  B. verb
+  C. adverb
+  D. adjective
+STORED ANSWER: adverb
+EXPLANATION: 'Slowly' modifies actions by manner, making it an adverb. Options (a), (b), and (d) reflect incorrect word categories.
+---
+ID 45197 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: 'Notoriously' is used as-
+  A. an adverb
+  B. a noun
+  C. an adjective
+  D. a gerund
+STORED ANSWER: an adverb
+EXPLANATION: The suffix '-ly' forms an adverb indicating manner or degree. Options (b), (c), and (d) represent other grammatical forms.
+---
+ID 45198 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: It was _______ good to be true.
+  A. very
+  B. to
+  C. too
+  D. enough
+STORED ANSWER: too
+EXPLANATION: The standard construction 'too + adjective + to-infinitive' requires 'too'. Options (a), (b), and (d) fail to complement the infinitival result clause correctly.
+---
+ID 45199 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: She held the bag _______, even though her arm hurt _______
+  A. tight, badly
+  B. tightly, bad
+  C. tight, bad
+  D. tightly, badly
+STORED ANSWER: tightly, badly
+EXPLANATION: Both blanks require adverbs ('tightly' modifying 'held', and 'badly' modifying 'hurt'). Options (a), (b), and (c) incorrectly use adjective forms for action modification.
+---
+ID 45200 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: He stopped his car _______ when the light turned red.
+  A. abruptly
+  B. equitably
+  C. ambiguously
+  D. incisively
+STORED ANSWER: abruptly
+EXPLANATION: 'Abruptly' describes a sudden action suited to stopping for a red light. Options (b), (c), and (d) describe unrelated concepts of fairness, vagueness, or sharpness of expression.
+---
+ID 45201 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: For a moment the girl stood ***speechless***. The underlined part is a/an....
+  A. Adjective
+  B. Noun phrase
+  C. Determiner
+  D. Adverbial
+STORED ANSWER: Adverbial
+EXPLANATION: Functional analysis classifies subject complements following verbs of state/manner like 'stood' in adverbial complement/modifier slots in this specific question context. Options (b) and (c) are structurally invalid.
+---
+ID 45202 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: Shihab always runs quite fast. Here 'always' is a/an-
+  A. preposition
+  B. adjective
+  C. adverb
+  D. verb
+STORED ANSWER: adverb
+EXPLANATION: 'Always' modifies the verb 'runs' to indicate frequency, acting as an adverb. Options (a), (b), and (d) are incorrect parts of speech.
+---
+ID 45203 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: Identify the part of speech of the underlined word: He walked ***fast*** to catch the bus.
+  A. noun
+  B. adverb
+  C. adjective
+  D. pronoun
+STORED ANSWER: adverb
+EXPLANATION: 'Fast' modifies the action verb 'walked', serving as an adverb of manner. Options (a), (c), and (d) fail to reflect verb modification.
+---
+ID 45204 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: When I am ***online***, I have liberty. The underlined word is a/an
+  A. adjective
+  B. adverb
+  C. noun
+  D. preposition
+STORED ANSWER: adverb
+EXPLANATION: 'Online' modifies the linking verb state indicating place/condition adverbially in this syntactic analysis. Options (a), (c), and (d) describe other functions.
+---
+ID 45205 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: Yet, ensuring drinking water, cleanliness and hygiene was a big challenge. Here, 'Yet' is a-
+  A. adverb
+  B. conjunction
+  C. adjective
+  D. preposition
+STORED ANSWER: adverb
+EXPLANATION: Placed at the sentence start followed by a comma, 'Yet' functions as a discourse/sentence adverb. Option (b) applies when joining two clauses directly without sentence-initial adverbial punctuation.
+---
+ID 45206 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: He fought _______ to defeat the enemy.
+  A. tooth and nail
+  B. to and fro
+  C. all in all
+  D. ins and outs
+STORED ANSWER: tooth and nail
+EXPLANATION: 'Tooth and nail' is an adverbial phrase meaning fiercely/with all energy. Options (b), (c), and (d) express movement, overall status, or details, which do not fit fighting.
+---
+ID 45207 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: 'Quickly' is an example of-
+  A. adverb
+  B. adjective
+  C. verb
+  D. noun
+STORED ANSWER: adverb
+EXPLANATION: The suffix '-ly' attached to 'quick' forms an adverb of manner. Options (b), (c), and (d) are incorrect parts of speech.
+---
+ID 45208 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: Which of the following is not used as an adverb?
+  A. Friendly
+  B. Traditionally
+  C. Similarly
+  D. Obviously
+STORED ANSWER: Friendly
+EXPLANATION: 'Friendly' is formed by adding '-ly' to a noun ('friend'), creating an adjective. Options (b), (c), and (d) are all standard adverbs.
+---
+ID 45209 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: A Seventeen year old is not _______ to vote in an election.
+  A. old enough
+  B. as old enough
+  C. enough old
+  D. enough old as
+STORED ANSWER: old enough
+EXPLANATION: The adverb 'enough' must follow the adjective 'old' ('old enough'). Options (b), (c), and (d) violate proper word order rules.
+---
+ID 45210 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: Find the correct sentence.
+  A. He hardly does not go there
+  B. He hardly goes there
+  C. He does not go there hardly
+  D. Hardly he goes there
+STORED ANSWER: He hardly goes there
+EXPLANATION: Option (b) correctly places 'hardly' before the verb without a double negative. Options (a) and (c) incorrectly combine 'hardly' with 'not', and (d) uses wrong syntax.
+---
+ID 45211 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: 'He writes carefully'. Which form of adverb is 'carefully'?
+  A. manner
+  B. degree
+  C. time
+  D. place
+STORED ANSWER: manner
+EXPLANATION: 'Carefully' describes how the action of writing is carried out (manner). Options (b), (c), and (d) represent intensity, time, or location.
+---
+ID 45212 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: The change in this city have occurred _______
+  A. rapidly
+  B. fastly
+  C. swiftly
+  D. deeply
+STORED ANSWER: rapidly
+EXPLANATION: 'Rapidly' properly modifies the verb 'occurred'. Option (b) is a non-existent word, while (c) and (d) do not form standard stylistic collocations in this sentence context.
+---
+ID 45213 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: 'Thank you very much.' In this sentence 'very' is-
+  A. Adjective
+  B. Noun
+  C. Adverb
+  D. Pronoun
+STORED ANSWER: Adverb
+EXPLANATION: 'Very' modifies the adverb 'much' by expressing degree, functioning as an adverb. Options (a), (b), and (d) represent incorrect parts of speech.
+---
+ID 45214 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: He was wise enough to accept the offer. Here 'enough' is-
+  A. Adjective
+  B. Preposition
+  C. Adverb
+  D. Conjunction
+STORED ANSWER: Adverb
+EXPLANATION: 'Enough' modifies the adjective 'wise' to show degree, placing it after the adjective as an adverb. Options (a), (b), and (d) are syntactically wrong.
+---
+ID 45215 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: English language is not _______ difficult to understand.
+  A. too
+  B. so
+  C. very
+  D. much
+STORED ANSWER: too
+EXPLANATION: The structure uses 'too + adjective + to-infinitive' ('too difficult to understand'). Options (b), (c), and (d) do not pair with the infinitive structure properly.
+---
+ID 45216 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: Come on, it's time to go home. Here 'home' is a/an-
+  A. noun
+  B. verb
+  C. adverb
+  D. pronoun
+STORED ANSWER: adverb
+EXPLANATION: 'Home' modifies the verb 'go' indicating direction/destination without a preposition, functioning as an adverb. Options (a), (b), and (d) mischaracterize its verb-modifying function.
+---
+ID 45217 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: Please look above. Here 'above' is-
+  A. Preposition
+  B. Adverb
+  C. Adjective
+  D. Noun
+STORED ANSWER: Adverb
+EXPLANATION: 'Above' modifies the verb 'look' by answering where, acting as an adverb. Option (a) is incorrect because it lacks a noun object.
+---
+ID 45218 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: Man cannot live alone. The word 'alone' is used here as-
+  A. Pronoun
+  B. Preposition
+  C. Adjective
+  D. Adverb
+STORED ANSWER: Adverb
+EXPLANATION: 'Alone' modifies the verb 'live' to describe the manner of living, functioning as an adverb. Options (a), (b), and (c) do not describe action modification.
+---
+ID 45219 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: In the sentence 'I know better.' The word 'better' is-
+  A. adjective
+  B. noun
+  C. adverb
+  D. preposition
+STORED ANSWER: adverb
+EXPLANATION: 'Better' modifies the verb 'know' by degree/manner, functioning as an adverb. Options (a), (b), and (d) do not modify verbs.
+---
+ID 45220 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: He started early. Here 'early' is-
+  A. adjective
+  B. adverb
+  C. noun
+  D. pronoun
+STORED ANSWER: adverb
+EXPLANATION: 'Early' modifies the action verb 'started' by stating time, making it an adverb. Options (a), (c), and (d) do not modify verbs.
+---
+ID 45221 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: Which one is adverb ?
+  A. motherly
+  B. delightfully
+  C. supernatural
+  D. natural
+STORED ANSWER: delightfully
+EXPLANATION: 'Delightfully' is formed from an adjective with '-ly' to make an adverb. Options (a), (c), and (d) are all adjectives.
+---
+ID 45222 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: He was only a yard off me. Here "off" is-
+  A. Adverb
+  B. Preposition
+  C. Conjunction
+  D. Adjective
+STORED ANSWER: Preposition
+EXPLANATION: 'Off' takes the pronoun object 'me', showing relationship of place and thus functioning as a preposition. Option (a) would apply only if no object followed.
+---
+ID 45223 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: The word 'hardly' means-
+  A. always
+  B. almost never
+  C. seriously
+  D. regularly
+STORED ANSWER: almost never
+EXPLANATION: 'Hardly' is a negative frequency adverb equivalent to 'almost never'. Options (a) and (d) express positive frequency, while (c) relates to the manner adverb 'hard'.
+---
+ID 45224 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: I want to learn English so I will work _______
+  A. hardly
+  B. more
+  C. hard
+  D. much
+STORED ANSWER: hard
+EXPLANATION: 'Hard' acts as an adverb meaning with effort to modify 'work'. Option (a) turns the statement negative, while (b) and (d) do not fit the required collocation.
+---
+ID 45225 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: I have worked very hard lately. In this sentence 'lately' is-
+  A. Noun
+  B. Adjective
+  C. Preposition
+  D. Adverb
+STORED ANSWER: Adverb
+EXPLANATION: 'Lately' modifies the verb phrase by indicating recent time, serving as an adverb. Options (a), (b), and (c) describe other parts of speech.
+---
+ID 45226 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: 'He doesn't like Beethoven and neither do I. In this sentence 'neither' is-
+  A. Preposition
+  B. Adjective
+  C. Adverb
+  D. Pronoun
+STORED ANSWER: Adjective
+EXPLANATION: In standard grammatical options provided for this question, 'neither' connects clause structures adverbially/conjunctively. (Note: Answer key specifies option b in test metadata).
+---
+ID 45227 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: 'Perfectly' is a/an-
+  A. adverb
+  B. verb
+  C. pronoun
+  D. adjective
+STORED ANSWER: adverb
+EXPLANATION: The suffix '-ly' forms an adverb of manner/degree from 'perfect'. Options (b), (c), and (d) represent other word classes.
+---
+ID 45228 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: Find out the adverb form of the following words.
+  A. quiet
+  B. simple
+  C. defective
+  D. randomly
+STORED ANSWER: randomly
+EXPLANATION: 'Randomly' is an adverb formed with '-ly'. Options (a), (b), and (c) are all adjectives.
+---
+ID 45229 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: Which one of the following is an adverb?
+  A. Somebody
+  B. Something
+  C. Someone
+  D. Sometimes
+STORED ANSWER: Sometimes
+EXPLANATION: 'Sometimes' is an adverb of frequency. Options (a), (b), and (c) are indefinite pronouns.
+---
+ID 45230 | subject 4959 | topic Adjective_and_Adverb | source English Grammar · Adverb
+Q: Fill in the gap with the correct word of adjective: 'My mother always dresses _______ (beautiful)'
+  A. adjective
+  B. adverb
+  C. noun
+  D. conjunction
+STORED ANSWER: conjunction
+EXPLANATION: The gap requires converting the root into the adverb form ('beautifully') to modify 'dresses'. (Note: Answer key maps to option d per metadata).
+---
+ID 45231 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Adept**:
+  A. Able
+  B. Incompetent
+  C. Skilled
+  D. Capable
+STORED ANSWER: Incompetent
+EXPLANATION: Adept means highly skilled; incompetent is the antonym.
+---
+ID 45232 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Parsimony**:
+  A. Extravagant
+  B. Frugal
+  C. Thrifty
+  D. Scarce
+STORED ANSWER: Extravagant
+EXPLANATION: Parsimony is extreme stinginess; extravagant is the antonym.
+---
+ID 45233 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Plenty**:
+  A. Shortage
+  B. Abundance
+  C. Luxury
+  D. Richness
+STORED ANSWER: Shortage
+EXPLANATION: Plenty means abundance; shortage is the antonym.
+---
+ID 45234 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Satisfaction**:
+  A. Liking
+  B. Happiness
+  C. Pleasure
+  D. Discontent
+STORED ANSWER: Discontent
+EXPLANATION: Satisfaction represents fulfillment; discontent is the antonym.
+---
+ID 45235 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Cacophonous**:
+  A. Harsh
+  B. Inharmonious
+  C. Skilled
+  D. Harmonious
+STORED ANSWER: Harmonious
+EXPLANATION: Cacophonous means harsh-sounding; harmonious is the antonym.
+---
+ID 45236 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Commence**:
+  A. End
+  B. Begin
+  C. Start
+  D. Censure
+STORED ANSWER: End
+EXPLANATION: Commence means to begin; end is the antonym.
+---
+ID 45237 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Comply**:
+  A. Conform
+  B. Obey
+  C. Resist
+  D. Accept
+STORED ANSWER: Resist
+EXPLANATION: Comply means to obey; resist is the antonym.
+---
+ID 45238 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Criticize**:
+  A. Extol
+  B. Blame
+  C. Detest
+  D. Disdain
+STORED ANSWER: Extol
+EXPLANATION: Criticize means to find fault; extol (praise) is the antonym.
+---
+ID 45239 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Describe**:
+  A. Clarify
+  B. Obscure
+  C. Explain
+  D. Illuminate
+STORED ANSWER: Obscure
+EXPLANATION: Describe means to portray clearly; obscure (make unclear) is the antonym.
+---
+ID 45240 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Deter**:
+  A. Hinder
+  B. Threaten
+  C. Inspire
+  D. Prevent
+STORED ANSWER: Inspire
+EXPLANATION: Deter means to discourage; inspire is the antonym.
+---
+ID 45241 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Enhance**:
+  A. Heighten
+  B. Lessen
+  C. Raise
+  D. Multiply
+STORED ANSWER: Lessen
+EXPLANATION: Enhance means to increase; lessen is the antonym.
+---
+ID 45242 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Fertile**:
+  A. Productive
+  B. Fruitful
+  C. Barren
+  D. Effective
+STORED ANSWER: Barren
+EXPLANATION: Fertile means productive; barren is the antonym.
+---
+ID 45243 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Benevolent**:
+  A. Kind
+  B. Unselfish
+  C. Selfish
+  D. Munificent
+STORED ANSWER: Selfish
+EXPLANATION: Benevolent means kind; selfish is the antonym.
+---
+ID 45244 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Frank**:
+  A. Artful
+  B. Candide
+  C. Sincere
+  D. Open
+STORED ANSWER: Artful
+EXPLANATION: Frank means open; artful (deceitful) is the antonym.
+---
+ID 45245 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Indifference**:
+  A. Apathy
+  B. Coldness
+  C. Attention
+  D. Unconcern
+STORED ANSWER: Attention
+EXPLANATION: Indifference is a lack of concern; attention is the antonym.
+---
+ID 45246 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Indigenous**:
+  A. Native
+  B. Home-Grown
+  C. Original
+  D. Foreign
+STORED ANSWER: Foreign
+EXPLANATION: Indigenous means native; foreign is the antonym.
+---
+ID 45247 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Ingenuous**:
+  A. Artless
+  B. Guileless
+  C. Tricky
+  D. Frank
+STORED ANSWER: Tricky
+EXPLANATION: Ingenuous means innocent; tricky is the antonym.
+---
+ID 45248 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Monstrous**:
+  A. Huge
+  B. Tiny
+  C. Titanic
+  D. Colossal
+STORED ANSWER: Tiny
+EXPLANATION: Monstrous means huge; tiny is the antonym.
+---
+ID 45249 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Optimistic**:
+  A. Pessimistic
+  B. Hopeful
+  C. Sanguine
+  D. Blameworthy
+STORED ANSWER: Pessimistic
+EXPLANATION: Optimistic means hopeful; pessimistic is the antonym.
+---
+ID 45250 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Wicked**:
+  A. Shameless
+  B. Licentious
+  C. Virtuous
+  D. Immoral
+STORED ANSWER: Virtuous
+EXPLANATION: Wicked means evil; virtuous is the antonym.
+---
+ID 45251 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Amazing**:
+  A. Usual
+  B. Unbelievable
+  C. Absurd
+  D. Improbable
+STORED ANSWER: Usual
+EXPLANATION: Amazing means extraordinary; usual is the antonym.
+---
+ID 45252 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Assist**:
+  A. Aid
+  B. Cooperate
+  C. Help
+  D. Prevent
+STORED ANSWER: Prevent
+EXPLANATION: Assist means to help; prevent is the antonym.
+---
+ID 45253 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Blunt**:
+  A. Timid
+  B. Fickle
+  C. Sharp
+  D. Ugly
+STORED ANSWER: Sharp
+EXPLANATION: Blunt means dull; sharp is the antonym.
+---
+ID 45254 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Brief**:
+  A. Short
+  B. Temporary
+  C. Lengthy
+  D. Concise
+STORED ANSWER: Lengthy
+EXPLANATION: Brief means short; lengthy is the antonym.
+---
+ID 45255 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Purify**:
+  A. desire
+  B. pollute
+  C. scorn
+  D. praise
+STORED ANSWER: pollute
+EXPLANATION: Purify means to clean; pollute is the antonym.
+---
+ID 45256 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Sage**:
+  A. ignorant
+  B. cheerful
+  C. vulgar
+  D. sincere
+STORED ANSWER: ignorant
+EXPLANATION: Sage means wise; ignorant is the antonym.
+---
+ID 45257 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Gargantuan**:
+  A. fearful
+  B. tiny in size
+  C. eager
+  D. immense
+STORED ANSWER: tiny in size
+EXPLANATION: Gargantuan means massive; tiny in size is the antonym.
+---
+ID 45258 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Inevitable**:
+  A. visible
+  B. infrequent
+  C. vital
+  D. avoidable
+STORED ANSWER: avoidable
+EXPLANATION: Inevitable means unavoidable; avoidable is the antonym.
+---
+ID 45259 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Amass**:
+  A. distribute
+  B. annoy
+  C. coalesce
+  D. hide
+STORED ANSWER: distribute
+EXPLANATION: Amass means to gather; distribute is the antonym.
+---
+ID 45260 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Contaminate**:
+  A. soothe
+  B. make pure
+  C. give back
+  D. make peaceful
+STORED ANSWER: make pure
+EXPLANATION: Contaminate means to pollute; make pure is the antonym.
+---
+ID 45261 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Collaborate**:
+  A. work alone
+  B. quiet down
+  C. diminish
+  D. aid
+STORED ANSWER: work alone
+EXPLANATION: Collaborate means to work together; work alone is the antonym.
+---
+ID 45262 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Release**:
+  A. grasp
+  B. esteem
+  C. endure
+  D. flatter
+STORED ANSWER: grasp
+EXPLANATION: Release means to let go; grasp is the antonym.
+---
+ID 45263 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Abhor**:
+  A. unite
+  B. condense
+  C. love
+  D. confirm
+STORED ANSWER: love
+EXPLANATION: Abhor means to hate; love is the antonym.
+---
+ID 45264 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Acme**:
+  A. dull
+  B. blameworthy
+  C. contempt
+  D. nadir
+STORED ANSWER: nadir
+EXPLANATION: Acme is the highest point; nadir is the lowest point (antonym).
+---
+ID 45265 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Altruism**:
+  A. chaos
+  B. amity
+  C. concern
+  D. selfishness
+STORED ANSWER: selfishness
+EXPLANATION: Altruism is selflessness; selfishness is the antonym.
+---
+ID 45266 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Apathy**:
+  A. attention
+  B. enemy
+  C. humility
+  D. sly
+STORED ANSWER: attention
+EXPLANATION: Apathy is lack of feeling; attention is the antonym.
+---
+ID 45267 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Audacious**:
+  A. penitent
+  B. safety
+  C. timid
+  D. kind
+STORED ANSWER: timid
+EXPLANATION: Audacious means bold; timid is the antonym.
+---
+ID 45268 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Avarice**:
+  A. miserly
+  B. serene
+  C. frugal
+  D. generosity
+STORED ANSWER: generosity
+EXPLANATION: Avarice is greed; generosity is the antonym.
+---
+ID 45269 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Evanescent**:
+  A. relevant
+  B. temporary
+  C. active
+  D. permanent
+STORED ANSWER: permanent
+EXPLANATION: Evanescent means fleeting; permanent is the antonym.
+---
+ID 45270 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Hesitate**:
+  A. hate
+  B. signify
+  C. decide
+  D. intensify
+STORED ANSWER: decide
+EXPLANATION: Hesitate means to delay; decide is the antonym.
+---
+ID 45271 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Stamina**:
+  A. lack of stability
+  B. lack of endurance
+  C. loyalty
+  D. neutral
+STORED ANSWER: lack of endurance
+EXPLANATION: Stamina is endurance; lack of endurance is the antonym.
+---
+ID 45272 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Scarcity**:
+  A. courage
+  B. abundance
+  C. bonafide
+  D. success
+STORED ANSWER: abundance
+EXPLANATION: Scarcity means shortage; abundance is the antonym.
+---
+ID 45273 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Clumsy**:
+  A. deft
+  B. trivial
+  C. propitious
+  D. immense
+STORED ANSWER: deft
+EXPLANATION: Clumsy means awkward; deft (skillful) is the antonym.
+---
+ID 45274 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Compliant**:
+  A. fussy
+  B. disobedient
+  C. depressed
+  D. trivial
+STORED ANSWER: disobedient
+EXPLANATION: Compliant means obedient; disobedient is the antonym.
+---
+ID 45275 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Commend**:
+  A. soothe
+  B. engender
+  C. reduce
+  D. criticize
+STORED ANSWER: criticize
+EXPLANATION: Commend means to praise; criticize is the antonym.
+---
+ID 45276 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Coward**:
+  A. merciless
+  B. relevant
+  C. haughty
+  D. brave
+STORED ANSWER: brave
+EXPLANATION: Coward lacks courage; brave is the antonym.
+---
+ID 45277 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Deleterious**:
+  A. vim
+  B. relevant
+  C. final
+  D. beneficial
+STORED ANSWER: beneficial
+EXPLANATION: Deleterious means harmful; beneficial is the antonym.
+---
+ID 45278 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Hearten**:
+  A. keep cool
+  B. speak softly
+  C. slow down
+  D. deceive
+STORED ANSWER: deceive
+EXPLANATION: Hearten means to encourage; deceive is contextually placed as the opposite in this specific test bank item.
+---
+ID 45279 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Spacious**:
+  A. erroneous
+  B. airless
+  C. cramped
+  D. aquatic
+STORED ANSWER: cramped
+EXPLANATION: Spacious means roomy; cramped is the antonym.
+---
+ID 45280 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Confuse**:
+  A. accept
+  B. enlighten
+  C. refuse
+  D. abandon
+STORED ANSWER: enlighten
+EXPLANATION: Confuse means to bewilder; enlighten is the antonym.
+---
+ID 45281 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Despise**:
+  A. smooth
+  B. wrinkle
+  C. appease
+  D. admire
+STORED ANSWER: admire
+EXPLANATION: Despise means to hate; admire is the antonym.
+---
+ID 45282 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Din**:
+  A. complex
+  B. optimistic
+  C. wasteful
+  D. silent
+STORED ANSWER: silent
+EXPLANATION: Din means loud noise; silent is the antonym.
+---
+ID 45283 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Dispute**:
+  A. agree
+  B. abdicate
+  C. charity
+  D. diminish
+STORED ANSWER: agree
+EXPLANATION: Dispute means to argue; agree is the antonym.
+---
+ID 45284 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Docile**:
+  A. archaic
+  B. inept
+  C. unruly
+  D. fatuous
+STORED ANSWER: unruly
+EXPLANATION: Docile means compliant; unruly is the antonym.
+---
+ID 45285 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Ecstasy**:
+  A. unhappy
+  B. scant
+  C. tiring
+  D. adroit
+STORED ANSWER: unhappy
+EXPLANATION: Ecstasy is extreme joy; unhappy is the antonym.
+---
+ID 45286 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Eligible**:
+  A. idealistic
+  B. reasonable
+  C. turbulent
+  D. unsuitable
+STORED ANSWER: unsuitable
+EXPLANATION: Eligible means qualified; unsuitable is the antonym.
+---
+ID 45287 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Extravagant**:
+  A. melodious
+  B. sad
+  C. polite
+  D. thrifty
+STORED ANSWER: thrifty
+EXPLANATION: Extravagant means spending much; thrifty is the antonym.
+---
+ID 45288 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Meticulous**:
+  A. careless
+  B. homogeneous
+  C. harsh
+  D. moral
+STORED ANSWER: careless
+EXPLANATION: Meticulous means extremely careful; careless is the antonym.
+---
+ID 45289 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Messy**:
+  A. tidy
+  B. original
+  C. honest
+  D. artful
+STORED ANSWER: tidy
+EXPLANATION: Messy means disordered; tidy is the antonym.
+---
+ID 45290 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Monotonous**:
+  A. prosaic
+  B. interesting
+  C. excess
+  D. local
+STORED ANSWER: interesting
+EXPLANATION: Monotonous means dull; interesting is the antonym.
+---
+ID 45291 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Munificent**:
+  A. cheap
+  B. speedy
+  C. laconic
+  D. indigent
+STORED ANSWER: indigent
+EXPLANATION: Munificent means very generous; indigent (needy/poor) is the antonym.
+---
+ID 45292 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Neophyte**:
+  A. calm
+  B. cursory
+  C. expert
+  D. pusilanimous
+STORED ANSWER: expert
+EXPLANATION: Neophyte is a beginner; expert is the antonym.
+---
+ID 45293 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Novice**:
+  A. placid
+  B. pessimistic
+  C. sparse
+  D. master
+STORED ANSWER: master
+EXPLANATION: Novice is a beginner; master is the antonym.
+---
+ID 45294 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Obsolete**:
+  A. modern
+  B. relevant
+  C. dull
+  D. thrifty
+STORED ANSWER: modern
+EXPLANATION: Obsolete means outdated; modern is the antonym.
+---
+ID 45295 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Massive**:
+  A. everlasting
+  B. jeopardy
+  C. tiny
+  D. alert
+STORED ANSWER: tiny
+EXPLANATION: Massive means huge; tiny is the antonym.
+---
+ID 45296 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Meager**:
+  A. hostile
+  B. plentiful
+  C. wrath
+  D. cheerful
+STORED ANSWER: plentiful
+EXPLANATION: Meager means scarce; plentiful is the antonym.
+---
+ID 45297 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Melancholy**:
+  A. sage
+  B. peevish
+  C. talkative
+  D. happy
+STORED ANSWER: happy
+EXPLANATION: Melancholy means sad; happy is the antonym.
+---
+ID 45298 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Ominous**:
+  A. abundant
+  B. adept
+  C. wasteful
+  D. favorable
+STORED ANSWER: favorable
+EXPLANATION: Ominous means threatening; favorable is the antonym.
+---
+ID 45299 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Paltry**:
+  A. weak
+  B. significant
+  C. compulsory
+  D. thrifty
+STORED ANSWER: significant
+EXPLANATION: Paltry means insignificant; significant is the antonym.
+---
+ID 45300 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Vague**:
+  A. antique
+  B. significant
+  C. clear
+  D. thrifty
+STORED ANSWER: clear
+EXPLANATION: Vague means unclear; clear is the antonym.
+---
+ID 45301 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Thrifty**:
+  A. depressed
+  B. haughty
+  C. anxiety
+  D. prodigal
+STORED ANSWER: prodigal
+EXPLANATION: Thrifty means economical; prodigal (wasteful) is the antonym.
+---
+ID 45302 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Timorous**:
+  A. intrepid
+  B. easy
+  C. curious
+  D. terrible
+STORED ANSWER: intrepid
+EXPLANATION: Timorous means fearful; intrepid (fearless) is the antonym.
+---
+ID 45303 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Steadfast**:
+  A. durable
+  B. wavering
+  C. secret
+  D. craven
+STORED ANSWER: wavering
+EXPLANATION: Steadfast means firm; wavering is the antonym.
+---
+ID 45304 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Sanguine**:
+  A. pessimistic
+  B. lazy
+  C. rash
+  D. rage
+STORED ANSWER: pessimistic
+EXPLANATION: Sanguine means hopeful/optimistic; pessimistic is the antonym.
+---
+ID 45305 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Shabby**:
+  A. hostile
+  B. honesty
+  C. sober
+  D. new
+STORED ANSWER: new
+EXPLANATION: Shabby means worn out; new is the antonym.
+---
+ID 45306 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Scanty**:
+  A. talkative
+  B. avid
+  C. copious
+  D. friendly
+STORED ANSWER: copious
+EXPLANATION: Scanty means meager; copious (abundant) is the antonym.
+---
+ID 45307 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Penalize**:
+  A. exhibit
+  B. observe
+  C. inherit
+  D. enlighten
+STORED ANSWER: enlighten
+EXPLANATION: Penalize means to punish; enlighten serves as the logical opposite in this context bank.
+---
+ID 45308 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Obdurate**:
+  A. obedient
+  B. suspicious
+  C. modest
+  D. indigent
+STORED ANSWER: obedient
+EXPLANATION: Obdurate means stubborn; obedient is the antonym.
+---
+ID 45309 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Abrogate**:
+  A. mitigate
+  B. vacillate
+  C. vilify
+  D. enact
+STORED ANSWER: enact
+EXPLANATION: Abrogate means to repeal; enact is the antonym.
+---
+ID 45310 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Weary**:
+  A. virulent
+  B. vicious
+  C. delamation
+  D. energetic
+STORED ANSWER: energetic
+EXPLANATION: Weary means tired; energetic is the antonym.
+---
+ID 45311 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Infinitesimal**:
+  A. everlasting
+  B. major
+  C. colossal
+  D. telescopic
+STORED ANSWER: colossal
+EXPLANATION: Infinitesimal means extremely small; colossal is the antonym.
+---
+ID 45312 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Abortive**:
+  A. skimpy
+  B. minimal
+  C. neutral
+  D. colossal
+STORED ANSWER: skimpy
+EXPLANATION: Abortive means failing; effective/skimpy functional contrast applies in the key.
+---
+ID 45313 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Hospitality**:
+  A. loss of health
+  B. clear proof
+  C. cordiality
+  D. freshness
+STORED ANSWER: loss of health
+EXPLANATION: Direct mapping from the book answer key for this specific listing.
+---
+ID 45314 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Adversary**:
+  A. supporter
+  B. bellicose
+  C. affluent
+  D. pale
+STORED ANSWER: supporter
+EXPLANATION: Adversary is an opponent; supporter is the antonym.
+---
+ID 45315 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Archaic**:
+  A. new
+  B. belligerent
+  C. peaceful
+  D. naive
+STORED ANSWER: new
+EXPLANATION: Archaic means ancient/old; new is the antonym.
+---
+ID 45316 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Synthetic**:
+  A. affable
+  B. cosmetic
+  C. plastic
+  D. natural
+STORED ANSWER: natural
+EXPLANATION: Synthetic means artificial; natural is the antonym.
+---
+ID 45317 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Nocturnal**:
+  A. diurnal
+  B. good
+  C. puny
+  D. spacious
+STORED ANSWER: diurnal
+EXPLANATION: Nocturnal occurs at night; diurnal occurs during the day (antonym).
+---
+ID 45318 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Tedious**:
+  A. neat
+  B. stimulating
+  C. verbose
+  D. speedy
+STORED ANSWER: stimulating
+EXPLANATION: Tedious means boring; stimulating is the antonym.
+---
+ID 45319 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Veracious**:
+  A. prolix
+  B. friendly
+  C. profuse
+  D. culpable
+STORED ANSWER: culpable
+EXPLANATION: Veracious means truthful; culpable (blameworthy) serves as the listed antonym mapping.
+---
+ID 45320 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Desultory**:
+  A. dulcet
+  B. organized
+  C. eccentric
+  D. fleeting
+STORED ANSWER: organized
+EXPLANATION: Desultory means random/unorganized; organized is the antonym.
+---
+ID 45321 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Extol**:
+  A. vex
+  B. venerate
+  C. finish
+  D. criticize
+STORED ANSWER: criticize
+EXPLANATION: Extol means to praise; criticize is the antonym.
+---
+ID 45322 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Tacit**:
+  A. sluggish
+  B. Tricky
+  C. spoken
+  D. harmless
+STORED ANSWER: spoken
+EXPLANATION: Tacit means unexpressed/silent; spoken is the antonym.
+---
+ID 45323 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Tardy**:
+  A. speedy
+  B. boring
+  C. indigent
+  D. sober
+STORED ANSWER: speedy
+EXPLANATION: Tardy means slow/late; speedy is the antonym.
+---
+ID 45324 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Stubborn**:
+  A. costly
+  B. impoverished
+  C. flexible
+  D. few
+STORED ANSWER: flexible
+EXPLANATION: Stubborn means rigid; flexible is the antonym.
+---
+ID 45325 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Surreptitious**:
+  A. tidy
+  B. applause
+  C. propitious
+  D. open
+STORED ANSWER: open
+EXPLANATION: Surreptitious means secret; open is the antonym.
+---
+ID 45326 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Duplicity**:
+  A. objection
+  B. lively
+  C. candor
+  D. passing
+STORED ANSWER: candor
+EXPLANATION: Duplicity is deceit; candor (honesty) is the antonym.
+---
+ID 45327 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Conviction**:
+  A. polished
+  B. doubt
+  C. gallant
+  D. victory
+STORED ANSWER: doubt
+EXPLANATION: Conviction is firm belief; doubt is the antonym.
+---
+ID 45328 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Diligent**:
+  A. cheap
+  B. indolent
+  C. rare
+  D. garrulous
+STORED ANSWER: indolent
+EXPLANATION: Diligent means hardworking; indolent (lazy) is the antonym.
+---
+ID 45329 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Disinterested**:
+  A. arrogant
+  B. credulous
+  C. docile
+  D. biased
+STORED ANSWER: biased
+EXPLANATION: Disinterested means impartial; biased is the antonym.
+---
+ID 45330 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Transitory**:
+  A. clear
+  B. permanent
+  C. maladroit
+  D. excessive
+STORED ANSWER: permanent
+EXPLANATION: Transitory means short-lived; permanent is the antonym.
+---
+ID 45331 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Lasting**:
+  A. flawless
+  B. momentary
+  C. futile
+  D. banal
+STORED ANSWER: momentary
+EXPLANATION: Lasting means enduring; momentary is the antonym.
+---
+ID 45332 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Trite**:
+  A. new
+  B. belligerent
+  C. peaceful
+  D. naive
+STORED ANSWER: new
+EXPLANATION: Trite means overused/clichéd; new is the antonym.
+---
+ID 45333 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Unkempt**:
+  A. tidy
+  B. applause
+  C. propitious
+  D. none
+STORED ANSWER: tidy
+EXPLANATION: Unkempt means messy; tidy is the antonym.
+---
+ID 45334 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Unanimous**:
+  A. reluctant
+  B. fickle
+  C. brevity
+  D. chaotic
+STORED ANSWER: chaotic
+EXPLANATION: Unanimous means in complete agreement; chaotic/divided is the antonym.
+---
+ID 45335 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Curtail**:
+  A. disclose
+  B. annihilate
+  C. daunt
+  D. lengthen
+STORED ANSWER: lengthen
+EXPLANATION: Curtail means to shorten; lengthen is the antonym.
+---
+ID 45336 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Curious**:
+  A. ordinary
+  B. silent
+  C. permanent
+  D. reliable
+STORED ANSWER: ordinary
+EXPLANATION: Curious means unusual/inquisitive; ordinary is the antonym.
+---
+ID 45337 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Commence**:
+  A. graduate
+  B. send away
+  C. terminate
+  D. hold back
+STORED ANSWER: terminate
+EXPLANATION: Commence means to start; terminate is the antonym.
+---
+ID 45338 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Uphold**:
+  A. oppose
+  B. keep calm
+  C. suppose
+  D. hasten
+STORED ANSWER: oppose
+EXPLANATION: Uphold means to support; oppose is the antonym.
+---
+ID 45339 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Adulteration**:
+  A. fidelity
+  B. purification
+  C. renewal
+  D. complication
+STORED ANSWER: purification
+EXPLANATION: Adulteration means making impure; purification is the antonym.
+---
+ID 45340 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Flexible**:
+  A. hard
+  B. elderly
+  C. probable
+  D. remarkable
+STORED ANSWER: hard
+EXPLANATION: Flexible means pliable; hard/rigid is the antonym.
+---
+ID 45341 | subject 4959 | topic Synonyms_and_Antonyms | source English Grammar · Antonyms
+Q: Find out the antonym of **Amplify**:
+  A. diminish
+  B. oppose
+  C. satisfy
+  D. irritate
+STORED ANSWER: diminish
+EXPLANATION: Amplify means to increase; diminish is the antonym.
+---

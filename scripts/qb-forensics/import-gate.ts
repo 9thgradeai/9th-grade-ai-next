@@ -13,7 +13,10 @@
  *        • Broken Bangla: visual-order / cluster-split corruption
  *          (hasMangleSignature) or a mangled "ব্যাখ্যা" header
  *        • Option-markers leaking into OPTION text (multi-question scaffold)
+ *        • Embedded Q&A blocks (numbered stems, option lines, or answer-key
+ *          fragments left inside question/option/explanation text)
  *        • Empty question / empty option / fewer than 4 options / empty answer
+ *        • A bare Latin letter as correctAnswer (A/B/C/D with no option text)
  *        • correctAnswer that matches no option (and is not a resolvable letter)
  *        • Empty EXPLANATION (question-bank policy: explanations are mandatory)
  *        • Math that still cannot render AFTER canonical normalization:
@@ -72,6 +75,8 @@ export type GateIssueCode =
   | "FOREIGN_SCRIPT"
   | "MANGLED_HEADER"
   | "OPTION_MARKER_LEAK"
+  | "BARE_LETTER_ANSWER"
+  | "EMBEDDED_QA_BLOCK"
   | "QUESTION_SCAFFOLD"
   | "QUESTION_HEADER_LEAK"
   | "EXPLANATION_SCAFFOLD"
@@ -155,6 +160,37 @@ function hasMojibake(s: string): boolean {
 function snippet(s: string, maxLen = 90): string {
   if (s.length <= maxLen) return s
   return s.slice(0, maxLen) + "…"
+}
+
+/** A stored answer like "B" / "(B)" / "B." carries no option text and cannot
+ *  be graded by the runtime exact-text comparison. A letter plus its option
+ *  text ("B. has") remains resolvable and is not considered bare. */
+export function isBareLatinLetterAnswer(s: string): boolean {
+  return /^\s*\(?[A-Da-d]\)?\s*[.):]?\s*$/.test(s)
+}
+
+/**
+ * Detect failed-import artifacts: a numbered stem, an option line, or an
+ * answer-key fragment embedded in a field that should hold only one MCQ part.
+ * Deliberately conservative so ordinary explanations that say
+ * "Correct answer: X because …" are not rejected.
+ */
+export type EmbeddedQaField = "question" | "explanation" | "options"
+
+export function hasEmbeddedQaBlock(s: string, field: EmbeddedQaField = "question"): boolean {
+  if (!s) return false
+  const numberedStem = /(?:^|\n)\s*\d{1,3}\s*[.)]\s+\S/.test(s)
+  const optionLines = s.match(/(?:^|\n)\s*(?:[A-D][.):]\s+|\((?:ক|খ|গ|ঘ|ঙ)\)\s+)/g) ?? []
+  // A single "(গ) ..." inside an explanation is a normal cross-reference.
+  // A full option block, or a single option line where an option belongs, is
+  // the failed-import signature we want to reject.
+  const optionLine = field === "options" ? optionLines.length > 0 : optionLines.length >= 2
+  const answerLabel = /^\s*(?:correct\s+answer|answer|ans|উত্তর|সঠিক\s*উত্তর)\s*[:.\-]/i.test(s)
+  const explanationLabel = /^\s*(?:explanation|ব্যাখ্যা)\s*[:.\-]/i.test(s)
+  const answerKeyOnly =
+    s.trim().length < 160 &&
+    /^\s*(?:correct\s+answer|answer|ans|উত্তর|সঠিক\s*উত্তর)\s*[:.\-]\s*\(?[A-Da-d]\)?[.):]?[^.!\n]{0,100}[.!\n]?\s*$/i.test(s)
+  return numberedStem || optionLine || (answerLabel && (explanationLabel || answerKeyOnly))
 }
 
 /** Parse every `$...$`/`$$...$$` span with KaTeX; first error message or null. */
@@ -430,6 +466,26 @@ export function scanMca(raw: McaInput): McaGateResult {
     }
   }
 
+  // Failed-import Q&A blocks (numbered stems, option lines, stranded answer
+  // keys) make a single MCQ unanswerable regardless of which field they landed
+  // in. These are distinct from the Bangla-specific scaffold checks below.
+  const qaFields: Array<{ field: EmbeddedQaField; value: string; index?: number }> = [
+    { field: "question", value: norm.question },
+    { field: "explanation", value: norm.explanation },
+    ...norm.options.map((o, i) => ({ field: "options" as EmbeddedQaField, value: o, index: i })),
+  ]
+  for (const { field, value, index } of qaFields) {
+    if (value && hasEmbeddedQaBlock(value, field)) {
+      push({
+        code: "EMBEDDED_QA_BLOCK",
+        field,
+        fatal: true,
+        detail: `${fieldLabel(field, index)} contains an embedded Q&A block (numbered stem / option line / answer key)`,
+        snippet: snippet(value),
+      })
+    }
+  }
+
   // A multi-MCQ scaffold welded into the QUESTION text (option markers, a
   // second answer key, or a source watermark) = concatenated / OCR-page bleed.
   if (norm.question && hasQuestionScaffold(norm.question)) {
@@ -489,6 +545,26 @@ export function scanMca(raw: McaInput): McaGateResult {
       : na
         ? [na]
         : []
+
+  // Runtime grading compares submitted option TEXT to `correctAnswer`. A bare
+  // Latin letter is therefore ungradeable even though older parsers tolerated
+  // it as a resolvable letter. Keep letter+text forms ("B. has") intact.
+  // A bare letter is fatal only when it is being used as a key reference.
+  // Some legitimate English items have the option text "a"/"A" (article),
+  // which is already gradeable by exact text equality.
+  if (
+    correctSet.some(
+      (a) => isBareLatinLetterAnswer(a) && !nOpts.some((o) => o.trim() === a.trim()),
+    )
+  ) {
+    push({
+      code: "BARE_LETTER_ANSWER",
+      field: "correctAnswer",
+      fatal: true,
+      detail: "correctAnswer is a bare Latin letter; store the full option text instead",
+      snippet: snippet(na ?? ""),
+    })
+  }
 
   if (!nq) {
     push({
@@ -655,6 +731,8 @@ export function isCorrupt(rec: McaInput): boolean {
       "FOREIGN_SCRIPT",
       "MANGLED_HEADER",
       "OPTION_MARKER_LEAK",
+      "BARE_LETTER_ANSWER",
+      "EMBEDDED_QA_BLOCK",
       "QUESTION_SCAFFOLD",
       "QUESTION_HEADER_LEAK",
       "EXPLANATION_SCAFFOLD",

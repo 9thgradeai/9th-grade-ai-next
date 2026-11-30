@@ -260,6 +260,77 @@ describe("import gate: structure and explanation policy", () => {
 });
 
 // ---------------------------------------------------------------------------
+// English-bank audit regressions: ungradeable keys and embedded Q&A blocks
+// ---------------------------------------------------------------------------
+describe("import gate: English-bank answer representation and Q&A block regressions", () => {
+  it("rejects a bare Latin letter answer (runtime compares option text)", () => {
+    const g = scanMca(
+      clean({
+        question: "The furniture in these rooms _____ quite expensive.",
+        options: ["are", "have been", "is", "were"],
+        correctAnswer: "C",
+      }),
+    );
+    expect(g.verdict).toBe("REJECT");
+    expect(g.fatal.some((i) => i.code === "BARE_LETTER_ANSWER")).toBe(true);
+  });
+
+  it("also rejects parenthesized and punctuation-suffixed bare letters", () => {
+    for (const answer of ["(B)", "B.", "D:"]) {
+      const g = scanMca(clean({ correctAnswer: answer }));
+      expect(g.fatal.some((i) => i.code === "BARE_LETTER_ANSWER")).toBe(true);
+    }
+  });
+
+  it("still accepts a letter followed by its option text", () => {
+    const g = scanMca(
+      clean({
+        question: "The synonym of 'hermit' is:",
+        options: ["heroic", "scholar", "recluse", "heritage"],
+        correctAnswer: "C. recluse",
+      }),
+    );
+    expect(g.fatal.some((i) => i.code === "BARE_LETTER_ANSWER")).toBe(false);
+    expect(g.verdict).toBe("ACCEPT");
+  });
+
+  it("accepts a bare letter when that letter is itself the gradeable option text", () => {
+    const g = scanMca(
+      clean({
+        question: "I saw __ one-eyed man on the road.",
+        options: ["a", "an", "the", "no article needed"],
+        correctAnswer: "a",
+      }),
+    );
+    expect(g.fatal.some((i) => i.code === "BARE_LETTER_ANSWER")).toBe(false);
+    expect(g.verdict).toBe("ACCEPT");
+  });
+
+  it("rejects a numbered Q&A block embedded in option text", () => {
+    const g = scanMca(
+      clean({
+        options: ["26. Somebody _____ left a wallet.", "A. have", "B. has", "C. are"],
+        correctAnswer: "has",
+      }),
+    );
+    expect(g.verdict).toBe("REJECT");
+    expect(g.fatal.some((i) => i.code === "EMBEDDED_QA_BLOCK")).toBe(true);
+  });
+
+  it("rejects a stranded answer-key fragment in the explanation", () => {
+    const g = scanMca(clean({ explanation: "Correct Answer: B. has" }));
+    expect(g.verdict).toBe("REJECT");
+    expect(g.fatal.some((i) => i.code === "EMBEDDED_QA_BLOCK")).toBe(true);
+  });
+
+  it("does not reject a normal explanatory sentence that names the key", () => {
+    const g = scanMca(clean({ explanation: "Correct answer: খ, because the sentence is plural." }));
+    expect(g.fatal.some((i) => i.code === "EMBEDDED_QA_BLOCK")).toBe(false);
+    expect(g.verdict).toBe("ACCEPT");
+  });
+});
+
+// ---------------------------------------------------------------------------
 // scanMca — non-fatal normalization
 // ---------------------------------------------------------------------------
 describe("import gate: non-fatal issues are auto-normalized", () => {

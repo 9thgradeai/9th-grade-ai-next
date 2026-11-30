@@ -1,0 +1,2700 @@
+ID 83672 | subject 4959 | topic Preposition | source (none)
+Q: D. by
+  A. Correct Answer: B. in
+  B. Explanation: In good faith means honestly and with sincere intentions. Its opposite is in bad faith.
+  C. 210. The two candidates arrived ___ the same time.
+  D. A. on
+STORED ANSWER: B
+EXPLANATION: C. at
+---
+ID 83673 | subject 4959 | topic Preposition | source (none)
+Q: D. by
+  A. Correct Answer: C. at
+  B. Explanation: The fixed expression is at the same time. Use at for a specific point in time.
+  C. Section 8: Confusing Prepositions and Usage (211–240)
+  D. 211. He has been working here ___ last January.
+STORED ANSWER: A
+EXPLANATION: B. since
+---
+ID 83674 | subject 4959 | topic Preposition | source (none)
+Q: C. during
+  A. D. by
+  B. Correct Answer: B. since
+  C. Explanation: Use since with a starting point in time. Use for with a duration, such as for six months.
+  D. 212. The committee consists ___ representatives from five departments.
+STORED ANSWER: A
+EXPLANATION: B. with
+---
+ID 83675 | subject 4959 | topic Preposition | source (none)
+Q: C. of
+  A. D. in
+  B. Correct Answer: C. of
+  C. Explanation: The standard expression is consist of. Avoid consist with when identifying the components of a group.
+  D. 213. He prefers tea ___ coffee.
+STORED ANSWER: A
+EXPLANATION: B. over
+---
+ID 83676 | subject 4959 | topic Preposition | source (none)
+Q: C. to
+  A. D. from
+  B. Correct Answer: C. to
+  C. Explanation: The conventional construction is prefer A to B. Example: She prefers reading to watching television.
+  D. 214. The principal prohibited students ___ using mobile phones during the examination.
+STORED ANSWER: A
+EXPLANATION: B. from
+---
+ID 83677 | subject 4959 | topic Preposition | source (none)
+Q: C. to
+  A. D. with
+  B. Correct Answer: B. from
+  C. Explanation: The construction is prohibit someone from doing something. The gerund using follows the preposition.
+  D. 215. The new policy will benefit ___ all employees.
+STORED ANSWER: A
+EXPLANATION: B. for
+---
+ID 83678 | subject 4959 | topic Preposition | source (none)
+Q: C. — (no preposition)
+  A. D. with
+  B. Correct Answer: C. — (no preposition)
+  C. Explanation: Benefit is normally transitive when it means to help someone: The policy will benefit all employees. Do not add to before the direct object.
+  D. 216. He entered ___ the room quietly.
+STORED ANSWER: A
+EXPLANATION: B. in
+---
+ID 83679 | subject 4959 | topic Preposition | source (none)
+Q: C. at
+  A. D. — (no preposition)
+  B. Correct Answer: D. — (no preposition)
+  C. Explanation: Enter normally takes a direct object without a preposition: enter the room. However, go into the room is correct because go uses a different construction.
+  D. 217. We discussed ___ the issue in detail.
+STORED ANSWER: A
+EXPLANATION: B. on
+---
+ID 83680 | subject 4959 | topic Preposition | source (none)
+Q: C. over
+  A. D. — (no preposition)
+  B. Correct Answer: D. — (no preposition)
+  C. Explanation: Discuss takes a direct object: discuss the issue. Avoid discuss about the issue in standard formal English.
+  D. 218. She resembles ___ her mother in appearance.
+STORED ANSWER: A
+EXPLANATION: B. to
+---
+ID 83681 | subject 4959 | topic Preposition | source (none)
+Q: C. — (no preposition)
+  A. D. from
+  B. Correct Answer: C. — (no preposition)
+  C. Explanation: Resemble is a transitive verb and does not require a preposition before its object. Say She resembles her mother, not resembles with her mother.
+  D. 219. The employee requested ___ a transfer to another branch.
+STORED ANSWER: A
+EXPLANATION: B. to
+---
+ID 83682 | subject 4959 | topic Preposition | source (none)
+Q: C. — (no preposition)
+  A. D. at
+  B. Correct Answer: C. — (no preposition)
+  C. Explanation: When request takes a direct object, no preposition is needed: request a transfer. The construction request something from someone is also correct.
+  D. 220. He emphasized ___ the importance of punctuality.
+STORED ANSWER: A
+EXPLANATION: B. at
+---
+ID 83683 | subject 4959 | topic Preposition | source (none)
+Q: C. — (no preposition)
+  A. D. for
+  B. Correct Answer: C. — (no preposition)
+  C. Explanation: Emphasize takes a direct object: emphasize the importance. The noun emphasis, however, can take on, as in place emphasis on punctuality.
+  D. 221. She is suffering ___ a lack of sleep.
+STORED ANSWER: A
+EXPLANATION: B. from
+---
+ID 83684 | subject 4959 | topic Preposition | source (none)
+Q: C. with
+  A. D. by
+  B. Correct Answer: B. from
+  C. Explanation: Use suffer from with an illness, condition or problem. Here, the lack of sleep is the condition causing difficulty.
+  D. 222. He is angry ___ me for breaking the promise.
+STORED ANSWER: A
+EXPLANATION: B. at
+---
+ID 83685 | subject 4959 | topic Preposition | source (none)
+Q: C. for
+  A. D. about
+  B. Correct Answer: A. with
+  C. Explanation: Angry with someone identifies the person who causes the anger. Angry about something identifies the issue causing it.
+  D. 223. She was angry ___ the delay in payment.
+STORED ANSWER: A
+EXPLANATION: B. about
+---
+ID 83686 | subject 4959 | topic Preposition | source (none)
+Q: C. to
+  A. D. for
+  B. Correct Answer: B. about
+  C. Explanation: Angry about is used for a situation, event or issue. Compare angry with the manager about the delay.
+  D. 224. He congratulated me ___ my success in the examination.
+STORED ANSWER: A
+EXPLANATION: B. at
+---
+ID 83687 | subject 4959 | topic Preposition | source (none)
+Q: C. on
+  A. D. with
+  B. Correct Answer: C. on
+  C. Explanation: Use congratulate someone on something. This construction applies to achievements, promotions, awards and successful examinations.
+  D. 225. The accused was charged ___ theft.
+STORED ANSWER: A
+EXPLANATION: B. of
+---
+ID 83688 | subject 4959 | topic Preposition | source (none)
+Q: C. with
+  A. D. about
+  B. Correct Answer: C. with
+  C. Explanation: The usual legal construction is charge someone with an offence. Contrast accuse someone of an offence.
+  D. 226. The judge acquitted him ___ all charges.
+STORED ANSWER: A
+EXPLANATION: B. of
+---
+ID 83689 | subject 4959 | topic Preposition | source (none)
+Q: C. with
+  A. D. for
+  B. Correct Answer: B. of
+  C. Explanation: Acquit someone of a charge means officially declare that person not guilty of it. It is a common legal preposition pattern.
+  D. 227. She is married ___ a bank officer.
+STORED ANSWER: A
+EXPLANATION: B. by
+---
+ID 83690 | subject 4959 | topic Preposition | source (none)
+Q: C. to
+  A. D. from
+  B. Correct Answer: C. to
+  C. Explanation: The correct expression is married to. Avoid married with when identifying someone's spouse.
+  D. 228. The patient died ___ cancer.
+STORED ANSWER: A
+EXPLANATION: B. of
+---
+ID 83691 | subject 4959 | topic Preposition | source (none)
+Q: C. by
+  A. D. with
+  B. Correct Answer: B. of
+  C. Explanation: Die of cancer is the traditional and widely accepted expression for death caused by a disease. Die from is also used for causes such as injuries and external effects, although usage overlaps.
+  D. 229. The village was destroyed ___ a severe flood.
+STORED ANSWER: A
+EXPLANATION: B. from
+---
+ID 83692 | subject 4959 | topic Preposition | source (none)
+Q: C. with
+  A. D. of
+  B. Correct Answer: A. by
+  C. Explanation: By introduces the agent or cause of an event in passive constructions. Here, the flood caused the destruction.
+  D. 230. He was prevented ___ attending the meeting.
+STORED ANSWER: A
+EXPLANATION: B. against
+---
+ID 83693 | subject 4959 | topic Preposition | source (none)
+Q: C. from
+  A. D. for
+  B. Correct Answer: C. from
+  C. Explanation: Use prevented from + gerund. Example: The heavy rain prevented us from travelling.
+  D. 231. The candidate was disqualified ___ providing false information.
+STORED ANSWER: A
+EXPLANATION: B. with
+---
+ID 83694 | subject 4959 | topic Preposition | source (none)
+Q: C. at
+  A. D. from
+  B. Correct Answer: A. for
+  C. Explanation: Disqualified for identifies the reason for disqualification. Disqualified from participating identifies the activity from which someone is excluded.
+  D. 232. She is entitled ___ a pension after retirement.
+STORED ANSWER: A
+EXPLANATION: B. to
+---
+ID 83695 | subject 4959 | topic Preposition | source (none)
+Q: C. with
+  A. D. at
+  B. Correct Answer: B. to
+  C. Explanation: Entitled to means having a legal or recognized right to something. Example: Eligible employees are entitled to leave benefits.
+  D. 233. The accused was found guilty ___ fraud.
+STORED ANSWER: A
+EXPLANATION: B. with
+---
+ID 83696 | subject 4959 | topic Preposition | source (none)
+Q: C. of
+  A. D. from
+  B. Correct Answer: C. of
+  C. Explanation: The established expression is guilty of an offence. Its opposite is innocent of the charge.
+  D. 234. The officer was charged ___ negligence in performing his duties.
+STORED ANSWER: A
+EXPLANATION: B. with
+---
+ID 83697 | subject 4959 | topic Preposition | source (none)
+Q: C. for
+  A. D. from
+  B. Correct Answer: B. with
+  C. Explanation: Charged with negligence follows the legal construction charge someone with something. Remember the contrast: accused of, but charged with.
+  D. 235. He is dependent ___ his parents for financial support.
+STORED ANSWER: A
+EXPLANATION: B. in
+---
+ID 83698 | subject 4959 | topic Preposition | source (none)
+Q: C. on
+  A. D. with
+  B. Correct Answer: C. on
+  C. Explanation: Dependent on means relying on someone or something. Dependent upon is also correct.
+  D. 236. The result is independent ___ personal preferences.
+STORED ANSWER: A
+EXPLANATION: B. of
+---
+ID 83699 | subject 4959 | topic Preposition | source (none)
+Q: C. with
+  A. D. by
+  B. Correct Answer: B. of
+  C. Explanation: Independent of means not influenced or controlled by something. Example: The assessment must be independent of personal bias.
+  D. 237. She was delighted ___ the news of her promotion.
+STORED ANSWER: A
+EXPLANATION: B. to
+---
+ID 83700 | subject 4959 | topic Preposition | source (none)
+Q: C. for
+  A. D. with
+  B. Correct Answer: A. at
+  C. Explanation: Delighted at is appropriate when referring to a piece of news or an event that causes pleasure. Delighted with is also common when emphasizing satisfaction with a result.
+  D. 238. The new system is beneficial ___ small businesses.
+STORED ANSWER: A
+EXPLANATION: B. with
+---
+ID 83701 | subject 4959 | topic Preposition | source (none)
+Q: C. at
+  A. D. to
+  B. Correct Answer: D. to
+  C. Explanation: Beneficial to means advantageous or helpful to someone or something. Example: Regular exercise is beneficial to health.
+  D. 239. The manager was annoyed ___ the repeated interruptions.
+STORED ANSWER: A
+EXPLANATION: B. from
+---
+ID 83702 | subject 4959 | topic Preposition | source (none)
+Q: C. to
+  A. D. for
+  B. Correct Answer: A. at
+  C. Explanation: Annoyed at is commonly used for an action or situation. Annoyed with often identifies the person causing the irritation.
+  D. 240. He is confident ___ his ability to pass the examination.
+STORED ANSWER: A
+EXPLANATION: B. at
+---
+ID 83703 | subject 602 | topic Preposition | source (none)
+Q: Total MCQs: 300
+  A. Target: Bangladesh Bank Senior Officer, Officer (General), Bank AD, BCS and similar competitive recruitment exams
+  B. This question bank covers prepositions of time, place, direction, movement, cause, purpose, manner, fixed expressions, adjective–preposition combinations, verb–preposition combinations, noun–preposition combinations, phrasal usage, contextual application and error detection. The questions progress from basic to advanced competitive-exam difficulty.
+  C. Section 1: Basic Prepositions of Time (1–30)
+  D. 1. The meeting will begin ___ 10 a.m.
+STORED ANSWER: A
+EXPLANATION: B. on
+---
+ID 83704 | subject 602 | topic Preposition | source (none)
+Q: C. at
+  A. D. by
+  B. Correct Answer: C. at
+  C. Explanation: Use at for a specific clock time: at 10 a.m., at noon, at midnight.
+  D. 2. Bangladesh became independent ___ 1971.
+STORED ANSWER: A
+EXPLANATION: B. in
+---
+ID 83705 | subject 602 | topic Preposition | source (none)
+Q: C. on
+  A. D. by
+  B. Correct Answer: B. in
+  C. Explanation: Use in with years, months, centuries and long periods. Example: in 2020, in December, in the twenty-first century.
+  D. 3. The examination will be held ___ Monday.
+STORED ANSWER: A
+EXPLANATION: B. in
+---
+ID 83706 | subject 602 | topic Preposition | source (none)
+Q: C. on
+  A. D. by
+  B. Correct Answer: C. on
+  C. Explanation: Use on with days and dates: on Friday, on 21 February, on 16 December.
+  D. 4. He has been working here ___ 2018.
+STORED ANSWER: A
+EXPLANATION: B. since
+---
+ID 83707 | subject 602 | topic Preposition | source (none)
+Q: C. from
+  A. D. during
+  B. Correct Answer: B. since
+  C. Explanation: Since identifies the starting point of an action continuing to the present. Use for to indicate its duration.
+  D. 5. She has been studying ___ three hours.
+STORED ANSWER: A
+EXPLANATION: B. from
+---
+ID 83708 | subject 602 | topic Preposition | source (none)
+Q: C. during
+  A. D. for
+  B. Correct Answer: D. for
+  C. Explanation: Use for with a period of time: for three hours, for two days, for several years.
+  D. 6. You must submit the application ___ Friday.
+STORED ANSWER: A
+EXPLANATION: B. by
+---
+ID 83709 | subject 602 | topic Preposition | source (none)
+Q: C. since
+  A. D. during
+  B. Correct Answer: B. by
+  C. Explanation: By Friday means no later than Friday. It sets a deadline rather than describing an action continuing until that day.
+  D. 7. I waited for him ___ noon.
+STORED ANSWER: A
+EXPLANATION: B. by
+---
+ID 83710 | subject 602 | topic Preposition | source (none)
+Q: C. since
+  A. D. within
+  B. Correct Answer: A. until
+  C. Explanation: Until indicates that an action continues up to a particular time. Example: We worked until midnight.
+  D. 8. The office remains closed ___ the lunch break.
+STORED ANSWER: A
+EXPLANATION: B. during
+---
+ID 83711 | subject 602 | topic Preposition | source (none)
+Q: C. since
+  A. D. for
+  B. Correct Answer: B. during
+  C. Explanation: Use during before a noun referring to a period or event. Example: during the meeting, during the holidays.
+  D. 9. Please finish the assignment ___ two hours.
+STORED ANSWER: A
+EXPLANATION: B. on
+---
+ID 83712 | subject 602 | topic Preposition | source (none)
+Q: C. within
+  A. D. since
+  B. Correct Answer: C. within
+  C. Explanation: Within two hours means before the two-hour period expires. It expresses a time limit.
+  D. 10. He arrived ___ the appointed time.
+STORED ANSWER: A
+EXPLANATION: B. on
+---
+ID 83713 | subject 602 | topic Preposition | source (none)
+Q: C. at
+  A. D. by
+  B. Correct Answer: C. at
+  C. Explanation: Use at for a particular point in time: at the appointed time, at the right moment, at dawn.
+  D. 11. The train arrived ___ time, so we did not miss it.
+STORED ANSWER: A
+EXPLANATION: B. on
+---
+ID 83714 | subject 602 | topic Preposition | source (none)
+Q: C. in
+  A. D. by
+  B. Correct Answer: B. on
+  C. Explanation: On time means punctual or at the scheduled time. In time means early enough for a purpose.
+  D. 12. We reached the station just ___ time to catch the train.
+STORED ANSWER: A
+EXPLANATION: B. at
+---
+ID 83715 | subject 602 | topic Preposition | source (none)
+Q: C. in
+  A. D. by
+  B. Correct Answer: C. in
+  C. Explanation: In time means early enough to do something before it is too late. This contrasts with on time, which means punctual.
+  D. 13. The bank operates ___ Sunday to Thursday.
+STORED ANSWER: A
+EXPLANATION: B. from
+---
+ID 83716 | subject 602 | topic Preposition | source (none)
+Q: C. for
+  A. D. during
+  B. Correct Answer: B. from
+  C. Explanation: Use from ... to to express the beginning and end of a period. Example: from January to March.
+  D. 14. He usually reads the newspaper ___ the morning.
+STORED ANSWER: A
+EXPLANATION: B. on
+---
+ID 83717 | subject 602 | topic Preposition | source (none)
+Q: C. in
+  A. D. by
+  B. Correct Answer: C. in
+  C. Explanation: Use in with parts of the day: in the morning, in the afternoon, in the evening. The usual exception is at night.
+  D. 15. We often go for a walk ___ night.
+STORED ANSWER: A
+EXPLANATION: B. at
+---
+ID 83718 | subject 602 | topic Preposition | source (none)
+Q: C. in
+  A. D. by
+  B. Correct Answer: B. at
+  C. Explanation: The standard expression is at night. Compare: in the morning, in the afternoon, at noon.
+  D. 16. The contract will remain valid ___ the end of December.
+STORED ANSWER: A
+EXPLANATION: B. since
+---
+ID 83719 | subject 602 | topic Preposition | source (none)
+Q: C. until
+  A. D. for
+  B. Correct Answer: C. until
+  C. Explanation: Until the end of December indicates that the contract remains valid up to that point. By the end of December sets a deadline.
+  D. 17. He completed the work ___ the deadline.
+STORED ANSWER: A
+EXPLANATION: B. during
+---
+ID 83720 | subject 602 | topic Preposition | source (none)
+Q: C. since
+  A. D. until
+  B. Correct Answer: A. before
+  C. Explanation: Before means earlier than a specified time or event. It is commonly used to indicate completion ahead of a deadline.
+  D. 18. The new policy will come into effect ___ 1 January.
+STORED ANSWER: A
+EXPLANATION: B. in
+---
+ID 83721 | subject 602 | topic Preposition | source (none)
+Q: C. on
+  A. D. by
+  B. Correct Answer: C. on
+  C. Explanation: Use on before a specific calendar date. Example: on 26 March, on 1 January.
+  D. 19. The company was established ___ the nineteenth century.
+STORED ANSWER: A
+EXPLANATION: B. on
+---
+ID 83722 | subject 602 | topic Preposition | source (none)
+Q: C. in
+  A. D. by
+  B. Correct Answer: C. in
+  C. Explanation: Use in with centuries and historical periods: in the nineteenth century, in the Middle Ages.
+  D. 20. He has not visited his village ___ last Eid.
+STORED ANSWER: A
+EXPLANATION: B. since
+---
+ID 83723 | subject 602 | topic Preposition | source (none)
+Q: C. during
+  A. D. by
+  B. Correct Answer: B. since
+  C. Explanation: Since last Eid identifies the point from which the absence of visits began. The present perfect is appropriate for a situation continuing up to the present.
+  D. 21. I will return ___ an hour.
+STORED ANSWER: A
+EXPLANATION: B. since
+---
+ID 83724 | subject 602 | topic Preposition | source (none)
+Q: C. in
+  A. D. for
+  B. Correct Answer: C. in
+  C. Explanation: In an hour can mean one hour from now. It is also used for future time intervals, as in The results will be published in two days.
+  D. 22. The manager was absent ___ the entire week.
+STORED ANSWER: A
+EXPLANATION: B. during
+---
+ID 83725 | subject 602 | topic Preposition | source (none)
+Q: C. for
+  A. D. by
+  B. Correct Answer: C. for
+  C. Explanation: For the entire week emphasizes duration. During the week refers to something happening within that period.
+  D. 23. We have to complete the project ___ the next six months.
+STORED ANSWER: A
+EXPLANATION: B. since
+---
+ID 83726 | subject 602 | topic Preposition | source (none)
+Q: C. until
+  A. D. at
+  B. Correct Answer: A. within
+  C. Explanation: Within the next six months means before that six-month period ends. It is frequently used for deadlines.
+  D. 24. The shop opens ___ sunrise.
+STORED ANSWER: A
+EXPLANATION: B. in
+---
+ID 83727 | subject 602 | topic Preposition | source (none)
+Q: C. at
+  A. D. by
+  B. Correct Answer: C. at
+  C. Explanation: Use at for specific points of time, including at sunrise, at sunset and at dawn.
+  D. 25. She worked continuously ___ the night.
+STORED ANSWER: A
+EXPLANATION: B. since
+---
+ID 83728 | subject 602 | topic Preposition | source (none)
+Q: C. by
+  A. D. from
+  B. Correct Answer: A. throughout
+  C. Explanation: Throughout the night means during the whole night. It emphasizes the entire duration of a period.
+  D. 26. He left the room ___ the lecture began.
+STORED ANSWER: A
+EXPLANATION: B. before
+---
+ID 83729 | subject 602 | topic Preposition | source (none)
+Q: C. since
+  A. D. during
+  B. Correct Answer: B. before
+  C. Explanation: Before indicates that one event happened earlier than another. The sentence places his departure earlier than the beginning of the lecture.
+  D. 27. The report must be submitted ___ 5 p.m. tomorrow.
+STORED ANSWER: A
+EXPLANATION: B. since
+---
+ID 83730 | subject 602 | topic Preposition | source (none)
+Q: C. by
+  A. D. during
+  B. Correct Answer: C. by
+  C. Explanation: By 5 p.m. establishes the latest acceptable submission time. The work may be submitted earlier.
+  D. 28. She has lived in Dhaka ___ 2015.
+STORED ANSWER: A
+EXPLANATION: B. for
+---
+ID 83731 | subject 602 | topic Preposition | source (none)
+Q: C. since
+  A. D. from
+  B. Correct Answer: C. since
+  C. Explanation: Use since with a starting point such as 2015. For eleven years would express the corresponding duration.
+  D. 29. The meeting was postponed ___ the following day.
+STORED ANSWER: A
+EXPLANATION: B. until
+---
+ID 83732 | subject 602 | topic Preposition | source (none)
+Q: C. since
+  A. D. during
+  B. Correct Answer: B. until
+  C. Explanation: Until the following day indicates that the postponement extends to that time. Postpone until is a common construction.
+  D. 30. He usually takes a short nap ___ lunchtime.
+STORED ANSWER: A
+EXPLANATION: B. on
+---
+ID 83733 | subject 602 | topic Preposition | source (none)
+Q: She is interested ___ learning English.
+  A. A. on
+  B. B. at
+  C. C. in
+  D. D. for
+STORED ANSWER: C
+EXPLANATION: Explanation: The adjective interested takes in. Example: He is interested in banking and finance.
+---
+ID 83734 | subject 602 | topic Preposition | source (none)
+Q: He insisted ___ paying the bill.
+  A. A. at
+  B. B. on
+  C. C. for
+  D. D. with
+STORED ANSWER: C
+EXPLANATION: Explanation: Insist on is followed by a noun or gerund. Example: She insisted on attending the meeting.
+---
+ID 83735 | subject 602 | topic Preposition | source (none)
+Q: The committee consists ___ ten members.
+  A. A. in
+  B. B. from
+  C. C. of
+  D. D. with
+STORED ANSWER: C
+EXPLANATION: Explanation: Consist of identifies the components or members of something. Example: The team consists of five players.
+---
+ID 83736 | subject 602 | topic Preposition | source (none)
+Q: Success depends ___ hard work and perseverance.
+  A. A. at
+  B. B. on
+  C. C. for
+  D. D. by
+STORED ANSWER: C
+EXPLANATION: Explanation: The verb depend takes on or, in some contexts, upon. Example: The result depends on your preparation.
+---
+ID 83737 | subject 602 | topic Preposition | source (none)
+Q: You should apologize ___ your mistake.
+  A. A. for
+  B. B. with
+  C. C. at
+  D. D. from
+STORED ANSWER: C
+EXPLANATION: Explanation: Apologize for introduces the offence or mistake. Use apologize to to identify the person receiving the apology.
+---
+ID 83738 | subject 602 | topic Preposition | source (none)
+Q: He apologized ___ his teacher for being late.
+  A. A. with
+  B. B. at
+  C. C. to
+  D. D. on
+STORED ANSWER: C
+EXPLANATION: Explanation: Apologize to someone for something is the standard construction. Here, to his teacher identifies the person receiving the apology.
+---
+ID 83739 | subject 602 | topic Preposition | source (none)
+Q: She suffers ___ a serious illness.
+  A. A. of
+  B. B. from
+  C. C. with
+  D. D. by
+STORED ANSWER: C
+EXPLANATION: Explanation: Suffer from is commonly used with illnesses and conditions. Example: He suffers from asthma.
+---
+ID 83740 | subject 602 | topic Preposition | source (none)
+Q: The officer accused him ___ corruption.
+  A. A. for
+  B. B. with
+  C. C. of
+  D. D. about
+STORED ANSWER: C
+EXPLANATION: Explanation: The correct construction is accuse someone of something. Example: The employee was accused of fraud.
+---
+ID 83741 | subject 602 | topic Preposition | source (none)
+Q: I agree ___ your proposal.
+  A. A. to
+  B. B. with
+  C. C. on
+  D. D. at
+STORED ANSWER: C
+EXPLANATION: Explanation: Agree to a proposal, plan or suggestion means accept it. Use agree with a person or an opinion.
+---
+ID 83742 | subject 602 | topic Preposition | source (none)
+Q: I completely agree ___ you on this matter.
+  A. A. to
+  B. B. with
+  C. C. for
+  D. D. at
+STORED ANSWER: C
+EXPLANATION: Explanation: Agree with someone expresses agreement with that person. The expression can also refer to agreeing with an opinion.
+---
+ID 83743 | subject 602 | topic Preposition | source (none)
+Q: The manager congratulated her ___ her promotion.
+  A. A. at
+  B. B. for
+  C. C. on
+  D. D. with
+STORED ANSWER: C
+EXPLANATION: Explanation: The standard construction is congratulate someone on something. Example: They congratulated him on his success.
+---
+ID 83744 | subject 602 | topic Preposition | source (none)
+Q: The police are looking ___ the matter.
+  A. A. after
+  B. B. into
+  C. C. for
+  D. D. at
+STORED ANSWER: C
+EXPLANATION: Explanation: Look into means investigate or examine. Example: The authorities are looking into the complaint.
+---
+ID 83745 | subject 602 | topic Preposition | source (none)
+Q: She looks ___ her younger brother after school.
+  A. A. into
+  B. B. for
+  C. C. after
+  D. D. at
+STORED ANSWER: C
+EXPLANATION: Explanation: Look after means take care of. It differs from look into, which means investigate.
+---
+ID 83746 | subject 602 | topic Preposition | source (none)
+Q: I am looking ___ my missing passport.
+  A. A. after
+  B. B. for
+  C. C. into
+  D. D. at
+STORED ANSWER: C
+EXPLANATION: Explanation: Look for means search for something or someone. It does not necessarily mean the object will be found.
+---
+ID 83747 | subject 602 | topic Preposition | source (none)
+Q: The child takes ___ his father in appearance.
+  A. A. after
+  B. B. over
+  C. C. off
+  D. D. up
+STORED ANSWER: C
+EXPLANATION: Explanation: Take after means resemble a family member, especially in appearance or character. Example: She takes after her mother.
+---
+ID 83748 | subject 602 | topic Preposition | source (none)
+Q: He succeeded ___ solving the problem.
+  A. A. at
+  B. B. in
+  C. C. on
+  D. D. with
+STORED ANSWER: C
+EXPLANATION: Explanation: Succeed in is followed by a noun or gerund. Example: She succeeded in passing the examination.
+---
+ID 83749 | subject 602 | topic Preposition | source (none)
+Q: We should abstain ___ unhealthy habits.
+  A. A. of
+  B. B. with
+  C. C. from
+  D. D. for
+STORED ANSWER: C
+EXPLANATION: Explanation: Abstain from means deliberately refrain from something. Example: Candidates should abstain from unfair practices.
+---
+ID 83750 | subject 602 | topic Preposition | source (none)
+Q: He prevented me ___ entering the room.
+  A. A. to
+  B. B. from
+  C. C. for
+  D. D. at
+STORED ANSWER: C
+EXPLANATION: Explanation: The structure is prevent someone from doing something. The verb after from takes the gerund form.
+---
+ID 83751 | subject 602 | topic Preposition | source (none)
+Q: The child is afraid ___ the dark.
+  A. A. from
+  B. B. with
+  C. C. of
+  D. D. at
+STORED ANSWER: C
+EXPLANATION: Explanation: Afraid of is the standard adjective–preposition combination. Example: She is afraid of snakes.
+---
+ID 83752 | subject 602 | topic Preposition | source (none)
+Q: We must comply ___ the rules.
+  A. A. to
+  B. B. by
+  C. C. with
+  D. D. at
+STORED ANSWER: C
+EXPLANATION: Explanation: Comply with means act in accordance with a rule, order or requirement. Example: All employees must comply with the regulations.
+---
+ID 83753 | subject 602 | topic Preposition | source (none)
+Q: He objected ___ the proposed changes.
+  A. A. against
+  B. B. to
+  C. C. for
+  D. D. with
+STORED ANSWER: C
+EXPLANATION: Explanation: Object to means oppose something. When followed by a verb, to takes a gerund: object to paying extra fees.
+---
+ID 83754 | subject 602 | topic Preposition | source (none)
+Q: The student is capable ___ solving difficult problems.
+  A. A. to
+  B. B. for
+  C. C. of
+  D. D. with
+STORED ANSWER: C
+EXPLANATION: Explanation: Capable of is followed by a noun or gerund. Example: She is capable of managing the project.
+---
+ID 83755 | subject 602 | topic Preposition | source (none)
+Q: He deprived the children ___ their basic rights.
+  A. A. from
+  B. B. of
+  C. C. with
+  D. D. by
+STORED ANSWER: C
+EXPLANATION: Explanation: The construction is deprive someone of something. Example: The policy deprived them of equal opportunities.
+---
+ID 83756 | subject 602 | topic Preposition | source (none)
+Q: She relies ___ her colleagues for support.
+  A. A. in
+  B. B. at
+  C. C. on
+  D. D. for
+STORED ANSWER: C
+EXPLANATION: Explanation: Rely on means depend on or trust someone or something. Rely upon is also correct.
+---
+ID 83757 | subject 602 | topic Preposition | source (none)
+Q: The teacher warned the students ___ the dangers of cheating.
+  A. A. about
+  B. B. for
+  C. C. with
+  D. D. at
+STORED ANSWER: C
+EXPLANATION: Explanation: Warn someone about something alerts them to a danger or problem. Warn someone against doing something advises them not to do it.
+---
+ID 83758 | subject 602 | topic Preposition | source (none)
+Q: She complained ___ the manager about the poor service.
+  A. A. to
+  B. B. with
+  C. C. at
+  D. D. from
+STORED ANSWER: C
+EXPLANATION: Explanation: Complain to someone about something identifies both the recipient and the subject of the complaint.
+---
+ID 83759 | subject 602 | topic Preposition | source (none)
+Q: The patient recovered ___ the illness gradually.
+  A. A. of
+  B. B. from
+  C. C. with
+  D. D. by
+STORED ANSWER: C
+EXPLANATION: Explanation: Recover from is used with illnesses, injuries and setbacks. Example: He recovered from the accident.
+---
+ID 83760 | subject 602 | topic Preposition | source (none)
+Q: He borrowed a pen ___ his colleague.
+  A. A. to
+  B. B. from
+  C. C. with
+  D. D. of
+STORED ANSWER: C
+EXPLANATION: Explanation: Borrow something from someone means receive something temporarily. The opposite action is lend something to someone.
+---
+ID 83761 | subject 602 | topic Preposition | source (none)
+Q: She applied ___ the post of Senior Officer.
+  A. A. to
+  B. B. with
+  C. C. for
+  D. D. at
+STORED ANSWER: C
+EXPLANATION: Explanation: Apply for a job, position or scholarship. Use apply to an institution or organization: apply to the bank for a position.
+---
+ID 83762 | subject 602 | topic Preposition | source (none)
+Q: The director agreed ___ the terms of the contract.
+  A. A. with
+  B. B. on
+  C. C. to
+  D. D. at
+STORED ANSWER: C
+EXPLANATION: Explanation: Agree to the terms means accept them. Agree on is used when parties reach a shared decision about a matter.
+---
+ID 83763 | subject 602 | topic Preposition | source (none)
+Q: Section 5: Adjective–Preposition Combinations (121–150)
+  A. 121. He is very good ___ mathematics.
+  B. A. in
+  C. B. at
+  D. C. on
+STORED ANSWER: D
+EXPLANATION: Correct Answer: B. at
+---
+ID 83764 | subject 602 | topic Preposition | source (none)
+Q: Explanation: Use good at to describe skill or ability. Example: She is good at solving numerical problems.
+  A. 122. She is married ___ a doctor.
+  B. A. with
+  C. B. by
+  D. C. to
+STORED ANSWER: D
+EXPLANATION: Correct Answer: C. to
+---
+ID 83765 | subject 602 | topic Preposition | source (none)
+Q: Explanation: The standard expression is married to someone, not married with someone.
+  A. 123. The manager is responsible ___ maintaining discipline.
+  B. A. of
+  C. B. for
+  D. C. with
+STORED ANSWER: D
+EXPLANATION: Correct Answer: B. for
+---
+ID 83766 | subject 602 | topic Preposition | source (none)
+Q: Explanation: Responsible for identifies a duty or obligation. Example: He is responsible for preparing the report.
+  A. 124. This product is superior ___ the one we used before.
+  B. A. than
+  C. B. from
+  D. C. to
+STORED ANSWER: D
+EXPLANATION: Correct Answer: C. to
+---
+ID 83767 | subject 602 | topic Preposition | source (none)
+Q: Explanation: Superior to is the correct construction; superior than is non-standard. Similarly, inferior, senior and junior generally take to in comparisons.
+  A. 125. He is junior ___ me in service.
+  B. A. than
+  C. B. from
+  D. C. to
+STORED ANSWER: D
+EXPLANATION: Correct Answer: C. to
+---
+ID 83768 | subject 602 | topic Preposition | source (none)
+Q: Explanation: Use junior to, not junior than. The same pattern applies to senior to.
+  A. 126. The employees were pleased ___ the results.
+  B. A. at
+  C. B. for
+  D. C. from
+STORED ANSWER: D
+EXPLANATION: Correct Answer: D. with
+---
+ID 83769 | subject 602 | topic Preposition | source (none)
+Q: Explanation: Pleased with is commonly used when expressing satisfaction with a result, person or thing.
+  A. 127. She is keen ___ learning new skills.
+  B. A. at
+  C. B. on
+  D. C. in
+STORED ANSWER: D
+EXPLANATION: Correct Answer: B. on
+---
+ID 83770 | subject 602 | topic Preposition | source (none)
+Q: Explanation: Keen on is followed by a noun or gerund. Example: He is keen on improving his English.
+  A. 128. The chairman was displeased ___ the officer's conduct.
+  B. A. at
+  C. B. to
+  D. C. from
+STORED ANSWER: D
+EXPLANATION: Correct Answer: A. at
+---
+ID 83771 | subject 602 | topic Preposition | source (none)
+Q: Explanation: Displeased at is a valid construction when referring to an action or situation that causes dissatisfaction. Displeased with is also possible in many contexts.
+  A. 129. She is familiar ___ the banking regulations.
+  B. A. to
+  C. B. with
+  D. C. from
+STORED ANSWER: D
+EXPLANATION: Correct Answer: B. with
+---
+ID 83772 | subject 602 | topic Preposition | source (none)
+Q: Explanation: Familiar with means having knowledge of something. Familiar to means known or recognizable to someone.
+  A. 130. The village is famous ___ its handicrafts.
+  B. A. with
+  C. B. by
+  D. C. for
+STORED ANSWER: D
+EXPLANATION: Correct Answer: C. for
+---
+ID 83773 | subject 602 | topic Preposition | source (none)
+Q: Explanation: Famous for identifies the reason for a person's or place's fame. Example: The town is famous for its pottery.
+  A. 131. He is different ___ his elder brother in temperament.
+  B. A. than
+  C. B. from
+  D. C. with
+STORED ANSWER: D
+EXPLANATION: Correct Answer: B. from
+---
+ID 83774 | subject 602 | topic Preposition | source (none)
+Q: Explanation: Different from is the safest standard construction for competitive exams. Different to is also used, particularly in British English.
+  A. 132. She is accustomed ___ getting up early.
+  B. A. with
+  C. B. for
+  D. C. to
+STORED ANSWER: D
+EXPLANATION: Correct Answer: C. to
+---
+ID 83775 | subject 602 | topic Preposition | source (none)
+Q: Explanation: Accustomed to means familiar with a habit or situation. Here, to is a preposition, so it is followed by the gerund getting.
+  A. 133. The officer is eligible ___ promotion.
+  B. A. to
+  C. B. for
+  D. C. with
+STORED ANSWER: D
+EXPLANATION: Correct Answer: B. for
+---
+ID 83776 | subject 602 | topic Preposition | source (none)
+Q: Explanation: Eligible for means qualified to receive or obtain something. Example: She is eligible for the scholarship.
+  A. 134. He is addicted ___ online gaming.
+  B. A. with
+  C. B. on
+  D. C. to
+STORED ANSWER: D
+EXPLANATION: Correct Answer: C. to
+---
+ID 83777 | subject 602 | topic Preposition | source (none)
+Q: Explanation: The correct expression is addicted to. When followed by a verb, the preposition takes a gerund: addicted to playing games.
+  A. 135. I am grateful ___ you for your assistance.
+  B. A. to
+  C. B. with
+  D. C. at
+STORED ANSWER: D
+EXPLANATION: Correct Answer: A. to
+---
+ID 83778 | subject 602 | topic Preposition | source (none)
+Q: Explanation: Use grateful to someone for something. Here, to you identifies the person and for your assistance identifies the reason.
+  A. 136. We are grateful ___ your valuable advice.
+  B. A. to
+  C. B. for
+  D. C. with
+STORED ANSWER: D
+EXPLANATION: Correct Answer: B. for
+---
+ID 83779 | subject 602 | topic Preposition | source (none)
+Q: Explanation: Grateful for introduces the thing for which gratitude is felt. Compare grateful to the teacher for the advice.
+  A. 137. The child is fond ___ chocolate.
+  B. A. with
+  C. B. at
+  D. C. of
+STORED ANSWER: D
+EXPLANATION: Correct Answer: C. of
+---
+ID 83780 | subject 602 | topic Preposition | source (none)
+Q: Explanation: Fond of means liking someone or something. Example: She is fond of classical music.
+  A. 138. He was absent ___ the meeting yesterday.
+  B. A. from
+  C. B. at
+  D. C. in
+STORED ANSWER: D
+EXPLANATION: Correct Answer: A. from
+---
+ID 83781 | subject 602 | topic Preposition | source (none)
+Q: Explanation: The usual expression is absent from a meeting, class or workplace.
+  A. 139. The officer was conscious ___ his responsibilities.
+  B. A. for
+  C. B. about
+  D. C. of
+STORED ANSWER: D
+EXPLANATION: Correct Answer: C. of
+---
+ID 83782 | subject 602 | topic Preposition | source (none)
+Q: Explanation: Conscious of means aware of something. Example: A responsible employee is conscious of his duties.
+  A. 140. She is anxious ___ her son's health.
+  B. A. at
+  C. B. about
+  D. C. for
+STORED ANSWER: D
+EXPLANATION: Correct Answer: B. about
+---
+ID 83783 | subject 602 | topic Preposition | source (none)
+Q: Explanation: Anxious about expresses worry concerning something. Anxious for can express concern for someone or eagerness to obtain something.
+  A. 141. The witness was certain ___ the identity of the suspect.
+  B. A. about
+  C. B. for
+  D. C. with
+STORED ANSWER: D
+EXPLANATION: Correct Answer: A. about
+---
+ID 83784 | subject 602 | topic Preposition | source (none)
+Q: Explanation: Certain about is used when expressing confidence concerning a matter. Certain of is also correct when emphasizing conviction or knowledge.
+  A. 142. The new employee is proficient ___ computer applications.
+  B. A. at
+  C. B. in
+  D. C. on
+STORED ANSWER: D
+EXPLANATION: Correct Answer: B. in
+---
+ID 83785 | subject 602 | topic Preposition | source (none)
+Q: Explanation: Proficient in is used for skills, subjects and fields of knowledge. Example: She is proficient in English and accounting.
+  A. 143. He is ashamed ___ his dishonest behaviour.
+  B. A. at
+  C. B. from
+  D. C. of
+STORED ANSWER: D
+EXPLANATION: Correct Answer: C. of
+---
+ID 83786 | subject 602 | topic Preposition | source (none)
+Q: Explanation: Ashamed of expresses embarrassment or guilt about something. Example: He was ashamed of his actions.
+  A. 144. The result is consistent ___ our expectations.
+  B. A. to
+  C. B. for
+  D. C. with
+STORED ANSWER: D
+EXPLANATION: Correct Answer: C. with
+---
+ID 83787 | subject 602 | topic Preposition | source (none)
+Q: Explanation: Consistent with means in agreement with or not contradicting something. Example: The findings are consistent with earlier research.
+  A. 145. She is capable ___ handling the situation independently.
+  B. A. to
+  C. B. of
+  D. C. for
+STORED ANSWER: D
+EXPLANATION: Correct Answer: B. of
+---
+ID 83788 | subject 602 | topic Preposition | source (none)
+Q: Explanation: The adjective capable takes of, followed here by the gerund handling. Avoid the incorrect construction capable to handle.
+  A. 146. The committee is opposed ___ the proposed amendment.
+  B. A. against
+  C. B. for
+  D. C. to
+STORED ANSWER: D
+EXPLANATION: Correct Answer: C. to
+---
+ID 83789 | subject 602 | topic Preposition | source (none)
+Q: Explanation: Opposed to means against or disapproving of something. Here, to is a preposition, not an infinitive marker.
+  A. 147. He is indifferent ___ criticism.
+  B. A. with
+  C. B. to
+  D. C. for
+STORED ANSWER: D
+EXPLANATION: Correct Answer: B. to
+---
+ID 83790 | subject 602 | topic Preposition | source (none)
+Q: Explanation: Indifferent to means not particularly interested in or affected by something. Example: He remained indifferent to public criticism.
+  A. 148. This machine is suitable ___ small offices.
+  B. A. to
+  C. B. with
+  D. C. for
+STORED ANSWER: D
+EXPLANATION: Correct Answer: C. for
+---
+ID 83791 | subject 602 | topic Preposition | source (none)
+Q: Explanation: Suitable for identifies the person, purpose or situation for which something is appropriate.
+  A. 149. The country is rich ___ natural resources.
+  B. A. with
+  C. B. in
+  D. C. of
+STORED ANSWER: D
+EXPLANATION: Correct Answer: B. in
+---
+ID 83792 | subject 602 | topic Preposition | source (none)
+Q: Explanation: The standard expression is rich in a resource, mineral or quality. Example: The region is rich in biodiversity.
+  A. 150. He is deeply involved ___ the investigation.
+  B. A. at
+  C. B. on
+  D. C. in
+STORED ANSWER: D
+EXPLANATION: Correct Answer: C. in
+---
+ID 83793 | subject 602 | topic Preposition | source (none)
+Q: Explanation: Involved in means participating in or connected with an activity. Example: Several officials were involved in the project.
+  A. Section 6: Noun–Preposition Combinations (151–180)
+  B. 151. There is a great demand ___ skilled workers.
+  C. A. of
+  D. B. for
+STORED ANSWER: C
+EXPLANATION: D. at
+---
+ID 83794 | subject 602 | topic Preposition | source (none)
+Q: Correct Answer: B. for
+  A. Explanation: The correct expression is demand for something. Example: There is high demand for qualified accountants.
+  B. 152. What is the reason ___ your absence?
+  C. A. of
+  D. B. with
+STORED ANSWER: C
+EXPLANATION: D. to
+---
+ID 83795 | subject 602 | topic Preposition | source (none)
+Q: Correct Answer: C. for
+  A. Explanation: Reason for introduces the cause of something. Example: What is the reason for the delay?
+  B. 153. The solution ___ this problem is quite simple.
+  C. A. of
+  D. B. for
+STORED ANSWER: C
+EXPLANATION: D. with
+---
+ID 83796 | subject 602 | topic Preposition | source (none)
+Q: Correct Answer: C. to
+  A. Explanation: The noun solution takes to. Remember the common combination a solution to a problem.
+  B. 154. There is no alternative ___ hard work.
+  C. A. than
+  D. B. to
+STORED ANSWER: C
+EXPLANATION: D. of
+---
+ID 83797 | subject 602 | topic Preposition | source (none)
+Q: Correct Answer: B. to
+  A. Explanation: The standard expression is an alternative to something. When followed by a verb, to takes a gerund: an alternative to borrowing money.
+  B. 155. The success ___ the project surprised everyone.
+  C. A. of
+  D. B. for
+STORED ANSWER: C
+EXPLANATION: D. with
+---
+ID 83798 | subject 602 | topic Preposition | source (none)
+Q: Correct Answer: A. of
+  A. Explanation: Success of the project identifies the project's successful outcome. The noun success can also take in, as in success in business.
+  B. 156. His knowledge ___ English is impressive.
+  C. A. at
+  D. B. on
+STORED ANSWER: C
+EXPLANATION: D. with
+---
+ID 83799 | subject 602 | topic Preposition | source (none)
+Q: Correct Answer: C. of
+  A. Explanation: Knowledge of a subject means familiarity with or understanding of it. Example: Knowledge of English is essential for many competitive exams.
+  B. 157. The demand ___ higher wages increased.
+  C. A. of
+  D. B. for
+STORED ANSWER: C
+EXPLANATION: D. with
+---
+ID 83800 | subject 602 | topic Preposition | source (none)
+Q: Correct Answer: B. for
+  A. Explanation: Demand for identifies what people want or request. The phrase demand for higher wages is a standard noun–preposition combination.
+  B. 158. There is a close relationship ___ education and economic development.
+  C. A. among
+  D. B. from
+STORED ANSWER: C
+EXPLANATION: D. with
+---
+ID 83801 | subject 602 | topic Preposition | source (none)
+Q: Correct Answer: C. between
+  A. Explanation: Relationship between A and B describes a connection between two things. Relationship among can be used for a group of three or more.
+  B. 159. The police conducted an investigation ___ the incident.
+  C. A. into
+  D. B. for
+STORED ANSWER: C
+EXPLANATION: D. with
+---
+ID 83802 | subject 602 | topic Preposition | source (none)
+Q: Correct Answer: A. into
+  A. Explanation: Investigation into means a systematic examination of an event or issue. Example: An investigation into the fraud is underway.
+  B. 160. His attitude ___ work is highly professional.
+  C. A. at
+  D. B. towards
+STORED ANSWER: C
+EXPLANATION: D. with
+---
+ID 83803 | subject 602 | topic Preposition | source (none)
+Q: Correct Answer: B. towards
+  A. Explanation: Attitude towards identifies how someone thinks or feels about something. Attitude to is also acceptable in standard English.
+  B. 161. The government has taken measures ___ pollution.
+  C. A. against
+  D. B. for
+STORED ANSWER: C
+EXPLANATION: D. of
+---
+ID 83804 | subject 602 | topic Preposition | source (none)
+Q: Correct Answer: A. against
+  A. Explanation: Measures against something are actions intended to prevent or combat it. Measures to reduce pollution is another correct construction.
+  B. 162. He has a talent ___ solving mathematical problems.
+  C. A. for
+  D. B. at
+STORED ANSWER: C
+EXPLANATION: D. with
+---
+ID 83805 | subject 602 | topic Preposition | source (none)
+Q: Correct Answer: A. for
+  A. Explanation: Talent for is followed by a noun or gerund. Example: She has a talent for writing.
+  B. 163. The bank has a shortage ___ qualified staff.
+  C. A. for
+  D. B. with
+STORED ANSWER: C
+EXPLANATION: D. to
+---
+ID 83806 | subject 602 | topic Preposition | source (none)
+Q: Correct Answer: C. of
+  A. Explanation: Shortage of means an insufficient supply of something. Example: The hospital faces a shortage of nurses.
+  B. 164. His objection ___ the proposal was reasonable.
+  C. A. against
+  D. B. to
+STORED ANSWER: C
+EXPLANATION: D. with
+---
+ID 83807 | subject 602 | topic Preposition | source (none)
+Q: Correct Answer: B. to
+  A. Explanation: The noun objection takes to. Example: The committee raised an objection to the plan.
+  B. 165. The company made a significant investment ___ renewable energy.
+  C. A. at
+  D. B. on
+STORED ANSWER: C
+EXPLANATION: D. for
+---
+ID 83808 | subject 602 | topic Preposition | source (none)
+Q: Correct Answer: C. in
+  A. Explanation: Investment in identifies the asset, sector or activity receiving investment. Example: Investment in education supports long-term development.
+  B. 166. The cause ___ the accident remains unknown.
+  C. A. of
+  D. B. for
+STORED ANSWER: C
+EXPLANATION: D. with
+---
+ID 83809 | subject 602 | topic Preposition | source (none)
+Q: Correct Answer: A. of
+  A. Explanation: Cause of identifies what produced an event or result. Compare reason for, which is also common but follows a different noun.
+  B. 167. She has considerable experience ___ financial management.
+  C. A. at
+  D. B. on
+STORED ANSWER: C
+EXPLANATION: D. for
+---
+ID 83810 | subject 602 | topic Preposition | source (none)
+Q: Correct Answer: C. in
+  A. Explanation: Experience in identifies a field or activity in which someone has practical knowledge. Example: He has experience in auditing.
+  B. 168. The candidate showed a lack ___ confidence during the interview.
+  C. A. for
+  D. B. of
+STORED ANSWER: C
+EXPLANATION: D. at
+---
+ID 83811 | subject 602 | topic Preposition | source (none)
+Q: Correct Answer: B. of
+  A. Explanation: Lack of means an absence or insufficient amount of something. Example: A lack of preparation can affect performance.
+  B. 169. There is a possibility ___ rain this evening.
+  C. A. of
+  D. B. for
+STORED ANSWER: C
+EXPLANATION: D. with
+---
+ID 83812 | subject 602 | topic Preposition | source (none)
+Q: Correct Answer: A. of
+  A. Explanation: Possibility of is followed by a noun or gerund. Example: There is a possibility of delaying the meeting.
+  B. 170. He has great respect ___ his teachers.
+  C. A. to
+  D. B. for
+STORED ANSWER: C
+EXPLANATION: D. on
+---
+ID 83813 | subject 602 | topic Preposition | source (none)
+Q: Correct Answer: B. for
+  A. Explanation: Respect for someone expresses admiration or esteem. The expression show respect for others is common in formal English.
+  B. 171. The committee reached an agreement ___ the terms of payment.
+  C. A. at
+  D. B. to
+STORED ANSWER: C
+EXPLANATION: D. with
+---
+ID 83814 | subject 602 | topic Preposition | source (none)
+Q: Correct Answer: C. on
+  A. Explanation: Agreement on identifies the issue on which people reach consensus. Agreement with someone identifies a person or expresses concurrence.
+  B. 172. His preference ___ tea rather than coffee is well known.
+  C. A. for
+  D. B. to
+STORED ANSWER: C
+EXPLANATION: D. over
+---
+ID 83815 | subject 602 | topic Preposition | source (none)
+Q: Correct Answer: A. for
+  A. Explanation: Preference for is the usual noun construction. The comparative structure preference for tea over coffee is also standard.
+  B. 173. The manager has confidence ___ his team.
+  C. A. on
+  D. B. at
+STORED ANSWER: C
+EXPLANATION: D. for
+---
+ID 83816 | subject 602 | topic Preposition | source (none)
+Q: Correct Answer: C. in
+  A. Explanation: Confidence in expresses trust in a person or belief in an ability. Example: The director has confidence in her employees.
+  B. 174. The police are searching for evidence ___ the crime.
+  C. A. of
+  D. B. for
+STORED ANSWER: C
+EXPLANATION: D. with
+---
+ID 83817 | subject 602 | topic Preposition | source (none)
+Q: Correct Answer: A. of
+  A. Explanation: Evidence of indicates signs or proof of an event or fact. Evidence for a theory is also correct when discussing support for an argument.
+  B. 175. There is a strong connection ___ regular practice and improvement.
+  C. A. among
+  D. B. between
+STORED ANSWER: C
+EXPLANATION: D. with
+---
+ID 83818 | subject 602 | topic Preposition | source (none)
+Q: Correct Answer: B. between
+  A. Explanation: Connection between A and B identifies a relationship between two things. The sentence links practice with improvement.
+  B. 176. The teacher drew the students' attention ___ the mistake.
+  C. A. at
+  D. B. on
+STORED ANSWER: C
+EXPLANATION: D. for
+---
+ID 83819 | subject 602 | topic Preposition | source (none)
+Q: Correct Answer: C. to
+  A. Explanation: The standard expression is draw attention to something. Example: The report draws attention to several financial risks.
+  B. 177. He has no objection ___ working overtime.
+  C. A. for
+  D. B. against
+STORED ANSWER: C
+EXPLANATION: D. with
+---
+ID 83820 | subject 602 | topic Preposition | source (none)
+Q: Correct Answer: C. to
+  A. Explanation: Objection to is followed by a noun or gerund. Thus, to working is correct, not to work, in this construction.
+  B. 178. The bank provides access ___ financial services.
+  C. A. for
+  D. B. with
+STORED ANSWER: C
+EXPLANATION: D. at
+---
+ID 83821 | subject 602 | topic Preposition | source (none)
+Q: Correct Answer: C. to
+  A. Explanation: Access to identifies something that can be reached or used. Example: Customers have access to online banking.
+  B. 179. The minister expressed concern ___ the rising cost of living.
+  C. A. about
+  D. B. at
+STORED ANSWER: C
+EXPLANATION: D. from
+---
+ID 83822 | subject 602 | topic Preposition | source (none)
+Q: Correct Answer: A. about
+  A. Explanation: Concern about identifies the subject of worry. Concern for often emphasizes care for a person or their welfare.
+  B. 180. There is a clear distinction ___ fact and opinion.
+  C. A. among
+  D. B. from
+STORED ANSWER: C
+EXPLANATION: D. with
+---
+ID 83823 | subject 602 | topic Preposition | source (none)
+Q: Correct Answer: C. between
+  A. Explanation: Distinction between A and B identifies the difference separating two concepts. Example: Candidates should distinguish between facts and assumptions.
+  B. Section 7: Fixed Expressions and Common Prepositional Phrases (181–210)
+  C. 181. He completed the assignment ___ his own.
+  D. A. on
+STORED ANSWER: B
+EXPLANATION: C. with
+---
+ID 83824 | subject 602 | topic Preposition | source (none)
+Q: D. at
+  A. Correct Answer: A. on
+  B. Explanation: On his own means independently or without help. Do not confuse it with by himself, which can have a similar meaning.
+  C. 182. The information was provided ___ confidence.
+  D. A. in
+STORED ANSWER: B
+EXPLANATION: C. under
+---
+ID 83825 | subject 602 | topic Preposition | source (none)
+Q: D. at
+  A. Correct Answer: C. under
+  B. Explanation: Under confidence is used to indicate that information is shared privately, although in confidence is more idiomatic in many modern contexts. For exam-standard phrasing, in confidence is generally preferable.
+  C. 183. The employees worked ___ pressure to meet the deadline.
+  D. A. in
+STORED ANSWER: B
+EXPLANATION: C. by
+---
+ID 83826 | subject 602 | topic Preposition | source (none)
+Q: D. at
+  A. Correct Answer: B. under
+  B. Explanation: Under pressure means experiencing demands or stress. Example: She performs well under pressure.
+  C. 184. The officer acted ___ accordance with the regulations.
+  D. A. in
+STORED ANSWER: B
+EXPLANATION: C. on
+---
+ID 83827 | subject 602 | topic Preposition | source (none)
+Q: D. by
+  A. Correct Answer: A. in
+  B. Explanation: In accordance with means in agreement with or following a rule. It is common in formal and legal English.
+  C. 185. He completed the work ___ mistake.
+  D. A. in
+STORED ANSWER: B
+EXPLANATION: C. by
+---
+ID 83828 | subject 602 | topic Preposition | source (none)
+Q: D. with
+  A. Correct Answer: C. by
+  B. Explanation: By mistake means accidentally or unintentionally. The opposite idea is expressed by deliberately or on purpose.
+  C. 186. She solved the problem ___ chance.
+  D. A. by
+STORED ANSWER: B
+EXPLANATION: C. in
+---
+ID 83829 | subject 602 | topic Preposition | source (none)
+Q: D. at
+  A. Correct Answer: A. by
+  B. Explanation: By chance means accidentally or without planning. Example: I met my former teacher by chance.
+  C. 187. The two parties settled the dispute ___ mutual agreement.
+  D. A. with
+STORED ANSWER: B
+EXPLANATION: C. at
+---
+ID 83830 | subject 602 | topic Preposition | source (none)
+Q: D. on
+  A. Correct Answer: B. by
+  B. Explanation: By mutual agreement means through an agreement accepted by both parties. The expression describes the method by which a decision is reached.
+  C. 188. The document was signed ___ behalf of the chairman.
+  D. A. in
+STORED ANSWER: B
+EXPLANATION: C. at
+---
+ID 83831 | subject 602 | topic Preposition | source (none)
+Q: D. by
+  A. Correct Answer: B. on
+  B. Explanation: On behalf of means as a representative of someone. Example: She accepted the award on behalf of her team.
+  C. 189. He arrived late ___ account of heavy traffic.
+  D. A. on
+STORED ANSWER: B
+EXPLANATION: C. in
+---
+ID 83832 | subject 602 | topic Preposition | source (none)
+Q: D. by
+  A. Correct Answer: A. on
+  B. Explanation: On account of means because of. Example: The match was cancelled on account of rain.
+  C. 190. The employee was dismissed ___ the grounds of misconduct.
+  D. A. at
+STORED ANSWER: B
+EXPLANATION: C. by
+---
+ID 83833 | subject 602 | topic Preposition | source (none)
+Q: D. in
+  A. Correct Answer: B. on
+  B. Explanation: On the grounds of means for the stated reason or justification. It is common in formal and legal contexts.
+  C. 191. She completed the task ___ ease.
+  D. A. at
+STORED ANSWER: B
+EXPLANATION: C. in
+---
+ID 83834 | subject 602 | topic Preposition | source (none)
+Q: D. by
+  A. Correct Answer: B. with
+  B. Explanation: With ease means easily or without difficulty. Example: The candidate answered the questions with ease.
+  C. 192. The project was completed ___ schedule.
+  D. A. in
+STORED ANSWER: B
+EXPLANATION: C. on
+---
+ID 83835 | subject 602 | topic Preposition | source (none)
+Q: D. by
+  A. Correct Answer: C. on
+  B. Explanation: On schedule means according to the planned timetable. Ahead of schedule means earlier than planned.
+  C. 193. The train is running ___ schedule because of technical problems.
+  D. A. behind
+STORED ANSWER: B
+EXPLANATION: C. at
+---
+ID 83836 | subject 602 | topic Preposition | source (none)
+Q: D. in
+  A. Correct Answer: A. behind
+  B. Explanation: Behind schedule means later than planned. It contrasts with on schedule and ahead of schedule.
+  C. 194. He paid for the meal ___ cash.
+  D. A. by
+STORED ANSWER: B
+EXPLANATION: C. in
+---
+ID 83837 | subject 602 | topic Preposition | source (none)
+Q: D. on
+  A. Correct Answer: C. in
+  B. Explanation: In cash is the standard expression for paying with physical money rather than by card or another method.
+  C. 195. The goods were sold ___ a profit.
+  D. A. with
+STORED ANSWER: B
+EXPLANATION: C. for
+---
+ID 83838 | subject 602 | topic Preposition | source (none)
+Q: D. in
+  A. Correct Answer: B. at
+  B. Explanation: At a profit means at a price that produces financial gain. The contrasting expression is at a loss.
+  C. 196. The meeting was cancelled ___ short notice.
+  D. A. in
+STORED ANSWER: B
+EXPLANATION: C. on
+---
+ID 83839 | subject 602 | topic Preposition | source (none)
+Q: D. by
+  A. Correct Answer: C. on
+  B. Explanation: On short notice means with little advance warning. It is a common expression in professional communication.
+  C. 197. He knows the rules ___ heart.
+  D. A. by
+STORED ANSWER: B
+EXPLANATION: C. from
+---
+ID 83840 | subject 602 | topic Preposition | source (none)
+Q: D. in
+  A. Correct Answer: A. by
+  B. Explanation: By heart means from memory. Example: She knows the poem by heart.
+  C. 198. The decision was taken ___ haste.
+  D. A. at
+STORED ANSWER: B
+EXPLANATION: C. on
+---
+ID 83841 | subject 602 | topic Preposition | source (none)
+Q: D. by
+  A. Correct Answer: B. in
+  B. Explanation: In haste means hurriedly or too quickly. Example: Never make an important decision in haste.
+  C. 199. The two accounts are identical ___ every respect.
+  D. A. at
+STORED ANSWER: B
+EXPLANATION: C. in
+---
+ID 83842 | subject 602 | topic Preposition | source (none)
+Q: D. on
+  A. Correct Answer: C. in
+  B. Explanation: In every respect means in every relevant aspect. The phrase is often used to emphasize complete similarity or agreement.
+  C. 200. He spoke ___ behalf of all the employees.
+  D. A. at
+STORED ANSWER: B
+EXPLANATION: C. in
+---
+ID 83843 | subject 602 | topic Preposition | source (none)
+Q: D. by
+  A. Correct Answer: B. on
+  B. Explanation: On behalf of means representing or speaking for others. It is a fixed expression and should be memorized as a unit.
+  C. 201. The officer completed the work ___ time.
+  D. A. at
+STORED ANSWER: B
+EXPLANATION: C. on
+---
+ID 83844 | subject 602 | topic Preposition | source (none)
+Q: D. by
+  A. Correct Answer: C. on
+  B. Explanation: On time means punctually, at the expected time. In contrast, in time means early enough for something.
+  C. 202. He is ___ debt because of poor financial management.
+  D. A. on
+STORED ANSWER: B
+EXPLANATION: C. in
+---
+ID 83845 | subject 602 | topic Preposition | source (none)
+Q: D. by
+  A. Correct Answer: C. in
+  B. Explanation: The standard expression is in debt, meaning that one owes money. Example: The company is deeply in debt.
+  C. 203. The witness gave the statement ___ oath.
+  D. A. under
+STORED ANSWER: B
+EXPLANATION: C. at
+---
+ID 83846 | subject 602 | topic Preposition | source (none)
+Q: D. by
+  A. Correct Answer: A. under
+  B. Explanation: Under oath means having formally sworn to tell the truth. The expression is common in legal contexts.
+  C. 204. The plan failed ___ lack of funding.
+  D. A. for
+STORED ANSWER: B
+EXPLANATION: C. through
+---
+ID 83847 | subject 602 | topic Preposition | source (none)
+Q: D. by
+  A. Correct Answer: D. by
+  B. Explanation: By lack of funding is possible in certain constructions, but for lack of funding is the more idiomatic expression. The best option here is D only if the intended sense is cause by means of a deficiency; for exam-standard usage, the sentence should preferably read The plan failed for lack of funding.
+  C. 205. The suspect was caught ___ the act.
+  D. A. in
+STORED ANSWER: B
+EXPLANATION: C. at
+---
+ID 83848 | subject 602 | topic Preposition | source (none)
+Q: D. by
+  A. Correct Answer: A. in
+  B. Explanation: Caught in the act means discovered while doing something wrong. Example: The employee was caught in the act of stealing.
+  C. 206. He remained calm ___ spite of the criticism.
+  D. A. at
+STORED ANSWER: B
+EXPLANATION: C. on
+---
+ID 83849 | subject 602 | topic Preposition | source (none)
+Q: D. by
+  A. Correct Answer: B. in
+  B. Explanation: In spite of means despite. It is followed by a noun, pronoun or gerund rather than a finite clause directly.
+  C. 207. ___ contrast to his brother, he is very reserved.
+  D. A. In
+STORED ANSWER: B
+EXPLANATION: C. On
+---
+ID 83850 | subject 602 | topic Preposition | source (none)
+Q: D. By
+  A. Correct Answer: A. In
+  B. Explanation: In contrast to introduces a difference between two people or things. Example: In contrast to the old model, the new one is more efficient.
+  C. 208. The employee was dismissed ___ reason.
+  D. A. without
+STORED ANSWER: B
+EXPLANATION: C. across
+---
+ID 83851 | subject 602 | topic Preposition | source (none)
+Q: D. beside
+  A. Correct Answer: A. without
+  B. Explanation: Without reason means with no valid explanation or justification. A related expression is for no apparent reason.
+  C. 209. The company acted ___ good faith throughout the negotiations.
+  D. A. on
+STORED ANSWER: B
+EXPLANATION: C. at
+---
+ID 83852 | subject 602 | topic Preposition | source (none)
+Q: D. by
+  A. Correct Answer: B. in
+  B. Explanation: In good faith means honestly and with sincere intentions. Its opposite is in bad faith.
+  C. 210. The two candidates arrived ___ the same time.
+  D. A. on
+STORED ANSWER: B
+EXPLANATION: C. at
+---
+ID 83853 | subject 602 | topic Preposition | source (none)
+Q: D. by
+  A. Correct Answer: C. at
+  B. Explanation: The fixed expression is at the same time. Use at for a specific point in time.
+  C. Section 8: Confusing Prepositions and Usage (211–240)
+  D. 211. He has been working here ___ last January.
+STORED ANSWER: A
+EXPLANATION: B. since
+---
+ID 83854 | subject 602 | topic Preposition | source (none)
+Q: C. during
+  A. D. by
+  B. Correct Answer: B. since
+  C. Explanation: Use since with a starting point in time. Use for with a duration, such as for six months.
+  D. 212. The committee consists ___ representatives from five departments.
+STORED ANSWER: A
+EXPLANATION: B. with
+---
+ID 83855 | subject 602 | topic Preposition | source (none)
+Q: C. of
+  A. D. in
+  B. Correct Answer: C. of
+  C. Explanation: The standard expression is consist of. Avoid consist with when identifying the components of a group.
+  D. 213. He prefers tea ___ coffee.
+STORED ANSWER: A
+EXPLANATION: B. over
+---
+ID 83856 | subject 602 | topic Preposition | source (none)
+Q: C. to
+  A. D. from
+  B. Correct Answer: C. to
+  C. Explanation: The conventional construction is prefer A to B. Example: She prefers reading to watching television.
+  D. 214. The principal prohibited students ___ using mobile phones during the examination.
+STORED ANSWER: A
+EXPLANATION: B. from
+---
+ID 83857 | subject 602 | topic Preposition | source (none)
+Q: C. to
+  A. D. with
+  B. Correct Answer: B. from
+  C. Explanation: The construction is prohibit someone from doing something. The gerund using follows the preposition.
+  D. 215. The new policy will benefit ___ all employees.
+STORED ANSWER: A
+EXPLANATION: B. for
+---
+ID 83858 | subject 602 | topic Preposition | source (none)
+Q: C. — (no preposition)
+  A. D. with
+  B. Correct Answer: C. — (no preposition)
+  C. Explanation: Benefit is normally transitive when it means to help someone: The policy will benefit all employees. Do not add to before the direct object.
+  D. 216. He entered ___ the room quietly.
+STORED ANSWER: A
+EXPLANATION: B. in
+---
+ID 83859 | subject 602 | topic Preposition | source (none)
+Q: C. at
+  A. D. — (no preposition)
+  B. Correct Answer: D. — (no preposition)
+  C. Explanation: Enter normally takes a direct object without a preposition: enter the room. However, go into the room is correct because go uses a different construction.
+  D. 217. We discussed ___ the issue in detail.
+STORED ANSWER: A
+EXPLANATION: B. on
+---
+ID 83860 | subject 602 | topic Preposition | source (none)
+Q: C. over
+  A. D. — (no preposition)
+  B. Correct Answer: D. — (no preposition)
+  C. Explanation: Discuss takes a direct object: discuss the issue. Avoid discuss about the issue in standard formal English.
+  D. 218. She resembles ___ her mother in appearance.
+STORED ANSWER: A
+EXPLANATION: B. to
+---
+ID 83861 | subject 602 | topic Preposition | source (none)
+Q: C. — (no preposition)
+  A. D. from
+  B. Correct Answer: C. — (no preposition)
+  C. Explanation: Resemble is a transitive verb and does not require a preposition before its object. Say She resembles her mother, not resembles with her mother.
+  D. 219. The employee requested ___ a transfer to another branch.
+STORED ANSWER: A
+EXPLANATION: B. to
+---
+ID 83862 | subject 602 | topic Preposition | source (none)
+Q: C. — (no preposition)
+  A. D. at
+  B. Correct Answer: C. — (no preposition)
+  C. Explanation: When request takes a direct object, no preposition is needed: request a transfer. The construction request something from someone is also correct.
+  D. 220. He emphasized ___ the importance of punctuality.
+STORED ANSWER: A
+EXPLANATION: B. at
+---
+ID 83863 | subject 602 | topic Preposition | source (none)
+Q: C. — (no preposition)
+  A. D. for
+  B. Correct Answer: C. — (no preposition)
+  C. Explanation: Emphasize takes a direct object: emphasize the importance. The noun emphasis, however, can take on, as in place emphasis on punctuality.
+  D. 221. She is suffering ___ a lack of sleep.
+STORED ANSWER: A
+EXPLANATION: B. from
+---
+ID 83864 | subject 602 | topic Preposition | source (none)
+Q: C. with
+  A. D. by
+  B. Correct Answer: B. from
+  C. Explanation: Use suffer from with an illness, condition or problem. Here, the lack of sleep is the condition causing difficulty.
+  D. 222. He is angry ___ me for breaking the promise.
+STORED ANSWER: A
+EXPLANATION: B. at
+---
+ID 83865 | subject 602 | topic Preposition | source (none)
+Q: C. for
+  A. D. about
+  B. Correct Answer: A. with
+  C. Explanation: Angry with someone identifies the person who causes the anger. Angry about something identifies the issue causing it.
+  D. 223. She was angry ___ the delay in payment.
+STORED ANSWER: A
+EXPLANATION: B. about
+---
+ID 83866 | subject 602 | topic Preposition | source (none)
+Q: C. to
+  A. D. for
+  B. Correct Answer: B. about
+  C. Explanation: Angry about is used for a situation, event or issue. Compare angry with the manager about the delay.
+  D. 224. He congratulated me ___ my success in the examination.
+STORED ANSWER: A
+EXPLANATION: B. at
+---
+ID 83867 | subject 602 | topic Preposition | source (none)
+Q: C. on
+  A. D. with
+  B. Correct Answer: C. on
+  C. Explanation: Use congratulate someone on something. This construction applies to achievements, promotions, awards and successful examinations.
+  D. 225. The accused was charged ___ theft.
+STORED ANSWER: A
+EXPLANATION: B. of
+---
+ID 83868 | subject 602 | topic Preposition | source (none)
+Q: C. with
+  A. D. about
+  B. Correct Answer: C. with
+  C. Explanation: The usual legal construction is charge someone with an offence. Contrast accuse someone of an offence.
+  D. 226. The judge acquitted him ___ all charges.
+STORED ANSWER: A
+EXPLANATION: B. of
+---
+ID 83869 | subject 602 | topic Preposition | source (none)
+Q: C. with
+  A. D. for
+  B. Correct Answer: B. of
+  C. Explanation: Acquit someone of a charge means officially declare that person not guilty of it. It is a common legal preposition pattern.
+  D. 227. She is married ___ a bank officer.
+STORED ANSWER: A
+EXPLANATION: B. by
+---
+ID 83870 | subject 602 | topic Preposition | source (none)
+Q: C. to
+  A. D. from
+  B. Correct Answer: C. to
+  C. Explanation: The correct expression is married to. Avoid married with when identifying someone's spouse.
+  D. 228. The patient died ___ cancer.
+STORED ANSWER: A
+EXPLANATION: B. of
+---
+ID 83871 | subject 602 | topic Preposition | source (none)
+Q: C. by
+  A. D. with
+  B. Correct Answer: B. of
+  C. Explanation: Die of cancer is the traditional and widely accepted expression for death caused by a disease. Die from is also used for causes such as injuries and external effects, although usage overlaps.
+  D. 229. The village was destroyed ___ a severe flood.
+STORED ANSWER: A
+EXPLANATION: B. from
+---
+ID 83872 | subject 602 | topic Preposition | source (none)
+Q: C. with
+  A. D. of
+  B. Correct Answer: A. by
+  C. Explanation: By introduces the agent or cause of an event in passive constructions. Here, the flood caused the destruction.
+  D. 230. He was prevented ___ attending the meeting.
+STORED ANSWER: A
+EXPLANATION: B. against
+---
+ID 83873 | subject 602 | topic Preposition | source (none)
+Q: C. from
+  A. D. for
+  B. Correct Answer: C. from
+  C. Explanation: Use prevented from + gerund. Example: The heavy rain prevented us from travelling.
+  D. 231. The candidate was disqualified ___ providing false information.
+STORED ANSWER: A
+EXPLANATION: B. with
+---
+ID 83874 | subject 602 | topic Preposition | source (none)
+Q: C. at
+  A. D. from
+  B. Correct Answer: A. for
+  C. Explanation: Disqualified for identifies the reason for disqualification. Disqualified from participating identifies the activity from which someone is excluded.
+  D. 232. She is entitled ___ a pension after retirement.
+STORED ANSWER: A
+EXPLANATION: B. to
+---
+ID 83875 | subject 602 | topic Preposition | source (none)
+Q: C. with
+  A. D. at
+  B. Correct Answer: B. to
+  C. Explanation: Entitled to means having a legal or recognized right to something. Example: Eligible employees are entitled to leave benefits.
+  D. 233. The accused was found guilty ___ fraud.
+STORED ANSWER: A
+EXPLANATION: B. with
+---
+ID 83876 | subject 602 | topic Preposition | source (none)
+Q: C. of
+  A. D. from
+  B. Correct Answer: C. of
+  C. Explanation: The established expression is guilty of an offence. Its opposite is innocent of the charge.
+  D. 234. The officer was charged ___ negligence in performing his duties.
+STORED ANSWER: A
+EXPLANATION: B. with
+---
+ID 83877 | subject 602 | topic Preposition | source (none)
+Q: C. for
+  A. D. from
+  B. Correct Answer: B. with
+  C. Explanation: Charged with negligence follows the legal construction charge someone with something. Remember the contrast: accused of, but charged with.
+  D. 235. He is dependent ___ his parents for financial support.
+STORED ANSWER: A
+EXPLANATION: B. in
+---
+ID 83878 | subject 602 | topic Preposition | source (none)
+Q: C. on
+  A. D. with
+  B. Correct Answer: C. on
+  C. Explanation: Dependent on means relying on someone or something. Dependent upon is also correct.
+  D. 236. The result is independent ___ personal preferences.
+STORED ANSWER: A
+EXPLANATION: B. of
+---
+ID 83879 | subject 602 | topic Preposition | source (none)
+Q: C. with
+  A. D. by
+  B. Correct Answer: B. of
+  C. Explanation: Independent of means not influenced or controlled by something. Example: The assessment must be independent of personal bias.
+  D. 237. She was delighted ___ the news of her promotion.
+STORED ANSWER: A
+EXPLANATION: B. to
+---
+ID 83880 | subject 602 | topic Preposition | source (none)
+Q: C. for
+  A. D. with
+  B. Correct Answer: A. at
+  C. Explanation: Delighted at is appropriate when referring to a piece of news or an event that causes pleasure. Delighted with is also common when emphasizing satisfaction with a result.
+  D. 238. The new system is beneficial ___ small businesses.
+STORED ANSWER: A
+EXPLANATION: B. with
+---
+ID 83881 | subject 602 | topic Preposition | source (none)
+Q: C. at
+  A. D. to
+  B. Correct Answer: D. to
+  C. Explanation: Beneficial to means advantageous or helpful to someone or something. Example: Regular exercise is beneficial to health.
+  D. 239. The manager was annoyed ___ the repeated interruptions.
+STORED ANSWER: A
+EXPLANATION: B. from
+---
+ID 83882 | subject 602 | topic Preposition | source (none)
+Q: C. to
+  A. D. for
+  B. Correct Answer: A. at
+  C. Explanation: Annoyed at is commonly used for an action or situation. Annoyed with often identifies the person causing the irritation.
+  D. 240. He is confident ___ his ability to pass the examination.
+STORED ANSWER: A
+EXPLANATION: B. at
+---
+ID 83883 | subject 602 | topic Preposition | source (none)
+Q: The meeting will begin ___ 10 a.m.
+  A. in
+  B. on
+  C. at
+  D. by
+STORED ANSWER: C
+EXPLANATION: Use at for a specific clock time: at 10 a.m., at noon, at midnight.
+---
+ID 84183 | subject 4959 | topic Preposition | source (none)
+Q: The meeting will begin ___ 10 a.m.
+  A. in
+  B. on
+  C. at
+  D. by
+STORED ANSWER: C
+EXPLANATION: Use at for a specific clock time: at 10 a.m., at noon, at midnight.
+---
+ID 84189 | subject 602 | topic Preposition | source (none)
+Q: The meeting will begin ___ 10 a.m.
+  A. in
+  B. on
+  C. at
+  D. by
+STORED ANSWER: C
+EXPLANATION: Use at for a specific clock time: at 10 a.m., at noon, at midnight.
+---
+ID 84190 | subject 602 | topic Preposition | source (none)
+Q: Bangladesh became independent ___ 1971.
+  A. at
+  B. in
+  C. on
+  D. by
+STORED ANSWER: B
+EXPLANATION: Use in with years, months, centuries and long periods. Example: in 2020, in December, in the twenty-first century.
+---
+ID 84191 | subject 602 | topic Preposition | source (none)
+Q: The examination will be held ___ Monday.
+  A. at
+  B. in
+  C. on
+  D. by
+STORED ANSWER: C
+EXPLANATION: Use on with days and dates: on Friday, on 21 February, on 16 December.
+---
+ID 84192 | subject 602 | topic Preposition | source (none)
+Q: He has been working here ___ 2018.
+  A. for
+  B. since
+  C. from
+  D. during
+STORED ANSWER: B
+EXPLANATION: Since identifies the starting point of an action continuing to the present. Use for to indicate its duration.
+---
+ID 84193 | subject 602 | topic Preposition | source (none)
+Q: She has been studying ___ three hours.
+  A. since
+  B. from
+  C. during
+  D. for
+STORED ANSWER: D
+EXPLANATION: Use for with a period of time: for three hours, for two days, for several years.
+---
+ID 84194 | subject 602 | topic Preposition | source (none)
+Q: You must submit the application ___ Friday.
+  A. until
+  B. by
+  C. since
+  D. during
+STORED ANSWER: B
+EXPLANATION: By Friday means no later than Friday. It sets a deadline rather than describing an action continuing until that day.
+---
+ID 84195 | subject 602 | topic Preposition | source (none)
+Q: I waited for him ___ noon.
+  A. until
+  B. by
+  C. since
+  D. within
+STORED ANSWER: A
+EXPLANATION: Until indicates that an action continues up to a particular time. Example: We worked until midnight.
+---
+ID 84196 | subject 602 | topic Preposition | source (none)
+Q: The office remains closed ___ the lunch break.
+  A. while
+  B. during
+  C. since
+  D. for
+STORED ANSWER: B
+EXPLANATION: Use during before a noun referring to a period or event. Example: during the meeting, during the holidays.
+---
+ID 84197 | subject 602 | topic Preposition | source (none)
+Q: Please finish the assignment ___ two hours.
+  A. at
+  B. on
+  C. within
+  D. since
+STORED ANSWER: C
+EXPLANATION: Within two hours means before the two-hour period expires. It expresses a time limit.
+---
+ID 84198 | subject 602 | topic Preposition | source (none)
+Q: He arrived ___ the appointed time.
+  A. in
+  B. on
+  C. at
+  D. by
+STORED ANSWER: C
+EXPLANATION: Use at for a particular point in time: at the appointed time, at the right moment, at dawn.
+---
+ID 84199 | subject 602 | topic Preposition | source (none)
+Q: The train arrived ___ time, so we did not miss it.
+  A. at
+  B. on
+  C. in
+  D. by
+STORED ANSWER: B
+EXPLANATION: On time means punctual or at the scheduled time. In time means early enough for a purpose.
+---
+ID 84200 | subject 602 | topic Preposition | source (none)
+Q: We reached the station just ___ time to catch the train.
+  A. on
+  B. at
+  C. in
+  D. by
+STORED ANSWER: C
+EXPLANATION: In time means early enough to do something before it is too late. This contrasts with on time, which means punctual.
+---
+ID 84201 | subject 602 | topic Preposition | source (none)
+Q: The bank operates ___ Sunday to Thursday.
+  A. since
+  B. from
+  C. for
+  D. during
+STORED ANSWER: B
+EXPLANATION: Use from ... to to express the beginning and end of a period. Example: from January to March.
+---
+ID 84202 | subject 602 | topic Preposition | source (none)
+Q: He usually reads the newspaper ___ the morning.
+  A. at
+  B. on
+  C. in
+  D. by
+STORED ANSWER: C
+EXPLANATION: Use in with parts of the day: in the morning, in the afternoon, in the evening. The usual exception is at night.
+---
+ID 84203 | subject 602 | topic Preposition | source (none)
+Q: We often go for a walk ___ night.
+  A. on
+  B. at
+  C. in
+  D. by
+STORED ANSWER: B
+EXPLANATION: The standard expression is at night. Compare: in the morning, in the afternoon, at noon.
+---
+ID 84204 | subject 602 | topic Preposition | source (none)
+Q: The contract will remain valid ___ the end of December.
+  A. by
+  B. since
+  C. until
+  D. for
+STORED ANSWER: C
+EXPLANATION: Until the end of December indicates that the contract remains valid up to that point. By the end of December sets a deadline.
+---
+ID 84205 | subject 602 | topic Preposition | source (none)
+Q: He completed the work ___ the deadline.
+  A. before
+  B. during
+  C. since
+  D. until
+STORED ANSWER: A
+EXPLANATION: Before means earlier than a specified time or event. It is commonly used to indicate completion ahead of a deadline.
+---
+ID 84206 | subject 602 | topic Preposition | source (none)
+Q: The new policy will come into effect ___ 1 January.
+  A. at
+  B. in
+  C. on
+  D. by
+STORED ANSWER: C
+EXPLANATION: Use on before a specific calendar date. Example: on 26 March, on 1 January.
+---
+ID 84207 | subject 602 | topic Preposition | source (none)
+Q: The company was established ___ the nineteenth century.
+  A. at
+  B. on
+  C. in
+  D. by
+STORED ANSWER: C
+EXPLANATION: Use in with centuries and historical periods: in the nineteenth century, in the Middle Ages.
+---
+ID 84208 | subject 602 | topic Preposition | source (none)
+Q: He has not visited his village ___ last Eid.
+  A. for
+  B. since
+  C. during
+  D. by
+STORED ANSWER: B
+EXPLANATION: Since last Eid identifies the point from which the absence of visits began. The present perfect is appropriate for a situation continuing up to the present.
+---
+ID 84209 | subject 602 | topic Preposition | source (none)
+Q: I will return ___ an hour.
+  A. at
+  B. since
+  C. in
+  D. for
+STORED ANSWER: C
+EXPLANATION: In an hour can mean one hour from now. It is also used for future time intervals, as in The results will be published in two days.
+---
+ID 84210 | subject 602 | topic Preposition | source (none)
+Q: The manager was absent ___ the entire week.
+  A. since
+  B. during
+  C. for
+  D. by
+STORED ANSWER: C
+EXPLANATION: For the entire week emphasizes duration. During the week refers to something happening within that period.
+---
+ID 84211 | subject 602 | topic Preposition | source (none)
+Q: We have to complete the project ___ the next six months.
+  A. within
+  B. since
+  C. until
+  D. at
+STORED ANSWER: A
+EXPLANATION: Within the next six months means before that six-month period ends. It is frequently used for deadlines.
+---
+ID 84212 | subject 602 | topic Preposition | source (none)
+Q: The shop opens ___ sunrise.
+  A. on
+  B. in
+  C. at
+  D. by
+STORED ANSWER: C
+EXPLANATION: Use at for specific points of time, including at sunrise, at sunset and at dawn.
+---
+ID 84213 | subject 602 | topic Preposition | source (none)
+Q: She worked continuously ___ the night.
+  A. throughout
+  B. since
+  C. by
+  D. from
+STORED ANSWER: A
+EXPLANATION: Throughout the night means during the whole night. It emphasizes the entire duration of a period.
+---
+ID 84214 | subject 602 | topic Preposition | source (none)
+Q: He left the room ___ the lecture began.
+  A. until
+  B. before
+  C. since
+  D. during
+STORED ANSWER: B
+EXPLANATION: Before indicates that one event happened earlier than another. The sentence places his departure earlier than the beginning of the lecture.
+---
+ID 84215 | subject 602 | topic Preposition | source (none)
+Q: The report must be submitted ___ 5 p.m. tomorrow.
+  A. until
+  B. since
+  C. by
+  D. during
+STORED ANSWER: C
+EXPLANATION: By 5 p.m. establishes the latest acceptable submission time. The work may be submitted earlier.
+---
+ID 84216 | subject 602 | topic Preposition | source (none)
+Q: She has lived in Dhaka ___ 2015.
+  A. during
+  B. for
+  C. since
+  D. from
+STORED ANSWER: C
+EXPLANATION: Use since with a starting point such as 2015. For eleven years would express the corresponding duration.
+---
+ID 84217 | subject 602 | topic Preposition | source (none)
+Q: The meeting was postponed ___ the following day.
+  A. at
+  B. until
+  C. since
+  D. during
+STORED ANSWER: B
+EXPLANATION: Until the following day indicates that the postponement extends to that time. Postpone until is a common construction.
+---
+ID 84218 | subject 602 | topic Preposition | source (none)
+Q: He usually takes a short nap ___ lunchtime.
+  A. in
+  B. on
+  C. at
+  D. by
+STORED ANSWER: C
+EXPLANATION: Use at with meal-time expressions such as at lunchtime and at dinnertime. Compare during lunch, which emphasizes the period in which something occurs.
+---
+ID 84219 | subject 602 | topic Preposition | source (none)
+Q: The keys are ___ the table.
+  A. at
+  B. on
+  C. in
+  D. into
+STORED ANSWER: B
+EXPLANATION: Use on for something resting on a surface. Example: The documents are on the desk.
+---
+ID 84220 | subject 602 | topic Preposition | source (none)
+Q: The students are sitting ___ the classroom.
+  A. into
+  B. at
+  C. in
+  D. onto
+STORED ANSWER: C
+EXPLANATION: Use in when something or someone is inside an enclosed space. Example: The files are in the cabinet.
+---
+ID 84221 | subject 602 | topic Preposition | source (none)
+Q: He is waiting ___ the bus stop.
+  A. in
+  B. on
+  C. at
+  D. into
+STORED ANSWER: C
+EXPLANATION: Use at for a particular point or location, such as at the bus stop, at the gate or at the entrance.
+---
+ID 84222 | subject 602 | topic Preposition | source (none)
+Q: The picture is hanging ___ the wall.
+  A. at
+  B. in
+  C. on
+  D. over
+STORED ANSWER: C
+EXPLANATION: Use on the wall when something is attached to or displayed on its surface. In the wall usually suggests something embedded inside it.
+---
+ID 84223 | subject 602 | topic Preposition | source (none)
+Q: The village lies ___ two rivers.
+  A. among
+  B. between
+  C. beside
+  D. across
+STORED ANSWER: B
+EXPLANATION: Between is typically used for two distinct people or things. It can also be used for more than two when the individual items are considered separately.
+---
+ID 84224 | subject 602 | topic Preposition | source (none)
+Q: The teacher distributed the prizes ___ the five winners.
+  A. between
+  B. beside
+  C. among
+  D. across
+STORED ANSWER: C
+EXPLANATION: Among is commonly used when referring to members of a group. The prizes were distributed within a group of five winners.
+---
+ID 84225 | subject 602 | topic Preposition | source (none)
+Q: The bank is situated ___ the post office.
+  A. beside
+  B. into
+  C. across
+  D. beneath
+STORED ANSWER: A
+EXPLANATION: Beside means next to or at the side of. Do not confuse it with besides, which usually means in addition to.
+---
+ID 84226 | subject 602 | topic Preposition | source (none)
+Q: A small bridge stands ___ the river.
+  A. through
+  B. over
+  C. into
+  D. beneath
+STORED ANSWER: B
+EXPLANATION: Over indicates a position higher than something, often with space beneath it. A bridge commonly extends over a river.
+---
+ID 84227 | subject 602 | topic Preposition | source (none)
+Q: The cat is hiding ___ the bed.
+  A. under
+  B. above
+  C. onto
+  D. across
+STORED ANSWER: A
+EXPLANATION: Under means directly or generally below something. Beneath is a more formal alternative in many contexts.
+---
+ID 84228 | subject 602 | topic Preposition | source (none)
+Q: The plane flew ___ the clouds.
+  A. among
+  B. between
+  C. above
+  D. inside
+STORED ANSWER: C
+EXPLANATION: Above indicates a higher position. It does not necessarily imply direct vertical alignment.
+---
+ID 84229 | subject 602 | topic Preposition | source (none)
+Q: The temperature remained ___ zero throughout the night.
+  A. below
+  B. beside
+  C. among
+  D. across
+STORED ANSWER: A
+EXPLANATION: Below zero means lower than zero. The phrase is commonly used in descriptions of temperature.
+---
+ID 84230 | subject 602 | topic Preposition | source (none)
+Q: The child stood ___ his parents.
+  A. between
+  B. among
+  C. through
+  D. beyond
+STORED ANSWER: A
+EXPLANATION: Use between when the child is positioned in the space separating two parents. The number of people involved makes this usage straightforward.
+---
+ID 84231 | subject 602 | topic Preposition | source (none)
+Q: The hotel is directly ___ the railway station.
+  A. opposite
+  B. within
+  C. beneath
+  D. among
+STORED ANSWER: A
+EXPLANATION: Opposite means facing or situated on the other side of something. It does not require a preposition after it in this construction.
+---
+ID 84232 | subject 602 | topic Preposition | source (none)
+Q: The river flows ___ the city.
+  A. through
+  B. among
+  C. beside
+  D. onto
+STORED ANSWER: A
+EXPLANATION: Through expresses movement or extension from one side to another within an area. A river flowing through a city passes within its boundaries.
+---
+ID 84233 | subject 602 | topic Preposition | source (none)
+Q: They built a fence ___ the garden.
+  A. around
+  B. through
+  C. between
+  D. beneath
+STORED ANSWER: A
+EXPLANATION: Around means surrounding something. A fence around a garden marks or encloses its boundaries.
+---
+ID 84234 | subject 602 | topic Preposition | source (none)
+Q: The restaurant is ___ the second floor.
+  A. at
+  B. in
+  C. on
+  D. into
+STORED ANSWER: C
+EXPLANATION: Use on with floors of a building: on the first floor, on the third floor.
+---
+ID 84235 | subject 602 | topic Preposition | source (none)
+Q: He lives ___ 25 Green Road.
+  A. at
+  B. in
+  C. on
+  D. into
+STORED ANSWER: A
+EXPLANATION: At is commonly used with a specific street address. Use on with a street name and in with a city or country.
+---
+ID 84236 | subject 602 | topic Preposition | source (none)
+Q: My uncle lives ___ Rajshahi.
+  A. at
+  B. on
+  C. in
+  D. into
+STORED ANSWER: C
+EXPLANATION: Use in with cities, countries and larger geographical areas. Example: in Bangladesh, in Dhaka.
+---
+ID 84237 | subject 602 | topic Preposition | source (none)
+Q: The notice is displayed ___ the entrance.
+  A. at
+  B. into
+  C. among
+  D. through
+STORED ANSWER: A
+EXPLANATION: At the entrance identifies a particular location. On the entrance would generally be inappropriate unless referring to its physical surface.
+---
+ID 84238 | subject 602 | topic Preposition | source (none)
+Q: The children ran ___ the playground.
+  A. among
+  B. across
+  C. beneath
+  D. beside
+STORED ANSWER: B
+EXPLANATION: Across indicates movement from one side of an area to the other. Example: She walked across the field.
+---
+ID 84239 | subject 602 | topic Preposition | source (none)
+Q: The lamp is hanging ___ the dining table.
+  A. under
+  B. among
+  C. into
+  D. beneath
+STORED ANSWER: A
+EXPLANATION: Under describes a lower position relative to the table. Beneath can also be grammatically correct, but it is not offered as an option here.
+---
+ID 84240 | subject 602 | topic Preposition | source (none)
+Q: The road runs ___ the two buildings.
+  A. between
+  B. among
+  C. through
+  D. beyond
+STORED ANSWER: A
+EXPLANATION: Between identifies the space separating two distinct buildings. It is commonly used for roads, paths and boundaries between places.
+---
+ID 84241 | subject 602 | topic Preposition | source (none)
+Q: The bird was perched ___ a branch.
+  A. in
+  B. on
+  C. into
+  D. through
+STORED ANSWER: B
+EXPLANATION: Use on a branch when a bird is resting on its surface. In a tree generally refers to a position among its branches or foliage.
+---
+ID 84242 | subject 602 | topic Preposition | source (none)
+Q: The documents are kept ___ a locked drawer.
+  A. at
+  B. on
+  C. in
+  D. over
+STORED ANSWER: C
+EXPLANATION: Use in to express containment inside a drawer, box or cupboard.
+---
+ID 84243 | subject 602 | topic Preposition | source (none)
+Q: The stadium is located ___ the outskirts of the city.
+  A. at
+  B. on
+  C. in
+  D. by
+STORED ANSWER: B
+EXPLANATION: The established expression is on the outskirts of a city or town. It refers to the outer parts of a settlement.
+---
+ID 84244 | subject 602 | topic Preposition | source (none)
+Q: The cottage stands ___ the foot of the hill.
+  A. in
+  B. at
+  C. on
+  D. by
+STORED ANSWER: B
+EXPLANATION: The conventional expression is at the foot of the hill. Similarly, we say at the top of the stairs.
+---
+ID 84245 | subject 602 | topic Preposition | source (none)
+Q: The climbers reached the summit ___ sunset.
+  A. in
+  B. at
+  C. on
+  D. within
+STORED ANSWER: B
+EXPLANATION: Use at with sunset, sunrise and similar points in time. This sentence combines a place-related event with a time expression.
+---
+ID 84246 | subject 602 | topic Preposition | source (none)
+Q: There is a narrow path ___ the house and the lake.
+  A. among
+  B. between
+  C. beside
+  D. across
+STORED ANSWER: B
+EXPLANATION: Between identifies the position separating two places. The path lies in the space separating the house and the lake.
+---
+ID 84247 | subject 602 | topic Preposition | source (none)
+Q: The monument is ___ the centre of the square.
+  A. at
+  B. on
+  C. in
+  D. into
+STORED ANSWER: C
+EXPLANATION: The usual expression is in the centre of a place. Use at the centre when emphasizing a particular point or position.
+---
+ID 84248 | subject 602 | topic Preposition | source (none)
+Q: The passengers gathered ___ the ticket counter.
+  A. at
+  B. into
+  C. through
+  D. across
+STORED ANSWER: A
+EXPLANATION: At the ticket counter refers to a specific location where people gather or conduct transactions.
+---
+ID 84249 | subject 602 | topic Preposition | source (none)
+Q: He walked ___ the room and sat down.
+  A. into
+  B. onto
+  C. across
+  D. above
+STORED ANSWER: A
+EXPLANATION: Into expresses movement from outside to inside. Compare in the room, which describes location rather than movement.
+---
+ID 84250 | subject 602 | topic Preposition | source (none)
+Q: The boy jumped ___ the swimming pool.
+  A. in
+  B. into
+  C. at
+  D. over
+STORED ANSWER: B
+EXPLANATION: Use into when movement enters a space or container. In can also describe a location, but into emphasizes the movement.
+---
+ID 84251 | subject 602 | topic Preposition | source (none)
+Q: She climbed ___ the ladder carefully.
+  A. on
+  B. onto
+  C. over
+  D. across
+STORED ANSWER: B
+EXPLANATION: Onto expresses movement to a surface or position on something. On the ladder describes a location.
+---
+ID 84252 | subject 602 | topic Preposition | source (none)
+Q: The thief escaped ___ the window.
+  A. through
+  B. across
+  C. above
+  D. beside
+STORED ANSWER: A
+EXPLANATION: Through indicates passage within or by way of an opening. The thief used the window as the route of escape.
+---
+ID 84253 | subject 602 | topic Preposition | source (none)
+Q: The horse jumped ___ the fence.
+  A. beneath
+  B. over
+  C. into
+  D. beside
+STORED ANSWER: B
+EXPLANATION: Over is used when movement passes above an obstacle. Example: The athlete jumped over the hurdle.
+---
+ID 84254 | subject 602 | topic Preposition | source (none)
+Q: The swimmer dived ___ the water.
+  A. onto
+  B. into
+  C. across
+  D. beyond
+STORED ANSWER: B
+EXPLANATION: Dive into the water is the standard expression for entering the water by diving.
+---
+ID 84255 | subject 602 | topic Preposition | source (none)
+Q: He drove ___ the tunnel.
+  A. through
+  B. above
+  C. between
+  D. beside
+STORED ANSWER: A
+EXPLANATION: Through describes movement from one end of an enclosed passage to the other. A tunnel is a typical example.
+---
+ID 84256 | subject 602 | topic Preposition | source (none)
+Q: The train passed ___ the bridge.
+  A. across
+  B. under
+  C. between
+  D. into
+STORED ANSWER: A
+EXPLANATION: Across the bridge indicates movement from one side to the other. Under the bridge would mean passing beneath it.
+---
+ID 84257 | subject 602 | topic Preposition | source (none)
+Q: The child ran ___ his mother when he saw her.
+  A. towards
+  B. beneath
+  C. among
+  D. within
+STORED ANSWER: A
+EXPLANATION: Towards indicates movement in the direction of someone or something. It does not necessarily mean the destination is reached.
+---
+ID 84258 | subject 602 | topic Preposition | source (none)
+Q: The soldier marched ___ the enemy lines.
+  A. into
+  B. beside
+  C. among
+  D. above
+STORED ANSWER: A
+EXPLANATION: Into emphasizes entering an area or position. Here, the soldier moves from outside the enemy lines to within them.
+---
+ID 84259 | subject 602 | topic Preposition | source (none)
+Q: The road leads ___ the market.
+  A. to
+  B. at
+  C. on
+  D. in
+STORED ANSWER: A
+EXPLANATION: Lead to means to provide a route to a destination. Example: This road leads to the airport.
+---
+ID 84260 | subject 602 | topic Preposition | source (none)
+Q: She took the book ___ the shelf.
+  A. off
+  B. in
+  C. into
+  D. across
+STORED ANSWER: A
+EXPLANATION: Off indicates removal from a surface. Take a book off the shelf means remove it from the shelf.
+---
+ID 84261 | subject 602 | topic Preposition | source (none)
+Q: He fell ___ the bicycle and injured his knee.
+  A. of
+  B. off
+  C. from
+  D. out
+STORED ANSWER: B
+EXPLANATION: The usual expression is fall off a bicycle. Fall from is also possible in some contexts, but off is the most natural choice here.
+---
+ID 84262 | subject 602 | topic Preposition | source (none)
+Q: The cat sprang ___ the table.
+  A. onto
+  B. in
+  C. through
+  D. below
+STORED ANSWER: A
+EXPLANATION: Onto indicates movement to a surface. The cat moves from another position to the top of the table.
+---
+ID 84263 | subject 602 | topic Preposition | source (none)
+Q: The passengers got ___ the bus at the final stop.
+  A. of
+  B. off
+  C. from
+  D. out
+STORED ANSWER: B
+EXPLANATION: We generally say get off a bus, train, plane or bicycle. We say get out of a car or taxi.
+---
+ID 84264 | subject 602 | topic Preposition | source (none)
+Q: She got ___ the car and closed the door.
+  A. off
+  B. out of
+  C. from
+  D. away
+STORED ANSWER: B
+EXPLANATION: Get out of a car is the standard expression for leaving it. Contrast this with get off a bus.
+---
+ID 84265 | subject 602 | topic Preposition | source (none)
+Q: The plane took ___ at dawn.
+  A. of
+  B. off
+  C. out
+  D. away
+STORED ANSWER: B
+EXPLANATION: Take off means to leave the ground and begin flying. It is a phrasal verb rather than a literal preposition of place.
+---
+ID 84266 | subject 602 | topic Preposition | source (none)
+Q: The ship sailed ___ the harbour.
+  A. out of
+  B. off
+  C. over
+  D. beneath
+STORED ANSWER: A
+EXPLANATION: Out of expresses movement from inside to outside. The ship leaves the harbour and moves into open water.
+---
+ID 84267 | subject 602 | topic Preposition | source (none)
+Q: The hikers walked ___ the mountain path.
+  A. along
+  B. into
+  C. above
+  D. between
+STORED ANSWER: A
+EXPLANATION: Along describes movement following the length or course of something. Example: They walked along the riverbank.
+---
+ID 84268 | subject 602 | topic Preposition | source (none)
+Q: He moved ___ the crowd to reach the exit.
+  A. through
+  B. above
+  C. beside
+  D. onto
+STORED ANSWER: A
+EXPLANATION: Through the crowd means moving within the crowd from one point to another. It emphasizes passage among people.
+---
+ID 84269 | subject 602 | topic Preposition | source (none)
+Q: The dog ran ___ the road to chase the ball.
+  A. across
+  B. through
+  C. into
+  D. above
+STORED ANSWER: A
+EXPLANATION: Across the road means from one side to the other. The sentence describes movement across a surface.
+---
+ID 84270 | subject 602 | topic Preposition | source (none)
+Q: The child crawled ___ the table to retrieve the toy.
+  A. under
+  B. above
+  C. onto
+  D. beyond
+STORED ANSWER: A
+EXPLANATION: Under the table describes movement through the space below the table. The preposition refers to the route taken.
+---
+ID 84271 | subject 602 | topic Preposition | source (none)
+Q: The boat drifted ___ the shore.
+  A. towards
+  B. into
+  C. through
+  D. above
+STORED ANSWER: A
+EXPLANATION: Towards the shore indicates movement in the shore's direction. It does not guarantee that the boat reaches it.
+---
+ID 84272 | subject 602 | topic Preposition | source (none)
+Q: He came ___ the room carrying a briefcase.
+  A. out
+  B. out of
+  C. off
+  D. away
+STORED ANSWER: B
+EXPLANATION: Come out of the room means to leave the room. The phrase requires of after out when followed by the noun identifying the place.
+---
+ID 84273 | subject 602 | topic Preposition | source (none)
+Q: The cyclist rode ___ the hill and reached the valley.
+  A. down
+  B. across
+  C. into
+  D. above
+STORED ANSWER: A
+EXPLANATION: Down the hill indicates movement from a higher position to a lower one. The opposite expression is up the hill.
+---
+ID 84274 | subject 602 | topic Preposition | source (none)
+Q: The climbers slowly made their way ___ the steep slope.
+  A. up
+  B. under
+  C. across
+  D. beside
+STORED ANSWER: A
+EXPLANATION: Up the slope indicates movement towards a higher position. The preposition expresses direction rather than a fixed location.
+---
+ID 84275 | subject 602 | topic Preposition | source (none)
+Q: The car went ___ the crossroads without stopping.
+  A. past
+  B. between
+  C. beneath
+  D. within
+STORED ANSWER: A
+EXPLANATION: Past means beyond or alongside a point while continuing movement. Example: He walked past the bank.
+---

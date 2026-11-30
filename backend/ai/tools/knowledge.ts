@@ -202,7 +202,7 @@ export const getTopic: ToolDefinition = {
           include: { subject: { select: { nameBn: true } } },
         });
     if (!topic) return { ok: false, summary: "Topic not found." };
-    const count = await prisma.question.count({ where: { topic: topic.name } });
+    const count = await prisma.question.count({ where: { topic: topic.name, active: true } });
     return {
       summary: `${topic.name} (${topic.subject?.nameBn ?? "unknown subject"}): ${count} verified questions. Path: ${topic.path || "—"}`,
       data: { id: topic.id, name: topic.name, path: topic.path, subject: topic.subject?.nameBn ?? "", questionCount: count },

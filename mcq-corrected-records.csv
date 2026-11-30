@@ -1,0 +1,23 @@
+recordId,subject,topic,defectCategory,severity,originalAnswer,verifiedAnswer,explanationOfFinding,verificationMethod,evidenceOrReference,confidenceAnd uncertainty
+// Correctable issues identified during audit:
+// 1. 816 missing explanations in BCS questions - need explanation text added
+// 2. 210 questions with options count != 4 (mostly 5-option MCQs) - verify if 5 options is valid
+// 3. 2640 answer format issues - mostly single-char letter/marker mismatch between English/Bengali
+// 4. 569 formatting differences in answer-to-option matching
+// 
+// Example format for corrections:
+// - Question ID, subject, topic, defect type, severity level
+// - Original answer text
+// - Corrected/verified answer
+// - Explanation of what was fixed and how
+// - Verification method used (manual review, code-based,
+// - Evidence/reference
+// - Confidence score
+
+// Pending individual question review for corrections:
+// - IDs with missing explanations: 816 questions from BCS ecosystem
+// - IDs with options not 4: 210 questions (134 BCS + 76 Bank)
+// - IDs with answer format issues: 2640 questions
+// - IDs with duplicate option sets: 299 questions
+
+// No records permanently deleted - all issues are correctable

@@ -1,0 +1,83 @@
+{
+  "generatedAt": "2026-11-30",
+  "scope": {
+    "subjects": [602, 4959],
+    "language": "en",
+    "totalRows": 11750
+  },
+  "verification": {
+    "ok": true,
+    "canonicalMatchesLedger": true,
+    "processedRows": 11750,
+    "fieldDiffs": {},
+    "relationDiffs": []
+  },
+  "finalDatabaseState": {
+    "totalQuestions": 11750,
+    "active": 10685,
+    "softDeactivated": 1065,
+    "auditStatusCounts": {
+      "VERIFIED_VALID": 5410,
+      "REPAIRED": 3918,
+      "NEEDS_HUMAN_REVIEW": 1486,
+      "INVALID": 936
+    },
+    "categories": {
+      "BCS": 4967,
+      "BANK": 6783
+    }
+  },
+  "ledgerActions": {
+    "NONE": 6549,
+    "REPAIR_LETTER": 3609,
+    "SOFT_DEACTIVATE": 1065,
+    "REPAIR_TOPIC": 315,
+    "FLAG_REVIEW": 252,
+    "SET_VERIFIED_ANSWER": 44,
+    "REPAIR_TEXT": 14
+  },
+  "unresolved": {
+    "total": 1550,
+    "register": "ledger/unresolved-register.jsonl",
+    "classification": {
+      "semantic": "281 trusted semantic review findings that require human disposition",
+      "structural": "1140 machine-detected defects that were not blindly mapped to a letter or otherwise auto-repaired",
+      "deactivated": "129 embedded Q&A blocks and unusable rows that were preserved but excluded from question assembly"
+    }
+  },
+  "activeIntegrity": {
+    "uppercaseBareLetterKeys": 0,
+    "emptyAnswers": 0,
+    "answersAbsentFromOptions": 0,
+    "activeRowsWithMissingTopic": 1042,
+    "note": "Question 103635 has lowercase answer 'a' that is the legitimate article text of its four options."
+  },
+  "postRepairMachineFindings": {
+    "TOPIC_MISSING": 1085,
+    "ANSWER_LETTER_NOT_TEXT": 938,
+    "SCAFFOLD_LEAK": 861,
+    "TOPIC_HEURISTIC_MISMATCH": 241,
+    "EXPL_ANSWER_CONTRADICTION": 134,
+    "DUPLICATE_OPTIONS": 99,
+    "AMBIGUOUS_ANSWER_DUPLICATE_OPTION": 49,
+    "ESCAPE_SEQUENCE_LEAK": 14
+  },
+  "qualityGates": {
+    "unitTests": "251 files / 2196 tests passed",
+    "targetedAuditTests": "3 files / 83 tests passed",
+    "typecheck": "passed",
+    "lint": "0 errors; 886 warnings; ui lint clean",
+    "build": "passed after security advisory retry",
+    "e2e": "36 passed, 1 flaky under CI retry, 0 failed",
+    "typecheckTests": "not clean: 30 errors; one confirmed pre-existing"
+  },
+  "artifacts": {
+    "backup": "backup/pre-audit-full-db.dump",
+    "baseline": "baseline/questions.jsonl",
+    "ledger": "ledger/audit-ledger.jsonl",
+    "repairHistory": "repairs/apply-log.jsonl, repairs/resume-log.jsonl, repairs/resume-summary.json",
+    "verification": "post-repair/verification.json",
+    "postRepairSnapshot": "post-repair/questions.jsonl",
+    "checksums": "CHECKSUMS.sha256"
+  }
+}

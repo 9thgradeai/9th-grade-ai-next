@@ -1,0 +1,2700 @@
+ID 87798 | subject 602 | topic Noun | source (none)
+Q: Which word correctly completes the sentence: “We have ___ time left, so hurry up”?
+  A. Few
+  B. A few
+  C. Many
+  D. Little
+STORED ANSWER: D
+EXPLANATION: Time is uncountable in this context, and little emphasizes that there is not enough. A little time would suggest that some time remains, with a more positive emphasis.
+---
+ID 87799 | subject 602 | topic Noun | source (none)
+Q: Which is the correct possessive form of “the girl”?
+  A. The girls book
+  B. The girl's book
+  C. The girls' book
+  D. The girl book's
+STORED ANSWER: B
+EXPLANATION: For a singular noun, add apostrophe + s to show possession. The girl's book means the book belonging to one girl.
+---
+ID 87800 | subject 602 | topic Noun | source (none)
+Q: Which expression indicates that a book belongs to several girls?
+  A. The girl's book
+  B. The girls book
+  C. The girls' book
+  D. The girls's book
+STORED ANSWER: C
+EXPLANATION: For a regular plural noun ending in -s, add only an apostrophe to show possession. Thus, girls' book means a book belonging to multiple girls.
+---
+ID 87801 | subject 602 | topic Noun | source (none)
+Q: Choose the correct possessive form of “children.”
+  A. Childrens' toys
+  B. Childrens toys
+  C. Childrens's toys
+  D. Children's toys
+STORED ANSWER: D
+EXPLANATION: Children is an irregular plural that does not end in -s. Therefore, its possessive form is children's.
+---
+ID 87802 | subject 602 | topic Noun | source (none)
+Q: Which sentence correctly expresses possession by one man?
+  A. The man's car is new.
+  B. The mans' car is new.
+  C. The mans car is new.
+  D. The man car's is new.
+STORED ANSWER: A
+EXPLANATION: The possessive of the singular noun man is man's. The apostrophe precedes the s because the owner is singular.
+---
+ID 87803 | subject 602 | topic Noun | source (none)
+Q: Choose the correct form for a room used by several teachers.
+  A. The teacher's room
+  B. The teachers room
+  C. The teachers' room
+  D. The teachers's room
+STORED ANSWER: C
+EXPLANATION: Teachers' indicates possession by multiple teachers because the regular plural already ends in -s. Teacher's room would indicate a room belonging to one teacher.
+---
+ID 87804 | subject 602 | topic Noun | source (none)
+Q: Which sentence uses the apostrophe correctly?
+  A. Its raining heavily.
+  B. It's raining heavily.
+  C. Its' raining heavily.
+  D. Its's raining heavily.
+STORED ANSWER: B
+EXPLANATION: It's is the contraction of it is or it has. Its is the possessive determiner, as in The company changed its policy.
+---
+ID 87805 | subject 602 | topic Noun | source (none)
+Q: Choose the correct possessive form of “women.”
+  A. Womens' rights
+  B. Womens rights
+  C. Women's rights
+  D. Womens's rights
+STORED ANSWER: C
+EXPLANATION: Women is an irregular plural not ending in -s, so its possessive form is women's. The same pattern applies to men's clothing and children's books.
+---
+ID 87806 | subject 602 | topic Noun | source (none)
+Q: Which expression correctly shows a journey lasting three days?
+  A. Three days journey
+  B. Three day's journey
+  C. Three days's journey
+  D. Three days' journey
+STORED ANSWER: D
+EXPLANATION: The plural time expression three days takes an apostrophe after the final s in the possessive construction. Compare a day's journey for a singular time expression.
+---
+ID 87807 | subject 602 | topic Noun | source (none)
+Q: Choose the correct phrase.
+  A. At arm's length
+  B. At arms length
+  C. At arms' length
+  D. At arm length's
+STORED ANSWER: A
+EXPLANATION: The conventional expression is at arm's length. It refers literally to the distance of an extended arm and figuratively to keeping someone or something at a distance.
+---
+ID 87808 | subject 602 | topic Noun | source (none)
+Q: Which sentence correctly expresses joint ownership by two brothers?
+  A. Rahim's and Karim's shop is nearby.
+  B. Rahim and Karim's shop is nearby.
+  C. Rahim and Karim shop's is nearby.
+  D. Rahim's and Karim shop is nearby.
+STORED ANSWER: B
+EXPLANATION: When two people jointly own one thing, the possessive marker normally appears on the final name. If each brother owned a separate shop, Rahim's and Karim's shops would be appropriate.
+---
+ID 87809 | subject 602 | topic Noun | source (none)
+Q: Which phrase correctly indicates separate ownership by two sisters?
+  A. The sister's books
+  B. The sisters book's
+  C. The sisters' books
+  D. The sister books'
+STORED ANSWER: C
+EXPLANATION: The plural possessive sisters' indicates that the books belong to the sisters. The form sister's would refer to one sister.
+---
+ID 87810 | subject 602 | topic Noun | source (none)
+Q: Choose the correct expression.
+  A. A week's holiday
+  B. A weeks holiday
+  C. A weeks' holiday
+  D. A week's holidays'
+STORED ANSWER: A
+EXPLANATION: A singular time expression takes apostrophe + s: a week's holiday. The same pattern appears in a month's salary and a year's experience.
+---
+ID 87811 | subject 602 | topic Noun | source (none)
+Q: Which sentence is correctly punctuated?
+  A. The company's profits increased.
+  B. The companies profit's increased.
+  C. The companys' profits increased.
+  D. The company's profit's increased.
+STORED ANSWER: A
+EXPLANATION: Company's is the possessive of the singular noun company. Profits is a regular plural noun and does not need an apostrophe.
+---
+ID 87812 | subject 602 | topic Noun | source (none)
+Q: Which expression is correct for a school attended by girls?
+  A. Girls school
+  B. Girl's school
+  C. Girls's school
+  D. Girls' school
+STORED ANSWER: D
+EXPLANATION: Girls' is the plural possessive of girls. The expression indicates a school associated with or intended for girls.
+---
+ID 87813 | subject 602 | topic Noun | source (none)
+Q: Choose the correct form: “This is ___ decision, not mine.”
+  A. somebody else's
+  B. somebody elses'
+  C. somebodys else's
+  D. somebody else
+STORED ANSWER: A
+EXPLANATION: In the expression somebody else's, the possessive marker attaches to else following the indefinite pronoun. It indicates that the decision belongs to another person.
+---
+ID 87814 | subject 602 | topic Noun | source (none)
+Q: What is the noun form of “decide”?
+  A. Decisive
+  B. Decision
+  C. Decidingly
+  D. Decided
+STORED ANSWER: B
+EXPLANATION: Decision is the noun corresponding to the verb decide. Other useful formations include conclude → conclusion and permit → permission.
+---
+ID 87815 | subject 602 | topic Noun | source (none)
+Q: Choose the noun form of “strong.”
+  A. Strongly
+  B. Strengthen
+  C. Strength
+  D. Stronger
+STORED ANSWER: C
+EXPLANATION: Strength is the noun derived from the adjective strong. Strengthen is a verb, while strongly is an adverb.
+---
+ID 87816 | subject 602 | topic Noun | source (none)
+Q: What is the noun form of “accurate”?
+  A. Accurately
+  B. Accurateness only
+  C. Accurize
+  D. Accuracy
+STORED ANSWER: D
+EXPLANATION: Accuracy is the standard noun form of accurate. It denotes correctness or freedom from error.
+---
+ID 87817 | subject 602 | topic Noun | source (none)
+Q: Which word is the noun form of “perform”?
+  A. Performance
+  B. Performing
+  C. Performed
+  D. Performative
+STORED ANSWER: A
+EXPLANATION: Performance names the act or result of performing. It is frequently used in formal and professional contexts, such as job performance.
+---
+ID 87818 | subject 602 | topic Noun | source (none)
+Q: Choose the noun form of “poor.”
+  A. Poorly
+  B. Poverty
+  C. Poorer
+  D. Poorish
+STORED ANSWER: B
+EXPLANATION: Poverty is the noun that denotes the state of being poor. Competitive examinations often test irregular or non-obvious word formations such as poor → poverty.
+---
+ID 87819 | subject 602 | topic Noun | source (none)
+Q: Which is the correct noun form of “high”?
+  A. Highly
+  B. Heighten
+  C. Height
+  D. Higher
+STORED ANSWER: C
+EXPLANATION: Height is the noun corresponding to high. Notice the spelling change: high becomes height, not highness in the standard expression for physical measurement.
+---
+ID 87820 | subject 602 | topic Noun | source (none)
+Q: What is the noun form of “know”?
+  A. Known
+  B. Knowing
+  C. Knowable
+  D. Knowledge
+STORED ANSWER: D
+EXPLANATION: Knowledge is the standard noun form associated with know. It refers to information, understanding, or familiarity acquired through learning or experience.
+---
+ID 87821 | subject 602 | topic Noun | source (none)
+Q: Choose the noun form of “strongly” in the sentence “She argued strongly.”
+  A. Strength
+  B. Strong
+  C. Strengthen
+  D. Stronger
+STORED ANSWER: A
+EXPLANATION: Strength is the related noun, while strongly is an adverb modifying the verb argued. Recognizing a word's part of speech helps avoid confusing related forms.
+---
+ID 87822 | subject 602 | topic Noun | source (none)
+Q: Which noun is derived from the adjective “wise”?
+  A. Wisely
+  B. Wisdom
+  C. Wiser
+  D. Wisen
+STORED ANSWER: B
+EXPLANATION: Wisdom is the noun denoting the quality of being wise. The ending and spelling change, so the noun cannot be formed simply by adding -ness.
+---
+ID 87823 | subject 602 | topic Noun | source (none)
+Q: Choose the correct noun form of “wide.”
+  A. Widely
+  B. Widen
+  C. Width
+  D. Wider
+STORED ANSWER: C
+EXPLANATION: Width is the noun referring to the measurement or extent from side to side. It is an irregular formation, similar to long → length.
+---
+ID 87824 | subject 602 | topic Noun | source (none)
+Q: What is the noun form of “deep”?
+  A. Deeply
+  B. Deepen
+  C. Deeper
+  D. Depth
+STORED ANSWER: D
+EXPLANATION: Depth is the noun corresponding to deep. Like width and length, it has a distinct form rather than simply adding -ness.
+---
+ID 87825 | subject 602 | topic Noun | source (none)
+Q: Which is the noun form of “choose”?
+  A. Choice
+  B. Chosen
+  C. Choosingly
+  D. Chooserly
+STORED ANSWER: A
+EXPLANATION: Choice is the noun corresponding to choose. The verb and noun have different spellings and pronunciations: choose and choice.
+---
+ID 87826 | subject 602 | topic Noun | source (none)
+Q: Choose the noun form of “explain.”
+  A. Explanatory
+  B. Explanation
+  C. Explained
+  D. Explanatorily
+STORED ANSWER: B
+EXPLANATION: Explanation names the act or result of explaining. It is a common noun formation in academic and professional English.
+---
+ID 87827 | subject 602 | topic Noun | source (none)
+Q: Which word is the noun form of “strongly recommend”?
+  A. Recommendable
+  B. Recommending
+  C. Recommendation
+  D. Recommended
+STORED ANSWER: C
+EXPLANATION: Recommendation is the noun derived from recommend. It refers to advice or a proposal that someone or something should be chosen or considered.
+---
+ID 87828 | subject 602 | topic Noun | source (none)
+Q: What is the noun form of “grow”?
+  A. Grown
+  B. Growing
+  C. Growerly
+  D. Growth
+STORED ANSWER: D
+EXPLANATION: Growth names the process or result of growing. In economic contexts, it appears in expressions such as economic growth and population growth.
+---
+ID 87829 | subject 602 | topic Noun | source (none)
+Q: Choose the correct sentence.
+  A. The committee has submitted its report.
+  B. The committee have submitted its report.
+  C. The committee has submitted their report.
+  D. The committee are submitted its report.
+STORED ANSWER: A
+EXPLANATION: When a collective noun is treated as a single unit, it takes singular agreement in standard formal usage. British English can use plural agreement when emphasizing individual members, but the pronoun and verb must remain consistent.
+---
+ID 87830 | subject 602 | topic Noun | source (none)
+Q: Which sentence is correct?
+  A. Mathematics are difficult for him.
+  B. Mathematics is difficult for him.
+  C. Mathematics were difficult for him.
+  D. Mathematics have difficult for him.
+STORED ANSWER: B
+EXPLANATION: Mathematics is singular when it refers to the academic subject. Nouns ending in -s, such as physics and economics, can also take singular agreement when naming fields of study.
+---
+ID 87831 | subject 602 | topic Noun | source (none)
+Q: Choose the correct sentence.
+  A. The cattle is grazing.
+  B. The cattles are grazing.
+  C. The cattle are grazing.
+  D. A cattle are grazing.
+STORED ANSWER: C
+EXPLANATION: Cattle is a plural noun and normally takes a plural verb. It does not ordinarily have the form cattles in standard English.
+---
+ID 87832 | subject 602 | topic Noun | source (none)
+Q: Which sentence is correct?
+  A. The scissors is on the table.
+  B. The scissor are on the table.
+  C. The scissors has been repaired.
+  D. The scissors are on the table.
+STORED ANSWER: D
+EXPLANATION: Scissors is plural in form and generally takes a plural verb. To emphasize one instrument, use a pair of scissors is on the table.
+---
+ID 87833 | subject 602 | topic Noun | source (none)
+Q: Choose the correct sentence.
+  A. The number of applicants has increased.
+  B. The number of applicants have increased.
+  C. A number of applicant has increased.
+  D. The number of applicants are increased.
+STORED ANSWER: A
+EXPLANATION: The number of takes a singular verb because the grammatical subject is number. By contrast, a number of applicants have increased uses plural agreement.
+---
+ID 87834 | subject 602 | topic Noun | source (none)
+Q: Which sentence correctly uses “a number of”?
+  A. A number of students is absent.
+  B. A number of students are absent.
+  C. A number of student are absent.
+  D. A number of students has absent.
+STORED ANSWER: B
+EXPLANATION: A number of means several and takes a plural verb. This contrasts with the number of, which takes a singular verb.
+---
+ID 87835 | subject 602 | topic Noun | source (none)
+Q: Choose the correct sentence.
+  A. Every student have a book.
+  B. Every students has a book.
+  C. Every student has a book.
+  D. Every student are having a book.
+STORED ANSWER: C
+EXPLANATION: Every takes a singular countable noun and normally requires a singular verb. The correct pattern is every student has, not every students have.
+---
+ID 87836 | subject 602 | topic Noun | source (none)
+Q: Which sentence is grammatically correct?
+  A. Each of the boys have a pen.
+  B. Each of the boys are ready.
+  C. Each of the boys were ready.
+  D. Each of the boys has a pen.
+STORED ANSWER: D
+EXPLANATION: Each is singular and takes a singular verb, even when followed by of + plural noun. The correct agreement is each ... has.
+---
+ID 87837 | subject 602 | topic Noun | source (none)
+Q: Choose the correct sentence.
+  A. Neither answer is correct.
+  B. Neither answers are correct.
+  C. Neither answer are correct.
+  D. Neither of answer is correct.
+STORED ANSWER: A
+EXPLANATION: Neither means not one nor the other and normally takes singular agreement in formal exam English. The noun following it can be singular when used without of.
+---
+ID 87838 | subject 602 | topic Noun | source (none)
+Q: Which sentence is correct?
+  A. The quality of the products are excellent.
+  B. The quality of the products is excellent.
+  C. The quality of the products have excellent.
+  D. The quality of the products were excellent.
+STORED ANSWER: B
+EXPLANATION: The subject is quality, not products. A noun phrase introduced by of does not automatically determine the verb's number.
+---
+ID 87839 | subject 602 | topic Noun | source (none)
+Q: Choose the correct sentence.
+  A. The news are shocking.
+  B. The news have shocking.
+  C. The news is shocking.
+  D. The news were a shockings.
+STORED ANSWER: C
+EXPLANATION: News is singular despite its final -s. It takes a singular verb and is not normally pluralized as newss or newses.
+---
+ID 87840 | subject 602 | topic Noun | source (none)
+Q: Which sentence is correct?
+  A. One of my friend live here.
+  B. One of my friends live here.
+  C. One of my friends are living here.
+  D. One of my friends lives here.
+STORED ANSWER: D
+EXPLANATION: The phrase one of my friends contains a plural noun after of, but the subject is one. Therefore, the verb is singular: lives.
+---
+ID 87841 | subject 602 | topic Noun | source (none)
+Q: Choose the correct sentence.
+  A. The furniture in these rooms is expensive.
+  B. The furniture in these rooms are expensive.
+  C. The furnitures in these rooms are expensive.
+  D. The furniture in these room are expensive.
+STORED ANSWER: A
+EXPLANATION: Furniture is uncountable and takes singular agreement. The plural rooms does not change the grammatical number of the subject.
+---
+ID 87842 | subject 602 | topic Noun | source (none)
+Q: Which sentence is correct?
+  A. The staff is wearing their uniforms.
+  B. The staff are wearing their uniforms.
+  C. The staffs are wearing their uniforms.
+  D. The staff has wearing their uniforms.
+STORED ANSWER: B
+EXPLANATION: In British English, staff can take plural agreement when referring to individual employees. The plural pronoun their is consistent with that interpretation; American English often treats staff as singular when viewed as a unit.
+---
+ID 87843 | subject 602 | topic Noun | source (none)
+Q: Choose the correct sentence.
+  A. A pair of shoes are missing.
+  B. A pair of shoes have missing.
+  C. A pair of shoes is missing.
+  D. A pair of shoe is missing.
+STORED ANSWER: C
+EXPLANATION: The head noun is the singular pair, so the verb is singular. The plural shoes is part of the prepositional complement and does not control agreement.
+---
+ID 87844 | subject 602 | topic Noun | source (none)
+Q: Which sentence is grammatically correct?
+  A. The police has arrested the suspect.
+  B. The police is arrested the suspect.
+  C. The police was arrested the suspect.
+  D. The police have arrested the suspect.
+STORED ANSWER: D
+EXPLANATION: Police normally takes plural agreement when referring to police officers collectively. Use a police officer has arrested the suspect for an individual officer.
+---
+ID 87845 | subject 602 | topic Noun | source (none)
+Q: Choose the correct sentence.
+  A. Ten miles is a long distance to walk.
+  B. Ten miles are a long distance to walk.
+  C. Ten mile is a long distance to walk.
+  D. Ten miles have a long distance to walk.
+STORED ANSWER: A
+EXPLANATION: A plural measurement can take a singular verb when it represents one total distance, amount, or unit. The expression ten miles is treated as a single measure here.
+---
+ID 87846 | subject 602 | topic Noun | source (none)
+Q: Which sentence is correct?
+  A. Five years are a long time to wait.
+  B. Five years is a long time to wait.
+  C. Five year are a long time to wait.
+  D. Five years have a long time to wait.
+STORED ANSWER: B
+EXPLANATION: A period of time treated as one unit takes singular agreement. If the focus were on individual years as separate periods, the context could support plural agreement.
+---
+ID 87847 | subject 602 | topic Noun | source (none)
+Q: Choose the correct sentence.
+  A. The jury have reached its verdict.
+  B. The jury are reached their verdict.
+  C. The jury has reached its verdict.
+  D. The jury has reach their verdict.
+STORED ANSWER: C
+EXPLANATION: When jury is viewed as one body reaching one decision, singular agreement is appropriate. The pronoun its agrees with the collective noun as a unit.
+---
+ID 87848 | subject 602 | topic Noun | source (none)
+Q: Which sentence is correct?
+  A. More than one students have applied.
+  B. More than one student have applied.
+  C. More than one students has applied.
+  D. More than one student has applied.
+STORED ANSWER: D
+EXPLANATION: The expression more than one is normally followed by a singular noun and singular verb in standard exam English. This is a useful exception to the intuitive expectation of plural agreement.
+---
+ID 87849 | subject 602 | topic Noun | source (none)
+Q: What is the correct plural of “editor-in-chief”?
+  A. Editors-in-chief
+  B. Editor-in-chiefs
+  C. Editors-in-chiefs
+  D. Editor-ins-chief
+STORED ANSWER: A
+EXPLANATION: The principal noun editor takes the plural ending. The phrase in-chief remains unchanged.
+---
+ID 87850 | subject 602 | topic Noun | source (none)
+Q: Choose the correct plural of “court-martial.”
+  A. Court-martials only
+  B. Courts-martial
+  C. Court-martiales
+  D. Courts-martials only
+STORED ANSWER: B
+EXPLANATION: The traditional plural of court-martial is courts-martial, with the principal noun pluralized. Court-martials is also used in modern English, but courts-martial is the conventional form often expected in formal examinations.
+---
+ID 87851 | subject 602 | topic Noun | source (none)
+Q: Which is the correct plural of “looker-on”?
+  A. Looker-ons
+  B. Looker-on
+  C. Lookers-on
+  D. Lookers-ons
+STORED ANSWER: C
+EXPLANATION: In this compound noun, looker is the principal noun and takes the plural ending. The particle on remains unchanged.
+---
+ID 87852 | subject 602 | topic Noun | source (none)
+Q: Choose the correct plural of “man-of-war.”
+  A. Man-of-wars
+  B. Man-of-war
+  C. Men-of-wars
+  D. Men-of-war
+STORED ANSWER: D
+EXPLANATION: The plural of man-of-war is men-of-war. The word man changes to men, while the remainder of the compound stays unchanged.
+---
+ID 87853 | subject 602 | topic Noun | source (none)
+Q: What is the plural of “grown-up” when referring to adults?
+  A. Grown-ups
+  B. Growns-up
+  C. Grown-upes
+  D. Grown-up's
+STORED ANSWER: A
+EXPLANATION: In this compound noun, grown-up functions as a single lexical unit and normally takes the plural ending at the end. The apostrophe is not used for an ordinary plural.
+---
+ID 87854 | subject 602 | topic Noun | source (none)
+Q: Choose the correct plural of “forget-me-not.”
+  A. Forget-me-nots only
+  B. Forget-me-nots
+  C. Forgets-me-not
+  D. Forget-mes-not
+STORED ANSWER: B
+EXPLANATION: The plural of this flower name is forget-me-nots. In this fixed compound, the plural marker is added at the end.
+---
+ID 87855 | subject 602 | topic Noun | source (none)
+Q: Which is the correct plural of “stepdaughter”?
+  A. Stepsdaughter
+  B. Stepdaughters'
+  C. Stepdaughters
+  D. Stepdaughteres
+STORED ANSWER: C
+EXPLANATION: Stepdaughter is written as one word and forms its plural by adding -s. The apostrophe is needed only when showing possession.
+---
+ID 87856 | subject 602 | topic Noun | source (none)
+Q: Choose the correct plural of “sister-in-law.”
+  A. Sister-in-laws
+  B. Sister-ins-law
+  C. Sister-in-lawes
+  D. Sisters-in-law
+STORED ANSWER: D
+EXPLANATION: The principal noun sister becomes plural, while in-law remains unchanged. This pattern applies to brothers-in-law and fathers-in-law.
+---
+ID 87857 | subject 602 | topic Noun | source (none)
+Q: What is the plural of “aircraft”?
+  A. Aircraft
+  B. Aircrafts
+  C. Aircraftes
+  D. Aircrafters
+STORED ANSWER: A
+EXPLANATION: Aircraft has the same form in singular and plural usage. For example, one aircraft and five aircraft are both standard.
+---
+ID 87858 | subject 602 | topic Noun | source (none)
+Q: Choose the correct plural of “salmon” when referring to the fish.
+  A. Salmons only
+  B. Salmon
+  C. Salmones
+  D. Salmen
+STORED ANSWER: B
+EXPLANATION: Salmon commonly remains unchanged in the plural when referring to the fish. Salmons can occur when referring to different species or types, but the unchanged form is standard for ordinary plural use.
+---
+ID 87859 | subject 602 | topic Noun | source (none)
+Q: Which is the correct plural of “series”?
+  A. Serieses
+  B. Serii
+  C. Series
+  D. Series'
+STORED ANSWER: C
+EXPLANATION: Series is unchanged in the plural. The singular or plural meaning must be understood from context and verb agreement.
+---
+ID 87860 | subject 602 | topic Noun | source (none)
+Q: Choose the correct plural of “barracks.”
+  A. Barrack
+  B. Barrackes
+  C. Barrackses
+  D. Barracks
+STORED ANSWER: D
+EXPLANATION: Barracks can refer to one military building or a group of buildings, and the form remains unchanged. Context determines whether the noun is singular or plural.
+---
+ID 87861 | subject 602 | topic Noun | source (none)
+Q: What is the plural of “alumnus” in traditional Latin-derived usage?
+  A. Alumni
+  B. Alumnuses only
+  C. Alumnae
+  D. Alumnis
+STORED ANSWER: A
+EXPLANATION: Alumnus traditionally becomes alumni in the plural for a group of male graduates or a mixed-gender group. Alumnae is the traditional plural of alumna, referring to female graduates.
+---
+ID 87862 | subject 602 | topic Noun | source (none)
+Q: Choose the traditional plural of “appendix” in anatomical usage.
+  A. Appendixes only
+  B. Appendices
+  C. Appendix
+  D. Appendixs
+STORED ANSWER: B
+EXPLANATION: Appendices is the traditional plural in anatomical and formal usage. Appendixes is also accepted, particularly for supplementary sections of books.
+---
+ID 87863 | subject 602 | topic Noun | source (none)
+Q: Which is the correct plural of “medium” when referring to means of communication or artistic forms?
+  A. Mediums only
+  B. Medium
+  C. Media
+  D. Medias
+STORED ANSWER: C
+EXPLANATION: Media is the traditional plural of medium. In modern English, mediums is also used, especially for spiritualists or individual means and materials in certain contexts.
+---
+ID 87864 | subject 602 | topic Noun | source (none)
+Q: Identify the noun functioning as the subject in “The rapid growth of the economy surprised analysts.”
+  A. Rapid
+  B. Economy
+  C. Analysts
+  D. Growth
+STORED ANSWER: D
+EXPLANATION: The subject's head noun is growth, with the rapid growth of the economy forming the complete subject phrase. Economy is the object of the preposition of within that phrase.
+---
+ID 87865 | subject 602 | topic Noun | source (none)
+Q: In “She enjoys reading novels,” what is the function of “reading”?
+  A. Gerund functioning as the object of “enjoys”
+  B. Adjective modifying “novels”
+  C. Finite verb in the past tense
+  D. Adverb modifying “enjoys”
+STORED ANSWER: A
+EXPLANATION: Reading is a gerund because the -ing form functions as a noun. It serves as the object of the verb enjoys, while novels is the object of reading.
+---
+ID 87866 | subject 602 | topic Noun | source (none)
+Q: Which word is the direct object in “The manager approved the proposal”?
+  A. Manager
+  B. Proposal
+  C. Approved
+  D. The
+STORED ANSWER: B
+EXPLANATION: The direct object receives the action of the verb. The manager approved what? The proposal.
+---
+ID 87867 | subject 602 | topic Noun | source (none)
+Q: Identify the noun used as an object of a preposition in “They discussed the matter during lunch.”
+  A. Discussed
+  B. Matter
+  C. Lunch
+  D. They
+STORED ANSWER: C
+EXPLANATION: Lunch is the object of the preposition during. The noun matter is the direct object of discussed.
+---
+ID 87868 | subject 602 | topic Noun | source (none)
+Q: In “Her kindness impressed everyone,” what is the grammatical role of “kindness”?
+  A. Direct object
+  B. Adjective
+  C. Object complement
+  D. Subject
+STORED ANSWER: D
+EXPLANATION: Kindness is the subject of the sentence because it performs the action expressed by impressed. It is an abstract noun.
+---
+ID 87869 | subject 602 | topic Noun | source (none)
+Q: Which word is used as a noun in “The accused was taken to court”?
+  A. Accused
+  B. Was
+  C. Taken
+  D. To
+STORED ANSWER: A
+EXPLANATION: The accused is a substantivized adjective functioning as a noun phrase referring to a person charged with an offence. Such expressions include the poor, the elderly, and the injured.
+---
+ID 87870 | subject 602 | topic Noun | source (none)
+Q: Identify the noun complement in “My brother is a doctor.”
+  A. Brother
+  B. Doctor
+  C. Is
+  D. My
+STORED ANSWER: B
+EXPLANATION: Doctor is a subject complement that identifies the subject my brother after the linking verb is. It is a predicate noun.
+---
+ID 87871 | subject 602 | topic Noun | source (none)
+Q: Which word is a noun adjunct in “The bank manager arrived early”?
+  A. Arrived
+  B. Early
+  C. Bank
+  D. The
+STORED ANSWER: C
+EXPLANATION: Bank modifies the noun manager and specifies the type of manager. A noun used attributively in this way is called a noun adjunct.
+---
+ID 87872 | subject 602 | topic Noun | source (none)
+Q: In “He bought a gold ring,” what is the function of “gold”?
+  A. Main verb
+  B. Abstract noun
+  C. Adverb
+  D. Noun used attributively
+STORED ANSWER: D
+EXPLANATION: Gold is a material noun used to modify ring. Although nouns commonly function as nouns, they can also modify other nouns in compound or noun-modifier constructions.
+---
+ID 87873 | subject 602 | topic Noun | source (none)
+Q: Which word is a gerund in “Walking every morning improves health”?
+  A. Walking
+  B. Every
+  C. Morning
+  D. Improves
+STORED ANSWER: A
+EXPLANATION: Walking names an activity and functions as the subject of the sentence, making it a gerund. The finite verb is improves.
+---
+ID 87874 | subject 602 | topic Noun | source (none)
+Q: In “I saw a flock of birds,” which word is the collective noun?
+  A. Saw
+  B. Flock
+  C. Birds
+  D. I
+STORED ANSWER: B
+EXPLANATION: Flock denotes a group of birds and is the collective noun. Birds is the plural common noun identifying the members of the group.
+---
+ID 87875 | subject 602 | topic Noun | source (none)
+Q: Identify the abstract noun in “His bravery saved the child.”
+  A. Child
+  B. Saved
+  C. Bravery
+  D. His
+STORED ANSWER: C
+EXPLANATION: Bravery names a quality and is therefore an abstract noun. Child is a concrete common noun.
+---
+ID 87876 | subject 602 | topic Noun | source (none)
+Q: Which word is the noun in the phrase “a beautiful landscape”?
+  A. A
+  B. Beautiful
+  C. The
+  D. Landscape
+STORED ANSWER: D
+EXPLANATION: Landscape names a view or area of land and functions as the head noun. Beautiful is an adjective modifying it.
+---
+ID 87877 | subject 602 | topic Noun | source (none)
+Q: In “The examination of the candidates took two hours,” what is the object of the preposition “of”?
+  A. Candidates
+  B. Examination
+  C. Took
+  D. Hours
+STORED ANSWER: A
+EXPLANATION: Candidates is the object of of. Examination is the head noun of the subject phrase, while hours is the direct object of took in the expression of duration.
+---
+ID 87878 | subject 602 | topic Noun | source (none)
+Q: Which sentence contains a noun functioning as an adjective?
+  A. The river flows swiftly.
+  B. The office building is tall.
+  C. The building is tall.
+  D. The office is closed.
+STORED ANSWER: B
+EXPLANATION: In office building, the noun office modifies the noun building. This noun-adjunct construction specifies the type or purpose of the building.
+---
+ID 87879 | subject 602 | topic Noun | source (none)
+Q: Choose the grammatically correct sentence.
+  A. He gave me an useful information.
+  B. He gave me many useful informations.
+  C. He gave me some useful information.
+  D. He gave me several useful information.
+STORED ANSWER: C
+EXPLANATION: Information is uncountable and does not normally take a/an or a plural ending. Use some information or several pieces of information.
+---
+ID 87880 | subject 602 | topic Noun | source (none)
+Q: Which sentence is correct?
+  A. The sceneries of Cox's Bazar are beautiful.
+  B. The scenery of Cox's Bazar are beautiful.
+  C. The sceneries of Cox's Bazar is beautiful.
+  D. The scenery of Cox's Bazar is beautiful.
+STORED ANSWER: D
+EXPLANATION: Scenery is uncountable and takes singular agreement. Use scenes or views if you need a countable plural noun.
+---
+ID 87881 | subject 602 | topic Noun | source (none)
+Q: Choose the correct sentence.
+  A. The principal discussed several important issues.
+  B. The principal discussed several important issue.
+  C. The principal discussed much important issues.
+  D. The principal discussed an important issues.
+STORED ANSWER: A
+EXPLANATION: Several modifies plural countable nouns. Therefore, issues is the correct plural form.
+---
+ID 87882 | subject 602 | topic Noun | source (none)
+Q: Which sentence uses “advice” correctly?
+  A. He gave me two advices.
+  B. He gave me two pieces of advice.
+  C. He gave me an advice.
+  D. He gave me many advice.
+STORED ANSWER: B
+EXPLANATION: Advice is uncountable in standard English. Use pieces of advice when referring to individual recommendations.
+---
+ID 87883 | subject 602 | topic Noun | source (none)
+Q: Choose the correct sentence.
+  A. The police are looking for the informations.
+  B. The police is looking for informations.
+  C. The police are looking for information.
+  D. The police has looking for information.
+STORED ANSWER: C
+EXPLANATION: Police normally takes plural agreement, while information is uncountable. The correct combination is police are and information without a plural ending.
+---
+ID 87884 | subject 602 | topic Noun | source (none)
+Q: Which sentence is grammatically correct?
+  A. I bought three breads from the shop.
+  B. I bought three loafs of bread.
+  C. I bought three loaf of breads.
+  D. I bought three loaves of bread.
+STORED ANSWER: D
+EXPLANATION: The plural of loaf is loaves, while bread remains uncountable in this expression. The correct phrase is three loaves of bread.
+---
+ID 87885 | subject 602 | topic Noun | source (none)
+Q: Choose the correct sentence.
+  A. The company purchased new equipment.
+  B. The company purchased new equipments.
+  C. The company purchased an equipment.
+  D. The company purchased many equipment.
+STORED ANSWER: A
+EXPLANATION: Equipment is generally uncountable. For countable items, use pieces of equipment or name the items individually.
+---
+ID 87886 | subject 602 | topic Noun | source (none)
+Q: Which sentence is correct?
+  A. Her hairs are black.
+  B. Her hair is black.
+  C. Her hair are black.
+  D. Her hairs is black.
+STORED ANSWER: B
+EXPLANATION: Hair is generally uncountable when referring to the hair on someone's head as a whole. Hairs can be used when counting individual strands.
+---
+ID 87887 | subject 602 | topic Noun | source (none)
+Q: Choose the correct expression.
+  A. A knowledge of English
+  B. Many knowledge of English
+  C. A good knowledge of English
+  D. Several knowledge of English
+STORED ANSWER: C
+EXPLANATION: Knowledge is normally uncountable, but it can appear in the conventional phrase a good knowledge of a subject. The adjective good makes the phrase idiomatic without requiring a plural noun.
+---
+ID 87888 | subject 602 | topic Noun | source (none)
+Q: Which sentence is correct?
+  A. The company has made many progress.
+  B. The company has made a progress.
+  C. The company have made progress.
+  D. The company has made considerable progress.
+STORED ANSWER: D
+EXPLANATION: Progress is generally uncountable, so considerable progress is correct. Avoid a progress and many progress in standard English.
+---
+ID 87889 | subject 602 | topic Noun | source (none)
+Q: Choose the correct sentence.
+  A. The committee has reached a decision.
+  B. The committee have reached a decision in American English as a mandatory rule.
+  C. The committee are reached a decision.
+  D. The committee has reach a decision.
+STORED ANSWER: A
+EXPLANATION: When the committee is considered one body, has reached is correct. Collective nouns can take plural agreement in some varieties of English when the members are emphasized, but that does not make plural agreement mandatory in American English.
+---
+ID 87890 | subject 602 | topic Noun | source (none)
+Q: Which expression is correct?
+  A. A five-years-old child
+  B. A five-year-old child
+  C. A five year old child
+  D. A five-years-old children
+STORED ANSWER: B
+EXPLANATION: In a compound adjective before a noun, the measurement unit is usually singular and the compound is hyphenated. Compare The child is five years old, where years is plural.
+---
+ID 87891 | subject 602 | topic Noun | source (none)
+Q: Choose the correct sentence.
+  A. This is one of the best book I have read.
+  B. This is one of the best books I has read.
+  C. This is one of the best books I have read.
+  D. This is one of the best books I has reads.
+STORED ANSWER: C
+EXPLANATION: After one of the, the noun is plural: books. The subject of the main clause is this, and the present perfect construction I have read is correctly formed.
+---
+ID 87892 | subject 602 | topic Noun | source (none)
+Q: Which sentence correctly uses the noun “means”?
+  A. Every means are useful.
+  B. A means of transport are necessary.
+  C. Several mean of transport is available.
+  D. Several means of transport are available.
+STORED ANSWER: D
+EXPLANATION: Means has the same form in the singular and plural. Here, several makes the meaning plural, so the verb are is appropriate.
+---
+ID 87893 | subject 602 | topic Noun | source (none)
+Q: Choose the grammatically correct sentence.
+  A. Neither of the two candidates has submitted the required documents.
+  B. Neither of the two candidates have submitted the required documents.
+  C. Neither of the two candidate has submitted the required documents.
+  D. Neither of the two candidates has submit the required documents.
+STORED ANSWER: A
+EXPLANATION: In formal exam English, neither is normally treated as singular and takes has. The phrase of the two candidates correctly uses a plural noun after of, and has submitted is the correct present perfect form.
+---
+ID 87894 | subject 4959 | topic Noun | source (none)
+Q: Which of the following is an abstract noun?
+  A. Chair
+  B. Honesty
+  C. Garden
+  D. Soldier
+STORED ANSWER: B
+EXPLANATION: An abstract noun names a quality, state, idea, or feeling that cannot be physically touched. Honesty, wisdom, courage, and freedom are abstract nouns.
+---
+ID 87895 | subject 4959 | topic Noun | source (none)
+Q: Which of the following is a collective noun?
+  A. Member
+  B. Player
+  C. Committee
+  D. Citizen
+STORED ANSWER: C
+EXPLANATION: A collective noun refers to a group considered as a unit. Committee, team, jury, and flock are collective nouns.
+---
+ID 87896 | subject 4959 | topic Noun | source (none)
+Q: Identify the proper noun in the following sentence: “The Padma flows through Bangladesh.”
+  A. Flows
+  B. River
+  C. Bangladesh
+  D. Through
+STORED ANSWER: C
+EXPLANATION: A proper noun is the specific name of a person, place, institution, or thing. Bangladesh is a proper noun; river is a common noun.
+---
+ID 87897 | subject 4959 | topic Noun | source (none)
+Q: Which of the following is a material noun?
+  A. Kindness
+  B. Gold
+  C. Crowd
+  D. Village
+STORED ANSWER: B
+EXPLANATION: A material noun names a substance from which things may be made. Gold, silver, iron, and cotton are examples.
+---
+ID 87898 | subject 4959 | topic Noun | source (none)
+Q: Which word is a common noun?
+  A. Dhaka
+  B. Monday
+  C. Teacher
+  D. Shakespeare
+STORED ANSWER: C
+EXPLANATION: A common noun names a general class of person, place, or thing. Teacher is a common noun, whereas Dhaka and Shakespeare are proper nouns.
+---
+ID 87899 | subject 4959 | topic Noun | source (none)
+Q: In the sentence “Wisdom is better than strength,” which words are abstract nouns?
+  A. Better and than
+  B. Wisdom and strength
+  C. Is and better
+  D. Than and strength
+STORED ANSWER: B
+EXPLANATION: Both words name qualities rather than physical objects. Abstract nouns can function as subjects or complements in sentences.
+---
+ID 87900 | subject 4959 | topic Noun | source (none)
+Q: Which of the following is a concrete noun?
+  A. Poverty
+  B. Beauty
+  C. Childhood
+  D. Bicycle
+STORED ANSWER: D
+EXPLANATION: A concrete noun denotes something that can be experienced through the senses. A bicycle is a physical object, whereas poverty, beauty, and childhood are abstract concepts or states.
+---
+ID 87901 | subject 4959 | topic Noun | source (none)
+Q: Which noun represents a group of cattle?
+  A. Herd
+  B. Fleet
+  C. Pack
+  D. Bouquet
+STORED ANSWER: A
+EXPLANATION: Herd is the collective noun commonly used for cattle and certain other animals. A fleet refers to ships or vehicles, a pack to animals such as wolves, and a bouquet to flowers.
+---
+ID 87902 | subject 4959 | topic Noun | source (none)
+Q: Which of the following is an uncountable noun in standard English?
+  A. Chair
+  B. Suggestion
+  C. Furniture
+  D. Coin
+STORED ANSWER: C
+EXPLANATION: Furniture is generally uncountable in standard English. We say some furniture or three pieces of furniture, not three furnitures.
+---
+ID 87903 | subject 4959 | topic Noun | source (none)
+Q: Which of the following is a compound noun?
+  A. Happiness
+  B. Toothbrush
+  C. Beautiful
+  D. Quickly
+STORED ANSWER: B
+EXPLANATION: A compound noun consists of two or more elements functioning as one noun. Toothbrush combines tooth and brush.
+---
+ID 87904 | subject 4959 | topic Noun | source (none)
+Q: Which word is an abstract noun formed from an adjective?
+  A. Darkness
+  B. Darken
+  C. Darkly
+  D. Dark
+STORED ANSWER: A
+EXPLANATION: Darkness is the noun formed from the adjective dark. The suffix -ness frequently converts adjectives into abstract nouns, as in kindness and weakness.
+---
+ID 87905 | subject 4959 | topic Noun | source (none)
+Q: Which of the following is a noun of multitude?
+  A. Army
+  B. Courage
+  C. Copper
+  D. Intelligence
+STORED ANSWER: A
+EXPLANATION: Army denotes a large organized body of people and functions as a collective noun. The other choices denote abstract qualities or a material.
+---
+ID 87906 | subject 4959 | topic Noun | source (none)
+Q: Which word is a verbal noun in the sentence “Swimming is good exercise”?
+  A. Is
+  B. Good
+  C. Swimming
+  D. Exercise
+STORED ANSWER: C
+EXPLANATION: Swimming functions as a noun because it names an activity and serves as the subject. The same -ing form can function differently depending on its use in a sentence.
+---
+ID 87907 | subject 4959 | topic Noun | source (none)
+Q: Which of the following is a countable noun?
+  A. Advice
+  B. Information
+  C. Luggage
+  D. Recommendation
+STORED ANSWER: D
+EXPLANATION: A recommendation can be counted: one recommendation, two recommendations. Advice, information, and luggage are generally uncountable in standard English.
+---
+ID 87908 | subject 4959 | topic Noun | source (none)
+Q: In “The rich should help the poor,” what does “the rich” mean?
+  A. A rich person only
+  B. Rich people as a group
+  C. A rich object
+  D. A rich quality
+STORED ANSWER: B
+EXPLANATION: The definite article the followed by an adjective can represent a whole class of people. Such expressions normally take plural verb agreement: The rich are not always happy.
+---
+ID 87909 | subject 4959 | topic Noun | source (none)
+Q: What is the correct plural form of “criterion”?
+  A. Criterions
+  B. Criterias
+  C. Criteria
+  D. Criteriones
+STORED ANSWER: C
+EXPLANATION: Criterion has the irregular plural criteria. Other Greek-derived examples include phenomenon → phenomena and bacterium → bacteria.
+---
+ID 87910 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct plural of “phenomenon.”
+  A. Phenomenons
+  B. Phenomena
+  C. Phenomenas
+  D. Phenomenae
+STORED ANSWER: B
+EXPLANATION: The standard plural of phenomenon is phenomena. In formal examination English, remember the pattern -on → -a for these words.
+---
+ID 87911 | subject 4959 | topic Noun | source (none)
+Q: What is the plural of “analysis”?
+  A. Analysises
+  B. Analysiseses
+  C. Analysae
+  D. Analyses
+STORED ANSWER: D
+EXPLANATION: Analysis becomes analyses in the plural. Similar patterns include crisis → crises and thesis → theses.
+---
+ID 87912 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct plural form of “mouse” when referring to the animal.
+  A. Mouses
+  B. Mice
+  C. Meese
+  D. Mouse
+STORED ANSWER: B
+EXPLANATION: The irregular plural of the animal noun mouse is mice. In computing, mice and mouses are both encountered, but mice is the traditional standard plural.
+---
+ID 87913 | subject 4959 | topic Noun | source (none)
+Q: What is the correct plural of “ox”?
+  A. Oxes
+  B. Oxens
+  C. Oxen
+  D. Oxies
+STORED ANSWER: C
+EXPLANATION: Oxen is the established plural of ox. It is an irregular form that does not follow the usual addition of -s or -es.
+---
+ID 87914 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct plural of “thief.”
+  A. Thiefs
+  B. Thieves
+  C. Thievs
+  D. Thiefes
+STORED ANSWER: B
+EXPLANATION: Many nouns ending in consonant + y change y to ies, while certain nouns ending in -f or -fe change to -ves. However, not every -f noun follows this pattern; for example, roofs.
+---
+ID 87915 | subject 4959 | topic Noun | source (none)
+Q: What is the plural of “chief”?
+  A. Chiefs
+  B. Chieves
+  C. Chiefes
+  D. Chieveses
+STORED ANSWER: A
+EXPLANATION: Chief forms its plural by adding -s: chiefs. Do not apply the -ves rule mechanically to all nouns ending in -f.
+---
+ID 87916 | subject 4959 | topic Noun | source (none)
+Q: Which is the correct plural form of “passer-by”?
+  A. Passers-bys
+  B. Passer-bys
+  C. Passers-by
+  D. Passer-bies
+STORED ANSWER: C
+EXPLANATION: In many compound nouns, the principal noun takes the plural ending. In passer-by, passer is the principal noun, so the plural is passers-by.
+---
+ID 87917 | subject 4959 | topic Noun | source (none)
+Q: What is the plural of “mother-in-law”?
+  A. Mother-in-laws
+  B. Mothers-in-law
+  C. Mothers-in-laws
+  D. Mother-ins-law
+STORED ANSWER: B
+EXPLANATION: In compounds containing a noun followed by a preposition, the main noun normally takes the plural ending. Thus, mother-in-law becomes mothers-in-law.
+---
+ID 87918 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct plural of “commander-in-chief.”
+  A. Commander-in-chiefs
+  B. Commander-ins-chief
+  C. Commanders-in-chiefs
+  D. Commanders-in-chief
+STORED ANSWER: D
+EXPLANATION: The principal noun commander is pluralized, while in-chief remains unchanged. The same principle applies to many titles and compound nouns.
+---
+ID 87919 | subject 4959 | topic Noun | source (none)
+Q: Which is the correct plural of “passer-by” when describing several people passing a place?
+  A. Passers-by
+  B. Passer-bys
+  C. Passers-bies
+  D. Passer-by's
+STORED ANSWER: A
+EXPLANATION: The plural ending belongs to passer, the head noun. An apostrophe is not used to form ordinary plurals.
+---
+ID 87920 | subject 4959 | topic Noun | source (none)
+Q: What is the correct plural of “deer”?
+  A. Deers
+  B. Deeres
+  C. Deer
+  D. Deeren
+STORED ANSWER: C
+EXPLANATION: Deer has the same singular and plural forms in standard usage. Other examples of unchanged plural forms include sheep and species.
+---
+ID 87921 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct plural of “species.”
+  A. Specieses
+  B. Species
+  C. Specie
+  D. Speciess
+STORED ANSWER: B
+EXPLANATION: Species remains unchanged in the plural. Context and verb agreement determine whether it refers to one species or several.
+---
+ID 87922 | subject 4959 | topic Noun | source (none)
+Q: What is the plural of “tooth”?
+  A. Tooths
+  B. Toothes
+  C. Toothies
+  D. Teeth
+STORED ANSWER: D
+EXPLANATION: Tooth has the irregular plural teeth. Other common irregular pairs include foot → feet and goose → geese.
+---
+ID 87923 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct plural of “datum.”
+  A. Datums only
+  B. Data
+  C. Datumes
+  D. Datas
+STORED ANSWER: B
+EXPLANATION: Data is the traditional plural of datum. In modern English, data is also widely used as a mass noun with singular agreement, especially in general and technical usage.
+---
+ID 87924 | subject 4959 | topic Noun | source (none)
+Q: Which sentence uses the plural noun correctly?
+  A. The childs are playing.
+  B. The childrens are playing.
+  C. The children are playing.
+  D. The childrens' are playing.
+STORED ANSWER: C
+EXPLANATION: The plural of child is children, not childs. Since children is already plural, it does not take another plural ending.
+---
+ID 87925 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct plural of “lady.”
+  A. Ladys
+  B. Ladies
+  C. Ladyes
+  D. Ladie
+STORED ANSWER: B
+EXPLANATION: A noun ending in consonant + y normally changes y to ies. Therefore, lady → ladies and city → cities.
+---
+ID 87926 | subject 4959 | topic Noun | source (none)
+Q: What is the plural of “roof”?
+  A. Roofs
+  B. Rooves
+  C. Roofes
+  D. Roofies
+STORED ANSWER: A
+EXPLANATION: Roof normally forms its plural as roofs. The spelling pattern -f → -ves is not universal, so individual nouns must be learned.
+---
+ID 87927 | subject 4959 | topic Noun | source (none)
+Q: Which is the correct plural of “belief”?
+  A. Believes
+  B. Beliefes
+  C. Beliefs
+  D. Believeses
+STORED ANSWER: C
+EXPLANATION: Belief becomes beliefs in the plural. Compare the verb believes, which is a third-person singular present-tense form and not the plural of the noun.
+---
+ID 87928 | subject 4959 | topic Noun | source (none)
+Q: What is the plural of “index” in the general sense of alphabetical lists or indicators?
+  A. Indexes only
+  B. Indices only
+  C. Indexen
+  D. Indexes or indices
+STORED ANSWER: D
+EXPLANATION: Both indexes and indices are accepted plurals, though their use may vary by context. In mathematics, indices is particularly common, while indexes is common for books and databases.
+---
+ID 87929 | subject 4959 | topic Noun | source (none)
+Q: Choose the grammatically correct sentence.
+  A. She gave me many advice.
+  B. She gave me an advice.
+  C. She gave me a piece of advice.
+  D. She gave me several advices.
+STORED ANSWER: C
+EXPLANATION: Advice is uncountable in standard English. Use a piece of advice or some advice, rather than an advice or advices.
+---
+ID 87930 | subject 4959 | topic Noun | source (none)
+Q: Which expression is correct?
+  A. Many informations
+  B. Much information
+  C. An information
+  D. Several information
+STORED ANSWER: B
+EXPLANATION: Information is an uncountable noun and takes much in standard quantity expressions. To count individual items, say pieces of information.
+---
+ID 87931 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct sentence.
+  A. The furnitures are expensive.
+  B. We bought three furnitures.
+  C. We bought some furniture.
+  D. We bought a furniture.
+STORED ANSWER: C
+EXPLANATION: Furniture is uncountable and normally does not take a plural ending. Use some furniture or three pieces of furniture.
+---
+ID 87932 | subject 4959 | topic Noun | source (none)
+Q: Which quantifier correctly completes the sentence: “There is ___ milk in the refrigerator”?
+  A. Many
+  B. Few
+  C. A few
+  D. Some
+STORED ANSWER: D
+EXPLANATION: Milk is uncountable, so some is suitable in an affirmative statement. Many and a few normally modify plural countable nouns.
+---
+ID 87933 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct expression.
+  A. A loaf of bread
+  B. A bread
+  C. Many bread
+  D. Three breads
+STORED ANSWER: A
+EXPLANATION: Bread is usually uncountable when referring to the food generally. To count it, use units such as a loaf of bread or two slices of bread.
+---
+ID 87934 | subject 4959 | topic Noun | source (none)
+Q: Which sentence is correct?
+  A. The news are encouraging.
+  B. The news is encouraging.
+  C. The news have encouraging.
+  D. The news were an encouraging.
+STORED ANSWER: B
+EXPLANATION: News ends in -s but is grammatically singular. It takes a singular verb: The news is good.
+---
+ID 87935 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct word: “How ___ money do you need?”
+  A. Many
+  B. Few
+  C. Much
+  D. Several
+STORED ANSWER: C
+EXPLANATION: Money is uncountable when used generally, so much is appropriate. Use many with countable plural nouns, such as coins or banknotes.
+---
+ID 87936 | subject 4959 | topic Noun | source (none)
+Q: Which sentence is grammatically correct?
+  A. There are fewer traffic today.
+  B. There is less traffic today.
+  C. There are less traffic today.
+  D. There is fewer traffic today.
+STORED ANSWER: B
+EXPLANATION: Traffic is uncountable, so less is normally used. Fewer is used with plural countable nouns, as in fewer vehicles.
+---
+ID 87937 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct expression.
+  A. A piece of luggage
+  B. A luggage
+  C. Many luggage
+  D. Two luggages
+STORED ANSWER: A
+EXPLANATION: Luggage is uncountable in standard English. Use a piece of luggage or two pieces of luggage.
+---
+ID 87938 | subject 4959 | topic Noun | source (none)
+Q: Which sentence is correct?
+  A. She has many work to do.
+  B. She has much works to do.
+  C. She has a lot of work to do.
+  D. She has several work to do.
+STORED ANSWER: C
+EXPLANATION: Work is generally uncountable when it means tasks or effort collectively. In this sense, use much work or a lot of work; works has other meanings, such as literary or artistic creations.
+---
+ID 87939 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct sentence.
+  A. I need a few sugar.
+  B. I need a little sugar.
+  C. I need many sugar.
+  D. I need few sugar.
+STORED ANSWER: B
+EXPLANATION: Sugar is uncountable, so a little is appropriate. A few and few normally modify plural countable nouns.
+---
+ID 87940 | subject 4959 | topic Noun | source (none)
+Q: Which word correctly completes the sentence: “There are ___ students in the classroom”?
+  A. Much
+  B. Little
+  C. A little
+  D. Several
+STORED ANSWER: D
+EXPLANATION: Students is a plural countable noun, so several is appropriate. Much and a little are generally used with uncountable nouns.
+---
+ID 87941 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct expression.
+  A. Two pieces of equipment
+  B. Two equipments
+  C. An equipment
+  D. Many equipment
+STORED ANSWER: A
+EXPLANATION: Equipment is uncountable in standard English. To refer to individual items, use pieces of equipment or items of equipment.
+---
+ID 87942 | subject 4959 | topic Noun | source (none)
+Q: Which sentence is correct?
+  A. The police is investigating the case.
+  B. The police has investigated the case.
+  C. The police are investigating the case.
+  D. A police are investigating the case.
+STORED ANSWER: C
+EXPLANATION: Police normally takes plural agreement when referring to the police force or its members. For one person, use a police officer.
+---
+ID 87943 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct word: “Only ___ people attended the meeting.”
+  A. Little
+  B. A few
+  C. Much
+  D. A little
+STORED ANSWER: B
+EXPLANATION: People is plural and countable, so a few is correct. A few suggests a small but positive number, whereas few emphasizes scarcity.
+---
+ID 87944 | subject 4959 | topic Noun | source (none)
+Q: Which sentence correctly uses “experience” to mean accumulated knowledge or skill?
+  A. She has many experiences in banking.
+  B. She has much experience in banking.
+  C. She has an experience in banking.
+  D. She has several experience in banking.
+STORED ANSWER: B
+EXPLANATION: Experience is uncountable when it means knowledge or skill gained over time. It can be countable when referring to particular events: She described several unusual experiences.
+---
+ID 87945 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct sentence.
+  A. The scenery are beautiful.
+  B. The sceneries are beautiful.
+  C. The scenery is beautiful.
+  D. A scenery is beautiful.
+STORED ANSWER: C
+EXPLANATION: Scenery is an uncountable noun in standard English. Use a beautiful scene or several beautiful scenes when referring to countable views or individual sights.
+---
+ID 87946 | subject 4959 | topic Noun | source (none)
+Q: Which expression is correct?
+  A. A pair of scissors
+  B. A scissor
+  C. Two scissor
+  D. A scissors
+STORED ANSWER: A
+EXPLANATION: Scissors is a plural-form noun for the cutting instrument. One instrument is commonly described as a pair of scissors.
+---
+ID 87947 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct sentence.
+  A. These trousers is new.
+  B. This trousers are new.
+  C. These trousers are new.
+  D. This trouser are new.
+STORED ANSWER: C
+EXPLANATION: Trousers is normally plural in form and takes a plural verb. For one garment, use a pair of trousers.
+---
+ID 87948 | subject 4959 | topic Noun | source (none)
+Q: Which word correctly completes the sentence: “We have ___ time left, so hurry up”?
+  A. Few
+  B. A few
+  C. Many
+  D. Little
+STORED ANSWER: D
+EXPLANATION: Time is uncountable in this context, and little emphasizes that there is not enough. A little time would suggest that some time remains, with a more positive emphasis.
+---
+ID 87949 | subject 4959 | topic Noun | source (none)
+Q: Which is the correct possessive form of “the girl”?
+  A. The girls book
+  B. The girl's book
+  C. The girls' book
+  D. The girl book's
+STORED ANSWER: B
+EXPLANATION: For a singular noun, add apostrophe + s to show possession. The girl's book means the book belonging to one girl.
+---
+ID 87950 | subject 4959 | topic Noun | source (none)
+Q: Which expression indicates that a book belongs to several girls?
+  A. The girl's book
+  B. The girls book
+  C. The girls' book
+  D. The girls's book
+STORED ANSWER: C
+EXPLANATION: For a regular plural noun ending in -s, add only an apostrophe to show possession. Thus, girls' book means a book belonging to multiple girls.
+---
+ID 87951 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct possessive form of “children.”
+  A. Childrens' toys
+  B. Childrens toys
+  C. Childrens's toys
+  D. Children's toys
+STORED ANSWER: D
+EXPLANATION: Children is an irregular plural that does not end in -s. Therefore, its possessive form is children's.
+---
+ID 87952 | subject 4959 | topic Noun | source (none)
+Q: Which sentence correctly expresses possession by one man?
+  A. The man's car is new.
+  B. The mans' car is new.
+  C. The mans car is new.
+  D. The man car's is new.
+STORED ANSWER: A
+EXPLANATION: The possessive of the singular noun man is man's. The apostrophe precedes the s because the owner is singular.
+---
+ID 87953 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct form for a room used by several teachers.
+  A. The teacher's room
+  B. The teachers room
+  C. The teachers' room
+  D. The teachers's room
+STORED ANSWER: C
+EXPLANATION: Teachers' indicates possession by multiple teachers because the regular plural already ends in -s. Teacher's room would indicate a room belonging to one teacher.
+---
+ID 87954 | subject 4959 | topic Noun | source (none)
+Q: Which sentence uses the apostrophe correctly?
+  A. Its raining heavily.
+  B. It's raining heavily.
+  C. Its' raining heavily.
+  D. Its's raining heavily.
+STORED ANSWER: B
+EXPLANATION: It's is the contraction of it is or it has. Its is the possessive determiner, as in The company changed its policy.
+---
+ID 87955 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct possessive form of “women.”
+  A. Womens' rights
+  B. Womens rights
+  C. Women's rights
+  D. Womens's rights
+STORED ANSWER: C
+EXPLANATION: Women is an irregular plural not ending in -s, so its possessive form is women's. The same pattern applies to men's clothing and children's books.
+---
+ID 87956 | subject 4959 | topic Noun | source (none)
+Q: Which expression correctly shows a journey lasting three days?
+  A. Three days journey
+  B. Three day's journey
+  C. Three days's journey
+  D. Three days' journey
+STORED ANSWER: D
+EXPLANATION: The plural time expression three days takes an apostrophe after the final s in the possessive construction. Compare a day's journey for a singular time expression.
+---
+ID 87957 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct phrase.
+  A. At arm's length
+  B. At arms length
+  C. At arms' length
+  D. At arm length's
+STORED ANSWER: A
+EXPLANATION: The conventional expression is at arm's length. It refers literally to the distance of an extended arm and figuratively to keeping someone or something at a distance.
+---
+ID 87958 | subject 4959 | topic Noun | source (none)
+Q: Which sentence correctly expresses joint ownership by two brothers?
+  A. Rahim's and Karim's shop is nearby.
+  B. Rahim and Karim's shop is nearby.
+  C. Rahim and Karim shop's is nearby.
+  D. Rahim's and Karim shop is nearby.
+STORED ANSWER: B
+EXPLANATION: When two people jointly own one thing, the possessive marker normally appears on the final name. If each brother owned a separate shop, Rahim's and Karim's shops would be appropriate.
+---
+ID 87959 | subject 4959 | topic Noun | source (none)
+Q: Which phrase correctly indicates separate ownership by two sisters?
+  A. The sister's books
+  B. The sisters book's
+  C. The sisters' books
+  D. The sister books'
+STORED ANSWER: C
+EXPLANATION: The plural possessive sisters' indicates that the books belong to the sisters. The form sister's would refer to one sister.
+---
+ID 87960 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct expression.
+  A. A week's holiday
+  B. A weeks holiday
+  C. A weeks' holiday
+  D. A week's holidays'
+STORED ANSWER: A
+EXPLANATION: A singular time expression takes apostrophe + s: a week's holiday. The same pattern appears in a month's salary and a year's experience.
+---
+ID 87961 | subject 4959 | topic Noun | source (none)
+Q: Which sentence is correctly punctuated?
+  A. The company's profits increased.
+  B. The companies profit's increased.
+  C. The companys' profits increased.
+  D. The company's profit's increased.
+STORED ANSWER: A
+EXPLANATION: Company's is the possessive of the singular noun company. Profits is a regular plural noun and does not need an apostrophe.
+---
+ID 87962 | subject 4959 | topic Noun | source (none)
+Q: Which expression is correct for a school attended by girls?
+  A. Girls school
+  B. Girl's school
+  C. Girls's school
+  D. Girls' school
+STORED ANSWER: D
+EXPLANATION: Girls' is the plural possessive of girls. The expression indicates a school associated with or intended for girls.
+---
+ID 87963 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct form: “This is ___ decision, not mine.”
+  A. somebody else's
+  B. somebody elses'
+  C. somebodys else's
+  D. somebody else
+STORED ANSWER: A
+EXPLANATION: In the expression somebody else's, the possessive marker attaches to else following the indefinite pronoun. It indicates that the decision belongs to another person.
+---
+ID 87964 | subject 4959 | topic Noun | source (none)
+Q: What is the noun form of “decide”?
+  A. Decisive
+  B. Decision
+  C. Decidingly
+  D. Decided
+STORED ANSWER: B
+EXPLANATION: Decision is the noun corresponding to the verb decide. Other useful formations include conclude → conclusion and permit → permission.
+---
+ID 87965 | subject 4959 | topic Noun | source (none)
+Q: Choose the noun form of “strong.”
+  A. Strongly
+  B. Strengthen
+  C. Strength
+  D. Stronger
+STORED ANSWER: C
+EXPLANATION: Strength is the noun derived from the adjective strong. Strengthen is a verb, while strongly is an adverb.
+---
+ID 87966 | subject 4959 | topic Noun | source (none)
+Q: What is the noun form of “accurate”?
+  A. Accurately
+  B. Accurateness only
+  C. Accurize
+  D. Accuracy
+STORED ANSWER: D
+EXPLANATION: Accuracy is the standard noun form of accurate. It denotes correctness or freedom from error.
+---
+ID 87967 | subject 4959 | topic Noun | source (none)
+Q: Which word is the noun form of “perform”?
+  A. Performance
+  B. Performing
+  C. Performed
+  D. Performative
+STORED ANSWER: A
+EXPLANATION: Performance names the act or result of performing. It is frequently used in formal and professional contexts, such as job performance.
+---
+ID 87968 | subject 4959 | topic Noun | source (none)
+Q: Choose the noun form of “poor.”
+  A. Poorly
+  B. Poverty
+  C. Poorer
+  D. Poorish
+STORED ANSWER: B
+EXPLANATION: Poverty is the noun that denotes the state of being poor. Competitive examinations often test irregular or non-obvious word formations such as poor → poverty.
+---
+ID 87969 | subject 4959 | topic Noun | source (none)
+Q: Which is the correct noun form of “high”?
+  A. Highly
+  B. Heighten
+  C. Height
+  D. Higher
+STORED ANSWER: C
+EXPLANATION: Height is the noun corresponding to high. Notice the spelling change: high becomes height, not highness in the standard expression for physical measurement.
+---
+ID 87970 | subject 4959 | topic Noun | source (none)
+Q: What is the noun form of “know”?
+  A. Known
+  B. Knowing
+  C. Knowable
+  D. Knowledge
+STORED ANSWER: D
+EXPLANATION: Knowledge is the standard noun form associated with know. It refers to information, understanding, or familiarity acquired through learning or experience.
+---
+ID 87971 | subject 4959 | topic Noun | source (none)
+Q: Choose the noun form of “strongly” in the sentence “She argued strongly.”
+  A. Strength
+  B. Strong
+  C. Strengthen
+  D. Stronger
+STORED ANSWER: A
+EXPLANATION: Strength is the related noun, while strongly is an adverb modifying the verb argued. Recognizing a word's part of speech helps avoid confusing related forms.
+---
+ID 87972 | subject 4959 | topic Noun | source (none)
+Q: Which noun is derived from the adjective “wise”?
+  A. Wisely
+  B. Wisdom
+  C. Wiser
+  D. Wisen
+STORED ANSWER: B
+EXPLANATION: Wisdom is the noun denoting the quality of being wise. The ending and spelling change, so the noun cannot be formed simply by adding -ness.
+---
+ID 87973 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct noun form of “wide.”
+  A. Widely
+  B. Widen
+  C. Width
+  D. Wider
+STORED ANSWER: C
+EXPLANATION: Width is the noun referring to the measurement or extent from side to side. It is an irregular formation, similar to long → length.
+---
+ID 87974 | subject 4959 | topic Noun | source (none)
+Q: What is the noun form of “deep”?
+  A. Deeply
+  B. Deepen
+  C. Deeper
+  D. Depth
+STORED ANSWER: D
+EXPLANATION: Depth is the noun corresponding to deep. Like width and length, it has a distinct form rather than simply adding -ness.
+---
+ID 87975 | subject 4959 | topic Noun | source (none)
+Q: Which is the noun form of “choose”?
+  A. Choice
+  B. Chosen
+  C. Choosingly
+  D. Chooserly
+STORED ANSWER: A
+EXPLANATION: Choice is the noun corresponding to choose. The verb and noun have different spellings and pronunciations: choose and choice.
+---
+ID 87976 | subject 4959 | topic Noun | source (none)
+Q: Choose the noun form of “explain.”
+  A. Explanatory
+  B. Explanation
+  C. Explained
+  D. Explanatorily
+STORED ANSWER: B
+EXPLANATION: Explanation names the act or result of explaining. It is a common noun formation in academic and professional English.
+---
+ID 87977 | subject 4959 | topic Noun | source (none)
+Q: Which word is the noun form of “strongly recommend”?
+  A. Recommendable
+  B. Recommending
+  C. Recommendation
+  D. Recommended
+STORED ANSWER: C
+EXPLANATION: Recommendation is the noun derived from recommend. It refers to advice or a proposal that someone or something should be chosen or considered.
+---
+ID 87978 | subject 4959 | topic Noun | source (none)
+Q: What is the noun form of “grow”?
+  A. Grown
+  B. Growing
+  C. Growerly
+  D. Growth
+STORED ANSWER: D
+EXPLANATION: Growth names the process or result of growing. In economic contexts, it appears in expressions such as economic growth and population growth.
+---
+ID 87979 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct sentence.
+  A. The committee has submitted its report.
+  B. The committee have submitted its report.
+  C. The committee has submitted their report.
+  D. The committee are submitted its report.
+STORED ANSWER: A
+EXPLANATION: When a collective noun is treated as a single unit, it takes singular agreement in standard formal usage. British English can use plural agreement when emphasizing individual members, but the pronoun and verb must remain consistent.
+---
+ID 87980 | subject 4959 | topic Noun | source (none)
+Q: Which sentence is correct?
+  A. Mathematics are difficult for him.
+  B. Mathematics is difficult for him.
+  C. Mathematics were difficult for him.
+  D. Mathematics have difficult for him.
+STORED ANSWER: B
+EXPLANATION: Mathematics is singular when it refers to the academic subject. Nouns ending in -s, such as physics and economics, can also take singular agreement when naming fields of study.
+---
+ID 87981 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct sentence.
+  A. The cattle is grazing.
+  B. The cattles are grazing.
+  C. The cattle are grazing.
+  D. A cattle are grazing.
+STORED ANSWER: C
+EXPLANATION: Cattle is a plural noun and normally takes a plural verb. It does not ordinarily have the form cattles in standard English.
+---
+ID 87982 | subject 4959 | topic Noun | source (none)
+Q: Which sentence is correct?
+  A. The scissors is on the table.
+  B. The scissor are on the table.
+  C. The scissors has been repaired.
+  D. The scissors are on the table.
+STORED ANSWER: D
+EXPLANATION: Scissors is plural in form and generally takes a plural verb. To emphasize one instrument, use a pair of scissors is on the table.
+---
+ID 87983 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct sentence.
+  A. The number of applicants has increased.
+  B. The number of applicants have increased.
+  C. A number of applicant has increased.
+  D. The number of applicants are increased.
+STORED ANSWER: A
+EXPLANATION: The number of takes a singular verb because the grammatical subject is number. By contrast, a number of applicants have increased uses plural agreement.
+---
+ID 87984 | subject 4959 | topic Noun | source (none)
+Q: Which sentence correctly uses “a number of”?
+  A. A number of students is absent.
+  B. A number of students are absent.
+  C. A number of student are absent.
+  D. A number of students has absent.
+STORED ANSWER: B
+EXPLANATION: A number of means several and takes a plural verb. This contrasts with the number of, which takes a singular verb.
+---
+ID 87985 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct sentence.
+  A. Every student have a book.
+  B. Every students has a book.
+  C. Every student has a book.
+  D. Every student are having a book.
+STORED ANSWER: C
+EXPLANATION: Every takes a singular countable noun and normally requires a singular verb. The correct pattern is every student has, not every students have.
+---
+ID 87986 | subject 4959 | topic Noun | source (none)
+Q: Which sentence is grammatically correct?
+  A. Each of the boys have a pen.
+  B. Each of the boys are ready.
+  C. Each of the boys were ready.
+  D. Each of the boys has a pen.
+STORED ANSWER: D
+EXPLANATION: Each is singular and takes a singular verb, even when followed by of + plural noun. The correct agreement is each ... has.
+---
+ID 87987 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct sentence.
+  A. Neither answer is correct.
+  B. Neither answers are correct.
+  C. Neither answer are correct.
+  D. Neither of answer is correct.
+STORED ANSWER: A
+EXPLANATION: Neither means not one nor the other and normally takes singular agreement in formal exam English. The noun following it can be singular when used without of.
+---
+ID 87988 | subject 4959 | topic Noun | source (none)
+Q: Which sentence is correct?
+  A. The quality of the products are excellent.
+  B. The quality of the products is excellent.
+  C. The quality of the products have excellent.
+  D. The quality of the products were excellent.
+STORED ANSWER: B
+EXPLANATION: The subject is quality, not products. A noun phrase introduced by of does not automatically determine the verb's number.
+---
+ID 87989 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct sentence.
+  A. The news are shocking.
+  B. The news have shocking.
+  C. The news is shocking.
+  D. The news were a shockings.
+STORED ANSWER: C
+EXPLANATION: News is singular despite its final -s. It takes a singular verb and is not normally pluralized as newss or newses.
+---
+ID 87990 | subject 4959 | topic Noun | source (none)
+Q: Which sentence is correct?
+  A. One of my friend live here.
+  B. One of my friends live here.
+  C. One of my friends are living here.
+  D. One of my friends lives here.
+STORED ANSWER: D
+EXPLANATION: The phrase one of my friends contains a plural noun after of, but the subject is one. Therefore, the verb is singular: lives.
+---
+ID 87991 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct sentence.
+  A. The furniture in these rooms is expensive.
+  B. The furniture in these rooms are expensive.
+  C. The furnitures in these rooms are expensive.
+  D. The furniture in these room are expensive.
+STORED ANSWER: A
+EXPLANATION: Furniture is uncountable and takes singular agreement. The plural rooms does not change the grammatical number of the subject.
+---
+ID 87992 | subject 4959 | topic Noun | source (none)
+Q: Which sentence is correct?
+  A. The staff is wearing their uniforms.
+  B. The staff are wearing their uniforms.
+  C. The staffs are wearing their uniforms.
+  D. The staff has wearing their uniforms.
+STORED ANSWER: B
+EXPLANATION: In British English, staff can take plural agreement when referring to individual employees. The plural pronoun their is consistent with that interpretation; American English often treats staff as singular when viewed as a unit.
+---
+ID 87993 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct sentence.
+  A. A pair of shoes are missing.
+  B. A pair of shoes have missing.
+  C. A pair of shoes is missing.
+  D. A pair of shoe is missing.
+STORED ANSWER: C
+EXPLANATION: The head noun is the singular pair, so the verb is singular. The plural shoes is part of the prepositional complement and does not control agreement.
+---
+ID 87994 | subject 4959 | topic Noun | source (none)
+Q: Which sentence is grammatically correct?
+  A. The police has arrested the suspect.
+  B. The police is arrested the suspect.
+  C. The police was arrested the suspect.
+  D. The police have arrested the suspect.
+STORED ANSWER: D
+EXPLANATION: Police normally takes plural agreement when referring to police officers collectively. Use a police officer has arrested the suspect for an individual officer.
+---
+ID 87995 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct sentence.
+  A. Ten miles is a long distance to walk.
+  B. Ten miles are a long distance to walk.
+  C. Ten mile is a long distance to walk.
+  D. Ten miles have a long distance to walk.
+STORED ANSWER: A
+EXPLANATION: A plural measurement can take a singular verb when it represents one total distance, amount, or unit. The expression ten miles is treated as a single measure here.
+---
+ID 87996 | subject 4959 | topic Noun | source (none)
+Q: Which sentence is correct?
+  A. Five years are a long time to wait.
+  B. Five years is a long time to wait.
+  C. Five year are a long time to wait.
+  D. Five years have a long time to wait.
+STORED ANSWER: B
+EXPLANATION: A period of time treated as one unit takes singular agreement. If the focus were on individual years as separate periods, the context could support plural agreement.
+---
+ID 87997 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct sentence.
+  A. The jury have reached its verdict.
+  B. The jury are reached their verdict.
+  C. The jury has reached its verdict.
+  D. The jury has reach their verdict.
+STORED ANSWER: C
+EXPLANATION: When jury is viewed as one body reaching one decision, singular agreement is appropriate. The pronoun its agrees with the collective noun as a unit.
+---
+ID 87998 | subject 4959 | topic Noun | source (none)
+Q: Which sentence is correct?
+  A. More than one students have applied.
+  B. More than one student have applied.
+  C. More than one students has applied.
+  D. More than one student has applied.
+STORED ANSWER: D
+EXPLANATION: The expression more than one is normally followed by a singular noun and singular verb in standard exam English. This is a useful exception to the intuitive expectation of plural agreement.
+---
+ID 87999 | subject 4959 | topic Noun | source (none)
+Q: What is the correct plural of “editor-in-chief”?
+  A. Editors-in-chief
+  B. Editor-in-chiefs
+  C. Editors-in-chiefs
+  D. Editor-ins-chief
+STORED ANSWER: A
+EXPLANATION: The principal noun editor takes the plural ending. The phrase in-chief remains unchanged.
+---
+ID 88000 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct plural of “court-martial.”
+  A. Court-martials only
+  B. Courts-martial
+  C. Court-martiales
+  D. Courts-martials only
+STORED ANSWER: B
+EXPLANATION: The traditional plural of court-martial is courts-martial, with the principal noun pluralized. Court-martials is also used in modern English, but courts-martial is the conventional form often expected in formal examinations.
+---
+ID 88001 | subject 4959 | topic Noun | source (none)
+Q: Which is the correct plural of “looker-on”?
+  A. Looker-ons
+  B. Looker-on
+  C. Lookers-on
+  D. Lookers-ons
+STORED ANSWER: C
+EXPLANATION: In this compound noun, looker is the principal noun and takes the plural ending. The particle on remains unchanged.
+---
+ID 88002 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct plural of “man-of-war.”
+  A. Man-of-wars
+  B. Man-of-war
+  C. Men-of-wars
+  D. Men-of-war
+STORED ANSWER: D
+EXPLANATION: The plural of man-of-war is men-of-war. The word man changes to men, while the remainder of the compound stays unchanged.
+---
+ID 88003 | subject 4959 | topic Noun | source (none)
+Q: What is the plural of “grown-up” when referring to adults?
+  A. Grown-ups
+  B. Growns-up
+  C. Grown-upes
+  D. Grown-up's
+STORED ANSWER: A
+EXPLANATION: In this compound noun, grown-up functions as a single lexical unit and normally takes the plural ending at the end. The apostrophe is not used for an ordinary plural.
+---
+ID 88004 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct plural of “forget-me-not.”
+  A. Forget-me-nots only
+  B. Forget-me-nots
+  C. Forgets-me-not
+  D. Forget-mes-not
+STORED ANSWER: B
+EXPLANATION: The plural of this flower name is forget-me-nots. In this fixed compound, the plural marker is added at the end.
+---
+ID 88005 | subject 4959 | topic Noun | source (none)
+Q: Which is the correct plural of “stepdaughter”?
+  A. Stepsdaughter
+  B. Stepdaughters'
+  C. Stepdaughters
+  D. Stepdaughteres
+STORED ANSWER: C
+EXPLANATION: Stepdaughter is written as one word and forms its plural by adding -s. The apostrophe is needed only when showing possession.
+---
+ID 88006 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct plural of “sister-in-law.”
+  A. Sister-in-laws
+  B. Sister-ins-law
+  C. Sister-in-lawes
+  D. Sisters-in-law
+STORED ANSWER: D
+EXPLANATION: The principal noun sister becomes plural, while in-law remains unchanged. This pattern applies to brothers-in-law and fathers-in-law.
+---
+ID 88007 | subject 4959 | topic Noun | source (none)
+Q: What is the plural of “aircraft”?
+  A. Aircraft
+  B. Aircrafts
+  C. Aircraftes
+  D. Aircrafters
+STORED ANSWER: A
+EXPLANATION: Aircraft has the same form in singular and plural usage. For example, one aircraft and five aircraft are both standard.
+---
+ID 88008 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct plural of “salmon” when referring to the fish.
+  A. Salmons only
+  B. Salmon
+  C. Salmones
+  D. Salmen
+STORED ANSWER: B
+EXPLANATION: Salmon commonly remains unchanged in the plural when referring to the fish. Salmons can occur when referring to different species or types, but the unchanged form is standard for ordinary plural use.
+---
+ID 88009 | subject 4959 | topic Noun | source (none)
+Q: Which is the correct plural of “series”?
+  A. Serieses
+  B. Serii
+  C. Series
+  D. Series'
+STORED ANSWER: C
+EXPLANATION: Series is unchanged in the plural. The singular or plural meaning must be understood from context and verb agreement.
+---
+ID 88010 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct plural of “barracks.”
+  A. Barrack
+  B. Barrackes
+  C. Barrackses
+  D. Barracks
+STORED ANSWER: D
+EXPLANATION: Barracks can refer to one military building or a group of buildings, and the form remains unchanged. Context determines whether the noun is singular or plural.
+---
+ID 88011 | subject 4959 | topic Noun | source (none)
+Q: What is the plural of “alumnus” in traditional Latin-derived usage?
+  A. Alumni
+  B. Alumnuses only
+  C. Alumnae
+  D. Alumnis
+STORED ANSWER: A
+EXPLANATION: Alumnus traditionally becomes alumni in the plural for a group of male graduates or a mixed-gender group. Alumnae is the traditional plural of alumna, referring to female graduates.
+---
+ID 88012 | subject 4959 | topic Noun | source (none)
+Q: Choose the traditional plural of “appendix” in anatomical usage.
+  A. Appendixes only
+  B. Appendices
+  C. Appendix
+  D. Appendixs
+STORED ANSWER: B
+EXPLANATION: Appendices is the traditional plural in anatomical and formal usage. Appendixes is also accepted, particularly for supplementary sections of books.
+---
+ID 88013 | subject 4959 | topic Noun | source (none)
+Q: Which is the correct plural of “medium” when referring to means of communication or artistic forms?
+  A. Mediums only
+  B. Medium
+  C. Media
+  D. Medias
+STORED ANSWER: C
+EXPLANATION: Media is the traditional plural of medium. In modern English, mediums is also used, especially for spiritualists or individual means and materials in certain contexts.
+---
+ID 88014 | subject 4959 | topic Noun | source (none)
+Q: Identify the noun functioning as the subject in “The rapid growth of the economy surprised analysts.”
+  A. Rapid
+  B. Economy
+  C. Analysts
+  D. Growth
+STORED ANSWER: D
+EXPLANATION: The subject's head noun is growth, with the rapid growth of the economy forming the complete subject phrase. Economy is the object of the preposition of within that phrase.
+---
+ID 88015 | subject 4959 | topic Noun | source (none)
+Q: In “She enjoys reading novels,” what is the function of “reading”?
+  A. Gerund functioning as the object of “enjoys”
+  B. Adjective modifying “novels”
+  C. Finite verb in the past tense
+  D. Adverb modifying “enjoys”
+STORED ANSWER: A
+EXPLANATION: Reading is a gerund because the -ing form functions as a noun. It serves as the object of the verb enjoys, while novels is the object of reading.
+---
+ID 88016 | subject 4959 | topic Noun | source (none)
+Q: Which word is the direct object in “The manager approved the proposal”?
+  A. Manager
+  B. Proposal
+  C. Approved
+  D. The
+STORED ANSWER: B
+EXPLANATION: The direct object receives the action of the verb. The manager approved what? The proposal.
+---
+ID 88017 | subject 4959 | topic Noun | source (none)
+Q: Identify the noun used as an object of a preposition in “They discussed the matter during lunch.”
+  A. Discussed
+  B. Matter
+  C. Lunch
+  D. They
+STORED ANSWER: C
+EXPLANATION: Lunch is the object of the preposition during. The noun matter is the direct object of discussed.
+---
+ID 88018 | subject 4959 | topic Noun | source (none)
+Q: In “Her kindness impressed everyone,” what is the grammatical role of “kindness”?
+  A. Direct object
+  B. Adjective
+  C. Object complement
+  D. Subject
+STORED ANSWER: D
+EXPLANATION: Kindness is the subject of the sentence because it performs the action expressed by impressed. It is an abstract noun.
+---
+ID 88019 | subject 4959 | topic Noun | source (none)
+Q: Which word is used as a noun in “The accused was taken to court”?
+  A. Accused
+  B. Was
+  C. Taken
+  D. To
+STORED ANSWER: A
+EXPLANATION: The accused is a substantivized adjective functioning as a noun phrase referring to a person charged with an offence. Such expressions include the poor, the elderly, and the injured.
+---
+ID 88020 | subject 4959 | topic Noun | source (none)
+Q: Identify the noun complement in “My brother is a doctor.”
+  A. Brother
+  B. Doctor
+  C. Is
+  D. My
+STORED ANSWER: B
+EXPLANATION: Doctor is a subject complement that identifies the subject my brother after the linking verb is. It is a predicate noun.
+---
+ID 88021 | subject 4959 | topic Noun | source (none)
+Q: Which word is a noun adjunct in “The bank manager arrived early”?
+  A. Arrived
+  B. Early
+  C. Bank
+  D. The
+STORED ANSWER: C
+EXPLANATION: Bank modifies the noun manager and specifies the type of manager. A noun used attributively in this way is called a noun adjunct.
+---
+ID 88022 | subject 4959 | topic Noun | source (none)
+Q: In “He bought a gold ring,” what is the function of “gold”?
+  A. Main verb
+  B. Abstract noun
+  C. Adverb
+  D. Noun used attributively
+STORED ANSWER: D
+EXPLANATION: Gold is a material noun used to modify ring. Although nouns commonly function as nouns, they can also modify other nouns in compound or noun-modifier constructions.
+---
+ID 88023 | subject 4959 | topic Noun | source (none)
+Q: Which word is a gerund in “Walking every morning improves health”?
+  A. Walking
+  B. Every
+  C. Morning
+  D. Improves
+STORED ANSWER: A
+EXPLANATION: Walking names an activity and functions as the subject of the sentence, making it a gerund. The finite verb is improves.
+---
+ID 88024 | subject 4959 | topic Noun | source (none)
+Q: In “I saw a flock of birds,” which word is the collective noun?
+  A. Saw
+  B. Flock
+  C. Birds
+  D. I
+STORED ANSWER: B
+EXPLANATION: Flock denotes a group of birds and is the collective noun. Birds is the plural common noun identifying the members of the group.
+---
+ID 88025 | subject 4959 | topic Noun | source (none)
+Q: Identify the abstract noun in “His bravery saved the child.”
+  A. Child
+  B. Saved
+  C. Bravery
+  D. His
+STORED ANSWER: C
+EXPLANATION: Bravery names a quality and is therefore an abstract noun. Child is a concrete common noun.
+---
+ID 88026 | subject 4959 | topic Noun | source (none)
+Q: Which word is the noun in the phrase “a beautiful landscape”?
+  A. A
+  B. Beautiful
+  C. The
+  D. Landscape
+STORED ANSWER: D
+EXPLANATION: Landscape names a view or area of land and functions as the head noun. Beautiful is an adjective modifying it.
+---
+ID 88027 | subject 4959 | topic Noun | source (none)
+Q: In “The examination of the candidates took two hours,” what is the object of the preposition “of”?
+  A. Candidates
+  B. Examination
+  C. Took
+  D. Hours
+STORED ANSWER: A
+EXPLANATION: Candidates is the object of of. Examination is the head noun of the subject phrase, while hours is the direct object of took in the expression of duration.
+---
+ID 88028 | subject 4959 | topic Noun | source (none)
+Q: Which sentence contains a noun functioning as an adjective?
+  A. The river flows swiftly.
+  B. The office building is tall.
+  C. The building is tall.
+  D. The office is closed.
+STORED ANSWER: B
+EXPLANATION: In office building, the noun office modifies the noun building. This noun-adjunct construction specifies the type or purpose of the building.
+---
+ID 88029 | subject 4959 | topic Noun | source (none)
+Q: Choose the grammatically correct sentence.
+  A. He gave me an useful information.
+  B. He gave me many useful informations.
+  C. He gave me some useful information.
+  D. He gave me several useful information.
+STORED ANSWER: C
+EXPLANATION: Information is uncountable and does not normally take a/an or a plural ending. Use some information or several pieces of information.
+---
+ID 88030 | subject 4959 | topic Noun | source (none)
+Q: Which sentence is correct?
+  A. The sceneries of Cox's Bazar are beautiful.
+  B. The scenery of Cox's Bazar are beautiful.
+  C. The sceneries of Cox's Bazar is beautiful.
+  D. The scenery of Cox's Bazar is beautiful.
+STORED ANSWER: D
+EXPLANATION: Scenery is uncountable and takes singular agreement. Use scenes or views if you need a countable plural noun.
+---
+ID 88031 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct sentence.
+  A. The principal discussed several important issues.
+  B. The principal discussed several important issue.
+  C. The principal discussed much important issues.
+  D. The principal discussed an important issues.
+STORED ANSWER: A
+EXPLANATION: Several modifies plural countable nouns. Therefore, issues is the correct plural form.
+---
+ID 88032 | subject 4959 | topic Noun | source (none)
+Q: Which sentence uses “advice” correctly?
+  A. He gave me two advices.
+  B. He gave me two pieces of advice.
+  C. He gave me an advice.
+  D. He gave me many advice.
+STORED ANSWER: B
+EXPLANATION: Advice is uncountable in standard English. Use pieces of advice when referring to individual recommendations.
+---
+ID 88033 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct sentence.
+  A. The police are looking for the informations.
+  B. The police is looking for informations.
+  C. The police are looking for information.
+  D. The police has looking for information.
+STORED ANSWER: C
+EXPLANATION: Police normally takes plural agreement, while information is uncountable. The correct combination is police are and information without a plural ending.
+---
+ID 88034 | subject 4959 | topic Noun | source (none)
+Q: Which sentence is grammatically correct?
+  A. I bought three breads from the shop.
+  B. I bought three loafs of bread.
+  C. I bought three loaf of breads.
+  D. I bought three loaves of bread.
+STORED ANSWER: D
+EXPLANATION: The plural of loaf is loaves, while bread remains uncountable in this expression. The correct phrase is three loaves of bread.
+---
+ID 88035 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct sentence.
+  A. The company purchased new equipment.
+  B. The company purchased new equipments.
+  C. The company purchased an equipment.
+  D. The company purchased many equipment.
+STORED ANSWER: A
+EXPLANATION: Equipment is generally uncountable. For countable items, use pieces of equipment or name the items individually.
+---
+ID 88036 | subject 4959 | topic Noun | source (none)
+Q: Which sentence is correct?
+  A. Her hairs are black.
+  B. Her hair is black.
+  C. Her hair are black.
+  D. Her hairs is black.
+STORED ANSWER: B
+EXPLANATION: Hair is generally uncountable when referring to the hair on someone's head as a whole. Hairs can be used when counting individual strands.
+---
+ID 88037 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct expression.
+  A. A knowledge of English
+  B. Many knowledge of English
+  C. A good knowledge of English
+  D. Several knowledge of English
+STORED ANSWER: C
+EXPLANATION: Knowledge is normally uncountable, but it can appear in the conventional phrase a good knowledge of a subject. The adjective good makes the phrase idiomatic without requiring a plural noun.
+---
+ID 88038 | subject 4959 | topic Noun | source (none)
+Q: Which sentence is correct?
+  A. The company has made many progress.
+  B. The company has made a progress.
+  C. The company have made progress.
+  D. The company has made considerable progress.
+STORED ANSWER: D
+EXPLANATION: Progress is generally uncountable, so considerable progress is correct. Avoid a progress and many progress in standard English.
+---
+ID 88039 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct sentence.
+  A. The committee has reached a decision.
+  B. The committee have reached a decision in American English as a mandatory rule.
+  C. The committee are reached a decision.
+  D. The committee has reach a decision.
+STORED ANSWER: A
+EXPLANATION: When the committee is considered one body, has reached is correct. Collective nouns can take plural agreement in some varieties of English when the members are emphasized, but that does not make plural agreement mandatory in American English.
+---
+ID 88040 | subject 4959 | topic Noun | source (none)
+Q: Which expression is correct?
+  A. A five-years-old child
+  B. A five-year-old child
+  C. A five year old child
+  D. A five-years-old children
+STORED ANSWER: B
+EXPLANATION: In a compound adjective before a noun, the measurement unit is usually singular and the compound is hyphenated. Compare The child is five years old, where years is plural.
+---
+ID 88041 | subject 4959 | topic Noun | source (none)
+Q: Choose the correct sentence.
+  A. This is one of the best book I have read.
+  B. This is one of the best books I has read.
+  C. This is one of the best books I have read.
+  D. This is one of the best books I has reads.
+STORED ANSWER: C
+EXPLANATION: After one of the, the noun is plural: books. The subject of the main clause is this, and the present perfect construction I have read is correctly formed.
+---
+ID 88042 | subject 4959 | topic Noun | source (none)
+Q: Which sentence correctly uses the noun “means”?
+  A. Every means are useful.
+  B. A means of transport are necessary.
+  C. Several mean of transport is available.
+  D. Several means of transport are available.
+STORED ANSWER: D
+EXPLANATION: Means has the same form in the singular and plural. Here, several makes the meaning plural, so the verb are is appropriate.
+---
+ID 88043 | subject 4959 | topic Noun | source (none)
+Q: Choose the grammatically correct sentence.
+  A. Neither of the two candidates has submitted the required documents.
+  B. Neither of the two candidates have submitted the required documents.
+  C. Neither of the two candidate has submitted the required documents.
+  D. Neither of the two candidates has submit the required documents.
+STORED ANSWER: A
+EXPLANATION: In formal exam English, neither is normally treated as singular and takes has. The phrase of the two candidates correctly uses a plural noun after of, and has submitted is the correct present perfect form.
+---
+ID 88044 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “Neither Rahim nor Karim completed ___ assignment.”
+  A. their
+  B. his
+  C. our
+  D. them
+STORED ANSWER: B
+EXPLANATION: In traditional competitive-exam grammar, neither…nor referring to two singular masculine subjects takes a singular pronoun. The sentence refers to Rahim and Karim individually.
+---
+ID 88045 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “This is the student ___ won the scholarship.”
+  A. whom
+  B. whose
+  C. who
+  D. which
+STORED ANSWER: C
+EXPLANATION: Who functions as the subject of the verb won. Use whom when the pronoun functions as an object.
+---
+ID 88046 | subject 602 | topic Pronoun | source (none)
+Q: Select the correct sentence.
+  A. Me and he went to the bank.
+  B. He and I went to the bank.
+  C. Him and I went to the bank.
+  D. He and me went to the bank.
+STORED ANSWER: B
+EXPLANATION: A subject pronoun is required because the pronouns perform the action of went. He and I are the subject forms.
+---
+ID 88047 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “The manager called you and ___.”
+  A. I
+  B. myself
+  C. mine
+  D. me
+STORED ANSWER: D
+EXPLANATION: The pronoun is the object of called, so the objective form me is required. A useful test is to remove the other person: “The manager called me.”
+---
+ID 88048 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “This pen is ___, not yours.”
+  A. my
+  B. me
+  C. mine
+  D. myself
+STORED ANSWER: C
+EXPLANATION: Mine is a possessive pronoun that stands independently. My is a possessive determiner and must precede a noun, as in “my pen.”
+---
+ID 88049 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “She completed the assignment by ___.”
+  A. her
+  B. herself
+  C. hers
+  D. she
+STORED ANSWER: B
+EXPLANATION: Herself is a reflexive pronoun used when the subject and object refer to the same person. The phrase by herself also means alone or without assistance.
+---
+ID 88050 | subject 602 | topic Pronoun | source (none)
+Q: Identify the correct sentence.
+  A. Each of the boys brought their book.
+  B. Each of the boys brought his book.
+  C. Each of the boys brought them book.
+  D. Each of the boys brought themselves book.
+STORED ANSWER: B
+EXPLANATION: In traditional examination grammar, each is singular and takes a singular pronoun. Singular they is widely accepted in modern English, but the traditional agreement pattern is often tested in competitive exams.
+---
+ID 88051 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “The responsibility rests with you and ___.”
+  A. I
+  B. mine
+  C. myself
+  D. me
+STORED ANSWER: D
+EXPLANATION: The preposition with requires an objective pronoun. Therefore, me is correct, not I.
+---
+ID 88052 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “The two sisters love ___ very much.”
+  A. each other
+  B. one another's
+  C. themselves each
+  D. theirselves
+STORED ANSWER: A
+EXPLANATION: Each other is a reciprocal pronoun phrase expressing mutual action or feeling. It is appropriate when the sisters love one another.
+---
+ID 88053 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “The dog wagged ___ tail.”
+  A. it's
+  B. its
+  C. their
+  D. itself
+STORED ANSWER: B
+EXPLANATION: Its is the possessive form of it. It's means it is or it has, so the apostrophe changes the meaning.
+---
+ID 88054 | subject 602 | topic Pronoun | source (none)
+Q: Select the correct sentence.
+  A. This is her's book.
+  B. This book is her.
+  C. This book is hers.
+  D. This is hers book.
+STORED ANSWER: C
+EXPLANATION: Possessive pronouns such as hers, ours, yours and theirs do not take apostrophes and do not directly precede nouns.
+---
+ID 88055 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “Between you and ___, the proposal is impractical.”
+  A. I
+  B. myself
+  C. me
+  D. mine
+STORED ANSWER: C
+EXPLANATION: A pronoun following the preposition between must be in the objective case. Thus, between you and me is correct.
+---
+ID 88056 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “The children enjoyed ___ at the picnic.”
+  A. them
+  B. themselves
+  C. theirselves
+  D. theirs
+STORED ANSWER: B
+EXPLANATION: The reflexive pronoun themselves refers back to the plural subject the children. Theirselves is nonstandard in formal English.
+---
+ID 88057 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “It was ___ who informed the authorities.”
+  A. me
+  B. mine
+  C. myself
+  D. I
+STORED ANSWER: D
+EXPLANATION: In formal grammar, the pronoun following the linking verb was in this cleft construction is traditionally the subject form I. Informal speech may use me, but formal examinations generally prefer I.
+---
+ID 88058 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “The principal praised both Mina and ___.”
+  A. she
+  B. her
+  C. hers
+  D. herself
+STORED ANSWER: B
+EXPLANATION: The pronoun is the object of praised, so the objective form her is correct. Remove the other name to check: “The principal praised her.”
+---
+ID 88059 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct sentence.
+  A. Myself will attend the meeting.
+  B. I myself will attend the meeting.
+  C. Me myself will attend the meeting.
+  D. Mine will attend the meeting.
+STORED ANSWER: B
+EXPLANATION: Myself can emphasize the subject I. A reflexive pronoun should not ordinarily replace a personal pronoun when there is no antecedent.
+---
+ID 88060 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “The house ___ roof was damaged has been repaired.”
+  A. which
+  B. who
+  C. whose
+  D. whom
+STORED ANSWER: C
+EXPLANATION: Whose expresses possession and can refer to things as well as people. Here, it links the house with its roof.
+---
+ID 88061 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “The teacher asked Karim and ___ to stay after class.”
+  A. I
+  B. me
+  C. mine
+  D. myself
+STORED ANSWER: B
+EXPLANATION: The pronoun is the object of asked. The correct objective form is me.
+---
+ID 88062 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “She is older than ___.”
+  A. me am
+  B. I am
+  C. myself am
+  D. mine is
+STORED ANSWER: B
+EXPLANATION: The complete comparison is “She is older than I am.” In ordinary informal English, “older than me” is also standard; however, the supplied option with the complete clause is grammatically correct.
+---
+ID 88063 | subject 602 | topic Pronoun | source (none)
+Q: Identify the correct sentence.
+  A. Each student must bring their own identity card.
+  B. Each student must bring his or her own identity card.
+  C. Each student must bring them own identity card.
+  D. Each student must bring themselves own identity card.
+STORED ANSWER: B
+EXPLANATION: Traditional formal grammar uses his or her to agree with singular each student. Modern English also commonly accepts singular their, as in option A.
+---
+ID 88064 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “The committee members congratulated ___ on their success.”
+  A. them
+  B. themselves
+  C. their
+  D. theirs
+STORED ANSWER: B
+EXPLANATION: The members are both the subject and the recipients of the congratulation in the intended meaning. Therefore, the reflexive pronoun themselves is appropriate.
+---
+ID 88065 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “That is the colleague to ___ I entrusted the documents.”
+  A. who
+  B. whose
+  C. whom
+  D. which
+STORED ANSWER: C
+EXPLANATION: The preposition to requires an objective pronoun in formal English. Whom is the object form of who.
+---
+ID 88066 | subject 602 | topic Pronoun | source (none)
+Q: Select the correct sentence.
+  A. The decision is between he and I.
+  B. The decision is between him and me.
+  C. The decision is between he and me.
+  D. The decision is between him and I.
+STORED ANSWER: B
+EXPLANATION: Both pronouns follow the preposition between, so both must be in the objective case.
+---
+ID 88067 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “The cat cleaned ___ after eating.”
+  A. it
+  B. its
+  C. itself
+  D. it's
+STORED ANSWER: C
+EXPLANATION: Itself is the reflexive pronoun referring back to the cat. Its indicates possession, while it's means it is or it has.
+---
+ID 88068 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “The responsibility is ___.”
+  A. your
+  B. yours
+  C. you
+  D. yourself
+STORED ANSWER: B
+EXPLANATION: Yours is an independent possessive pronoun. Your must modify a noun, as in “your responsibility.”
+---
+ID 88069 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “The man ___ you met yesterday is my uncle.”
+  A. which
+  B. whose
+  C. whom
+  D. what
+STORED ANSWER: C
+EXPLANATION: The relative pronoun is the object of met. In informal English, who is also commonly used as an object, but whom is the traditional formal answer.
+---
+ID 88070 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “___ of these two books do you prefer?”
+  A. Who
+  B. Whom
+  C. Which
+  D. Whose
+STORED ANSWER: C
+EXPLANATION: Which is used to ask someone to choose between a limited number of alternatives. Here, the alternatives are two books.
+---
+ID 88071 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “___ is knocking at the door?”
+  A. Whom
+  B. Who
+  C. Whose
+  D. Which's
+STORED ANSWER: B
+EXPLANATION: Who is the subject of the verb is knocking. Use whom when the person is the object of a verb or preposition.
+---
+ID 88072 | subject 602 | topic Pronoun | source (none)
+Q: Select the correct sentence.
+  A. This is the boy which won the prize.
+  B. This is the boy whom won the prize.
+  C. This is the boy who won the prize.
+  D. This is the boy whose won the prize.
+STORED ANSWER: C
+EXPLANATION: Who refers to a person and functions as the subject of won. Which normally refers to things or animals, while whom is the object form.
+---
+ID 88073 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “The woman ___ son is a doctor lives next door.”
+  A. who
+  B. whom
+  C. whose
+  D. which
+STORED ANSWER: C
+EXPLANATION: Whose expresses possession or relationship. It connects the woman with her son.
+---
+ID 88074 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “To ___ did you send the letter?”
+  A. who
+  B. whom
+  C. whose
+  D. which's
+STORED ANSWER: B
+EXPLANATION: In formal English, whom follows the preposition to. The less formal alternative is “Who did you send the letter to?”
+---
+ID 88075 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “I do not know ___ he wants.”
+  A. that
+  B. which
+  C. what
+  D. who
+STORED ANSWER: C
+EXPLANATION: What means “the thing that” in this sentence and introduces an embedded interrogative clause. The sentence asks indirectly about the thing he wants.
+---
+ID 88076 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “___ comes first will receive the award.”
+  A. Whom
+  B. Whoever
+  C. Whomever
+  D. Whose
+STORED ANSWER: B
+EXPLANATION: Whoever is the subject of the verb comes. A useful test is to identify the role of the pronoun inside its own clause.
+---
+ID 88077 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “Give the prize to ___ you think deserves it.”
+  A. whomever
+  B. whoever
+  C. whom
+  D. whose
+STORED ANSWER: B
+EXPLANATION: Inside the clause “___ deserves it,” the pronoun is the subject of deserves. Therefore, whoever is correct, even though the entire clause follows to.
+---
+ID 88078 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “The book ___ I borrowed from you is fascinating.”
+  A. who
+  B. whom
+  C. which
+  D. whose
+STORED ANSWER: C
+EXPLANATION: Which introduces a relative clause referring to the book. In this restrictive clause, that would also be acceptable.
+---
+ID 88079 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “The person ___ I spoke was very helpful.”
+  A. which
+  B. to whom
+  C. whose
+  D. who
+STORED ANSWER: B
+EXPLANATION: In formal English, the preposition can appear before whom: “the person to whom I spoke.” A more conversational version is “the person who I spoke to.”
+---
+ID 88080 | subject 602 | topic Pronoun | source (none)
+Q: Select the correct sentence.
+  A. Whom do you think will win?
+  B. Who do you think will win?
+  C. Whose do you think will win?
+  D. Which do you think will win him?
+STORED ANSWER: B
+EXPLANATION: The pronoun is the subject of will win within the embedded clause. The phrase “do you think” does not change that grammatical role.
+---
+ID 88081 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “I will support ___ you choose.”
+  A. whoever
+  B. whomever
+  C. whose
+  D. who
+STORED ANSWER: B
+EXPLANATION: In the clause “you choose ___,” the pronoun is the object of choose. The objective form whomever is therefore appropriate in formal grammar.
+---
+ID 88082 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “The village ___ I was born is now a town.”
+  A. which
+  B. where
+  C. who
+  D. whose
+STORED ANSWER: B
+EXPLANATION: Where refers to a place and means “in which” in this context. The sentence could also be written “the village in which I was born.”
+---
+ID 88083 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “___ of the candidates has submitted the form?”
+  A. Whom
+  B. Which
+  C. Whose
+  D. Who's
+STORED ANSWER: B
+EXPLANATION: Which asks about a person selected from a known group of candidates. Whose asks about possession, and who's means who is or who has.
+---
+ID 88084 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “The reason ___ he resigned remains unclear.”
+  A. whom
+  B. whose
+  C. why
+  D. who
+STORED ANSWER: C
+EXPLANATION: Why introduces a clause explaining a reason. “The reason that he resigned” and “the reason he resigned” are also grammatical constructions.
+---
+ID 88085 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “This is the best film ___ I have ever seen.”
+  A. who
+  B. whom
+  C. that
+  D. whose
+STORED ANSWER: C
+EXPLANATION: After a superlative such as best, that is commonly preferred in restrictive relative clauses. The relative pronoun is the object of seen.
+---
+ID 88086 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “The candidate ___ application was rejected appealed to the authority.”
+  A. who
+  B. whom
+  C. whose
+  D. which
+STORED ANSWER: C
+EXPLANATION: Whose indicates that the application belongs to the candidate. It can be used with people and, in many contexts, things.
+---
+ID 88087 | subject 602 | topic Pronoun | source (none)
+Q: Select the correct sentence.
+  A. The person which called you is here.
+  B. The person whom called you is here.
+  C. The person who called you is here.
+  D. The person whose called you is here.
+STORED ANSWER: C
+EXPLANATION: Who is the subject of called. The object form whom cannot serve as the subject of this clause.
+---
+ID 88088 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “I cannot understand ___ you mean.”
+  A. whom
+  B. whose
+  C. what
+  D. which's
+STORED ANSWER: C
+EXPLANATION: What refers to the meaning or thing being communicated. It introduces an embedded clause functioning as the object of understand.
+---
+ID 88089 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “The officer with ___ I discussed the matter was courteous.”
+  A. who
+  B. whom
+  C. whose
+  D. which
+STORED ANSWER: B
+EXPLANATION: The preposition with takes the objective relative pronoun whom in formal English. The person is the object of the preposition.
+---
+ID 88090 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “Take ___ you need from the cupboard.”
+  A. whichever
+  B. whoever
+  C. whomever
+  D. whose
+STORED ANSWER: A
+EXPLANATION: Whichever refers to a choice among available items. It is suitable because the object being chosen is understood to be a thing.
+---
+ID 88091 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “___ of the two routes is shorter?”
+  A. Who
+  B. Whom
+  C. Which
+  D. Whose
+STORED ANSWER: C
+EXPLANATION: Which is used when selecting between two or more identified alternatives. Who and whom refer to people.
+---
+ID 88092 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “The man, ___ lives next door, is a banker.”
+  A. that
+  B. which
+  C. who
+  D. whom
+STORED ANSWER: C
+EXPLANATION: A non-defining relative clause adds extra information and is separated by commas. In standard formal English, that is not used in non-defining relative clauses.
+---
+ID 88093 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “She is the only person ___ can solve this problem.”
+  A. whom
+  B. which
+  C. whose
+  D. that
+STORED ANSWER: D
+EXPLANATION: That is appropriate in this restrictive clause after the only person. Who would also be grammatical, but it is not among the options.
+---
+ID 88094 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct pronoun: “___ of the two brothers is honest.”
+  A. Every
+  B. Either
+  C. All
+  D. Many
+STORED ANSWER: B
+EXPLANATION: Either refers to one or the other of two people or things. It is singular in this construction and takes a singular verb.
+---
+ID 88095 | subject 602 | topic Pronoun | source (none)
+Q: Fill in the blank: “___ of the information was useful.”
+  A. Many
+  B. Several
+  C. Much
+  D. Few
+STORED ANSWER: C
+EXPLANATION: Information is an uncountable noun, so much is appropriate. Many and few are normally used with countable plural nouns.
+---
+ID 88096 | subject 602 | topic Pronoun | source (none)
+Q: Choose the correct option: “___ has its own advantages and disadvantages.”
+  A. Every
+  B. Each
+  C. All
+  D. Many
+STORED ANSWER: B
+EXPLANATION: Each is a distributive pronoun that refers to members individually. It takes a singular verb and can be used with its when the reference is to things.
+---
+ID 88097 | subject 602 | topic Pronoun | source (none)
+Q: Select the correct sentence.
+  A. Neither of the answers are correct.
+  B. Neither of the answers is correct.
+  C. Neither of the answer are correct.
+  D. Neither answers is correct.
+STORED ANSWER: B
+EXPLANATION: In traditional competitive-exam grammar, neither is treated as singular and takes is. In some informal contexts, plural agreement occurs, but singular agreement is the safer examination choice.
+---

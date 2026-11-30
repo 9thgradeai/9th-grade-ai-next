@@ -16,6 +16,7 @@ describe("getQuestions paths filter", () => {
     const call = vi.mocked(prisma.question.findMany).mock.calls[0][0];
     expect(call?.where).toEqual({
       AND: [
+        { active: true },
         { subjectId: 3 },
         {
           OR: [
@@ -65,7 +66,7 @@ describe("getQuestions paths filter", () => {
 
     await getQuestions({ limit: 10 });
     const call = vi.mocked(prisma.question.findMany).mock.calls[0][0];
-    expect(call?.where).toEqual({});
+    expect(call?.where).toEqual({ AND: [{ active: true }] });
   });
 });
 
@@ -82,7 +83,7 @@ describe("getQuestions subject resolution (ecosystem-scoped)", () => {
     });
     const call = vi.mocked(prisma.question.findMany).mock.calls[0][0];
     expect(call?.where).toEqual({
-      AND: [{ subjectId: 9 }, { ecosystemId: 2 }],
+      AND: [{ active: true }, { subjectId: 9 }, { ecosystemId: 2 }],
     });
   });
 
@@ -105,7 +106,7 @@ describe("getQuestions paperId filter (exam library)", () => {
     await getQuestions({ paperId: 99 });
 
     const call = vi.mocked(prisma.question.findMany).mock.calls[0][0];
-    expect(call?.where).toEqual({ AND: [{ paperId: 99 }] });
+    expect(call?.where).toEqual({ AND: [{ active: true }, { paperId: 99 }] });
   });
 
   it("maps exam-library linkage fields into the QuestionDTO", async () => {
@@ -191,7 +192,7 @@ describe("getQuestions Bangla union (BCS pool shared into Bank Bangla)", () => {
 
     const call = vi.mocked(prisma.question.findMany).mock.calls[0][0];
     expect(call?.where).toEqual({
-      AND: [{ subjectId: 9 }, { ecosystemId: 2 }],
+      AND: [{ active: true }, { subjectId: 9 }, { ecosystemId: 2 }],
     });
   });
 });

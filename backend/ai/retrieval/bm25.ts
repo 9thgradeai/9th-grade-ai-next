@@ -187,6 +187,7 @@ export async function getBM25Index(): Promise<BM25Index> {
 
       while (true) {
         const questions = await prisma.question.findMany({
+          where: { active: true },
           select: { id: true, question: true, explanation: true, options: true },
           skip: offset,
           take: batchSize,

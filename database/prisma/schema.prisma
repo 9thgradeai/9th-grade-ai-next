@@ -444,6 +444,11 @@ model Question {
   paper          ExamPaper?             @relation(fields: [paperId], references: [id], onDelete: SetNull)
   questionNumber Int?
   sourceKey      String                 @default("")
+  // Content-quality state. false = retained for history but excluded from all
+  // practice/exam assembly (soft deactivation; never delete a Question row
+  // because Bookmark/UserQuestionProgress cascade).
+  active         Boolean                @default(true)
+  auditStatus    String                 @default("UNREVIEWED") // UNREVIEWED | VERIFIED_VALID | REPAIRED | NEEDS_HUMAN_REVIEW | INVALID | DUPLICATE_CANDIDATE
   createdAt      DateTime               @default(now())
   updatedAt      DateTime               @updatedAt
   bookmarks      Bookmark[]
@@ -459,6 +464,7 @@ model Question {
   @@index([topicId])
   @@index([examId])
   @@index([paperId, questionNumber])
+  @@index([active, subjectId])
 }
 
 model QuestionBankCategory {

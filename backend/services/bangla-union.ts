@@ -78,7 +78,7 @@ export async function getBanglaLeafPaths(siblingIds: number[]): Promise<Map<numb
   }
   const rows = (await prisma.question.groupBy({
     by: ["subjectId", "path"],
-    where: { subjectId: { in: siblingIds } },
+    where: { subjectId: { in: siblingIds }, active: true },
   })) ?? [];
   const map = new Map<number, string[]>();
   for (const row of rows) {

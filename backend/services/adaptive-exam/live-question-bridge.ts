@@ -163,7 +163,7 @@ export function createLiveQuestionBridge(
   return {
     async read(profile, options) {
       const rows = await client.question.findMany({
-        where: { ecosystem: { code: profile.ecosystemCode } },
+        where: { ecosystem: { code: profile.ecosystemCode }, active: true },
         include: { ecosystem: true, subject: true },
         ...(options?.limit === undefined ? {} : { take: Math.max(0, options.limit) }),
         orderBy: { id: "asc" },

@@ -1,0 +1,7 @@
+{
+  "appliedRows": 10150,
+  "batches": 21,
+  "batchSize": 500,
+  "rollbackSql": "reports/english-question-bank-audit/repairs/rollback.sql (original full rollback; resume-rollback.sql restores only this chunk)",
+  "note": "updatedAt intentionally unchanged; rollback restores exact pre-repair mutable values"
+}

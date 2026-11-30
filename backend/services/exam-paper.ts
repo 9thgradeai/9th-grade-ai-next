@@ -159,7 +159,7 @@ async function pickIdsForLeaf(
 ): Promise<number[]> {
   if (count <= 0) return [];
   const rows = await prisma.question.findMany({
-    where: { subjectId, path },
+    where: { subjectId, path, active: true },
     select: { id: true },
     orderBy: { id: "asc" },
   });

@@ -1,0 +1,2700 @@
+ID 83072 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: C. study
+  A. Explanation: The relative pronoun who refers to the plural antecedent students. Therefore, the verb in the relative clause must be plural.
+  B. 60. The student who _____ regularly usually performs better.
+  C. A. study
+  D. B. studies
+STORED ANSWER: C
+EXPLANATION: D. are studying
+---
+ID 83073 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: B. studies
+  A. Explanation: Here, who refers to the singular antecedent student. The singular verb studies is required in the simple present tense.
+  B. 61. The cause of these accidents _____ still unknown.
+  C. A. remain
+  D. B. have remained
+STORED ANSWER: C
+EXPLANATION: D. remains
+---
+ID 83074 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: D. remains
+  A. Explanation: The singular subject is cause. The plural noun accidents appears only in the modifying phrase.
+  B. 62. The furniture, including the chairs and tables, _____ delivered yesterday.
+  C. A. was
+  D. B. were
+STORED ANSWER: C
+EXPLANATION: D. are
+---
+ID 83075 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: A. was
+  A. Explanation: Furniture is an uncountable singular noun. The phrase beginning with including does not change its grammatical number.
+  B. 63. The secretary, not the directors, _____ responsible for preparing the report.
+  C. A. are
+  D. B. were
+STORED ANSWER: C
+EXPLANATION: D. have been
+---
+ID 83076 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: C. is
+  A. Explanation: The main subject is secretary, which is singular. The expression not the directors contrasts the subjects but does not alter the grammatical agreement.
+  B. 64. The directors, not the secretary, _____ responsible for preparing the report.
+  C. A. is
+  D. B. are
+STORED ANSWER: C
+EXPLANATION: D. was
+---
+ID 83077 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: B. are
+  A. Explanation: The subject is directors, which is plural. The phrase not the secretary does not change the number of the subject.
+  B. 65. The introduction to these chapters _____ several important concepts.
+  C. A. explain
+  D. B. have explained
+STORED ANSWER: C
+EXPLANATION: D. explains
+---
+ID 83078 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: D. explains
+  A. Explanation: The head noun is introduction, not chapters. A singular subject takes explains in the simple present tense.
+  B. 66. The captain of the players _____ the final decision.
+  C. A. makes
+  D. B. make
+STORED ANSWER: C
+EXPLANATION: D. have made
+---
+ID 83079 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: A. makes
+  A. Explanation: The head noun captain is singular. The plural noun players does not control the verb because it is the object of the preposition of.
+  B. 67. The list of items that _____ to be purchased is on my desk.
+  C. A. needs
+  D. B. has needed
+STORED ANSWER: C
+EXPLANATION: D. is needing
+---
+ID 83080 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: C. need
+  A. Explanation: The relative pronoun that refers to items, which is plural. Therefore, the relative clause requires need, even though the main subject list is singular.
+  B. 68. The only one of the applicants who _____ all the requirements is eligible.
+  C. A. meet
+  D. B. meets
+STORED ANSWER: C
+EXPLANATION: D. are meeting
+---
+ID 83081 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: B. meets
+  A. Explanation: The phrase the only one identifies a singular person. The relative clause refers to that one person, so meets is the appropriate verb.
+  B. 69. The principal, along with the teachers, _____ attending the ceremony.
+  C. A. were
+  D. B. have been
+STORED ANSWER: C
+EXPLANATION: D. is
+---
+ID 83082 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: D. is
+  A. Explanation: The main subject principal is singular. Along with the teachers is an additional phrase, not a second subject joined by and.
+  B. 70. The details of the agreement between the two companies _____ confidential.
+  C. A. are
+  D. B. is
+STORED ANSWER: C
+EXPLANATION: D. was
+---
+ID 83083 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: A. are
+  A. Explanation: The head noun details is plural. The longer modifying phrases do not affect the verb.
+  B. 71. The extent of the damages caused by the storm _____ difficult to determine.
+  C. A. are
+  D. B. have been
+STORED ANSWER: C
+EXPLANATION: D. were
+---
+ID 83084 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: C. is
+  A. Explanation: The subject is extent, which is singular. Even though damages is plural, it appears within a modifying phrase.
+  B. 72. The quality, not the quantity of the products, _____ what matters most.
+  C. A. are
+  D. B. is
+STORED ANSWER: C
+EXPLANATION: D. were
+---
+ID 83085 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: B. is
+  A. Explanation: The principal subject is quality, which is singular. The contrastive phrase not the quantity of the products does not require a plural verb.
+  B. 73. The owner of these properties _____ abroad for most of the year.
+  C. A. live
+  D. B. are living
+STORED ANSWER: C
+EXPLANATION: D. lives
+---
+ID 83086 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: D. lives
+  A. Explanation: The subject is owner, not properties. The singular subject takes lives in the simple present tense.
+  B. 74. The consequences of ignoring these warnings _____ serious.
+  C. A. are
+  D. B. is
+STORED ANSWER: C
+EXPLANATION: D. was
+---
+ID 83087 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: A. are
+  A. Explanation: Consequences is the plural head noun. Therefore, the correct verb is are.
+  B. 75. The main reason for his repeated absences _____ his poor health.
+  C. A. are
+  D. B. have been
+STORED ANSWER: C
+EXPLANATION: D. were
+---
+ID 83088 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: C. is
+  A. Explanation: The subject reason is singular. The phrase for his repeated absences explains the reason but does not determine the verb.
+  B. Section 4: Compound Subjects and Coordinating Constructions (76–100)
+  C. 76. Honesty and integrity _____ essential qualities of a good officer.
+  D. A. is
+STORED ANSWER: B
+EXPLANATION: C. has been
+---
+ID 83089 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. was
+  A. Correct Answer: B. are
+  B. Explanation: Two distinct qualities joined by and form a plural subject. Thus, the plural verb are is correct.
+  C. 77. Slow and steady _____ the race.
+  D. A. win
+STORED ANSWER: B
+EXPLANATION: C. are winning
+---
+ID 83090 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. wins
+  A. Correct Answer: D. wins
+  B. Explanation: In the proverb Slow and steady wins the race, the two adjectives collectively describe one method or approach. The expression is treated as singular.
+  C. 78. The rise and fall of the empire _____ a fascinating historical subject.
+  D. A. is
+STORED ANSWER: B
+EXPLANATION: C. have been
+---
+ID 83091 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. were
+  A. Correct Answer: A. is
+  B. Explanation: When two nouns joined by and express one closely connected process or concept, a singular verb may be used. Here, rise and fall describes one historical cycle.
+  C. 79. Rice and curry _____ served at the cafeteria every day.
+  D. A. is
+STORED ANSWER: B
+EXPLANATION: C. are
+---
+ID 83092 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. was
+  A. Correct Answer: C. are
+  B. Explanation: In this sentence, rice and curry are presented as two separate food items served at the cafeteria. Therefore, the plural verb are is appropriate.
+  C. 80. The owner and manager of the shop _____ absent today.
+  D. A. are
+STORED ANSWER: B
+EXPLANATION: C. have been
+---
+ID 83093 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. were
+  A. Correct Answer: B. is
+  B. Explanation: A single article before owner and manager normally indicates one person holding both roles. If two different people were meant, the sentence would ordinarily use the owner and the manager are absent.
+  C. 81. The owner and the manager of the shop _____ absent today.
+  D. A. is
+STORED ANSWER: B
+EXPLANATION: C. was
+---
+ID 83094 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. are
+  A. Correct Answer: D. are
+  B. Explanation: The repeated article the indicates two distinct people. The compound subject is plural, so are is correct.
+  C. 82. Neither the manager nor the employees _____ available to answer the questions.
+  D. A. are
+STORED ANSWER: B
+EXPLANATION: C. has been
+---
+ID 83095 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. was
+  A. Correct Answer: A. are
+  B. Explanation: With neither...nor, the verb generally agrees with the nearer subject. Here, employees is plural.
+  C. 83. Either the employees or the manager _____ responsible for locking the office.
+  D. A. are
+STORED ANSWER: B
+EXPLANATION: C. is
+---
+ID 83096 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. were
+  A. Correct Answer: C. is
+  B. Explanation: The nearer subject is manager, which is singular. Therefore, the verb should also be singular.
+  C. 84. Not only the chairman but also the directors _____ agreed to the proposal.
+  D. A. has
+STORED ANSWER: B
+EXPLANATION: C. is
+---
+ID 83097 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. was
+  A. Correct Answer: B. have
+  B. Explanation: In not only...but also constructions, the verb generally agrees with the nearer subject. Since directors is plural, use have.
+  C. 85. Either the teachers or the headmaster _____ attending the meeting.
+  D. A. are
+STORED ANSWER: B
+EXPLANATION: C. were
+---
+ID 83098 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. is
+  A. Correct Answer: D. is
+  B. Explanation: The nearer subject, headmaster, is singular. The singular auxiliary is is therefore required.
+  C. 86. Both the principal and the vice-principal _____ approved the revised timetable.
+  D. A. have
+STORED ANSWER: B
+EXPLANATION: C. is
+---
+ID 83099 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. was
+  A. Correct Answer: A. have
+  B. Explanation: Both...and normally joins two subjects and takes a plural verb. Both officials are included in the subject.
+  C. 87. The singer, and not the musicians, _____ receiving the award.
+  D. A. are
+STORED ANSWER: B
+EXPLANATION: C. is
+---
+ID 83100 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. have been
+  A. Correct Answer: C. is
+  B. Explanation: The true subject is singer, which is singular. The phrase and not the musicians is contrastive and does not create an ordinary compound subject.
+  C. 88. The singer and the musicians _____ receiving the award.
+  D. A. is
+STORED ANSWER: B
+EXPLANATION: C. has been
+---
+ID 83101 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. was
+  A. Correct Answer: B. are
+  B. Explanation: Here, and joins a singer and multiple musicians as distinct participants. The compound subject is plural.
+  C. 89. Every teacher and every student _____ expected to follow the rules.
+  D. A. are
+STORED ANSWER: B
+EXPLANATION: C. were
+---
+ID 83102 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. is
+  A. Correct Answer: D. is
+  B. Explanation: Repeated every before singular nouns generally requires a singular verb. Each person is considered separately.
+  C. 90. Each boy and girl _____ a separate registration number.
+  D. A. has
+STORED ANSWER: B
+EXPLANATION: C. are having
+---
+ID 83103 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. were having
+  A. Correct Answer: A. has
+  B. Explanation: The distributive determiner each makes the subject singular in meaning and agreement. The verb has is therefore correct.
+  C. 91. The doctor and the nurse _____ examined the patient.
+  D. A. has
+STORED ANSWER: B
+EXPLANATION: C. have
+---
+ID 83104 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. was
+  A. Correct Answer: C. have
+  B. Explanation: The doctor and nurse are two distinct people joined by and. A plural auxiliary is required in the present perfect tense.
+  C. 92. The long hours and heavy workload _____ him exhausted.
+  D. A. makes
+STORED ANSWER: B
+EXPLANATION: C. has made
+---
+ID 83105 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. is making
+  A. Correct Answer: B. make
+  B. Explanation: The compound subject contains two distinct factors: long hours and heavy workload. Together they take the plural verb make.
+  C. 93. A black and white cat _____ sleeping under the table.
+  D. A. are
+STORED ANSWER: B
+EXPLANATION: C. were
+---
+ID 83106 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. is
+  A. Correct Answer: D. is
+  B. Explanation: The sentence describes one cat with a black-and-white coat. Because the subject is singular, is is correct.
+  C. 94. A black cat and a white cat _____ sleeping under the table.
+  D. A. are
+STORED ANSWER: B
+EXPLANATION: C. has been
+---
+ID 83107 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. was
+  A. Correct Answer: A. are
+  B. Explanation: The repeated article a indicates two cats. The plural subject takes are.
+  C. 95. The poet as well as his friends _____ invited to the event.
+  D. A. were
+STORED ANSWER: B
+EXPLANATION: C. was
+---
+ID 83108 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. are
+  A. Correct Answer: C. was
+  B. Explanation: The main subject is poet, which is singular. As well as his friends does not change the subject into a plural one.
+  C. 96. The poet and his friends _____ invited to the event.
+  D. A. was
+STORED ANSWER: B
+EXPLANATION: C. has been
+---
+ID 83109 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. is
+  A. Correct Answer: B. were
+  B. Explanation: Unlike as well as, the conjunction and normally creates a compound plural subject. Thus, were is correct.
+  C. 97. Neither the evidence nor the witness statements _____ convincing.
+  D. A. is
+STORED ANSWER: B
+EXPLANATION: C. has been
+---
+ID 83110 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. are
+  A. Correct Answer: D. are
+  B. Explanation: With neither...nor, agreement generally follows the nearer subject. Witness statements is plural, so are is appropriate.
+  C. 98. Neither the witness statements nor the evidence _____ convincing.
+  D. A. is
+STORED ANSWER: B
+EXPLANATION: C. have been
+---
+ID 83111 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. were
+  A. Correct Answer: A. is
+  B. Explanation: The nearer subject is evidence, an uncountable singular noun. Therefore, the singular verb is is required.
+  C. 99. The managing director, not the shareholders, _____ the final decision.
+  D. A. make
+STORED ANSWER: B
+EXPLANATION: C. makes
+---
+ID 83112 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. are making
+  A. Correct Answer: C. makes
+  B. Explanation: The subject is managing director, which is singular. The phrase not the shareholders does not control the verb.
+  C. 100. The shareholders, not the managing director, _____ the final decision.
+  D. A. makes
+STORED ANSWER: B
+EXPLANATION: C. has made
+---
+ID 83113 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. is making
+  A. Correct Answer: B. make
+  B. Explanation: The subject is shareholders, a plural noun. Consequently, the simple present verb must be make.
+  C. Section 5: Collective Nouns and Special Nouns (101–125)
+  D. 101. The committee _____ divided in their opinions on the matter.
+STORED ANSWER: A
+EXPLANATION: B. has
+---
+ID 83114 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. are
+  A. D. was
+  B. Correct Answer: C. are
+  C. Explanation: In British English, a collective noun may take a plural verb when its members are considered individually. The reference to differing opinions emphasizes the committee members rather than the group as a single unit.
+  D. 102. The committee _____ reached its final decision.
+STORED ANSWER: A
+EXPLANATION: B. has
+---
+ID 83115 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. are
+  A. D. were
+  B. Correct Answer: B. has
+  C. Explanation: The committee is treated as a single decision-making body. A singular collective noun takes a singular verb when the group acts as one unit.
+  D. 103. The jury _____ unable to reach a unanimous verdict.
+STORED ANSWER: A
+EXPLANATION: B. have
+---
+ID 83116 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. were
+  A. D. was
+  B. Correct Answer: D. was
+  C. Explanation: The jury is treated as one body in this sentence. In formal American English, collective nouns usually take singular verbs when acting as a unit.
+  D. 104. The jury _____ arguing among themselves about the evidence.
+STORED ANSWER: A
+EXPLANATION: B. is
+---
+ID 83117 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. has
+  A. D. was
+  B. Correct Answer: A. are
+  C. Explanation: In British English, jury may take a plural verb when its members are acting separately. The phrase among themselves supports this interpretation.
+  D. 105. The cattle _____ grazing in the field.
+STORED ANSWER: A
+EXPLANATION: B. has been
+---
+ID 83118 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. are
+  A. D. was
+  B. Correct Answer: C. are
+  C. Explanation: Cattle is a plural noun and takes a plural verb. The singular form a head of cattle can be used when referring to one animal.
+  D. 106. The audience _____ applauding enthusiastically after the performance.
+STORED ANSWER: A
+EXPLANATION: B. are
+---
+ID 83119 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. has
+  A. D. was
+  B. Correct Answer: B. are
+  C. Explanation: In British English, a collective noun can take a plural verb when the members are viewed individually. This sentence emphasizes the actions of the audience members.
+  D. 107. The audience _____ enjoying the performance as a whole.
+STORED ANSWER: A
+EXPLANATION: B. have been
+---
+ID 83120 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. were
+  A. D. is
+  B. Correct Answer: D. is
+  C. Explanation: The audience is treated as one collective unit. This meaning supports the singular verb is.
+  D. 108. The clergy _____ responsible for maintaining the institution's traditions.
+STORED ANSWER: A
+EXPLANATION: B. is
+---
+ID 83121 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. has been
+  A. D. was
+  B. Correct Answer: A. are
+  C. Explanation: Clergy refers collectively to members of the religious profession and generally takes a plural verb. It is not normally used as a singular countable noun.
+  D. 109. The United States _____ a major economic power.
+STORED ANSWER: A
+EXPLANATION: B. have been
+---
+ID 83122 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. is
+  A. D. were
+  B. Correct Answer: C. is
+  C. Explanation: The name the United States is grammatically singular when referring to the country as one political entity. The plural form of States does not determine the verb.
+  D. 110. The Philippines _____ an archipelagic country in Southeast Asia.
+STORED ANSWER: A
+EXPLANATION: B. is
+---
+ID 83123 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. have been
+  A. D. were
+  B. Correct Answer: B. is
+  C. Explanation: The Philippines is treated as a singular country name. It therefore takes is in this sentence.
+  D. 111. The rich _____ not always happier than the poor.
+STORED ANSWER: A
+EXPLANATION: B. has been
+---
+ID 83124 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. was
+  A. D. are
+  B. Correct Answer: D. are
+  C. Explanation: The rich refers to rich people collectively and takes a plural verb. Adjectives preceded by the can function as plural nouns denoting groups.
+  D. 112. The poor _____ assistance from the government.
+STORED ANSWER: A
+EXPLANATION: B. needs
+---
+ID 83125 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. is needing
+  A. D. has needed
+  B. Correct Answer: A. need
+  C. Explanation: The poor means poor people and is plural in meaning. Therefore, the plural verb need is correct.
+  D. 113. The elderly _____ special care and attention.
+STORED ANSWER: A
+EXPLANATION: B. is requiring
+---
+ID 83126 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. require
+  A. D. has required
+  B. Correct Answer: C. require
+  C. Explanation: The elderly refers to elderly people as a group and takes a plural verb. The verb does not agree with the adjective itself but with the people it represents.
+  D. 114. The sheep _____ grazing near the river.
+STORED ANSWER: A
+EXPLANATION: B. are
+---
+ID 83127 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. has
+  A. D. was
+  B. Correct Answer: B. are
+  C. Explanation: Sheep has the same form in the singular and plural. Here, the plural meaning requires are.
+  D. 115. One sheep _____ missing from the flock.
+STORED ANSWER: A
+EXPLANATION: B. have been
+---
+ID 83128 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. were
+  A. D. is
+  B. Correct Answer: D. is
+  C. Explanation: The determiner one makes it clear that the subject refers to a single sheep. The correct verb is is.
+  D. 116. The species _____ becoming increasingly rare in this region.
+STORED ANSWER: A
+EXPLANATION: B. are
+---
+ID 83129 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. have
+  A. D. were
+  B. Correct Answer: A. is
+  C. Explanation: Species can be singular or plural in form. Here, it refers to one species as a whole, so is is correct.
+  D. 117. Several species of birds _____ found in this forest.
+STORED ANSWER: A
+EXPLANATION: B. has been
+---
+ID 83130 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. are
+  A. D. was
+  B. Correct Answer: C. are
+  C. Explanation: The subject is several species, which is plural in meaning. The plural verb are is required.
+  D. 118. The headquarters of the organization _____ located in Dhaka.
+STORED ANSWER: A
+EXPLANATION: B. is
+---
+ID 83131 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. have been
+  A. D. were
+  B. Correct Answer: B. is
+  C. Explanation: Headquarters can be singular or plural depending on meaning. Here, it refers to one main office, so the singular verb is is appropriate.
+  D. 119. The premises _____ inspected by the authorities yesterday.
+STORED ANSWER: A
+EXPLANATION: B. has been
+---
+ID 83132 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. is
+  A. D. were
+  B. Correct Answer: D. were
+  C. Explanation: Premises, meaning a building or area of property, is generally treated as plural in standard usage. The past-tense plural verb were is correct.
+  D. 120. These means of communication _____ becoming obsolete.
+STORED ANSWER: A
+EXPLANATION: B. is
+---
+ID 83133 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. has been
+  A. D. was
+  B. Correct Answer: A. are
+  C. Explanation: Means can be singular or plural. The demonstrative these identifies multiple means, requiring the plural verb are.
+  D. 121. This means of communication _____ no longer reliable.
+STORED ANSWER: A
+EXPLANATION: B. have been
+---
+ID 83134 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. is
+  A. D. were
+  B. Correct Answer: C. is
+  C. Explanation: The demonstrative this indicates one means of communication. Consequently, the verb is singular.
+  D. 122. Politics _____ often a controversial subject.
+STORED ANSWER: A
+EXPLANATION: B. is
+---
+ID 83135 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. have been
+  A. D. were
+  B. Correct Answer: B. is
+  C. Explanation: Politics takes a singular verb when it refers to the academic subject or political activity in general. The ending -s does not automatically make a noun plural.
+  D. 123. His political views _____ changed considerably over the years.
+STORED ANSWER: A
+EXPLANATION: B. is
+---
+ID 83136 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. was
+  A. D. have
+  B. Correct Answer: D. have
+  C. Explanation: Views is a plural countable noun. Therefore, the present perfect construction requires have changed.
+  D. 124. The contents of the box _____ been examined carefully.
+STORED ANSWER: A
+EXPLANATION: B. has
+---
+ID 83137 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. is
+  A. D. was
+  B. Correct Answer: A. have
+  C. Explanation: Contents is plural and takes have. Do not confuse it with content when that word refers to material in a general or uncountable sense.
+  D. 125. The title of these books _____ printed on the cover.
+STORED ANSWER: A
+EXPLANATION: B. have been
+---
+ID 83138 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Neither of the two brothers _____ to work on Sundays.
+  A. A. go
+  B. B. goes
+  C. C. are going
+  D. D. have gone
+STORED ANSWER: C
+EXPLANATION: Explanation: Neither is treated as singular in formal examination grammar when referring to two individuals separately. In the simple present tense, a third-person singular subject takes goes.
+---
+ID 83139 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Every employee _____ to follow the safety regulations.
+  A. A. have
+  B. B. are required
+  C. C. were required
+  D. D. is required
+STORED ANSWER: C
+EXPLANATION: Explanation: Every employee is singular. The passive construction therefore uses is required.
+---
+ID 83140 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: The news about the vacancies _____ encouraging.
+  A. A. is
+  B. B. are
+  C. C. have been
+  D. D. were
+STORED ANSWER: C
+EXPLANATION: Explanation: News is grammatically singular. The plural noun vacancies occurs in a modifying phrase and does not affect agreement.
+---
+ID 83141 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Neither of the proposals _____ been accepted so far.
+  A. A. have
+  B. B. are
+  C. C. has
+  D. D. were
+STORED ANSWER: C
+EXPLANATION: Explanation: Neither is traditionally singular in formal examination grammar. The correct present perfect form is has been accepted.
+---
+ID 83142 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: One of the most important duties of an officer _____ maintaining accurate records.
+  A. A. are
+  B. B. is
+  C. C. have been
+  D. D. were
+STORED ANSWER: C
+EXPLANATION: Explanation: The head subject is one, not duties. The gerund phrase maintaining accurate records identifies that duty.
+---
+ID 83143 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Each of these files _____ to be checked before submission.
+  A. A. need
+  B. B. have needed
+  C. C. are needing
+  D. D. needs
+STORED ANSWER: C
+EXPLANATION: Explanation: Each is singular and takes needs. The infinitive phrase to be checked does not alter the agreement.
+---
+ID 83144 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: The employees who _____ the highest scores will be shortlisted.
+  A. A. obtain
+  B. B. obtains
+  C. C. has obtained
+  D. D. is obtaining
+STORED ANSWER: C
+EXPLANATION: Explanation: The relative pronoun who refers to the plural noun employees. Therefore, the verb in the relative clause must be plural.
+---
+ID 83145 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: The employee who _____ the highest score will be shortlisted.
+  A. A. obtain
+  B. B. have obtained
+  C. C. obtains
+  D. D. are obtaining
+STORED ANSWER: C
+EXPLANATION: Explanation: The antecedent employee is singular, so the relative clause takes obtains. The plural verb will be shortlisted in the main clause is not involved; its subject is employee or employees, depending on the sentence.
+---
+ID 83146 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Neither the manager nor his assistants _____ the key to the storeroom.
+  A. A. has
+  B. B. have
+  C. C. is having
+  D. D. was having
+STORED ANSWER: C
+EXPLANATION: Explanation: With neither...nor, agreement generally follows the nearer subject, assistants. The plural verb have is correct.
+---
+ID 83147 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Neither the assistants nor the manager _____ the key to the storeroom.
+  A. A. have
+  B. B. are having
+  C. C. were having
+  D. D. has
+STORED ANSWER: C
+EXPLANATION: Explanation: The nearer subject is manager, which is singular. Therefore, the verb is has.
+---
+ID 83148 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: A number of important issues _____ discussed at the meeting yesterday.
+  A. A. were
+  B. B. was
+  C. C. has been
+  D. D. is
+STORED ANSWER: C
+EXPLANATION: Explanation: A number of means several, so it takes a plural verb. The past passive form is were discussed.
+---
+ID 83149 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: The number of issues discussed at the meeting _____ increased.
+  A. A. have
+  B. B. are
+  C. C. has
+  D. D. were
+STORED ANSWER: C
+EXPLANATION: Explanation: The number refers to one total, making the subject singular. Therefore, has increased is correct.
+---
+ID 83150 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Every one of the participants _____ given a certificate.
+  A. A. were
+  B. B. was
+  C. C. have been
+  D. D. are
+STORED ANSWER: C
+EXPLANATION: Explanation: Every one is singular, so it takes was in the past passive construction. The plural noun participants is inside an of-phrase.
+---
+ID 83151 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: There _____ been several complaints about the service.
+  A. A. has
+  B. B. is
+  C. C. was
+  D. D. have
+STORED ANSWER: C
+EXPLANATION: Explanation: In an existential construction beginning with there, agreement is normally determined by the following subject. Since complaints is plural, use have been.
+---
+ID 83152 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: There _____ been a complaint about the service.
+  A. A. has
+  B. B. have
+  C. C. are
+  D. D. were
+STORED ANSWER: C
+EXPLANATION: Explanation: The actual subject a complaint is singular. The correct present perfect construction is there has been.
+---
+ID 83153 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: The manager and accountant _____ responsible for the financial report.
+  A. A. is
+  B. B. has been
+  C. C. are
+  D. D. was
+STORED ANSWER: C
+EXPLANATION: Explanation: Without wording indicating one person holding both positions, the manager and accountant ordinarily denotes two people. The compound subject therefore takes a plural verb.
+---
+ID 83154 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: The manager and accountant _____ responsible for the financial report, each in a different capacity.
+  A. A. is
+  B. B. are
+  C. C. has been
+  D. D. was
+STORED ANSWER: C
+EXPLANATION: Explanation: The phrase each in a different capacity explicitly indicates separate roles and supports a plural interpretation. In exam writing, clearer wording is preferable whenever a shared title could create ambiguity.
+---
+ID 83155 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: The furniture in the offices _____ replaced last month.
+  A. A. were
+  B. B. have been
+  C. C. are
+  D. D. was
+STORED ANSWER: C
+EXPLANATION: Explanation: Furniture is an uncountable noun that takes a singular verb. The correct past passive form is was replaced.
+---
+ID 83156 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: The data collected from the survey _____ analysed carefully.
+  A. A. were
+  B. B. was
+  C. C. has been
+  D. D. is
+STORED ANSWER: C
+EXPLANATION: Explanation: Data is traditionally treated as the plural of datum in formal scientific and examination contexts. In modern general English, singular data is also widely used, so the expected choice depends on the adopted style.
+---
+ID 83157 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: This information _____ useful for making the final decision.
+  A. A. are
+  B. B. have been
+  C. C. is
+  D. D. were
+STORED ANSWER: C
+EXPLANATION: Explanation: Information is uncountable and takes a singular verb. The determiner this also signals a singular or mass-noun reference.
+---
+ID 83158 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: The criteria for selection _____ clearly stated in the circular.
+  A. A. is
+  B. B. are
+  C. C. has been
+  D. D. was
+STORED ANSWER: C
+EXPLANATION: Explanation: Criteria is the plural form of criterion. It therefore takes are in standard formal usage.
+---
+ID 83159 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: The main criterion for selection _____ relevant experience.
+  A. A. are
+  B. B. have been
+  C. C. were
+  D. D. is
+STORED ANSWER: C
+EXPLANATION: Explanation: Criterion is singular and takes is. Remember the distinction: criterion is singular, while criteria is plural.
+---
+ID 83160 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Neither of the candidates _____ willing to withdraw from the competition.
+  A. A. is
+  B. B. are
+  C. C. have been
+  D. D. were
+STORED ANSWER: C
+EXPLANATION: Explanation: In traditional competitive-exam grammar, neither of + plural noun generally takes a singular verb. The singular verb emphasizes that not one of the two candidates is willing.
+---
+ID 83161 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: The quality of the services provided by these banks _____ improved.
+  A. A. have
+  B. B. are
+  C. C. has
+  D. D. were
+STORED ANSWER: C
+EXPLANATION: Explanation: The head noun quality is singular. The plural nouns services and banks occur in modifying phrases and do not control the verb.
+---
+ID 83162 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: The employees, each of whom _____ a separate responsibility, were briefed.
+  A. A. have
+  B. B. has
+  C. C. are having
+  D. D. were having
+STORED ANSWER: C
+EXPLANATION: Explanation: The phrase each of whom is singular, so has is correct. The plural main-clause subject employees independently takes were briefed.
+---
+ID 83163 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Section 9: Error Detection and Sentence Correction (201–225)
+  A. 201. Identify the grammatically correct sentence.
+  B. A. Each of the boys have a bicycle.
+  C. B. Each of the boys are having a bicycle.
+  D. C. Each of the boys has a bicycle.
+STORED ANSWER: D
+EXPLANATION: Correct Answer: C. Each of the boys has a bicycle.
+---
+ID 83164 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: Each is singular and takes has. The plural noun boys does not determine the verb because it appears in an of-phrase.
+  A. 202. Choose the correct sentence.
+  B. A. The list of candidates are ready.
+  C. B. The list of candidates is ready.
+  D. C. The list of candidates have been ready.
+STORED ANSWER: D
+EXPLANATION: Correct Answer: B. The list of candidates is ready.
+---
+ID 83165 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: The subject is list, a singular noun. This is a standard test of agreement with the head noun rather than a nearby plural noun.
+  A. 203. Which sentence contains an error in subject–verb agreement?
+  B. A. Neither answer is satisfactory.
+  C. B. Every applicant has an identity card.
+  D. C. The police are investigating the case.
+STORED ANSWER: D
+EXPLANATION: Correct Answer: D. The news are encouraging.
+---
+ID 83166 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: News is singular and requires is: The news is encouraging. The other sentences use appropriate verb forms.
+  A. 204. Choose the correct sentence.
+  B. A. A number of students are absent today.
+  C. B. A number of students is absent today.
+  D. C. A number of students has absent today.
+STORED ANSWER: D
+EXPLANATION: Correct Answer: A. A number of students are absent today.
+---
+ID 83167 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: A number of means several and takes a plural verb. The singular construction is the number of students is increasing.
+  A. 205. Which sentence is correct?
+  B. A. Neither the officers nor the manager are present.
+  C. B. Neither the officers nor the manager have been present.
+  D. C. Neither the officers nor the manager is present.
+STORED ANSWER: D
+EXPLANATION: Correct Answer: C. Neither the officers nor the manager is present.
+---
+ID 83168 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: In neither...nor constructions, the verb generally agrees with the nearer subject. The singular manager requires is.
+  A. 206. Choose the correct sentence.
+  B. A. The quality of the goods have deteriorated.
+  C. B. The quality of the goods has deteriorated.
+  D. C. The quality of the goods are deteriorating.
+STORED ANSWER: D
+EXPLANATION: Correct Answer: B. The quality of the goods has deteriorated.
+---
+ID 83169 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: The singular head noun is quality. The plural noun goods appears in the prepositional phrase and does not control the verb.
+  A. 207. Which sentence is grammatically correct?
+  B. A. Mathematics are my favourite subject.
+  C. B. Mathematics have been my favourite subject.
+  D. C. Mathematics were my favourite subject.
+STORED ANSWER: D
+EXPLANATION: Correct Answer: D. Mathematics is my favourite subject.
+---
+ID 83170 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: The name of an academic discipline ending in -s normally takes a singular verb. Therefore, is is correct.
+  A. 208. Identify the sentence with incorrect agreement.
+  B. A. The furniture in these rooms are expensive.
+  C. B. The information is accurate.
+  D. C. The equipment has arrived.
+STORED ANSWER: D
+EXPLANATION: Correct Answer: A. The furniture in these rooms are expensive.
+---
+ID 83171 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: Furniture is uncountable and takes a singular verb. The corrected sentence is The furniture in these rooms is expensive.
+  A. 209. Choose the correct sentence.
+  B. A. Every man and every woman have a right to vote.
+  C. B. Every man and every woman are entitled to vote.
+  D. C. Every man and every woman is entitled to vote.
+STORED ANSWER: D
+EXPLANATION: Correct Answer: C. Every man and every woman is entitled to vote.
+---
+ID 83172 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: Repeated every before singular nouns generally requires a singular verb. The phrase refers to each person individually.
+  A. 210. Which sentence is correct?
+  B. A. One of my friends live in Chattogram.
+  C. B. One of my friends lives in Chattogram.
+  D. C. One of my friends are living in Chattogram.
+STORED ANSWER: D
+EXPLANATION: Correct Answer: B. One of my friends lives in Chattogram.
+---
+ID 83173 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: The subject is one, not friends. The singular verb lives is required in the simple present tense.
+  A. 211. Select the correct sentence.
+  B. A. The captain, along with the players, are ready.
+  C. B. The captain, along with the players, have been ready.
+  D. C. The captain, along with the players, were ready.
+STORED ANSWER: D
+EXPLANATION: Correct Answer: D. The captain, along with the players, is ready.
+---
+ID 83174 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: Along with does not create a compound subject. The verb agrees with the singular noun captain.
+  A. 212. Which sentence contains a subject–verb agreement error?
+  B. A. Neither of the two answers are correct.
+  C. B. Both answers are correct.
+  D. C. Each answer is clearly explained.
+STORED ANSWER: D
+EXPLANATION: Correct Answer: A. Neither of the two answers are correct.
+---
+ID 83175 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: In traditional formal exam grammar, neither of the two answers generally takes is. The corrected sentence is Neither of the two answers is correct.
+  A. 213. Choose the correct sentence.
+  B. A. The committee have reached its decision.
+  C. B. The committee are a single decision-making body.
+  D. C. The committee has reached its decision.
+STORED ANSWER: D
+EXPLANATION: Correct Answer: C. The committee has reached its decision.
+---
+ID 83176 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: The committee is treated as one body, so the singular verb has agrees with the singular possessive its. Collective nouns may take plural verbs when their members are emphasized individually.
+  A. 214. Select the grammatically correct sentence.
+  B. A. The scissors is on the desk.
+  C. B. The scissors are on the desk.
+  D. C. The scissors has been on the desk.
+STORED ANSWER: D
+EXPLANATION: Correct Answer: B. The scissors are on the desk.
+---
+ID 83177 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: Scissors normally takes a plural verb. When referring to one item, a pair of scissors is is correct.
+  A. 215. Identify the correct sentence.
+  B. A. Bread and butter are my usual breakfast.
+  C. B. Bread and butter have been my usual breakfast.
+  D. C. Bread and butter were my usual breakfast.
+STORED ANSWER: D
+EXPLANATION: Correct Answer: D. Bread and butter is my usual breakfast.
+---
+ID 83178 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: Here, bread and butter is treated as one combined breakfast. When two nouns represent separate items, a plural verb may be appropriate.
+  A. 216. Choose the sentence with correct agreement.
+  B. A. The police have arrested the suspect.
+  C. B. The police has arrested the suspect.
+  D. C. The police is arresting the suspect.
+STORED ANSWER: D
+EXPLANATION: Correct Answer: A. The police have arrested the suspect.
+---
+ID 83179 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: Police normally takes a plural verb when referring to the police force. Use the police officer has arrested when the subject is one officer.
+  A. 217. Which sentence is correct?
+  B. A. More than one applicants have applied.
+  C. B. More than one applicant have applied.
+  D. C. More than one applicant has applied.
+STORED ANSWER: D
+EXPLANATION: Correct Answer: C. More than one applicant has applied.
+---
+ID 83180 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: More than one is followed by a singular noun and normally takes a singular verb. This is a common exception in subject–verb agreement questions.
+  A. 218. Choose the correct sentence.
+  B. A. Many a candidates have failed.
+  C. B. Many a candidate has failed.
+  D. C. Many a candidate have failed.
+STORED ANSWER: D
+EXPLANATION: Correct Answer: B. Many a candidate has failed.
+---
+ID 83181 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: The construction many a + singular noun takes a singular verb. Both the noun candidate and the verb has must be singular.
+  A. 219. Identify the sentence with incorrect agreement.
+  B. A. Five thousand taka is a substantial sum.
+  C. B. Ten years is a long period.
+  D. C. Two kilometres is not far to walk.
+STORED ANSWER: D
+EXPLANATION: Correct Answer: D. Five thousand taka are a substantial sum.
+---
+ID 83182 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: A sum of money considered as one amount takes a singular verb. The corrected sentence is Five thousand taka is a substantial sum.
+  A. 220. Choose the correct sentence.
+  B. A. Neither the manager nor the employees are available.
+  C. B. Neither the manager nor the employees is available.
+  D. C. Neither the manager nor the employees has available.
+STORED ANSWER: D
+EXPLANATION: Correct Answer: A. Neither the manager nor the employees are available.
+---
+ID 83183 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: With neither...nor, the verb generally agrees with the nearer subject. Since employees is plural, are is appropriate.
+  A. 221. Which sentence is grammatically correct?
+  B. A. The criteria for selection is strict.
+  C. B. The criteria for selection has been revised.
+  D. C. The criteria for selection are strict.
+STORED ANSWER: D
+EXPLANATION: Correct Answer: C. The criteria for selection are strict.
+---
+ID 83184 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: Criteria is plural; its singular form is criterion. Therefore, are is the correct verb.
+  A. 222. Select the correct sentence.
+  B. A. This species are endangered.
+  C. B. This species is endangered.
+  D. C. This species have endangered.
+STORED ANSWER: D
+EXPLANATION: Correct Answer: B. This species is endangered.
+---
+ID 83185 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: Species has the same form in the singular and plural. The demonstrative this identifies one species, so the singular verb is is required.
+  A. 223. Which sentence contains an error?
+  B. A. All the information is available.
+  C. B. All the students are present.
+  D. C. Some of the water has evaporated.
+STORED ANSWER: D
+EXPLANATION: Correct Answer: D. Some of the books is missing.
+---
+ID 83186 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: Some of takes a verb according to the noun that follows. Because books is plural, the corrected sentence is Some of the books are missing.
+  A. 224. Choose the correct sentence.
+  B. A. The only one of the applicants who meets all the conditions is eligible.
+  C. B. The only one of the applicants who meet all the conditions are eligible.
+  D. C. The only one of the applicants who have met all the conditions are eligible.
+STORED ANSWER: D
+EXPLANATION: Correct Answer: A. The only one of the applicants who meets all the conditions is eligible.
+---
+ID 83187 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: The only one is singular, and the relative clause identifies that individual. Both meets and is are therefore singular.
+  A. 225. Choose the correct sentence.
+  B. A. The list of candidates, together with their applications, are missing.
+  C. B. The list of candidates, together with their applications, have been lost.
+  D. C. The list of candidates, together with their applications, is missing.
+STORED ANSWER: D
+EXPLANATION: Correct Answer: C. The list of candidates, together with their applications, is missing.
+---
+ID 83188 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: The head noun list is singular. The phrase together with their applications does not turn the subject into a plural one.
+  A. Section 10: Advanced Mixed Practice (226–250)
+  B. 226. Neither of the two explanations _____ convincing enough to settle the dispute.
+  C. A. are
+  D. B. is
+STORED ANSWER: C
+EXPLANATION: D. were
+---
+ID 83189 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: B. is
+  A. Explanation: Neither is traditionally singular in formal competitive-exam grammar. The singular verb is is therefore expected.
+  B. 227. The principal, no less than the teachers, _____ concerned about the students' performance.
+  C. A. are
+  D. B. have been
+STORED ANSWER: C
+EXPLANATION: D. is
+---
+ID 83190 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: D. is
+  A. Explanation: The main subject is principal, which is singular. The expression no less than the teachers does not affect the verb.
+  B. 228. What the employees need most _____ better working conditions.
+  C. A. is
+  D. B. are
+STORED ANSWER: C
+EXPLANATION: D. were
+---
+ID 83191 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: A. is
+  A. Explanation: The noun clause what the employees need most functions as a singular subject. The plural complement better working conditions does not determine the verb.
+  B. 229. What the employees need most _____ better facilities and higher salaries.
+  C. A. is
+  D. B. has been
+STORED ANSWER: C
+EXPLANATION: D. was
+---
+ID 83192 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: C. are
+  A. Explanation: Here, the complement presents two distinct requirements: better facilities and higher salaries. A plural verb is natural when the subject clause is interpreted as referring to these multiple needs, though singular agreement is also possible when the clause is treated as one abstract requirement.
+  B. 230. A pair of shoes _____ placed beside the door.
+  C. A. were
+  D. B. was
+STORED ANSWER: C
+EXPLANATION: D. are
+---
+ID 83193 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: B. was
+  A. Explanation: The head noun is pair, which is singular. The plural noun shoes does not determine the verb.
+  B. 231. The shoes in this pair _____ made of genuine leather.
+  C. A. is
+  D. B. has been
+STORED ANSWER: C
+EXPLANATION: D. are
+---
+ID 83194 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: D. are
+  A. Explanation: The subject is shoes, a plural noun. The phrase in this pair does not change the subject's number.
+  B. 232. Neither the cost nor the benefits _____ been properly assessed.
+  C. A. have
+  D. B. has
+STORED ANSWER: C
+EXPLANATION: D. was
+---
+ID 83195 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: A. have
+  A. Explanation: The nearer subject is benefits, which is plural. The verb therefore takes have.
+  B. 233. Neither the benefits nor the cost _____ been properly assessed.
+  C. A. have
+  D. B. are
+STORED ANSWER: C
+EXPLANATION: D. were
+---
+ID 83196 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: C. has
+  A. Explanation: The nearer subject is cost, which is singular. In neither...nor constructions, proximity generally determines the verb form.
+  B. 234. The fact that the reports are incomplete _____ not justify delaying the entire project.
+  C. A. do
+  D. B. does
+STORED ANSWER: C
+EXPLANATION: D. are
+---
+ID 83197 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: B. does
+  A. Explanation: The main subject is fact, a singular noun. The clause beginning with that modifies the fact and does not determine the main verb.
+  B. 235. The reports that the analyst prepared _____ several inconsistencies.
+  C. A. contains
+  D. B. has contained
+STORED ANSWER: C
+EXPLANATION: D. contain
+---
+ID 83198 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: D. contain
+  A. Explanation: The main subject is reports, which is plural. The relative clause that the analyst prepared does not change its number.
+  B. 236. Every one of the machines, including the two recently purchased, _____ inspected daily.
+  C. A. is
+  D. B. are
+STORED ANSWER: C
+EXPLANATION: D. were
+---
+ID 83199 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: A. is
+  A. Explanation: Every one is singular and takes is. The phrase including the two recently purchased does not affect agreement.
+  B. 237. The number of people who _____ eligible for the scholarship _____ increased.
+  C. A. is; have
+  D. B. has; are
+STORED ANSWER: C
+EXPLANATION: D. have; are
+---
+ID 83200 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: C. are; has
+  A. Explanation: The relative pronoun who refers to the plural noun people, so the first verb is are. The main subject is number, which is singular and takes has.
+  B. 238. One of the reasons why these methods _____ effective _____ their simplicity.
+  C. A. is; are
+  D. B. are; is
+STORED ANSWER: C
+EXPLANATION: D. are; are
+---
+ID 83201 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: B. are; is
+  A. Explanation: The relative clause refers to plural methods, so it takes are. The main subject is one, which takes the singular verb is.
+  B. 239. The teacher, together with the students who _____ completed the assignment, _____ leaving now.
+  C. A. has; are
+  D. B. have; are
+STORED ANSWER: C
+EXPLANATION: D. have; is
+---
+ID 83202 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: D. have; is
+  A. Explanation: The relative clause refers to plural students, so it takes have. The main subject of the sentence is singular teacher, which takes is.
+  B. 240. Every one of the candidates _____ to be interviewed separately.
+  C. A. needs
+  D. B. need
+STORED ANSWER: C
+EXPLANATION: D. have needed
+---
+ID 83203 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: A. needs
+  A. Explanation: Every one is singular. The simple present verb therefore takes the singular form needs.
+  B. 241. The manager's instructions, rather than his explanation, _____ clear.
+  C. A. is
+  D. B. has been
+STORED ANSWER: C
+EXPLANATION: D. was
+---
+ID 83204 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: C. are
+  A. Explanation: The subject is instructions, which is plural. The phrase rather than his explanation does not change the subject.
+  B. 242. The explanation, rather than the manager's instructions, _____ clear.
+  C. A. are
+  D. B. is
+STORED ANSWER: C
+EXPLANATION: D. were
+---
+ID 83205 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: B. is
+  A. Explanation: The head subject is explanation, which is singular. The contrasting phrase does not affect the verb.
+  B. 243. More than one person _____ reported the incident.
+  C. A. have
+  D. B. are
+STORED ANSWER: C
+EXPLANATION: D. has
+---
+ID 83206 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: D. has
+  A. Explanation: More than one + singular noun normally takes a singular verb. The present perfect form is has reported.
+  B. 244. Many a politician _____ promised to improve public services.
+  C. A. has
+  D. B. have
+STORED ANSWER: C
+EXPLANATION: D. were
+---
+ID 83207 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: A. has
+  A. Explanation: The construction many a + singular noun takes a singular verb in formal English. The intended meaning may be plural, but the grammatical pattern is singular.
+  B. 245. The poet, along with two translators, _____ been invited to the ceremony.
+  C. A. have
+  D. B. are
+STORED ANSWER: C
+EXPLANATION: D. were
+---
+ID 83208 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: C. has
+  A. Explanation: The singular subject is poet. The phrase along with two translators does not make the subject plural.
+  B. 246. Neither the chairman nor the members of the board _____ prepared to comment.
+  C. A. is
+  D. B. are
+STORED ANSWER: C
+EXPLANATION: D. was
+---
+ID 83209 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: B. are
+  A. Explanation: The nearest subject is members, which is plural. Thus, the plural verb are is appropriate.
+  B. 247. Neither the members of the board nor the chairman _____ prepared to comment.
+  C. A. are
+  D. B. have been
+STORED ANSWER: C
+EXPLANATION: D. is
+---
+ID 83210 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: D. is
+  A. Explanation: The nearer subject is chairman, which is singular. The verb therefore takes the singular form is.
+  B. 248. The principal and founder of the institution _____ addressed the gathering.
+  C. A. has
+  D. B. have
+STORED ANSWER: C
+EXPLANATION: D. were
+---
+ID 83211 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: A. has
+  A. Explanation: The single article the before principal and founder suggests one person holding both positions. The singular auxiliary has is appropriate.
+  B. 249. The principal and the founder of the institution _____ addressed the gathering.
+  C. A. has
+  D. B. is
+STORED ANSWER: C
+EXPLANATION: D. was
+---
+ID 83212 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: C. have
+  A. Explanation: The repeated article the ordinarily identifies two different people. Their compound subject takes the plural auxiliary have.
+  B. 250. Not only the quality of the products but also their prices _____ important to consumers.
+  C. A. is
+  D. B. are
+STORED ANSWER: C
+EXPLANATION: D. was
+---
+ID 83213 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: B. are
+  A. Explanation: In not only...but also constructions, the verb generally agrees with the nearer subject. Here, prices is plural, so are is correct.
+  B. Section 11: Challenging Exam-Style Questions (251–275)
+  C. 251. Neither the results of the survey nor the conclusion _____ reliable.
+  D. A. are
+STORED ANSWER: B
+EXPLANATION: C. were
+---
+ID 83214 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. is
+  A. Correct Answer: D. is
+  B. Explanation: The nearer subject is conclusion, which is singular. In neither...nor constructions, the verb generally agrees with the nearer subject.
+  C. 252. Neither the conclusion nor the results of the survey _____ reliable.
+  D. A. are
+STORED ANSWER: B
+EXPLANATION: C. has been
+---
+ID 83215 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. was
+  A. Correct Answer: A. are
+  B. Explanation: The nearer subject is results, which is plural. Therefore, the plural verb are is correct.
+  C. 253. The percentage of employees who _____ satisfied with their jobs _____ increased.
+  D. A. is; have
+STORED ANSWER: B
+EXPLANATION: C. are; has
+---
+ID 83216 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. have; are
+  A. Correct Answer: C. are; has
+  B. Explanation: The relative pronoun who refers to plural employees, requiring are. The main subject is percentage, which takes has in this sentence.
+  C. 254. The cause of the delays, as well as the solutions proposed by the committee, _____ discussed at length.
+  D. A. were
+STORED ANSWER: B
+EXPLANATION: C. have been
+---
+ID 83217 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. are
+  A. Correct Answer: B. was
+  B. Explanation: The main subject is cause, which is singular. The phrase as well as the solutions proposed by the committee does not change the subject's number.
+  C. 255. The solutions proposed by the committee, as well as the cause of the delays, _____ discussed at length.
+  D. A. was
+STORED ANSWER: B
+EXPLANATION: C. is
+---
+ID 83218 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. were
+  A. Correct Answer: D. were
+  B. Explanation: The main subject is solutions, which is plural. The phrase as well as the cause of the delays is supplementary and does not affect agreement.
+  C. 256. Each of the students, along with their class representative, _____ required to attend the briefing.
+  D. A. is
+STORED ANSWER: B
+EXPLANATION: C. have been
+---
+ID 83219 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. were
+  A. Correct Answer: A. is
+  B. Explanation: Each is singular and requires is. The phrase along with their class representative does not change the subject's grammatical number.
+  C. 257. The staff _____ agreed to revise the working schedule.
+  D. A. has
+STORED ANSWER: B
+EXPLANATION: C. have
+---
+ID 83220 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. was
+  A. Correct Answer: C. have
+  B. Explanation: In British English, staff may take a plural verb when the individual members are emphasized. In American English, singular agreement is more common when the staff is treated as one unit.
+  C. 258. The staff _____ a valuable resource for the organization.
+  D. A. are
+STORED ANSWER: B
+EXPLANATION: C. have been
+---
+ID 83221 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. were
+  A. Correct Answer: B. is
+  B. Explanation: Here, staff is presented as one collective resource. The singular verb is agrees with that interpretation.
+  C. 259. The United Arab Emirates _____ an important trading partner of Bangladesh.
+  D. A. are
+STORED ANSWER: B
+EXPLANATION: C. were
+---
+ID 83222 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. is
+  A. Correct Answer: D. is
+  B. Explanation: The United Arab Emirates is treated as one country and takes a singular verb. The plural form of Emirates does not determine agreement.
+  C. 260. The wages paid to the workers _____ insufficient to cover their living expenses.
+  D. A. are
+STORED ANSWER: B
+EXPLANATION: C. has been
+---
+ID 83223 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. was
+  A. Correct Answer: A. are
+  B. Explanation: Wages is plural in this context and refers to payments made to workers. Therefore, are is correct.
+  C. 261. The sum and substance of his argument _____ that the policy should be revised.
+  D. A. are
+STORED ANSWER: B
+EXPLANATION: C. is
+---
+ID 83224 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. were
+  A. Correct Answer: C. is
+  B. Explanation: Sum and substance is a fixed expression referring to the essential point of an argument. It is treated as a single concept and takes a singular verb.
+  C. 262. Trial and error _____ often the best way to learn a practical skill.
+  D. A. are
+STORED ANSWER: B
+EXPLANATION: C. have been
+---
+ID 83225 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. were
+  A. Correct Answer: B. is
+  B. Explanation: Trial and error is a conventional expression for one method of learning through experimentation. It takes a singular verb when treated as a single process.
+  C. 263. The long and short of the matter _____ that we need more time.
+  D. A. are
+STORED ANSWER: B
+EXPLANATION: C. were
+---
+ID 83226 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. is
+  A. Correct Answer: D. is
+  B. Explanation: The long and short of the matter is a fixed expression meaning the essential point. The phrase functions as a singular subject.
+  C. 264. The singer, together with the musicians who _____ accompanying her, _____ arrived.
+  D. A. are; has
+STORED ANSWER: B
+EXPLANATION: C. are; have
+---
+ID 83227 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. is; has
+  A. Correct Answer: A. are; has
+  B. Explanation: The relative clause refers to the plural noun musicians, so it takes are. The main subject is the singular noun singer, so the main verb is has arrived.
+  C. 265. The only one of the three proposals that _____ acceptable _____ the revised version.
+  D. A. are; are
+STORED ANSWER: B
+EXPLANATION: C. is; is
+---
+ID 83228 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. are; is
+  A. Correct Answer: C. is; is
+  B. Explanation: The only one is singular, and the relative clause describes that single proposal. The main subject is also singular, so both verbs take is.
+  C. 266. One of the applicants who _____ shortlisted _____ withdrawn from the competition.
+  D. A. was; have
+STORED ANSWER: B
+EXPLANATION: C. was; has
+---
+ID 83229 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. were; have
+  A. Correct Answer: B. were; has
+  B. Explanation: The relative pronoun who refers to the plural applicants, requiring were shortlisted. The main subject is one, so the main verb is has withdrawn.
+  C. 267. A number of factors, including poor planning and inadequate funding, _____ contributed to the failure.
+  D. A. has
+STORED ANSWER: B
+EXPLANATION: C. was
+---
+ID 83230 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. have
+  A. Correct Answer: D. have
+  B. Explanation: A number of factors means several factors and takes a plural verb. The expressions beginning with including provide examples rather than controlling agreement.
+  C. 268. The number of factors contributing to the failure _____ difficult to estimate.
+  D. A. is
+STORED ANSWER: B
+EXPLANATION: C. have been
+---
+ID 83231 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. were
+  A. Correct Answer: A. is
+  B. Explanation: The number refers to one total and takes a singular verb. This contrasts with a number of factors are.
+  C. 269. Every one of the witnesses _____ a consistent account of the incident.
+  D. A. give
+STORED ANSWER: B
+EXPLANATION: C. gives
+---
+ID 83232 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. are giving
+  A. Correct Answer: C. gives
+  B. Explanation: Every one is singular. The simple present verb therefore takes the form gives.
+  C. 270. The more he reads, the more clearly he _____ the issue.
+  D. A. understand
+STORED ANSWER: B
+EXPLANATION: C. have understood
+---
+ID 83233 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. are understanding
+  A. Correct Answer: B. understands
+  B. Explanation: The subject he is third-person singular, so the simple present verb is understands. The comparative construction does not change normal subject–verb agreement.
+  C. 271. There _____ a pen, two notebooks and several files on the desk.
+  D. A. are
+STORED ANSWER: B
+EXPLANATION: C. were
+---
+ID 83234 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. is
+  A. Correct Answer: D. is
+  B. Explanation: In formal exam-style existential constructions, the verb often agrees with the first item listed when the list begins with a singular noun. Here, a pen precedes the plural items; in edited prose, rewriting as On the desk are a pen, two notebooks and several files or using a more carefully structured list can avoid awkwardness.
+  C. 272. There _____ several files, a pen and two notebooks on the desk.
+  D. A. are
+STORED ANSWER: B
+EXPLANATION: C. has been
+---
+ID 83235 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. was
+  A. Correct Answer: A. are
+  B. Explanation: The first item following there is the plural noun files, so the plural verb are is natural. For the clearest formal writing, place the subject before the verb when the list is complex.
+  C. 273. The amount of information available online _____ increased dramatically.
+  D. A. have
+STORED ANSWER: B
+EXPLANATION: C. has
+---
+ID 83236 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. were
+  A. Correct Answer: C. has
+  B. Explanation: The subject is amount, which is singular. Information is also uncountable, reinforcing the singular interpretation.
+  C. 274. Neither of the two alternatives _____ the requirements of the institution.
+  D. A. meet
+STORED ANSWER: B
+EXPLANATION: C. have met
+---
+ID 83237 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. are meeting
+  A. Correct Answer: B. meets
+  B. Explanation: Neither is conventionally singular in formal competitive-exam grammar. The singular verb meets is therefore expected.
+  C. 275. Every one of the recommendations _____ carefully before the final decision was made.
+  D. A. were considered
+STORED ANSWER: B
+EXPLANATION: C. are considered
+---
+ID 83238 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: D. was considered
+  A. Correct Answer: D. was considered
+  B. Explanation: Every one is singular, so the past passive construction uses was considered. The plural noun recommendations appears in an of-phrase.
+  C. Section 12: Final Mixed Revision Set (276–300)
+  D. 276. The principal, rather than the teachers, _____ responsible for implementing the new policy.
+STORED ANSWER: A
+EXPLANATION: B. are
+---
+ID 83239 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. have been
+  A. D. were
+  B. Correct Answer: A. is
+  C. Explanation: The main subject is principal, which is singular. The expression rather than the teachers does not change the subject's number.
+  D. 277. The teachers, rather than the principal, _____ responsible for implementing the new policy.
+STORED ANSWER: A
+EXPLANATION: B. has been
+---
+ID 83240 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. are
+  A. D. was
+  B. Correct Answer: C. are
+  C. Explanation: The subject teachers is plural, so are is correct. The contrasting phrase rather than the principal does not control the verb.
+  D. 278. Neither the evidence nor the arguments _____ sufficient to establish the claim.
+STORED ANSWER: A
+EXPLANATION: B. are
+---
+ID 83241 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. has been
+  A. D. was
+  B. Correct Answer: B. are
+  C. Explanation: The nearer subject is arguments, which is plural. In neither...nor constructions, the verb generally agrees with the nearer subject.
+  D. 279. Neither the arguments nor the evidence _____ sufficient to establish the claim.
+STORED ANSWER: A
+EXPLANATION: B. have been
+---
+ID 83242 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. were
+  A. D. is
+  B. Correct Answer: D. is
+  C. Explanation: The nearer subject is evidence, an uncountable singular noun. Therefore, the singular verb is is appropriate.
+  D. 280. The secretary and treasurer _____ submitted the annual report.
+STORED ANSWER: A
+EXPLANATION: B. is
+---
+ID 83243 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. have
+  A. D. was
+  B. Correct Answer: C. have
+  C. Explanation: In the absence of context establishing that one person holds both offices, the wording ordinarily suggests two people. The compound subject takes have.
+  D. 281. The secretary and treasurer of the association _____ submitted the annual report.
+STORED ANSWER: A
+EXPLANATION: B. has
+---
+ID 83244 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. are
+  A. D. were
+  B. Correct Answer: B. has
+  C. Explanation: With one article before the combined titles, the sentence ordinarily refers to one person holding both positions. The singular auxiliary has is appropriate.
+  D. 282. What remains of the old buildings _____ scheduled for restoration.
+STORED ANSWER: A
+EXPLANATION: B. have been
+---
+ID 83245 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. were
+  A. D. is
+  B. Correct Answer: D. is
+  C. Explanation: The clause what remains of the old buildings functions as one subject. The singular verb is is appropriate when the clause refers to what remains collectively.
+  D. 283. The remains of the old building _____ carefully preserved.
+STORED ANSWER: A
+EXPLANATION: B. is
+---
+ID 83246 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. has been
+  A. D. was
+  B. Correct Answer: A. are
+  C. Explanation: Remains meaning surviving parts or ruins is ordinarily plural. Therefore, are is correct.
+  D. 284. Every candidate and every examiner _____ expected to observe the rules of the examination.
+STORED ANSWER: A
+EXPLANATION: B. have been
+---
+ID 83247 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. is
+  A. D. were
+  B. Correct Answer: C. is
+  C. Explanation: Repeated every before singular nouns generally requires a singular verb. The sentence considers each candidate and examiner individually.
+  D. 285. Many of the people who _____ invited _____ unable to attend.
+STORED ANSWER: A
+EXPLANATION: B. were; were
+---
+ID 83248 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. was; were
+  A. D. were; was
+  B. Correct Answer: B. were; were
+  C. Explanation: The relative pronoun who refers to plural people, so the first verb is were. The main subject many of the people is also plural and takes were.
+  D. 286. The only one of the players who _____ selected _____ absent today.
+STORED ANSWER: A
+EXPLANATION: B. were; is
+---
+ID 83249 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. was; are
+  A. D. was; is
+  B. Correct Answer: D. was; is
+  C. Explanation: The relative clause identifies one player, so was selected is singular. The main subject the only one is also singular and takes is.
+  D. 287. The quality of the arguments, not their number, _____ decisive in this debate.
+STORED ANSWER: A
+EXPLANATION: B. are
+---
+ID 83250 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. have been
+  A. D. were
+  B. Correct Answer: A. is
+  C. Explanation: The head subject is quality, which is singular. The phrase not their number introduces a contrast but does not change agreement.
+  D. 288. The number of errors in these documents _____ unacceptable.
+STORED ANSWER: A
+EXPLANATION: B. have been
+---
+ID 83251 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. is
+  A. D. were
+  B. Correct Answer: C. is
+  C. Explanation: The subject is number, which is singular. The plural noun errors is part of an of-phrase.
+  D. 289. None of the five candidates _____ able to answer the final question.
+STORED ANSWER: A
+EXPLANATION: B. was
+---
+ID 83252 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. are
+  A. D. have been
+  B. Correct Answer: B. was
+  C. Explanation: In traditional formal examination grammar, none can be treated as singular when the meaning is not one. Modern English also permits plural agreement with plural countable nouns, but was is defensible here under the singular interpretation.
+  D. 290. The variety of products available in the market _____ increased considerably.
+STORED ANSWER: A
+EXPLANATION: B. are
+---
+ID 83253 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. were
+  A. D. has
+  B. Correct Answer: D. has
+  C. Explanation: The subject is variety, which is singular when referring to the range or diversity of products. Therefore, has increased is correct.
+  D. 291. A variety of products _____ available at the exhibition.
+STORED ANSWER: A
+EXPLANATION: B. is
+---
+ID 83254 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. has been
+  A. D. was
+  B. Correct Answer: A. are
+  C. Explanation: A variety of products commonly takes a plural verb when it means several different products. This contrasts with the variety of products has increased, where variety is the head noun.
+  D. 292. The manager's knowledge of banking regulations _____ impressive.
+STORED ANSWER: A
+EXPLANATION: B. have been
+---
+ID 83255 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. is
+  A. D. were
+  B. Correct Answer: C. is
+  C. Explanation: The subject is knowledge, an uncountable singular noun. The plural noun regulations occurs in a modifying phrase.
+  D. 293. The manager's knowledge and experience _____ valuable assets to the bank.
+STORED ANSWER: A
+EXPLANATION: B. are
+---
+ID 83256 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. has been
+  A. D. was
+  B. Correct Answer: B. are
+  C. Explanation: Two distinct qualities, knowledge and experience, are joined by and. They form a compound subject that takes a plural verb.
+  D. 294. Neither of the explanations that _____ been offered _____ satisfactory.
+STORED ANSWER: A
+EXPLANATION: B. have; are
+---
+ID 83257 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. has; is
+  A. D. have; is
+  B. Correct Answer: D. have; is
+  C. Explanation: The relative pronoun that refers to the plural noun explanations, so the first verb is have. The main subject is neither, which conventionally takes is in formal exam grammar.
+  D. 295. The results of the examination, together with the final merit list, _____ expected tomorrow.
+STORED ANSWER: A
+EXPLANATION: B. is
+---
+ID 83258 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. has been
+  A. D. was
+  B. Correct Answer: A. are
+  C. Explanation: The main subject is results, which is plural. The phrase together with the final merit list does not alter agreement.
+  D. 296. The final merit list, together with the results of the examination, _____ expected tomorrow.
+STORED ANSWER: A
+EXPLANATION: B. have been
+---
+ID 83259 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. is
+  A. D. were
+  B. Correct Answer: C. is
+  C. Explanation: The main subject is list, which is singular. The plural noun results appears in a supplementary phrase and does not control the verb.
+  D. 297. Not only the employees but also the supervisor _____ required to attend the meeting.
+STORED ANSWER: A
+EXPLANATION: B. is
+---
+ID 83260 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. have been
+  A. D. were
+  B. Correct Answer: B. is
+  C. Explanation: With not only...but also, the verb generally agrees with the nearer subject. Since supervisor is singular, is required is correct.
+  D. 298. Not only the supervisor but also the employees _____ required to attend the meeting.
+STORED ANSWER: A
+EXPLANATION: B. has been
+---
+ID 83261 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. was
+  A. D. are
+  B. Correct Answer: D. are
+  C. Explanation: The nearer subject is employees, which is plural. Therefore, the plural verb are is required.
+  D. 299. The fact that he has qualifications and experience _____ him suitable for the position.
+STORED ANSWER: A
+EXPLANATION: B. make
+---
+ID 83262 | subject 4959 | topic Subject-Verb_Agreement | source (none)
+Q: C. have made
+  A. D. are making
+  B. Correct Answer: A. makes
+  C. Explanation: The main subject is fact, which is singular. The clause beginning with that provides information about the fact but does not determine the main verb.
+  D. 300. Choose the grammatically correct sentence.
+STORED ANSWER: A
+EXPLANATION: B. Neither the qualifications of the applicants nor the number of vacancies are relevant to the decision.
+---
+ID 83263 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Choose the correct verb: Each of the candidates _____ required to submit an application.
+  A. A. are
+  B. B. is
+  C. C. were
+  D. D. have been
+STORED ANSWER: C
+EXPLANATION: Explanation: The subject is each, which takes a singular verb. The plural noun candidates is part of the prepositional phrase and does not determine the verb.
+---
+ID 83264 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Neither of the two proposals _____ acceptable to the committee.
+  A. A. are
+  B. B. were
+  C. C. is
+  D. D. have been
+STORED ANSWER: C
+EXPLANATION: Explanation: In formal examination grammar, neither of + plural noun generally takes a singular verb. Remember that the subject is neither, not proposals.
+---
+ID 83265 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: The quality of these products _____ improved considerably.
+  A. A. have
+  B. B. are
+  C. C. were
+  D. D. has
+STORED ANSWER: C
+EXPLANATION: Explanation: The head noun is quality, which is singular. The phrase of these products does not change the number of the subject.
+---
+ID 83266 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: One of my closest friends _____ in Dhaka.
+  A. A. lives
+  B. B. live
+  C. C. are living
+  D. D. have lived
+STORED ANSWER: C
+EXPLANATION: Explanation: One is the subject and takes a singular verb. In the simple present tense, a third-person singular subject takes a verb ending in -s or -es.
+---
+ID 83267 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: The list of selected candidates _____ on the notice board.
+  A. A. are
+  B. B. have been
+  C. C. is
+  D. D. were
+STORED ANSWER: C
+EXPLANATION: Explanation: The head noun list is singular. Do not mistakenly use a plural verb because candidates is plural.
+---
+ID 83268 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Every boy and every girl _____ given an identity card.
+  A. A. were
+  B. B. was
+  C. C. have been
+  D. D. are
+STORED ANSWER: C
+EXPLANATION: Explanation: When every precedes each member of a compound subject separately, the verb is generally singular. The intended meaning is that each individual received a card.
+---
+ID 83269 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: The teacher, along with her students, _____ attending the seminar.
+  A. A. are
+  B. B. were
+  C. C. have been
+  D. D. is
+STORED ANSWER: C
+EXPLANATION: Explanation: Expressions such as along with, together with, and as well as do not make a singular subject plural. The main subject is teacher.
+---
+ID 83270 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Bread and butter _____ my usual breakfast.
+  A. A. is
+  B. B. are
+  C. C. have been
+  D. D. were
+STORED ANSWER: C
+EXPLANATION: Explanation: When two nouns joined by and express a single combined item or concept, they can take a singular verb. Here, bread and butter is treated as one breakfast.
+---
+ID 83271 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: The poet and philosopher _____ dead.
+  A. A. are
+  B. B. have
+  C. C. is
+  D. D. were
+STORED ANSWER: C
+EXPLANATION: Explanation: The singular article the before the combined title indicates one person who was both a poet and a philosopher. If two different people were intended, the wording would normally be the poet and the philosopher are dead.
+---
+ID 83272 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: The poet and the philosopher _____ invited to the ceremony.
+  A. A. was
+  B. B. were
+  C. C. has been
+  D. D. is
+STORED ANSWER: C
+EXPLANATION: Explanation: Repeating the article the ordinarily indicates two distinct people. The compound subject is plural, so it takes were.
+---
+ID 83273 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Either Rahim or his brothers _____ responsible for the mistake.
+  A. A. is
+  B. B. was
+  C. C. has been
+  D. D. are
+STORED ANSWER: C
+EXPLANATION: Explanation: With either...or, the verb generally agrees with the nearer subject. Here, brothers is plural, so are is correct.
+---
+ID 83274 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Neither the officers nor the manager _____ willing to accept the proposal.
+  A. A. was
+  B. B. were
+  C. C. are
+  D. D. have been
+STORED ANSWER: C
+EXPLANATION: Explanation: In neither...nor constructions, the verb generally agrees with the nearer subject. The nearer subject, manager, is singular.
+---
+ID 83275 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Not only the students but also the teacher _____ present at the meeting.
+  A. A. were
+  B. B. are
+  C. C. was
+  D. D. have been
+STORED ANSWER: C
+EXPLANATION: Explanation: With not only...but also, the verb generally agrees with the subject nearest to it. Since teacher is singular, the singular verb was is appropriate.
+---
+ID 83276 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: A number of applicants _____ waiting outside the examination hall.
+  A. A. is
+  B. B. are
+  C. C. has been
+  D. D. was
+STORED ANSWER: C
+EXPLANATION: Explanation: A number of means several and takes a plural verb. Contrast this with the number of applicants is increasing, where number is singular.
+---
+ID 83277 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: The number of vacancies _____ decreased this year.
+  A. A. have
+  B. B. are
+  C. C. were
+  D. D. has
+STORED ANSWER: C
+EXPLANATION: Explanation: The number of refers to one numerical total and takes a singular verb. This is a frequently tested contrast with a number of.
+---
+ID 83278 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Mathematics _____ considered a difficult subject by many students.
+  A. A. is
+  B. B. are
+  C. C. have been
+  D. D. were
+STORED ANSWER: C
+EXPLANATION: Explanation: The name of a subject ending in -s, such as mathematics, normally takes a singular verb. The same principle applies to physics and economics when referring to academic disciplines.
+---
+ID 83279 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: The scissors _____ lying on the table.
+  A. A. is
+  B. B. was
+  C. C. are
+  D. D. has been
+STORED ANSWER: C
+EXPLANATION: Explanation: Scissors is a plural-form noun that ordinarily takes a plural verb. To refer to one item, use a pair of scissors is lying on the table.
+---
+ID 83280 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: A pair of scissors _____ missing from the drawer.
+  A. A. are
+  B. B. is
+  C. C. have been
+  D. D. were
+STORED ANSWER: C
+EXPLANATION: Explanation: The subject is pair, not scissors. Because pair is singular, it takes is.
+---
+ID 83281 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Everyone in the two departments _____ informed of the decision.
+  A. A. were
+  B. B. have been
+  C. C. are
+  D. D. was
+STORED ANSWER: C
+EXPLANATION: Explanation: Everyone is a singular indefinite pronoun and takes a singular verb. The phrase in the two departments does not affect agreement.
+---
+ID 83282 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Neither of the answers _____ correct.
+  A. A. is
+  B. B. are
+  C. C. have been
+  D. D. were
+STORED ANSWER: C
+EXPLANATION: Explanation: Neither is traditionally treated as singular in formal grammar when referring to two alternatives individually. For standard competitive-exam usage, choose is.
+---
+ID 83283 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: There _____ several reasons for his resignation.
+  A. A. is
+  B. B. was
+  C. C. are
+  D. D. has been
+STORED ANSWER: C
+EXPLANATION: Explanation: In sentences beginning with there, the verb agrees with the actual subject that follows it. Since reasons is plural, use are.
+---
+ID 83284 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: There _____ a serious problem with the computer system.
+  A. A. are
+  B. B. is
+  C. C. have been
+  D. D. were
+STORED ANSWER: C
+EXPLANATION: Explanation: The real subject is problem, which is singular. The introductory word there does not determine the verb's number.
+---
+ID 83285 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: The news _____ encouraging, despite the initial difficulties.
+  A. A. are
+  B. B. were
+  C. C. have been
+  D. D. is
+STORED ANSWER: C
+EXPLANATION: Explanation: News is grammatically singular even though it ends in -s. It therefore takes is, not are.
+---
+ID 83286 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: The police _____ investigating the incident.
+  A. A. are
+  B. B. is
+  C. C. has been
+  D. D. was
+STORED ANSWER: C
+EXPLANATION: Explanation: Police ordinarily takes a plural verb when referring to the police force or its members. Use a police officer is when referring to one individual.
+---
+ID 83287 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: The furniture in these rooms _____ quite expensive.
+  A. A. are
+  B. B. have been
+  C. C. is
+  D. D. were
+STORED ANSWER: C
+EXPLANATION: Explanation: Furniture is an uncountable noun and takes a singular verb. To count individual items, use expressions such as three pieces of furniture.
+---
+ID 83288 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Section 2: Indefinite Pronouns and Quantifiers (26–50)
+  A. 26. Somebody _____ left a wallet in the conference room.
+  B. A. have
+  C. B. has
+  D. C. are
+STORED ANSWER: D
+EXPLANATION: Correct Answer: B. has
+---
+ID 83289 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: Somebody is a singular indefinite pronoun. It takes has in the present perfect tense.
+  A. 27. Both of the applicants _____ qualified for the final interview.
+  B. A. is
+  C. B. was
+  D. C. has been
+STORED ANSWER: D
+EXPLANATION: Correct Answer: D. are
+---
+ID 83290 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: Both is plural and takes a plural verb. The phrase of the applicants identifies the individuals but does not change this rule.
+  A. 28. All the water in the tank _____ contaminated.
+  B. A. is
+  C. B. are
+  D. C. have been
+STORED ANSWER: D
+EXPLANATION: Correct Answer: A. is
+---
+ID 83291 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: All takes a singular verb when it refers to an uncountable noun such as water. With a plural countable noun, it generally takes a plural verb: All the bottles are empty.
+  A. 29. All the employees _____ required to attend the training session.
+  B. A. is
+  C. B. was
+  D. C. are
+STORED ANSWER: D
+EXPLANATION: Correct Answer: C. are
+---
+ID 83292 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: Here, all refers to the plural countable noun employees. Therefore, the plural verb are is required.
+  A. 30. Much of the work _____ already been completed.
+  B. A. have
+  C. B. has
+  D. C. are
+STORED ANSWER: D
+EXPLANATION: Correct Answer: B. has
+---
+ID 83293 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: Work is uncountable in this context, so much of the work takes a singular verb. The present perfect construction is has been completed.
+  A. 31. Many a student _____ failed to recognize this grammatical rule.
+  B. A. have
+  C. B. are
+  D. C. were
+STORED ANSWER: D
+EXPLANATION: Correct Answer: D. has
+---
+ID 83294 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: Many a + singular countable noun takes a singular verb in formal English. Although the expression suggests many individuals, its grammatical structure is singular.
+  A. 32. More than one candidate _____ complained about the revised schedule.
+  B. A. has
+  C. B. have
+  D. C. are
+STORED ANSWER: D
+EXPLANATION: Correct Answer: A. has
+---
+ID 83295 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: More than one + singular noun generally takes a singular verb. This is a common exception to the expectation that a phrase referring to multiple people must take a plural verb.
+  A. 33. Each of the machines _____ inspected before operation.
+  B. A. were
+  C. B. have been
+  D. C. was
+STORED ANSWER: D
+EXPLANATION: Correct Answer: C. was
+---
+ID 83296 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: Each is singular and requires a singular verb. The plural noun machines appears in an of-phrase and does not control agreement.
+  A. 34. Either of these two routes _____ suitable for the journey.
+  B. A. are
+  C. B. is
+  D. C. have been
+STORED ANSWER: D
+EXPLANATION: Correct Answer: B. is
+---
+ID 83297 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: Either means one or the other of two alternatives and is traditionally singular in formal examination grammar. Thus, is is the expected answer.
+  A. 35. Neither answer nor explanation _____ provided in the document.
+  B. A. were
+  C. B. have been
+  D. C. are
+STORED ANSWER: D
+EXPLANATION: Correct Answer: D. was
+---
+ID 83298 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: With neither...nor, the verb generally agrees with the nearer subject. Here, both answer and explanation are singular, so was is correct.
+  A. 36. Few of the participants _____ able to solve the final problem.
+  B. A. were
+  C. B. was
+  D. C. has been
+STORED ANSWER: D
+EXPLANATION: Correct Answer: A. were
+---
+ID 83299 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: Few refers to a small number of countable people or things and takes a plural verb. Compare little of the information was useful, where information is uncountable.
+  A. 37. Little of the information _____ relevant to the investigation.
+  B. A. are
+  C. B. were
+  D. C. is
+STORED ANSWER: D
+EXPLANATION: Correct Answer: C. is
+---
+ID 83300 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: Information is uncountable, and little of the information is therefore treated as singular. The correct verb is is.
+  A. 38. Some of the books _____ missing from the library.
+  B. A. is
+  C. B. are
+  D. C. has been
+STORED ANSWER: D
+EXPLANATION: Correct Answer: B. are
+---
+ID 83301 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: With some of, the verb agrees with the noun that follows. Since books is plural, use are.
+  A. 39. Some of the milk _____ spilled on the floor.
+  B. A. have
+  C. B. are
+  D. C. were
+STORED ANSWER: D
+EXPLANATION: Correct Answer: D. has
+---
+ID 83302 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: Milk is uncountable, so some of the milk takes a singular verb. In the present perfect tense, the correct form is has spilled.
+  A. 40. One-third of the students _____ absent today.
+  B. A. are
+  C. B. is
+  D. C. has been
+STORED ANSWER: D
+EXPLANATION: Correct Answer: A. are
+---
+ID 83303 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: With fractions and percentages, the verb usually agrees with the noun after of. Since students is plural, are is correct.
+  A. 41. One-third of the land _____ unsuitable for cultivation.
+  B. A. are
+  C. B. have been
+  D. C. is
+STORED ANSWER: D
+EXPLANATION: Correct Answer: C. is
+---
+ID 83304 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: The noun land is singular or uncountable in this context. Consequently, one-third of the land takes is.
+  A. 42. Ten thousand taka _____ sufficient for the initial expenses.
+  B. A. are
+  C. B. is
+  D. C. have been
+STORED ANSWER: D
+EXPLANATION: Correct Answer: B. is
+---
+ID 83305 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: A sum of money considered as one amount takes a singular verb. The same principle applies to periods of time and measurements treated as single units.
+  A. 43. Five years _____ a long time to wait for a promotion.
+  B. A. are
+  C. B. have been
+  D. C. were
+STORED ANSWER: D
+EXPLANATION: Correct Answer: D. is
+---
+ID 83306 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: A period of time treated as one unit takes a singular verb. If the years are considered individually, a plural construction may be appropriate in a different context.
+  A. 44. The majority of the committee members _____ in favour of the proposal.
+  B. A. are
+  C. B. is
+  D. C. has been
+STORED ANSWER: D
+EXPLANATION: Correct Answer: A. are
+---
+ID 83307 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: Majority can take a plural verb when it refers to the individual members of a group. Agreement depends on the intended meaning and the noun or pronoun being referred to.
+  A. 45. The majority of the population _____ dependent on agriculture.
+  B. A. are
+  C. B. have been
+  D. C. is
+STORED ANSWER: D
+EXPLANATION: Correct Answer: C. is
+---
+ID 83308 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: Here, population is treated as a collective whole, so the singular verb is is appropriate. Collective nouns may take plural verbs when the members are emphasized individually, especially in British English.
+  A. 46. None of the evidence _____ sufficient to prove the allegation.
+  B. A. are
+  C. B. is
+  D. C. have been
+STORED ANSWER: D
+EXPLANATION: Correct Answer: B. is
+---
+ID 83309 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: Evidence is uncountable, so none of the evidence takes a singular verb in this sentence. Although none can take a plural verb with plural countable nouns, the noun it refers to matters.
+  A. 47. None of the applicants _____ submitted the required document.
+  B. A. has
+  C. B. is
+  D. C. was
+STORED ANSWER: D
+EXPLANATION: Correct Answer: D. have
+---
+ID 83310 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: In this sentence, none refers to the plural countable noun applicants, so have is acceptable and natural. In formal usage, none has can also occur when the group is considered as not one, but the plural form is appropriate here.
+  A. 48. Every one of these proposals _____ careful consideration.
+  B. A. deserves
+  C. B. deserve
+  D. C. are deserving
+STORED ANSWER: D
+EXPLANATION: Correct Answer: A. deserves
+---
+ID 83311 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: Every one is singular, even when followed by a plural of-phrase. Therefore, the verb takes the singular form deserves.
+  A. 49. No student and no teacher _____ permitted to enter the laboratory without authorization.
+  B. A. are
+  C. B. have been
+  D. C. is
+STORED ANSWER: D
+EXPLANATION: Correct Answer: C. is
+---
+ID 83312 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: When no is repeated before each singular noun in a compound subject, the construction commonly takes a singular verb. The sentence treats each person individually as not permitted to enter.
+  A. 50. One or the other of these explanations _____ correct.
+  B. A. are
+  C. B. is
+  D. C. have been
+STORED ANSWER: D
+EXPLANATION: Correct Answer: B. is
+---
+ID 83313 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Explanation: One or the other identifies a single alternative and takes a singular verb. In competitive exams, identify the grammatical head of the expression rather than being distracted by a nearby plural noun.
+  A. Section 3: Intervening Phrases and Subject Identification (51–75)
+  B. 51. The manager, as well as the employees, _____ responsible for the delay.
+  C. A. are
+  D. B. were
+STORED ANSWER: C
+EXPLANATION: D. have been
+---
+ID 83314 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: C. is
+  A. Explanation: The main subject is manager, which is singular. The phrase as well as the employees adds information but does not make the subject plural.
+  B. 52. The books on the top shelf _____ covered with dust.
+  C. A. is
+  D. B. are
+STORED ANSWER: C
+EXPLANATION: D. was
+---
+ID 83315 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: B. are
+  A. Explanation: The subject is books, not shelf. The prepositional phrase on the top shelf does not affect the plural verb.
+  B. 53. The captain, accompanied by two sailors, _____ arrived at the port.
+  C. A. have
+  D. B. are
+STORED ANSWER: C
+EXPLANATION: D. has
+---
+ID 83316 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: D. has
+  A. Explanation: Captain is the singular subject. The phrase accompanied by two sailors is supplementary and does not determine subject–verb agreement.
+  B. 54. The cost of these imported goods _____ risen sharply.
+  C. A. has
+  D. B. have
+STORED ANSWER: C
+EXPLANATION: D. were
+---
+ID 83317 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: A. has
+  A. Explanation: The head noun cost is singular. Do not confuse it with the plural noun goods in the prepositional phrase.
+  B. 55. The results of the investigation _____ not yet been published.
+  C. A. has
+  D. B. is
+STORED ANSWER: C
+EXPLANATION: D. was
+---
+ID 83318 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: C. have
+  A. Explanation: The subject results is plural, so the auxiliary have is required. The phrase of the investigation does not change the number of the subject.
+  B. 56. The president, together with the board members, _____ attending the conference.
+  C. A. are
+  D. B. is
+STORED ANSWER: C
+EXPLANATION: D. were
+---
+ID 83319 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: B. is
+  A. Explanation: The subject is president, which is singular. Expressions such as together with do not create a compound plural subject.
+  B. 57. The advantages of this policy, rather than its disadvantages, _____ worth considering.
+  C. A. is
+  D. B. was
+STORED ANSWER: C
+EXPLANATION: D. are
+---
+ID 83320 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: D. are
+  A. Explanation: The main subject is advantages, a plural noun. The phrase rather than its disadvantages does not control the verb.
+  B. 58. A bouquet of roses _____ placed on the table.
+  C. A. was
+  D. B. were
+STORED ANSWER: C
+EXPLANATION: D. are
+---
+ID 83321 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: A. was
+  A. Explanation: The head noun bouquet is singular. The plural noun roses is part of an of-phrase.
+  B. 59. The students who _____ regularly usually perform better.
+  C. A. studies
+  D. B. studies and works
+STORED ANSWER: C
+EXPLANATION: D. has studied
+---
+ID 83322 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: C. study
+  A. Explanation: The relative pronoun who refers to the plural antecedent students. Therefore, the verb in the relative clause must be plural.
+  B. 60. The student who _____ regularly usually performs better.
+  C. A. study
+  D. B. studies
+STORED ANSWER: C
+EXPLANATION: D. are studying
+---
+ID 83323 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: B. studies
+  A. Explanation: Here, who refers to the singular antecedent student. The singular verb studies is required in the simple present tense.
+  B. 61. The cause of these accidents _____ still unknown.
+  C. A. remain
+  D. B. have remained
+STORED ANSWER: C
+EXPLANATION: D. remains
+---
+ID 83324 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: D. remains
+  A. Explanation: The singular subject is cause. The plural noun accidents appears only in the modifying phrase.
+  B. 62. The furniture, including the chairs and tables, _____ delivered yesterday.
+  C. A. was
+  D. B. were
+STORED ANSWER: C
+EXPLANATION: D. are
+---
+ID 83325 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: A. was
+  A. Explanation: Furniture is an uncountable singular noun. The phrase beginning with including does not change its grammatical number.
+  B. 63. The secretary, not the directors, _____ responsible for preparing the report.
+  C. A. are
+  D. B. were
+STORED ANSWER: C
+EXPLANATION: D. have been
+---
+ID 83326 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: C. is
+  A. Explanation: The main subject is secretary, which is singular. The expression not the directors contrasts the subjects but does not alter the grammatical agreement.
+  B. 64. The directors, not the secretary, _____ responsible for preparing the report.
+  C. A. is
+  D. B. are
+STORED ANSWER: C
+EXPLANATION: D. was
+---
+ID 83327 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: B. are
+  A. Explanation: The subject is directors, which is plural. The phrase not the secretary does not change the number of the subject.
+  B. 65. The introduction to these chapters _____ several important concepts.
+  C. A. explain
+  D. B. have explained
+STORED ANSWER: C
+EXPLANATION: D. explains
+---
+ID 83328 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: D. explains
+  A. Explanation: The head noun is introduction, not chapters. A singular subject takes explains in the simple present tense.
+  B. 66. The captain of the players _____ the final decision.
+  C. A. makes
+  D. B. make
+STORED ANSWER: C
+EXPLANATION: D. have made
+---
+ID 83329 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: A. makes
+  A. Explanation: The head noun captain is singular. The plural noun players does not control the verb because it is the object of the preposition of.
+  B. 67. The list of items that _____ to be purchased is on my desk.
+  C. A. needs
+  D. B. has needed
+STORED ANSWER: C
+EXPLANATION: D. is needing
+---
+ID 83330 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: C. need
+  A. Explanation: The relative pronoun that refers to items, which is plural. Therefore, the relative clause requires need, even though the main subject list is singular.
+  B. 68. The only one of the applicants who _____ all the requirements is eligible.
+  C. A. meet
+  D. B. meets
+STORED ANSWER: C
+EXPLANATION: D. are meeting
+---
+ID 83331 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: B. meets
+  A. Explanation: The phrase the only one identifies a singular person. The relative clause refers to that one person, so meets is the appropriate verb.
+  B. 69. The principal, along with the teachers, _____ attending the ceremony.
+  C. A. were
+  D. B. have been
+STORED ANSWER: C
+EXPLANATION: D. is
+---
+ID 83332 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: D. is
+  A. Explanation: The main subject principal is singular. Along with the teachers is an additional phrase, not a second subject joined by and.
+  B. 70. The details of the agreement between the two companies _____ confidential.
+  C. A. are
+  D. B. is
+STORED ANSWER: C
+EXPLANATION: D. was
+---
+ID 83333 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: A. are
+  A. Explanation: The head noun details is plural. The longer modifying phrases do not affect the verb.
+  B. 71. The extent of the damages caused by the storm _____ difficult to determine.
+  C. A. are
+  D. B. have been
+STORED ANSWER: C
+EXPLANATION: D. were
+---
+ID 83334 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: C. is
+  A. Explanation: The subject is extent, which is singular. Even though damages is plural, it appears within a modifying phrase.
+  B. 72. The quality, not the quantity of the products, _____ what matters most.
+  C. A. are
+  D. B. is
+STORED ANSWER: C
+EXPLANATION: D. were
+---
+ID 83335 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: B. is
+  A. Explanation: The principal subject is quality, which is singular. The contrastive phrase not the quantity of the products does not require a plural verb.
+  B. 73. The owner of these properties _____ abroad for most of the year.
+  C. A. live
+  D. B. are living
+STORED ANSWER: C
+EXPLANATION: D. lives
+---
+ID 83336 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: D. lives
+  A. Explanation: The subject is owner, not properties. The singular subject takes lives in the simple present tense.
+  B. 74. The consequences of ignoring these warnings _____ serious.
+  C. A. are
+  D. B. is
+STORED ANSWER: C
+EXPLANATION: D. was
+---
+ID 83337 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: A. are
+  A. Explanation: Consequences is the plural head noun. Therefore, the correct verb is are.
+  B. 75. The main reason for his repeated absences _____ his poor health.
+  C. A. are
+  D. B. have been
+STORED ANSWER: C
+EXPLANATION: D. were
+---
+ID 83338 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: Correct Answer: C. is
+  A. Explanation: The subject reason is singular. The phrase for his repeated absences explains the reason but does not determine the verb.
+  B. Section 4: Compound Subjects and Coordinating Constructions (76–100)
+  C. 76. Honesty and integrity _____ essential qualities of a good officer.
+  D. A. is
+STORED ANSWER: B
+EXPLANATION: C. has been
+---
+ID 83339 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: D. was
+  A. Correct Answer: B. are
+  B. Explanation: Two distinct qualities joined by and form a plural subject. Thus, the plural verb are is correct.
+  C. 77. Slow and steady _____ the race.
+  D. A. win
+STORED ANSWER: B
+EXPLANATION: C. are winning
+---
+ID 83340 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: D. wins
+  A. Correct Answer: D. wins
+  B. Explanation: In the proverb Slow and steady wins the race, the two adjectives collectively describe one method or approach. The expression is treated as singular.
+  C. 78. The rise and fall of the empire _____ a fascinating historical subject.
+  D. A. is
+STORED ANSWER: B
+EXPLANATION: C. have been
+---
+ID 83341 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: D. were
+  A. Correct Answer: A. is
+  B. Explanation: When two nouns joined by and express one closely connected process or concept, a singular verb may be used. Here, rise and fall describes one historical cycle.
+  C. 79. Rice and curry _____ served at the cafeteria every day.
+  D. A. is
+STORED ANSWER: B
+EXPLANATION: C. are
+---
+ID 83342 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: D. was
+  A. Correct Answer: C. are
+  B. Explanation: In this sentence, rice and curry are presented as two separate food items served at the cafeteria. Therefore, the plural verb are is appropriate.
+  C. 80. The owner and manager of the shop _____ absent today.
+  D. A. are
+STORED ANSWER: B
+EXPLANATION: C. have been
+---
+ID 83343 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: D. were
+  A. Correct Answer: B. is
+  B. Explanation: A single article before owner and manager normally indicates one person holding both roles. If two different people were meant, the sentence would ordinarily use the owner and the manager are absent.
+  C. 81. The owner and the manager of the shop _____ absent today.
+  D. A. is
+STORED ANSWER: B
+EXPLANATION: C. was
+---
+ID 83344 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: D. are
+  A. Correct Answer: D. are
+  B. Explanation: The repeated article the indicates two distinct people. The compound subject is plural, so are is correct.
+  C. 82. Neither the manager nor the employees _____ available to answer the questions.
+  D. A. are
+STORED ANSWER: B
+EXPLANATION: C. has been
+---
+ID 83345 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: D. was
+  A. Correct Answer: A. are
+  B. Explanation: With neither...nor, the verb generally agrees with the nearer subject. Here, employees is plural.
+  C. 83. Either the employees or the manager _____ responsible for locking the office.
+  D. A. are
+STORED ANSWER: B
+EXPLANATION: C. is
+---
+ID 83346 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: D. were
+  A. Correct Answer: C. is
+  B. Explanation: The nearer subject is manager, which is singular. Therefore, the verb should also be singular.
+  C. 84. Not only the chairman but also the directors _____ agreed to the proposal.
+  D. A. has
+STORED ANSWER: B
+EXPLANATION: C. is
+---
+ID 83347 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: D. was
+  A. Correct Answer: B. have
+  B. Explanation: In not only...but also constructions, the verb generally agrees with the nearer subject. Since directors is plural, use have.
+  C. 85. Either the teachers or the headmaster _____ attending the meeting.
+  D. A. are
+STORED ANSWER: B
+EXPLANATION: C. were
+---
+ID 83348 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: D. is
+  A. Correct Answer: D. is
+  B. Explanation: The nearer subject, headmaster, is singular. The singular auxiliary is is therefore required.
+  C. 86. Both the principal and the vice-principal _____ approved the revised timetable.
+  D. A. have
+STORED ANSWER: B
+EXPLANATION: C. is
+---
+ID 83349 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: D. was
+  A. Correct Answer: A. have
+  B. Explanation: Both...and normally joins two subjects and takes a plural verb. Both officials are included in the subject.
+  C. 87. The singer, and not the musicians, _____ receiving the award.
+  D. A. are
+STORED ANSWER: B
+EXPLANATION: C. is
+---
+ID 83350 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: D. have been
+  A. Correct Answer: C. is
+  B. Explanation: The true subject is singer, which is singular. The phrase and not the musicians is contrastive and does not create an ordinary compound subject.
+  C. 88. The singer and the musicians _____ receiving the award.
+  D. A. is
+STORED ANSWER: B
+EXPLANATION: C. has been
+---
+ID 83351 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: D. was
+  A. Correct Answer: B. are
+  B. Explanation: Here, and joins a singer and multiple musicians as distinct participants. The compound subject is plural.
+  C. 89. Every teacher and every student _____ expected to follow the rules.
+  D. A. are
+STORED ANSWER: B
+EXPLANATION: C. were
+---
+ID 83352 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: D. is
+  A. Correct Answer: D. is
+  B. Explanation: Repeated every before singular nouns generally requires a singular verb. Each person is considered separately.
+  C. 90. Each boy and girl _____ a separate registration number.
+  D. A. has
+STORED ANSWER: B
+EXPLANATION: C. are having
+---
+ID 83353 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: D. were having
+  A. Correct Answer: A. has
+  B. Explanation: The distributive determiner each makes the subject singular in meaning and agreement. The verb has is therefore correct.
+  C. 91. The doctor and the nurse _____ examined the patient.
+  D. A. has
+STORED ANSWER: B
+EXPLANATION: C. have
+---
+ID 83354 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: D. was
+  A. Correct Answer: C. have
+  B. Explanation: The doctor and nurse are two distinct people joined by and. A plural auxiliary is required in the present perfect tense.
+  C. 92. The long hours and heavy workload _____ him exhausted.
+  D. A. makes
+STORED ANSWER: B
+EXPLANATION: C. has made
+---
+ID 83355 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: D. is making
+  A. Correct Answer: B. make
+  B. Explanation: The compound subject contains two distinct factors: long hours and heavy workload. Together they take the plural verb make.
+  C. 93. A black and white cat _____ sleeping under the table.
+  D. A. are
+STORED ANSWER: B
+EXPLANATION: C. were
+---
+ID 83356 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: D. is
+  A. Correct Answer: D. is
+  B. Explanation: The sentence describes one cat with a black-and-white coat. Because the subject is singular, is is correct.
+  C. 94. A black cat and a white cat _____ sleeping under the table.
+  D. A. are
+STORED ANSWER: B
+EXPLANATION: C. has been
+---
+ID 83357 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: D. was
+  A. Correct Answer: A. are
+  B. Explanation: The repeated article a indicates two cats. The plural subject takes are.
+  C. 95. The poet as well as his friends _____ invited to the event.
+  D. A. were
+STORED ANSWER: B
+EXPLANATION: C. was
+---
+ID 83358 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: D. are
+  A. Correct Answer: C. was
+  B. Explanation: The main subject is poet, which is singular. As well as his friends does not change the subject into a plural one.
+  C. 96. The poet and his friends _____ invited to the event.
+  D. A. was
+STORED ANSWER: B
+EXPLANATION: C. has been
+---
+ID 83359 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: D. is
+  A. Correct Answer: B. were
+  B. Explanation: Unlike as well as, the conjunction and normally creates a compound plural subject. Thus, were is correct.
+  C. 97. Neither the evidence nor the witness statements _____ convincing.
+  D. A. is
+STORED ANSWER: B
+EXPLANATION: C. has been
+---
+ID 83360 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: D. are
+  A. Correct Answer: D. are
+  B. Explanation: With neither...nor, agreement generally follows the nearer subject. Witness statements is plural, so are is appropriate.
+  C. 98. Neither the witness statements nor the evidence _____ convincing.
+  D. A. is
+STORED ANSWER: B
+EXPLANATION: C. have been
+---
+ID 83361 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: D. were
+  A. Correct Answer: A. is
+  B. Explanation: The nearer subject is evidence, an uncountable singular noun. Therefore, the singular verb is is required.
+  C. 99. The managing director, not the shareholders, _____ the final decision.
+  D. A. make
+STORED ANSWER: B
+EXPLANATION: C. makes
+---
+ID 83362 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: D. are making
+  A. Correct Answer: C. makes
+  B. Explanation: The subject is managing director, which is singular. The phrase not the shareholders does not control the verb.
+  C. 100. The shareholders, not the managing director, _____ the final decision.
+  D. A. makes
+STORED ANSWER: B
+EXPLANATION: C. has made
+---
+ID 83363 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: D. is making
+  A. Correct Answer: B. make
+  B. Explanation: The subject is shareholders, a plural noun. Consequently, the simple present verb must be make.
+  C. Section 5: Collective Nouns and Special Nouns (101–125)
+  D. 101. The committee _____ divided in their opinions on the matter.
+STORED ANSWER: A
+EXPLANATION: B. has
+---
+ID 83364 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: C. are
+  A. D. was
+  B. Correct Answer: C. are
+  C. Explanation: In British English, a collective noun may take a plural verb when its members are considered individually. The reference to differing opinions emphasizes the committee members rather than the group as a single unit.
+  D. 102. The committee _____ reached its final decision.
+STORED ANSWER: A
+EXPLANATION: B. has
+---
+ID 83365 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: C. are
+  A. D. were
+  B. Correct Answer: B. has
+  C. Explanation: The committee is treated as a single decision-making body. A singular collective noun takes a singular verb when the group acts as one unit.
+  D. 103. The jury _____ unable to reach a unanimous verdict.
+STORED ANSWER: A
+EXPLANATION: B. have
+---
+ID 83366 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: C. were
+  A. D. was
+  B. Correct Answer: D. was
+  C. Explanation: The jury is treated as one body in this sentence. In formal American English, collective nouns usually take singular verbs when acting as a unit.
+  D. 104. The jury _____ arguing among themselves about the evidence.
+STORED ANSWER: A
+EXPLANATION: B. is
+---
+ID 83367 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: C. has
+  A. D. was
+  B. Correct Answer: A. are
+  C. Explanation: In British English, jury may take a plural verb when its members are acting separately. The phrase among themselves supports this interpretation.
+  D. 105. The cattle _____ grazing in the field.
+STORED ANSWER: A
+EXPLANATION: B. has been
+---
+ID 83368 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: C. are
+  A. D. was
+  B. Correct Answer: C. are
+  C. Explanation: Cattle is a plural noun and takes a plural verb. The singular form a head of cattle can be used when referring to one animal.
+  D. 106. The audience _____ applauding enthusiastically after the performance.
+STORED ANSWER: A
+EXPLANATION: B. are
+---
+ID 83369 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: C. has
+  A. D. was
+  B. Correct Answer: B. are
+  C. Explanation: In British English, a collective noun can take a plural verb when the members are viewed individually. This sentence emphasizes the actions of the audience members.
+  D. 107. The audience _____ enjoying the performance as a whole.
+STORED ANSWER: A
+EXPLANATION: B. have been
+---
+ID 83370 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: C. were
+  A. D. is
+  B. Correct Answer: D. is
+  C. Explanation: The audience is treated as one collective unit. This meaning supports the singular verb is.
+  D. 108. The clergy _____ responsible for maintaining the institution's traditions.
+STORED ANSWER: A
+EXPLANATION: B. is
+---
+ID 83371 | subject 602 | topic Subject-Verb_Agreement | source (none)
+Q: C. has been
+  A. D. was
+  B. Correct Answer: A. are
+  C. Explanation: Clergy refers collectively to members of the religious profession and generally takes a plural verb. It is not normally used as a singular countable noun.
+  D. 109. The United States _____ a major economic power.
+STORED ANSWER: A
+EXPLANATION: B. have been
+---

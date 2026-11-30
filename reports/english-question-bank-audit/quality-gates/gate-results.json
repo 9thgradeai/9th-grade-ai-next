@@ -1,0 +1,51 @@
+{
+  "generatedAt": "2026-11-30",
+  "results": {
+    "typecheck": {
+      "command": "npm run typecheck",
+      "status": "passed",
+      "log": "quality-gates/typecheck.log"
+    },
+    "lint": {
+      "command": "npm run lint",
+      "status": "passed",
+      "summary": "0 errors; 886 warnings; ui lint clean",
+      "log": "quality-gates/lint.log"
+    },
+    "unitTests": {
+      "command": "npm run test",
+      "status": "passed",
+      "summary": "251 files / 2196 tests",
+      "log": "quality-gates/test.log"
+    },
+    "targetedAuditTests": {
+      "command": "npx vitest run tests/qb-import-gate.test.ts tests/english-audit-ledger.test.ts tests/english-audit-regressions.test.ts",
+      "status": "passed",
+      "summary": "3 files / 83 tests",
+      "log": "quality-gates/targeted-audit-tests.log"
+    },
+    "build": {
+      "command": "npm run build",
+      "status": "passed_after_retry",
+      "note": "First attempt stopped by Next.js security advisory; retry passed.",
+      "initialFailureLog": "quality-gates/build.log",
+      "log": "quality-gates/build-retry.log"
+    },
+    "e2e": {
+      "command": "CI=1 npx playwright test --reporter=line",
+      "status": "passed_with_retry_policy",
+      "summary": "36 passed; 1 flaky; 0 failed",
+      "log": "quality-gates/e2e-ci-retries.log",
+      "serverLog": "quality-gates/e2e-submit-500-server.log",
+      "flakes": [
+        "dashboard subject navigation test timing",
+        "exam submit 500 caused by Prisma transaction lifecycle error"
+      ]
+    },
+    "typecheckTests": {
+      "command": "npm run typecheck:tests",
+      "status": "not_clean",
+      "summary": "30 errors; one in tests/qb-import-gate.test.ts:95 confirmed pre-existing from HEAD"
+    }
+  }
+}

@@ -99,6 +99,7 @@ export async function hybridRetrieval(opts: RetrievalQuery): Promise<RetrievalRe
       const filtered = await prisma.question.findMany({
         where: {
           id: { in: ids },
+          active: true,
           ...(subjectId ? { subjectId } : {}),
           ...(topicId ? { topicId } : {}),
         },

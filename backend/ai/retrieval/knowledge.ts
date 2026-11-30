@@ -44,7 +44,7 @@ export async function retrieveQuestionBank(params: {
     return { block: "", count: 0, sources: [] };
   }
 
-  const where: Record<string, unknown> = {};
+  const where: Record<string, unknown> = { active: true };
   if (params.topicId) where.topicId = params.topicId;
   else if (params.subjectId) where.subjectId = params.subjectId;
 

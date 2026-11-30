@@ -1,0 +1,450 @@
+ID 104746 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Fill in the blank : ‘She went to New Market ––’
+  A. on foot
+  B. on feet
+  C. by foot
+  D. by walking
+STORED ANSWER: on foot
+EXPLANATION: পায়ে হেঁটে কোথাও যাওয়া বুঝাতে on foot ব্যবহৃত হয়।
+---
+ID 104747 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Fill in the gap: Birds fly ____ in the sky.
+  A. random
+  B. at large
+  C. at a stitch
+  D. are long
+STORED ANSWER: at large
+EXPLANATION: মুক্তভাবে আকাশে উড়া বোঝানোয় at large (স্বাধীন বা মুক্তভাবে) ব্যবহৃত হবে।
+---
+ID 104748 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Who is the poet of the poem ‘Ozymandias’?
+  A. P. B. Shelley
+  B. William Wordsworth
+  C. S. T. Coleridge
+  D. John Keats
+STORED ANSWER: P. B. Shelley
+EXPLANATION: Poet of Wind নামে বিখ্যাত রোমান্টিক যুগের কবি P. B. Shelley রচিত কবিতা ‘Ozymandias’. এটি একটি সনেট জাতীয় কবিতা।
+---
+ID 104749 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The most famous romantic poet of English Literature is-
+  A. John Dryden
+  B. Alexander Pope
+  C. William Wordsworth
+  D. T. S. Eliot
+STORED ANSWER: William Wordsworth
+EXPLANATION: ১৭৯৮ সালে William Wordsworth এবং S.T. Coleridge রচিত Lyrical Ballads প্রকাশিত হবার সাথে সাথেই ইংরেজি সাহিত্যের Romantic Period শুরু হয়। অপশনের বাকি কেউই রোমান্টিক যুগের সাহিত্যিক নন।
+---
+ID 104750 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Identify the correct synonym for the word ‘magnanimous’.
+  A. unkind
+  B. generous
+  C. revengeful
+  D. friendly
+STORED ANSWER: generous
+EXPLANATION: ‘Magnanimous’ এর অর্থ উদার, মহানুভব, মহৎ এর সমার্থক শব্দ generous (উদার)। অন্যদিকে unkind - নির্দয়, revengeful - প্রতিশোধপরায়ণ, friendly- বন্ধুত্বপূর্ণ। এই শব্দগুলো ‘magnanimous’ এর সমার্থক নয়।
+---
+ID 104751 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the right form of verb: It is high time we (act) on the matter.
+  A. are acting
+  B. acted
+  C. have acted
+  D. could act
+STORED ANSWER: acted
+EXPLANATION: It is high time যুক্ত বাক্যের পরে Subject থাকলে Verb past indefinite হয়। যেমন: It is high time we acted on the matter. উল্লেখ্য, It is high time এর পরে Subject না থাকলে infinitive (to + $verb_{1}$) হবে। তখন It is high time to act on the matter হত।
+---
+ID 104752 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: ___ was both a poet and a painter.
+  A. John Keats
+  B. Spenser
+  C. William Blake
+  D. John Donne
+STORED ANSWER: William Blake
+EXPLANATION: William Blake (1757-1827) ছিলেন একজন বহুপ্রতিভাবান শিল্পী। ‘Songs of Innocence and of Experience’ এর মত উৎকৃষ্ট কাব্য লেখার পাশাপাশি তিনি চিত্রকর্ম ও খোদাইশিল্পেও দক্ষতা দেখিয়েছেন।
+---
+ID 104753 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Identify the correct sentence:
+  A. The girl burst out tears.
+  B. The girl burst into tears.
+  C. The girl burst with tears.
+  D. The girl bursted out tears.
+STORED ANSWER: The girl burst into tears.
+EXPLANATION: Burst এর সাথে appropriate preposition হিসেবে into বসে। তাই সঠিক বাক্য হবে The girl burst into tears.
+---
+ID 104754 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The phrase ‘sine die’ means-
+  A. half-heartedly
+  B. doubtfully
+  C. fixed
+  D. uncertain
+STORED ANSWER: uncertain
+EXPLANATION: The phrase ‘sine die’ means- indefinitely/ uncertain (অনিশ্চিত ভাবে)।
+---
+ID 104755 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: What kind of play is ‘Julius Ceasar’?
+  A. romantic
+  B. anti-romantic
+  C. comedy
+  D. historical
+STORED ANSWER: historical
+EXPLANATION: William Shakespeare রচিত একটি বিখ্যাত Tragedy হলো ‘Julius Caesar’। এই Tragedy এর কাহিনি ইতিহাস থেকে নেওয়া হয়েছে বলে এটিকে Historical Play ও বলা হয়। এই নাটকের ‘Julius Caesar’ ছিল রোমান সম্রাট যিনি আজ থেকে প্রায় ২০০০ হাজার বছর পূর্বে ৪৬ খ্রিস্টপূর্বাব্দে রোমের সম্রাট হয়েছিলেন।
+---
+ID 104756 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Do you have any money ___ you? Fill in the blank with appropriate preposition:
+  A. to
+  B. over
+  C. in
+  D. on
+STORED ANSWER: on
+EXPLANATION: কোন ব্যক্তির কাছে টাকা আছে বোঝাতে preposition হিসেবে on হয়।
+---
+ID 104787 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Identify the correct passive form: ‘Do not close the door.’
+  A. Let not the door close.
+  B. Let not the door be closed.
+  C. Let not the door close.
+  D. Let not door closed.
+STORED ANSWER: Let not the door be closed.
+EXPLANATION: Imperative sentence এ passive করতে Do not এর পরিবর্তে Let not + sub + be + v3. সুতরাং সঠিক উত্তর হবে Let not the door be closed.
+---
+ID 104795 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: She insisted on ––– leaving the house.
+  A. he
+  B. him
+  C. himself
+  D. his
+STORED ANSWER: his
+EXPLANATION: Insist on এর পর সর্বদা Possessive form ব্যবহৃত হয়। সুতরাং সঠিক উত্তর She insisted on his leaving the house.
+---
+ID 104796 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The phrase “Achilles’ heel” means––
+  A. a strong point
+  B. a strong solution
+  C. a weak point
+  D. a permanent solution
+STORED ANSWER: a weak point
+EXPLANATION: Achilles heel একটি idioms and Phrase এর অর্থ -weak point.
+---
+ID 104797 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: He does not adhere ––– any principle.
+  A. by
+  B. in
+  C. at
+  D. to
+STORED ANSWER: to
+EXPLANATION: Adhere to (sth)- লেগে থাকা, অটল থাকা।
+---
+ID 104798 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Millennium is a period of–––
+  A. 100 year
+  B. 1000 year
+  C. 1 million year
+  D. 1 million year
+STORED ANSWER: 1000 year
+EXPLANATION: Millennium: a period of 1,000 years.
+---
+ID 104799 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Identify the passive form of the following sentence : Who has broken this jug?
+  A. By whom has this jug been broken?
+  B. By whom has this jug broken?
+  C. By whom this jug has been broken?
+  D. Whom has this gug been broken?
+STORED ANSWER: By whom has this jug been broken?
+EXPLANATION: Who যুক্ত Interrogative Sentence কে passive করার নিয়ম-By whom + auxiliary verb + Subject + v3 + ? সুতরাং, সঠিক উত্তর- By whom has this jug been broken?
+---
+ID 104800 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Who is not a Victorian poet?
+  A. Alfred Tennyson
+  B. Robert Browning
+  C. William Wordsworth
+  D. Matthew Arnold
+STORED ANSWER: William Wordsworth
+EXPLANATION: William Wordsworth রোমান্টিক যুগের কবি। তার Perfect to Lyrical Ballads (1798) প্রকাশের পর থেকে রোমান্টিক যুগ শুরু হয়।
+---
+ID 104801 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Which of the following novels was written by George Orwell?
+  A. 1984
+  B. Brave New World
+  C. A clockwork Orange
+  D. For Whom the Bell Tolls
+STORED ANSWER: 1984
+EXPLANATION: George Orwell এর বিখ্যাত উপন্যাস ‘1984’ এতে স্বৈরতন্ত্রের অধীনে মুক্তচিন্তার দুঃসহ জীবন আলোচিত হয়েছে। Brave New World - Aldous Huxley A clockwork orange- Anthony Burgess For Whom the Bell Tolls- Ernest Hemingway
+---
+ID 104802 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Identify the correct sentence:
+  A. She speaks English like English
+  B. She speaks the English like English
+  C. She speaks the English like the English
+  D. She speaks English like the English
+STORED ANSWER: She speaks English like the English
+EXPLANATION: ভাষার পূর্বে article বসে না, কিন্তু জাতির পূর্বে article the বসে। সঠিক উত্তর- She speaks English like the English.
+---
+ID 104803 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: When one makes a promise, one must not go ––– on it.
+  A. forward
+  B. back
+  C. by
+  D. around
+STORED ANSWER: back
+EXPLANATION: Go back on একটি group verb. এর অর্থ প্রত্যাহার করা।
+---
+ID 104804 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: I can’t put up with him any more. Here “put up with” means:
+  A. To protect
+  B. To terminate
+  C. To tolerate
+  D. To prevent
+STORED ANSWER: To tolerate
+EXPLANATION: Put up with- tolerate or endure something.
+---
+ID 104805 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The poem “To his Coy Mistress” Was written by:
+  A. Andrew Marvell
+  B. John Donne
+  C. George Herbert
+  D. Henry Vaughan
+STORED ANSWER: Andrew Marvell
+EXPLANATION: To his coy Mistress- Andrew Marvell. মেটাফিজিক্যাল ধারার এ কবি তার বিখ্যাত কবিতার ‘Coy Mistress’ অর্থে সম্ভবত কাব্য রচনার ক্রিয়াকেই বুঝিয়েছেন।
+---
+ID 104806 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The synonyms of ‘altitude’ is–––
+  A. height
+  B. width
+  C. length
+  D. depth
+STORED ANSWER: height
+EXPLANATION: Altitude- এর অর্থ উচ্চতা. Height এর অর্থও উচ্চতা।
+---
+ID 104807 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The character, Elizabeth Bennett, appears in the novel––
+  A. Pride and Prejudice
+  B. Tess of the D’llrberville
+  C. Wuthering Heights
+  D. Jane Eyre
+STORED ANSWER: Pride and Prejudice
+EXPLANATION: Jane Austen ইংরেজি সাহিত্যের প্রথম নারী নক্ষত্র যিনি পুরুষ প্রধান সাহিত্য সমাজকে স্বীয় ব্যক্তিত্বে নিয়ন্ত্রণ করেছিলেন। তার বিদ্রোহী মন্ত্রে উজ্জীবিত তার উপন্যাসের নারী চরিত্র Elizabeth Bennett. Pride and Prejudice উপন্যাসের কেন্দ্রীয় চরিত্র Elizabeth যার বিয়ে করা অথবা না করার সিদ্ধান্তহীনতা ঘিরে উপন্যাসটি আবর্তিত।
+---
+ID 104808 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: This could have worked if I ____ been more far- sighted.
+  A. have
+  B. had
+  C. might
+  D. would
+STORED ANSWER: had
+EXPLANATION: Could have সর্বদাই ব্যবহৃত হয় If + sub + had + past participle এই form এ। এখানে If phrase দ্বারা হতে পারত এমন ঘটনা বুঝায়।
+---
+ID 104809 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: What may be considered courteous in one culture may be -arrogant in another. Here the underlined word “arrogant” means–––
+  A. rude
+  B. gracious
+  C. coarse
+  D. pretentious
+STORED ANSWER: rude
+EXPLANATION: arrogant অর্থ অহংকারী- অহংকারী উদ্ধত। এর Synonym হলো rude.
+---
+ID 104810 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Don Juan was composed by–––
+  A. W B Yeats
+  B. E.B. Browning
+  C. George Gordon Byron
+  D. Alexander Pope
+STORED ANSWER: George Gordon Byron
+EXPLANATION: Lord Byron এর সবচেয়ে বিখ্যাত কবিতার নাম ‘Don Juan’ এডভেঞ্জার ও ফ্যান্টাসি দিয়ে পরিপূর্ণ এ কবিতার Don Juan এর জীবন ও ভাবনা উঠে এসেছে।
+---
+ID 104811 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Identify the imperative sentence:
+  A. Shut up!
+  B. Shahin is playing football.
+  C. I shall cook dinner now.
+  D. What is your name?
+STORED ANSWER: Shut up!
+EXPLANATION: যে বাক্যের সাহায্যে আদেশ, অনুরোধ, নির্দেশনা, নিষেধ কিংবা উপদেশ প্রকাশ করা হয় তাকে Imperative Sentence বলে। এখানে নিষেধ অর্থে Shut up! বাক্যটি Imperative.
+---
+ID 104812 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: “Black Death” is the name of a ––
+  A. fever
+  B. black fever
+  C. plague pandemic
+  D. death of black people
+STORED ANSWER: plague pandemic
+EXPLANATION: Black Death [1346-1351] বলতে একটি Bubonic Plague -কে বোঝানো হয়। এই মহামৃত্যুর পর্বে ইউরোপে প্রায় ২০ কোটি মানুষ মারা যায়।
+---
+ID 104813 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: ‘Ulysses is a poem written by––
+  A. Robert Browning
+  B. Wordsworth
+  C. S.T. Coleridge
+  D. Alfred Tennyson
+STORED ANSWER: Alfred Tennyson
+EXPLANATION: Ulysses কবিতাটি লিখেছেন -Alfred Tennyson Ulysses উপন্যাস লিখেছেন -James Joyce
+---
+ID 104814 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Who wrote the poem ‘Ozymandias’?
+  A. Thomas Hardy
+  B. Robert Frost
+  C. P.B Shelley
+  D. Edmund Spenser
+STORED ANSWER: P.B Shelley
+EXPLANATION: Ozymandias কবিতাটি লিখেছেন P.B Shelley এর বিখ্যাত পঙ্‌ক্তিদ্বয় My name is Ozymandias, King of Kings; Look on my Works, ye Mighty, and despair!
+---
+ID 104815 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Clym Yeobringht is the protagonist of the novel––
+  A. David Copperfield
+  B. Adam Bede
+  C. A passage of India
+  D. The Return of the Native
+STORED ANSWER: The Return of the Native
+EXPLANATION: Clym Yeobright চরিত্রটি Thomas Hardy’ র Return of the Native উপন্যাসে এসেছে। এই উপন্যাসের মূল চরিত্র Egdon Heath- গ্রাম। Yeobright এর হিথে ফিরে আসাই ইঙ্গিত হয়ে এসেছে উপন্যাস জুড়ে।
+---
+ID 104816 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The train is running ––– forty miles an hour.
+  A. on
+  B. to
+  C. at
+  D. for
+STORED ANSWER: at
+EXPLANATION: speed (গতি) বুঝাতে run এর পর at হয়।
+---
+ID 104817 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: He divided the money ––– the two children.
+  A. between
+  B. over
+  C. among
+  D. in between
+STORED ANSWER: between
+EXPLANATION: দুই জনের মধ্যে ভাগ করা বুঝাতে Between ব্যবহৃত হয়।
+---
+ID 104818 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: No one can ––– that he is clever.
+  A. defy
+  B. deny
+  C. admire
+  D. denounce
+STORED ANSWER: deny
+EXPLANATION: deny- অস্বীকার করা। অর্থ অনুসারে এখানে deny হবে।
+---
+ID 104819 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the right form of verb: The boy (to lie) on the floor yesterday.
+  A. lies
+  B. lied
+  C. lay
+  D. layed
+STORED ANSWER: lay
+EXPLANATION: lie – শুয়ে থাকা। এর past form lay এবং past participle form laid। বাক্যের শেষে Yesterday আছে তাই past হিসেবে lay হবে।
+---
+ID 104820 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: She played on the flute. Passive form is –––
+  A. The flute was played by ger.
+  B. The flute was played on by her.
+  C. The flute was played to her.
+  D. The flute was being played by her.
+STORED ANSWER: The flute was played on by her.
+EXPLANATION: passive voice এর ক্ষেত্রে active voice এর object, subject হবে, active voice এর tense এবং object অনুসারে auxiliary verb বসে। মূল Verb এর past participle হয় এবং তারপর by বসে। সুতরাং সঠিক উত্তর- The Flute was played on by her
+---
+ID 104821 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Antonym for Adieu–––
+  A. Farewell
+  B. Good bye
+  C. Hello
+  D. Valediction
+STORED ANSWER: Hello
+EXPLANATION: Adieu অর্থ বিদায়। Good bye, farewell এবং Valediction এর Synonym. Antonym হবে Hello.
+---
+ID 104822 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: ‘Walk fast lest you should miss the train’. This is a––
+  A. Simple sentence
+  B. Compound sentence
+  C. Complex sentence
+  D. Interrogative sentence
+STORED ANSWER: Compound sentence
+EXPLANATION: Compound Sentence একের অধিক Principal clause থাকে যাদেরকে co-ordinate clause বলা হয়। অর্থাৎ Compound sentence এ দুই বা ততোধিক Principal clause বা co-ordinate clause থাকে। Compound Sentence এ সাধারণত lest, and, or, but, yet, so, therefore, otherwise, else, both……. And, either……… or, neither……. Nor, not only…… but also ইত্যাদি co-ordinating conjunction দুইটি Principle clause যুক্ত থাকে।
+---
+ID 104823 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: A number of singers in a church is called––
+  A. Choir
+  B. Cast
+  C. Claque
+  D. Clump
+STORED ANSWER: Choir
+EXPLANATION: A group of singers who perform together is called a choir or chorus.
+---
+ID 104824 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Put the right word in the blank. “He reached the ––– of his literary carrer.”
+  A. abattoir
+  B. acme
+  C. admonish
+  D. abdicate
+STORED ANSWER: acme
+EXPLANATION: acme অর্থ শীর্ষ, চূড়া, কোনো অবস্থানের শীর্ষ বা সর্বোচ্চ অবস্থা বোঝায়। Abdicated অর্থ পদ বা সিংহাসন ত্যাগ করা।Admonish অর্থ তিরস্কার করা বা বকা দেওয়া এখানে carrer এর শীর্ষে আছে বোঝাতে acme হবে।
+---
+ID 104825 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Anger may be compared ––– fire.
+  A. to
+  B. within
+  C. against
+  D. into
+STORED ANSWER: to
+EXPLANATION: Compare to – অসম বস্তুর মধ্যে তুলনা করা। Anger may be compared to fire. Compare with-একই জাতীয় জিনিসের তুলনা করা Nazrul can be compared with shelley.
+---
+ID 104826 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the correct sentence:
+  A. He discussed the matter.
+  B. He discussed about the mater.
+  C. He discussed on the matter.
+  D. None of the above.
+STORED ANSWER: He discussed the matter.
+EXPLANATION: Discuss verb এর সাথে কখনই preposition হিসেবে about/on বসে না। discuss এর পর object বসবে।
+---
+ID 104827 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Identify the correct spelt word.
+  A. Horroscope
+  B. Pneumonia
+  C. Occasion
+  D. Embarass
+STORED ANSWER: Pneumonia
+EXPLANATION: occasion, horroscope, embarass এর শুদ্ধরূপ যথাক্রমে Ocassion, Horoscope, Embarrass.
+---
+ID 104828 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Desdemona is a character in the following Shakespearean play:
+  A. Macbeth
+  B. Othello
+  C. Hamlet
+  D. King Lear
+STORED ANSWER: Othello
+EXPLANATION: Desdemona এবং তার রুমাল Othello নাটকের নাটকীয় কেন্দ্র। স্বামীর সন্দেহের পাত্রী সতী Desdemona আমাদের সতীময়না’র সমতূল্য সম্ভবত।
+---
+ID 104829 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Meteorology is related to––
+  A. concrete slabs
+  B. motor vehicles
+  C. weather forecasting
+  D. motor neurone disease
+STORED ANSWER: weather forecasting
+EXPLANATION: study of weather forecasting = meteorology.
+---
+ID 105003 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Find out the correct positive form of the sentence: ‘Who else is the better player than Zaman in the team?’
+  A. Is there any other player in this team who is as good as Zaman?
+  B. Who is the best player than Zaman in this team?
+  C. Is there any other players in this team who is as good as Zaman?
+  D. Are there any other player in this team who are as good as Zaman?
+STORED ANSWER: Is there any other player in this team who is as good as Zaman?
+EXPLANATION: Who দ্বারা comparative degree শুরু হলে positive এ রূপান্তরের সময় Is there any other + noun (singular) + … হয়। তাই সঠিক উত্তর হবে - Is there any other player in this team who is as good as Zaman?
+---
+ID 105004 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Identify the correct sentences:
+  A. Had you been there on time, you could have had the information.
+  B. If you had been there on time, you could have the information.
+  C. If you have been there on time, you might get the information.
+  D. Had been you there, you could have got the information.
+STORED ANSWER: Had you been there on time, you could have had the information.
+EXPLANATION: Conditional Sentence এ প্রথম অংশে Had+Sub+V3, হলে, দ্বিতীয় অংশে Subject+ Would / Could/ might + have+ v3 …. হবে।
+---
+ID 105041 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the correct sentecnce.
+  A. Where have you born?
+  B. Where are you born?
+  C. Where were you born
+  D. Where did you born?
+STORED ANSWER: Where were you born
+EXPLANATION: Since 'born' is a past participle it is used with 'be'; 'Where were you born?' is the correct form, and the other options are grammatically wrong.
+---

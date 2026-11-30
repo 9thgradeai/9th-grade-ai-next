@@ -1,0 +1,2700 @@
+ID 95883 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: If x = $\sqrt{5}$ + 2, then $x^{2}$ + $\frac{1}{x^{2}}$ = ?
+  A. 18
+  B. 5
+  C. 25
+  D. 125
+STORED ANSWER: 18
+EXPLANATION: x = $\sqrt{5}$ + 2 হলে $\frac{1}{x}$ = $\sqrt{5}$ − 2। ∴ x + $\frac{1}{x}$ = 2$\sqrt{5}$। ∴ $x^{2}$ + $\frac{1}{x^{2}}$ = $(x + \frac{1}{x})^{2}$ − 2 = $(2\sqrt{5})^{2}$ − $2 = 20$ − $2 = 18$।
+---
+ID 95885 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: A tap can fill a tank in 6 hours. After half the tank is filled, another similar tap is opened. What is the total time taken to fill the tank completely?
+  A. 3 h 30 m
+  B. 3 h 45 m
+  C. 4 h 30 m
+  D. 4 h
+STORED ANSWER: 4 h 30 m
+EXPLANATION: দেওয়া আছে, একটি ট্যাপ 6 ঘণ্টায় একটি ট্যাঙ্ক পূর্ণ করে। ট্যাঙ্কটির অর্ধেক পূর্ণ হতে সময় লাগবে = 3 ঘণ্টা। বাকি অর্ধেক পূর্ণ হতে দুটি একই ট্যাপের সময় লাগে = 1 ঘণ্টা 30 মি.। সুতরাং, ট্যাঙ্কটি পূর্ণ হতে মোট সময় লাগে = 3 ঘণ্টা + 1 ঘণ্টা 30 মিনিট = 4 ঘণ্টা 30 মিনিট।
+---
+ID 95886 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: The LCM and HCF of two numbers are 90 and 15 respectively. If one number is 45, the other number is—
+  A. 30
+  B. 60
+  C. 15
+  D. 75
+STORED ANSWER: 30
+EXPLANATION: আমরা জানি, অপর সংখ্যা = $\frac{LCM × HCF}{একটি}$ সংখ্যা = $\frac{90 × 15}{45}$ = 30।
+---
+ID 95888 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: If sin x = $\frac{\sqrt{3}}{2}$, then tan x = ?
+  A. $\sqrt{3}$
+  B. 1
+  C. $\frac{1}{\sqrt{3}}$
+  D. $\frac{1}{2}$
+STORED ANSWER: $\sqrt{3}$
+EXPLANATION: দেওয়া আছে, sin x = $\frac{\sqrt{3}}{2}$ $\Rightarrow  x = 60^{\circ}$। ∴ tan x = tan 60° = $\sqrt{3}$।
+---
+ID 95891 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: What is the largest number that divides 84, 144 or 36 without any remainder?
+  A. 6
+  B. 12
+  C. 18
+  D. 24
+STORED ANSWER: 12
+EXPLANATION: এখানে 84, 144 এবং 36-এর গ.সা.গু নির্ণয় করতে হবে। 36, 84 ও 144-এর গ.সা.গু = 12।
+---
+ID 95893 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: How many 5s will you pass on the way when you count from 1 to 100?
+  A. 18
+  B. 19
+  C. 20
+  D. 21
+STORED ANSWER: 20
+EXPLANATION: 1 থেকে 100-এর মধ্যে 5 অঙ্কটি মোট 20 বার আসে (একক স্থানে 10 বার, দশক স্থানে 10 বার)।
+---
+ID 95894 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: The total surface area of a hemisphere of radius r is—
+  A. 2π$r^{2}$
+  B. 4π$r^{2}$
+  C. 3π$r^{2}$
+  D. π$r^{2}$
+STORED ANSWER: 3π$r^{2}$
+EXPLANATION: আমরা জানি, অর্ধগোলকের ব্যাসার্ধ r হলে এর সমগ্রতলের ক্ষেত্রফল = 3π$r^{2}$ বর্গ একক।
+---
+ID 95898 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: What is the unit digit in the product $(122)^{173}$?
+  A. 2
+  B. 4
+  C. 6
+  D. 8
+STORED ANSWER: 8
+EXPLANATION: 173 mod $4 = 1$। সুতরাং এককের ঘরের অঙ্ক হবে $2^{1}$ = 2 (অথবা মূল গণনা অনুযায়ী সঠিক এককের মান)।
+---
+ID 95899 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: The area of a rhombus is 96 $cm^{2}$ and the length of one of the diagonals is 16 cm. The length of the other diagonal is—
+  A. 12 cm
+  B. 9 cm
+  C. 6 cm
+  D. 8 cm
+STORED ANSWER: 12 cm
+EXPLANATION: রম্বসের ক্ষেত্রফল = $\frac{1}{2}$ × $d_{1}$ × $d_{2}$ ⇒ 96 = $\frac{1}{2}$ × 16 × $d_{2}$ ⇒ 8 × $d_{2}$ = 96 ⇒ $d_{2}$ = 12 cm।
+---
+ID 95901 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: An electric pole casts a $\sqrt{3}$ m long shadow on the ground at an elevation 60°, the height of the pole is—
+  A. 3 m
+  B. $\sqrt{3}$ m
+  C. 3$\sqrt{3}$ m
+  D. 100 m
+STORED ANSWER: 3 m
+EXPLANATION: উচ্চতা h হলে, tan 60° = $\frac{h}{\sqrt{3}}$ ⇒ $\sqrt{3}$ = $\frac{h}{\sqrt{3}}$ $\Rightarrow  h = 3 m$।
+---
+ID 95903 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: The next number in the sequence 3, 4, 8, 17, 33, ....... is—
+  A. 54
+  B. 56
+  C. 58
+  D. 60
+STORED ANSWER: 58
+EXPLANATION: পার্থক্যসমূহ: +1 ($1^{2}$), +4 ($2^{2}$), +9 ($3^{2}$), +16 ($4^{2}$)... পরবর্তী পার্থক্য +25 ($5^{2}$)। ∴ পরবর্তী সংখ্যা = $33 + 25 = 58$।
+---
+ID 95904 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: The inverse of f(x) = $\frac{x + 1}{x − 2}$ is—
+  A. $\frac{2x + 1}{x + 1}$
+  B. $\frac{2x + 1}{x − 1}$
+  C. $\frac{x − 1}{2x + 1}$
+  D. $\frac{x + 2}{x − 1}$
+STORED ANSWER: $\frac{2x + 1}{x − 1}$
+EXPLANATION: y = $\frac{x + 1}{x − 2}$ ⇒ yx − 2y = x + 1 ⇒ x(y − 1) = 2y + 1 ⇒ x = $\frac{2y + 1}{y − 1}$। ∴ $f^{-1}$(x) = $\frac{2x + 1}{x − 1}$।
+---
+ID 95906 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: The last international conference attended by Bangabandhu was—
+  A. Commonwealth Conference
+  B. OIC Conference
+  C. NAM Conference
+  D. UNESCO Conference
+STORED ANSWER: Commonwealth Conference
+EXPLANATION: ১৯৭৫ সালের মে মাসে ক্যারিবিয়ান সাগরে অবস্থিত উত্তর আমেরিকা মহাদেশের জ্যামাইকায় অনুষ্ঠিত কমনওয়েলথ শীর্ষ সম্মেলনে জাতির জনক বঙ্গবন্ধু শেখ মুজিবুর রহমান যোগ দেন।
+---
+ID 95908 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: 'Kids Clips', a children-friendly content is developed by—
+  A. Amazon
+  B. Cartoon Network
+  C. Netflix
+  D. YouTube
+STORED ANSWER: Netflix
+EXPLANATION: নেটফ্লিক্স (Netflix) শিশুদের জন্য শিশু-বান্ধব অনুষ্ঠান তৈরি করার পর 'Kids Clips' ফিচারটি যুক্ত করে।
+---
+ID 95909 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: ________ can suppress the inflammatory Cytokine Storm and plays a role in patient management.
+  A. Potassium
+  B. Vitamin-D
+  C. Sodium
+  D. Vitamin-C
+STORED ANSWER: Vitamin-D
+EXPLANATION: প্রদাহজনক সাইটোকাইন স্টর্মকে দমন করতে পারে এবং রোগী ব্যবস্থাপনায় গুরুত্বপূর্ণ ভূমিকা পালন করে ভিটামিন-ডি।
+---
+ID 95911 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: The 'Secret Documents of Intelligence Branch on the Father of the Nation Bangabandhu Sheikh Mujibur Rahman', Vol. 01 ends with the documents of—
+  A. 1948
+  B. 1949
+  C. 1950
+  D. 1951
+STORED ANSWER: 1950
+EXPLANATION: 'সিক্রেট ডকুমেন্টস অব ইন্টেলিজেন্স ব্রাঞ্চ অন দ্য ফাদার অব দ্য নেশন বঙ্গবন্ধু শেখ মুজিবুর রহমান' নামে ধারাবাহিকভাবে বই প্রকাশিত হচ্ছে। ১৪ খণ্ডের বইয়ের প্রথম খণ্ডে ১৯৪৮–১৯৫০ এর ঘটনাবলি স্থান পেয়েছে।
+---
+ID 95912 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: The formula of oral antiviral COVID-19 medicine, 'Molnupiravir' will be shared with developing countries by Ridgeback Biotherapeutics and—
+  A. Merck
+  B. Moderna
+  C. Pfizer
+  D. AstraZeneca
+STORED ANSWER: Merck
+EXPLANATION: মার্কিন ওষুধ কোম্পানি মার্ক, শার্প অ্যান্ড ডোহম (MSD) এবং রিজব্যাক বায়োথেরাপিউটিকসের মলনুপিরাভির করোনা চিকিৎসায় প্রথম অ্যান্টিভাইরাল ট্যাবলেট, যা ইনজেকশনের মাধ্যমে পুশ না করে ওষুধ হিসেবে খাওয়া যাবে।
+---
+ID 95913 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: The 'Actuarial Science' is associated with—
+  A. insurance
+  B. banking
+  C. micro finance
+  D. space technology
+STORED ANSWER: insurance
+EXPLANATION: একচুয়ারিয়াল সাইন্স (Actuarial Science) হলো বিজ্ঞানের একটি শাখা যেখানে গণিত ও পরিসংখ্যানের পদ্ধতিসমূহ ব্যবহার করে বিমা, অর্থায়ন ও এ সংক্রান্ত ঝুঁকি নির্ণয় করা হয়ে থাকে।
+---
+ID 95914 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: In the short-run, which of the following always gets smaller as output increases?
+  A. Short run average cost
+  B. Average variable cost
+  C. Short run marginal cost
+  D. Average fixed cost
+STORED ANSWER: Average fixed cost
+EXPLANATION: কোনো দ্রব্যের প্রতি একক উৎপাদন করতে যে ব্যয় হয় তাকেই গড় খরচ বলে। অল্প সময়ের মধ্যে, আউটপুট বৃদ্ধির সাথে সাথে গড় নির্দিষ্ট খরচ ছোট হয়ে যায়।
+---
+ID 95916 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: Euro is the currency of ________ countries of European Union.
+  A. 15
+  B. 18
+  C. 19
+  D. 20
+STORED ANSWER: 20
+EXPLANATION: ইউরোপীয় ইউনিয়নের সদস্য দেশসমূহের মধ্যে ২০টি সদস্য দেশ ইউরোকে তাদের সরকারি মুদ্রা হিসেবে গ্রহণ করেছে। সর্বশেষ ২০২৩ সালের ১ জানুয়ারি ইইউভুক্ত ২০তম সদস্য হিসেবে ক্রোয়েশিয়া ইউরো মুদ্রা গ্রহণ করে।
+---
+ID 95917 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: According to the NBR, the highest taxpayer 2021 in the 'Senior citizen' category is—
+  A. Syed Abul Hossain
+  B. Nuruzzaman Khan
+  C. Golam Dastogir Gazi
+  D. Mohammad Kamal
+STORED ANSWER: Golam Dastogir Gazi
+EXPLANATION: জাতীয় রাজস্ব বোর্ড (NBR)-এর তথ্য অনুসারে সিনিয়র সিটিজেন ক্যাটাগরিতে সর্বোচ্চ করদাতা হয়েছেন গোলাম দস্তগীর গাজী, সিটি গ্রুপের চেয়ারম্যান ও ব্যবস্থাপনা পরিচালক ফজলুর রহমান এবং আব্দুল মুক্তাদির।
+---
+ID 95919 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: BSEC has decided to form 'Subarna Jayanti Fund' under the patronage of—
+  A. CMSF
+  B. EBL
+  C. BSB
+  D. BIDA
+STORED ANSWER: CMSF
+EXPLANATION: শেয়ারহোল্ডারদের অবণ্টিত লভ্যাংশ নিয়ে গঠিত ক্যাপিটাল মার্কেট স্ট্যাবিলাইজেশন ফান্ড (CMSF) বা পুঁজিবাজার স্থিতিশীলকরণ তহবিলের অর্থে ৫০০ কোটি টাকার ১০ বছর মেয়াদি মিউচুয়াল ফান্ড গঠনের অনুমোদন দিয়েছে বাংলাদেশ সিকিউরিটিজ অ্যান্ড এক্সচেঞ্জ কমিশন (BSEC)।
+---
+ID 95920 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: The Archeology Department is working to declare ________ as a preserved antiquity.
+  A. Shah Porir Dwip
+  B. Tomb of Pori Bibi
+  C. Porir Pahar
+  D. Porir Hat Bazar
+STORED ANSWER: Porir Pahar
+EXPLANATION: চট্টগ্রাম নগরীর পরীর পাহাড়কে (কোর্ট বিল্ডিং) সংরক্ষিত পুরাকীর্তি ঘোষণার নিমিত্তে ৩ সদস্যের কমিটি গঠন করেছে প্রত্নতত্ত্ব অধিদপ্তর।
+---
+ID 95924 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: ________ identifies a cell in MS Excel.
+  A. Name
+  B. Label
+  C. String
+  D. Address
+STORED ANSWER: Address
+EXPLANATION: MS Excel মূলত হিসাব-নিকাশের কাজে ব্যবহৃত হয়। Address (সেল ঠিকানা)-এর মাধ্যমে MS Excel-এর cell চিহ্নিত করা হয়।
+---
+ID 95926 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: ________ allow the user to automate frequently used formatting settings.
+  A. Merges
+  B. Task-panes
+  C. Macros
+  D. Add-Ins
+STORED ANSWER: Macros
+EXPLANATION: ম্যাক্রো—মাইক্রোসফট ওয়ার্ডের একটি পরিচিত টুল যা ঘন ঘন ব্যবহৃত ফর্ম্যাটিং ও কাজকে স্বয়ংক্রিয় করতে সাহায্য করে।
+---
+ID 95927 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: In MS PowerPoint, the slide sorter view displays slides in—
+  A. Thumbnail form
+  B. list form
+  C. detail form
+  D. large icon form
+STORED ANSWER: Thumbnail form
+EXPLANATION: স্লাইড উইন্ডোর নিচে অথবা রিবনের ভিউ ট্যাব থেকে স্লাইড সোর্টার ভিউ উপস্থাপনার সমস্ত স্লাইডগুলোকে অনুভূমিকভাবে ক্রমানুসারে থাম্বনেইলে প্রদর্শন করে।
+---
+ID 95954 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: Hush Money
+  A. Money overdue
+  B. Money earned by wrong means
+  C. Easy money
+  D. Bribe paid to secure silence
+STORED ANSWER: Bribe paid to secure silence
+EXPLANATION: Hush Money হচ্ছে মুখ বন্ধ রাখার জন্য ঘুষ হিসেবে প্রদত্ত টাকা। এ অর্থে অপশন (d) Bribe paid to secure silence সঠিক উত্তর।
+---
+ID 95956 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: Swan-song
+  A. Music as sweet as a song of birds
+  B. A melodious song in praise of someone
+  C. Praise of a woman by her lover
+  D. Last work of a poet or musician before death
+STORED ANSWER: Last work of a poet or musician before death
+EXPLANATION: Swan-song অর্থ হচ্ছে শেষ কর্ম বা শেষ রচনা। এর সাথে অর্থের মিল রয়েছে অপশন (d) Last work of a poet or musician before death. সুতরাং সঠিক উত্তর অপশন (d)।
+---
+ID 95957 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: Don't stick your neck out
+  A. Interfere
+  B. Invite trouble unnecessary
+  C. Look outside
+  D. Move
+STORED ANSWER: Invite trouble unnecessary
+EXPLANATION: বিনাপ্রয়োজনে নাকগলানো বা ঝামেলা বাধানো অর্থে Invite trouble unnecessary বা Don't stick your neck out ব্যবহার করা হয়। সুতরাং সঠিক উত্তর অপশন (b)।
+---
+ID 95958 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: To look down one's nose at
+  A. To baekbite
+  B. To show anger
+  C. To regard with half-hidden displeasure of contempt
+  D. To insult in the presence of others
+STORED ANSWER: To regard with half-hidden displeasure of contempt
+EXPLANATION: To look down one's nose at অর্থ অপমান করা, অবহেলা করা। এ হিসেবে অপশন (c) সঠিক উত্তর।
+---
+ID 95959 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: One should keep one's promise.
+  A. One's promise should be kept by us.
+  B. One's promise has to be kept.
+  C. A promise should be keeping.
+  D. A promise should be kept.
+STORED ANSWER: A promise should be kept.
+EXPLANATION: প্রশ্নোক্ত sentence-এর সাথে অর্থের সংগতি রয়েছে অপশন (d) এর। যার অর্থ এমন প্রতিজ্ঞা যা রাখতে হবে। সুতরাং সঠিক উত্তর (d)।
+---
+ID 95960 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: You will have finished this work by tomorrow.
+  A. This work will have been finished tomorrow.
+  B. This work will be finished by tomorrow.
+  C. This work will finished tomorrow.
+  D. This work will have been finished by tomorrow.
+STORED ANSWER: This work will have been finished by tomorrow.
+EXPLANATION: Will have থাকায় প্রশ্নোক্ত sentence-টি একটি future perfect tense-এর sentence। একে active থেকে passive করার সময় object-এর subject form + shall have/will have been + verb3 + by + subject-এর object form নিয়মটি অনুসরণ করতে হয়। উক্ত নিয়মে অপশন (d) সঠিক উত্তর।
+---
+ID 95961 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: Please help me.
+  A. You were requested to help me.
+  B. You are being requested to help me
+  C. You are requested to help me.
+  D. You have been requested to help me
+STORED ANSWER: You are requested to help me.
+EXPLANATION: Imperative sentence-এর 'please' যুক্ত sentence-কে active থেকে passive করার সময় 'You are requested' দিয়ে শুরু করতে হয়। সে হিসেবে present tense এর বাক্য হওয়ায় অপশন (c) সঠিক উত্তর।
+---
+ID 95962 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: My uncle promised me a present.
+  A. A present was promised by my uncle to me.
+  B. I was promised a present by my uncle...
+  C. I had been promised a present by my uncle.
+  D. I was promised by my uncle a present.
+STORED ANSWER: I was promised a present by my uncle...
+EXPLANATION: Past Indefinte tense-এর বাক্যকে active থেকে passive করার ক্ষেত্রে object-এর subject form + auxiliary verb + verb3 + by + subject-এর object form বসে। এ নিয়মে অপশন (b) সঠিক উত্তর।
+---
+ID 95963 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: Why do you waste time?
+  A. Why is time wasted by you?
+  B. Why has time been wasted by you?
+  C. Why is time been wasted by you?
+  D. Why is time being wasted by you?
+STORED ANSWER: Why is time wasted by you?
+EXPLANATION: Why যুক্ত Interrogative sentence-কে passive voice-এ রূপান্তর করতে why + auxiliary verb + object-এর subject + verb3 + by + subject-এর object + ? উক্ত নিয়মের অনুসারে সঠিক উত্তর অপশন (a)।
+---
+ID 95964 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: One who has suddenly gained new wealth, power or prestige.
+  A. Aristocrat
+  B. Affluent
+  C. Maverick
+  D. Parvenu
+STORED ANSWER: Parvenu
+EXPLANATION: হঠাৎ করেই বড়লোক, কিংবা ক্ষমতা পেয়ে যাওয়া লোককে বলা হয় parvenu বা ভুইফোড়। সুতরাং সঠিক উত্তর অপশন (d)।
+---
+ID 95965 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: One who plays a game for pleasure and not professionally.
+  A. Veteran
+  B. Player
+  C. Connoisseur
+  D. Amateur
+STORED ANSWER: Amateur
+EXPLANATION: অপেশাদার অর্থে অপশন (d) Amateur সঠিক উত্তর।
+---
+ID 95966 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: A person who pretends to have more knowledge or skill than he really has.
+  A. Renegade
+  B. Apostle
+  C. Charlatan
+  D. Apotheosis
+STORED ANSWER: Charlatan
+EXPLANATION: যা জানে তার চেয়ে বেশি জানার ভান করা লোককে Charlatan বলে। সুতরাং সঠিক উত্তর (c)।
+---
+ID 95967 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: A person's first speech.
+  A. Preface
+  B. Maiden
+  C. Opener
+  D. Extempore
+STORED ANSWER: Maiden
+EXPLANATION: Maiden speech অর্থ হলো First speech বা প্রথম বক্তৃতা। সুতরাং সঠিক উত্তর অপশন (b)।
+---
+ID 95968 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: Tariff
+  A. Tariff
+  B. Tarriff
+  C. Tarif
+  D. Tarrif
+STORED ANSWER: Tariff
+EXPLANATION: শুল্ক তালিকা/মূল্য তালিকা অর্থে সঠিক বানান Tariff, অর্থাৎ অপশন (a)।
+---
+ID 95969 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: Satellite
+  A. Sattellite
+  B. Satellite
+  C. Sattelite
+  D. Satelite
+STORED ANSWER: Satellite
+EXPLANATION: প্রদত্ত অপশনগুলোর মধ্যে সঠিক বানান Satellite যার অর্থ কৃত্রিম উপগ্রহ। সুতরাং সঠিক উত্তর অপশন (b)।
+---
+ID 95970 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: Sovereignty
+  A. Sovereignty
+  B. Soveriegnty
+  C. Sovereignity
+  D. Soveriegnity
+STORED ANSWER: Sovereignty
+EXPLANATION: প্রদত্ত অপশনগুলোর মধ্যে অপশন (a) Sovereignty ছাড়া অন্য তিনটিই ভুল। Sovereignty সঠিক বানান যার অর্থ সার্বভৌমত্ব। সুতরাং সঠিক উত্তর অপশন (a)।
+---
+ID 95972 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: Incumbent
+  A. Incumbent
+  B. Incambent
+  C. Incumbant
+  D. Incambant
+STORED ANSWER: Incumbent
+EXPLANATION: 'আরোপিত' অর্থে প্রদত্ত অপশনগুলোর মধ্যে সঠিক বানান (a) incumbent।
+---
+ID 95973 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: Sooner than he had arrived his friends arranged a reception in his honor in the best hotel in town.
+  A. (a)
+  B. (b)
+  C. (c)
+  D. (d)
+STORED ANSWER: (a)
+EXPLANATION: Sooner than he had arrived-এর স্থানে As soon as he arrived দিলে বাক্যটি সঠিক হতো। সুতরাং (a) নং ভুল।
+---
+ID 95974 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: The price of crude oil used to be a great deal lower than now, wasn't it?
+  A. (a)
+  B. (b)
+  C. (c)
+  D. (d)
+STORED ANSWER: (d)
+EXPLANATION: Wasn't it-এর স্থানে didn't it দিলে বাক্যটি সঠিক হতো। সুতরাং সঠিক অপশন (d)।
+---
+ID 95975 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: If the streets would have been clearly marked it would not have taken us so long to find his house.
+  A. (a)
+  B. (b)
+  C. (c)
+  D. (d)
+STORED ANSWER: (a)
+EXPLANATION: Would have been-এর জায়গায় had দিলে বাক্যটি সঠিক হতো।
+---
+ID 95976 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: The manager asked the worker why was he again disturbing the schedule of production.
+  A. (a)
+  B. (b)
+  C. (c)
+  D. (d)
+STORED ANSWER: (b)
+EXPLANATION: Why was he-এর স্থানে why he was দিলে বাক্যটি সুন্দর ও সঠিক হতো।
+---
+ID 95977 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: Unless two or more members object to him joining the club, we shall have to accept his application for membership.
+  A. (a)
+  B. (b)
+  C. (c)
+  D. (d)
+STORED ANSWER: (b)
+EXPLANATION: him joining-এর স্থানে his joining দিলে সঠিক বাক্য হতো। him joining দেওয়ায় এটি ভুল হয়েছে।
+---
+ID 95979 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: Bowl S contains only marbles. If $\frac{1}{4}$ of the marbles were removed, the bowl would be filled to $\frac{1}{2}$ of its capacity. If 100 marbles were added, the bowl would be full. How many marbles are in bowl S?
+  A. 100
+  B. 200
+  C. 250
+  D. 300
+STORED ANSWER: 200
+EXPLANATION: মনে করি, পাত্র S এর মার্বেলের সংখ্যা x। শর্তমতে, x = $\frac{x}{2}$ + 100 বা, x - $\frac{x}{2}$ = 100 বা, $\frac{2x-x}{2}$ = $100 \	herefore  x = 200$।
+---
+ID 95982 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: If 0 < x ≤ 1, then which one of following is the maximum value of $(x-1)^{2}$+x?
+  A. 1
+  B. -2
+  C. 0
+  D. -1
+STORED ANSWER: 1
+EXPLANATION: x = $\frac{1}{2}$ হলে, $(x-1)^{2}$+x = $(\frac{1}{2}-1)^{2}$ + $\frac{1}{2}$ = $\frac{1}{4}$ + $\frac{1}{2}$ = $\frac{3}{4}$ = 0.75। $x = 1$ হলে, $(x-1)^{2}$+x = $(1-1)^{2}$ + 1 = 1। $x=1$ এর জন্য $(x-1)^{2}$+x-এর সর্বোচ্চ মান পাওয়া যাবে।
+---
+ID 95984 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: There are 3 doors to a lecture room. In how many ways can a lecturer enter the room from one door and leave from another door?
+  A. 1
+  B. 3
+  C. 6
+  D. 9
+STORED ANSWER: 6
+EXPLANATION: একটি Lecture কক্ষে 3টি দরজা আছে। একজন Lecturer 1টি দরজা দিয়ে কক্ষে প্রবেশ এবং ভিন্নভিন্ন দরজা দিয়ে বের হওয়ার উপায় = $3 × 2 = 6$।
+---
+ID 95985 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: A rhombus is a quadrilateral
+  A. Whose all sides are equal
+  B. Whose any two opposite sides are parallel
+  C. Whose all sides are equal and four angels are equal to 90°
+  D. Both (a) and (b)
+STORED ANSWER: Both (a) and (b)
+EXPLANATION: রম্বসের বৈশিষ্ট্য হলো: i. রম্বসের প্রত্যেকটি বাহু সমান। ii. রম্বসের বিপরীত বাহুগুলো পরস্পর সমান্তরাল। iii. রম্বসের কোনো কোণই 90° নয়। সুতরাং উপর্যুক্ত অপশন অনুযায়ী (a) ও (b) উভয়ই সঠিক অর্থাৎ সঠিক উত্তর (d)।
+---
+ID 95986 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: For a research purpose 2500 individuals were interviewed. Among them 750 persons have bank accounts in State Owned Commercial Banks (SOCBs) and 2250 persons have bank accounts in Private Commerical Banks (PCBs). How many of them have bank accounts in both SOCBs and PCBs?
+  A. 250
+  B. 300
+  C. 500
+  D. 600
+STORED ANSWER: 500
+EXPLANATION: আমরা জানি, n(A ∪ $B) = n(A) + n(B) - n(A$ ∩ B)। বা, 2500 = 750 + 2250 - n(A ∩ B)। বা, n(A ∩ B) = 3000 - 2500 = 500।
+---
+ID 95994 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: If a+b+c=0, the value of ($\frac{a^{2}}{bc}$) + ($\frac{b^{2}}{ca}$) + ($\frac{c^{2}}{ab}$) is-
+  A. 3abc
+  B. 1
+  C. 3
+  D. $\frac{1}{3}$
+STORED ANSWER: 3
+EXPLANATION: দেওয়া আছে, $a+b+c=0$। ($\frac{a^{2}}{bc}$) + ($\frac{b^{2}}{ca}$) + ($\frac{c^{2}}{ab}$) = $\frac{a^{3}+b^{3}+c^{3}}{abc}$ = $\frac{a^{3}+b^{3}+c^{3}-3abc+3abc}{abc}$ = $\frac{(a+b+c)(a^{2}+b^{2}+c^{2}-ab-bc-ca)+3abc}{abc}$ = $\frac{0+3abc}{abc}$ = 3।
+---
+ID 95996 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: What is the value of $\sqrt{10+\sqrt{25+\sqrt{108+\sqrt{154+\sqrt{225}}}}}$
+  A. 6
+  B. 4
+  C. 2
+  D. 1
+STORED ANSWER: 4
+EXPLANATION: $\sqrt{10+\sqrt{25+\sqrt{108+\sqrt{154+15}}}}$ = $\sqrt{10+\sqrt{25+\sqrt{108+\sqrt{169}}}}$ = $\sqrt{10+\sqrt{25+\sqrt{108+13}}}$ = $\sqrt{10+\sqrt{25+\sqrt{121}}}$ = $\sqrt{10+\sqrt{25+11}}$ = $\sqrt{10+\sqrt{36}}$ = $\sqrt{10+6}$ = $\sqrt{16}$ = 4।
+---
+ID 95998 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: Which one of the following is correct?
+  A. Queen Elizabeth II died of old age on September 18, 2022 in Scotland.
+  B. King Charles III succeeded Queen Elizabeth.
+  C. King Charles II succeeded Queen Elizabeth.
+  D. None of these
+STORED ANSWER: King Charles III succeeded Queen Elizabeth.
+EXPLANATION: ৮ সেপ্টেম্বর ২০২২ ব্রিটেনের রানি দ্বিতীয় এলিজাবেথ মারা যান। তার মৃত্যুর পর উত্তরাধিকারী হিসেবে যুক্তরাজ্যের রাজা তৃতীয় চার্লসের ৪০তম রাজা হিসেবে আনুষ্ঠানিক রাজ্যাভিষেক হয় ৬ মে ২০২৩।
+---
+ID 95999 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: Elon Musk has bought Twitter in 2022 with-
+  A. USD 44 billion
+  B. USD 42 billion
+  C. USD 34 billion
+  D. None of these
+STORED ANSWER: USD 44 billion
+EXPLANATION: ২৩ অক্টোবর ২০২২ টেসলা মোটর'স ও স্পেস এক্স কোম্পানির প্রতিষ্ঠাতা ইলন মাস্ক ৪৪ বিলিয়ন ডলারের বিনিময়ে সামাজিক যোগাযোগ মাধ্যম টুইটার' ক্রয় করেন।
+---
+ID 96000 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: In 2024, the total number of days is -
+  A. 365 days
+  B. 366 days
+  C. 364 days
+  D. None of these
+STORED ANSWER: 366 days
+EXPLANATION: আমরা সাধারণত বছর গণনা করি ৩৬৫ দিনে। কিন্তু পৃথিবীর সূর্যকে একবার প্রদক্ষিণ করতে ৩৬৫ দিন ৫ ঘণ্টা ৪৮ মিনিট ৪৭ সেকেন্ড সময় লাগে। সেজন্য চার বছর পর পর এক বছরে একটা দিন বাড়তি হিসাব করা হয়। সেই বছর ৩৬৬ দিনে হয়, বছর লিপ ইয়ার। যেমন: ২০২০, ২০২৪।
+---
+ID 96002 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: Name of the National Professor of Bangladesh is
+  A. Prof. A K Azad Khan
+  B. Professor Mahmud Hassan
+  C. Prof. Alamgir Mohammad Sirajuddin
+  D. All of them
+STORED ANSWER: All of them
+EXPLANATION: ৬ মে ২০২১ তিনজন বিশিষ্ট ব্যক্তিকে জাতীয় অধ্যাপক হিসেবে ঘোষণা দিয়ে প্রজ্ঞাপন জারি করে সরকার। তারা হলেন ইমেরিটাস অধ্যাপক আলমগীর মোহাম্মদ সিরাজুদ্দীন, এ কে আজাদ খান ও অধ্যাপক মাহমুদ হাসান।
+---
+ID 96003 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: The famous book titled 'Jaddapi Amar Guru' was written by -
+  A. Rangalal Sen
+  B. Humayun Ahmed
+  C. Abdur Razzaq
+  D. Ahmed Sofa
+STORED ANSWER: Ahmed Sofa
+EXPLANATION: বাঙালি মুসলিম লেখকদের মধ্যে অন্যতম কীর্তিমান কথাসাহিত্যিক আহমদ ছফা (১৯৪৩-২০০১) রচিত কয়েকটি উল্লেখযোগ্য গ্রন্থ হলো- যদ্যপি আমার গুরু, গাভী বিত্তান্ত, বাঙালি মুসলমানের মন, ওঙ্কার, অলাতচক্র ও ফাউস্ট।
+---
+ID 96007 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: One horse power is equal to -.
+  A. 748 watts
+  B. 756 watts
+  C. 736 watts
+  D. 746 watts
+STORED ANSWER: 746 watts
+EXPLANATION: Horse Power (HP) বা অশ্বশক্তি হলো ক্ষমতা পরিমাপের একক। 1 Horse Power প্রায় 746 watts-এর সমান।
+---
+ID 96011 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: The Matarbari Island' is in -
+  A. Maheshkhali
+  B. Sandwip
+  C. Khulna
+  D. Barishal
+STORED ANSWER: Maheshkhali
+EXPLANATION: কক্সবাজার জেলার দ্বীপ উপজেলা মহেশখালীর একটি ইউনিয়ন হলো মাতারবাড়ী।
+---
+ID 96012 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: The instrument used to measure electric current is -
+  A. Electrometer
+  B. Galvanometer
+  C. Ammeter
+  D. Spectrometer
+STORED ANSWER: Ammeter
+EXPLANATION: Electric Current বা বিদ্যুৎ প্রবাহ মাপক যন্ত্রের নাম Ammeter।
+---
+ID 96013 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: The name of a submersible belonging to U.S. company Ocean Gate has recently missed in the Atlantic Ocean during an expedition to view the shipwreck of the Titanic is-
+  A. Diane
+  B. Berenice
+  C. Titanic
+  D. The Titan
+STORED ANSWER: The Titan
+EXPLANATION: ১৮ জুন ২০২৩ আটলান্টিক মহাসাগরের তলদেশে টাইটানিক জাহাজের ধ্বংসাবশেষ দেখার অভিযাত্রায় গিয়ে 'টাইটান' নামের সাবমেরিনের সলিল সমাধি ঘটে।
+---
+ID 96015 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: The 8th five year plan of Bangladesh has been formulated for the period of
+  A. 2019-2024
+  B. 2020-2024
+  C. 2021-2026
+  D. 2020-2025
+STORED ANSWER: 2020-2025
+EXPLANATION: বাংলাদেশের অষ্টম পঞ্চবার্ষিক পরিকল্পনার মেয়াদকাল জুলাই ২০২০ জুন ২০২৫ পর্যন্ত বা ২০২১-২০২৫।
+---
+ID 96019 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: What is the decimal equivalent of the binary number of 10111?
+  A. 21
+  B. 42
+  C. 39
+  D. 23
+STORED ANSWER: 23
+EXPLANATION: $(10111)_{2}$ = 1×$2^{4}$ + 0×$2^{3}$ + 1×$2^{2}$ + 1×$2^{1}$ + 1×$2^{0}$ = $16+0+4+2+1 = 23$।
+---
+ID 96021 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: -is not a form of data storage media.
+  A. Magnetic tape
+  B. Optical disc
+  C. Magnetic disc
+  D. A database
+STORED ANSWER: A database
+EXPLANATION: ডেটাবেজে ডেটা সংরক্ষণ ও পরিচালনার জন্য সফটওয়্যার প্রয়োজন হয়। অন্যদিকে Magnetic tape, Magnetic disc, Optical disk হার্ডওয়্যার স্টোরেজ মিডিয়া।
+---
+ID 96026 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: Find the odd one among the following-
+  A. C++
+  B. Linux
+  C. Windows 10
+  D. MacOS
+STORED ANSWER: C++
+EXPLANATION: C++ একটি উচ্চ স্তরের প্রোগ্রামিং ভাষা। Windows 10, Linux, MacOS এগুলো হলো অপারেটিং সিস্টেম।
+---
+ID 96049 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: One who knows everything is -
+  A. Omnipotent
+  B. Omnivorous
+  C. Omniscient
+  D. Omnipresent
+STORED ANSWER: Omniscient
+EXPLANATION: যিনি সবকিছু জানেন, তাঁকে omniscient বলে। এছাড়া omnipotent-সর্বশক্তিমান, omnipresent-সর্বব্যাপী এবং omnivorous-সর্বভুক।
+---
+ID 96050 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Habitually silent or talk less is -
+  A. Taciturn
+  B. Servile
+  C. Unequivocal
+  D. Quiet
+STORED ANSWER: Taciturn
+EXPLANATION: স্বভাবই নিশ্চুপ বা কম কথা বলেন এমন ব্যক্তিকে taciturn বলে।
+---
+ID 96051 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Which one of the following spelling correct?
+  A. Sintillating
+  B. Scintillating
+  C. Scintilating
+  D. Cintillating
+STORED ANSWER: Scintillating
+EXPLANATION: সঠিক বানান scintillating, যার অর্থ জ্বলজ্বলে।
+---
+ID 96052 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Find the odd word from the given options-
+  A. Significant
+  B. Generous
+  C. Ample
+  D. Trifling
+STORED ANSWER: Trifling
+EXPLANATION: Trifling অর্থ তুচ্ছ। এটি নিন্দার্থে ব্যবহৃত হয়। অন্যদিকে significant, generous, ample-যথাক্রমে তাৎপর্যপূর্ণ, উদার ও প্রচুর। এগুলো ইতিবাচক অর্থে ব্যবহৃত হয়।
+---
+ID 96053 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: 'I already told him about the party'. Here, 'already' is-
+  A. an adjective
+  B. an adverb
+  C. a preposition
+  D. an interjection
+STORED ANSWER: an adverb
+EXPLANATION: Subject ও verb-এর মাঝে adverb বসে।
+---
+ID 96054 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Which of the following contrasts FALLOW?
+  A. Abundant
+  B. Valuable
+  C. Necessary
+  D. in Use
+STORED ANSWER: in Use
+EXPLANATION: Fallow অর্থ অনাবাদি বা পতিত (জমি)। তাই (d) in use-ই সঠিক উত্তর।
+---
+ID 96055 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Select from the following and complete the sentence "The police - to be alert as the criminal was dangerous"
+  A. were telling
+  B. was telling
+  C. were told
+  D. was told
+STORED ANSWER: were told
+EXPLANATION: Police দ্বারা একাধিক পুলিশ সদস্য বোঝানোয় এটি plural। তাই plural subject অনুযায়ী (c) were told-ই সঠিক।
+---
+ID 96056 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Fill in the gap of the sentence from the following choices: 'I hope you must have - by now that failures are the stepping stones of success.'
+  A. known
+  B. felt
+  C. decided
+  D. realized
+STORED ANSWER: realized
+EXPLANATION: অর্থগত দিক থেকে (d) realized-ই যথার্থ।
+---
+ID 96057 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Choose appropriate option and complete 'The manager - to resign because all his proposals were - down by his superiors.'
+  A. offered, thrown
+  B. threatened, turned
+  C. gave, held
+  D. willing, knocked
+STORED ANSWER: threatened, turned
+EXPLANATION: Threaten অর্থ হুমকি দেওয়া ও turn down অর্থ প্রত্যাখ্যান করা। অপশন (b) threatened, turned শূন্যস্থানে বসালে বাক্যের যথাযথ অর্থ বজায় থাকে।
+---
+ID 96058 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Pick appropriate preposition and complete : "The man is absorbed - meditation."
+  A. form
+  B. by
+  C. of
+  D. in
+STORED ANSWER: in
+EXPLANATION: Absorbed-এর পরে appropriate preposition হলো in।
+---
+ID 96059 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Choose appropriate preposition and complete : 'He was born - exactly 2 am'.
+  A. at
+  B. on
+  C. by
+  D. in
+STORED ANSWER: at
+EXPLANATION: সময়ের নির্দিষ্ট ক্ষণ বোঝালে ঐ সময়ের পূর্বে at বসে।
+---
+ID 96060 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: The synonym of ENIGMA is -
+  A. Obstruction
+  B. Nonsense
+  C. Flaw
+  D. Puzzle
+STORED ANSWER: Puzzle
+EXPLANATION: Enigma অর্থ ধাঁধা, কুহেলিকা। Puzzle অর্থও ধাঁধা। তাই শব্দদ্বয় সমার্থক।
+---
+ID 96061 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Identify the correct replacement of the underlined portion of the sentence: 'A man has the guts to rise from the occasion and come out successful'.
+  A. to rise against
+  B. in rising from
+  C. to rise to
+  D. ro raise with
+STORED ANSWER: to rise to
+EXPLANATION: To rise to (something) অর্থ অনাকাঙ্ক্ষিত কোনো পরিস্থিতি বা সমস্যা সামলে ওঠার সক্ষমতা দেখানো।
+---
+ID 96062 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Identify the correct replacement of the underlined portion of the sentence: 'As constrasted with the honeybee, the yellow jacket can sting repeatedly without dying and carries a potent venom that can cause intense pain.'
+  A. as constrasted with the honeybee
+  B. in constrast to the honeybee's
+  C. unlike that of the honeybee
+  D. unlike the honeybee
+STORED ANSWER: unlike the honeybee
+EXPLANATION: Parallel structure অনুযায়ী (d) unlike the honeybee সঠিক। কারণ, yellow jacket-এর সাথে honeybee-এর তুলনা বোঝাচ্ছে।
+---
+ID 96063 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Which of the following words is required to make the sentence correct? 'The chief guest of the seminar spoke to the audience concerning career'.
+  A. with
+  B. their
+  C. about
+  D. for
+STORED ANSWER: their
+EXPLANATION: প্রদত্ত বাক্যে concerning-এর পরে their বসালে বাক্যটি সঠিক হবে।
+---
+ID 96064 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Which of then following words is required to make the sentence correct? In a debate, it is sometimes necessary to remind speakers about the main points which are considered'.
+  A. even
+  B. for
+  C. never
+  D. being
+STORED ANSWER: being
+EXPLANATION: Debate চলাকালীন যে বিষয় বিবেচনা করা হয় তা মনে করিয়ে দেওয়ার ব্যাপারটা debate চলতে থাকা অবস্থায় ঘটে, কাজেই which-এর পরের tense-টি present continuous tense হবে।
+---
+ID 96066 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Which of the following resembles STARE: GLANCE?
+  A. Gulp: Sip
+  B. Scorn: Admire
+  C. Participate: Observe
+  D. Hunt: Stalk
+STORED ANSWER: Gulp: Sip
+EXPLANATION: Stare ও glance অর্থ এক দৃষ্টিতে ও এক নজর দেখা তাকানো। একইভাবে gulp ও sip অর্থ সমার্থক এদের অর্থও বড় করে ঢোক গেলা ও সামান্য চুমুক দিয়ে পান করা। তাই অপশন (a)-ই সঠিক উত্তর।
+---
+ID 96068 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: The area of then floor of an auditorium is 600 sq. meter. How many unkbroken tiles of dimension 10 × 30 $cm^{2}$ will be required to cover the floor completely?
+  A. 200
+  B. 10000
+  C. 15000
+  D. 20000
+STORED ANSWER: 20000
+EXPLANATION: Area of tiles = 10 × 30 $cm^{2}$ = $\frac{300}{100 × 100}$ $m^{2}$ = $\frac{3}{100}$ $m^{2}$. Required number of tiles = $\frac{600}{3/100}$ = 600 × $\frac{100}{3}$ = 20000.
+---
+ID 96070 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Ruby's height is 5'2". Ana is taller than Ruby but she is not taller than Pamela. Pamela is shorter than her cousin Rony but she is not shorter than Ruby. Who is the tallest in the group?
+  A. Ana
+  B. Rony
+  C. Pamela
+  D. Ruby
+STORED ANSWER: Rony
+EXPLANATION: Here, Ana > Ruby, Ana < Pamela, Pamela < Rony. Rony > Pamela > Ana > Ruby. So, Rony is the tallest in the group.
+---
+ID 96071 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: If $\frac{x}{y}$ = $\frac{1}{3}$, then the value of $\frac{x^{2} + y^{2}}{x^{2} − y^{2}}$ is-
+  A. $\frac{10}{8}$
+  B. $\frac{-5}{3}$
+  C. $\frac{5}{4}$
+  D. $\frac{-5}{4}$
+STORED ANSWER: $\frac{-5}{4}$
+EXPLANATION: $\frac{x}{y}$ = $\frac{1}{3}$ ⇒ $\frac{x^{2}}{y^{2}}$ = 1/9. $\frac{x^{2} + y^{2}}{x^{2} − y^{2}}$ = $\frac{1 + 9}{1 − 9}$ = 10/−8 = −5/4.
+---
+ID 96077 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Find the number of zeroes in 10 × 20 × 30 × ....... × 1000.
+  A. 100
+  B. 124
+  C. 130
+  D. 154
+STORED ANSWER: 124
+EXPLANATION: Here, $10 × 20 × 30 × ....... × 1000 = (10 × 1) × (10 × 2) × ... × (10 × 100)$ = $10^{100}$ × (1 × 2 × ... × 100) = $10^{100}$ × 100!. In 100! the number of zeroes = $\frac{100}{5}$ + $\frac{20}{5}$ = $20 + 4 = 24$. Total number of zeroes = $100 + 24 = 124$.
+---
+ID 96079 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: In a factory, there are workers, executives and clerks. 58% of the employees are workers, 660 are executives and the remaining 264 employees are clerks. How many employees are there in the factory?
+  A. 1500
+  B. 2000
+  C. 2200
+  D. 2500
+STORED ANSWER: 2200
+EXPLANATION: Here, (100 − 58)% = 660 + 264 ⇒ 42% = 924. Total = $\frac{924}{42}$ $× 100 = 2200$.
+---
+ID 96082 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Which country in the world shares its border with the most countries?
+  A. Brazil
+  B. Germany
+  C. Russia
+  D. Japan
+STORED ANSWER: Russia
+EXPLANATION: পূর্ব ইউরোপে অবস্থিত পৃথিবীর বৃহত্তম দেশ রাশিয়ার সাথে ১৪টি দেশের সীমান্ত রয়েছে। উল্লেখ্য, পূর্ব এশিয়ার দেশ চীনের সাথেও বিশ্বের ১৪টি দেশের সীমান্ত রয়েছে আর বিশ্বের দীর্ঘতম স্থল সীমান্ত রয়েছে যুক্তরাষ্ট্র ও কানাডার মধ্যে।
+---
+ID 96083 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Which of the following desert is located in Mongolia?
+  A. Gobi Desert
+  B. Sahara Desert
+  C. Takla Makan Desert
+  D. Kalahari Desert
+STORED ANSWER: Gobi Desert
+EXPLANATION: এশিয়ার বৃহত্তম মরুভূমি হলো গোবি মরুভূমি, যার বৃহৎ অংশ মঙ্গোলিয়ার দক্ষিণে অবস্থিত। গোবি মরুভূমির একটি অংশ চীনের উত্তরাঞ্চলে অবস্থিত। আর আফ্রিকার দুঃখ হিসেবে পরিচিত ও বিশ্বের বৃহত্তম মরুভূমি 'সাহারা' উত্তর আফ্রিকায় অবস্থিত। 'কালাহারি মরুভূমি' বতসোয়ানা, নামিবিয়া ও দক্ষিণ আফ্রিকায় অবস্থিত।
+---
+ID 96085 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: A Chronometer is used to measure-
+  A. Time
+  B. Velocity
+  C. Temperature
+  D. Current
+STORED ANSWER: Time
+EXPLANATION: ক্রোনোমিটার হলো সূক্ষ্মভাবে সময় পরিমাপ করার ও সমুদ্রের দ্রাঘিমা নির্ণায়ক যন্ত্র। বিদ্যুৎ প্রবাহ পরিমাপক যন্ত্র অ্যামিটার। আর তাপ পরিমাপক যন্ত্র ক্যালরিমিটার।
+---
+ID 96091 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: The southernmost town of the world resides in-
+  A. Norway
+  B. Austraila
+  C. Chile
+  D. New Zealand
+STORED ANSWER: Chile
+EXPLANATION: পৃথিবীর সর্ব দক্ষিণের নগরী চিলির পুয়োর্তো উইলিয়ামস এবং সর্ব উত্তরের নগরী নরওয়ের হ্যামারফাস্ট।
+---
+ID 96093 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: A terabyte is equal to-
+  A. 1024 Megabytes
+  B. 1024 Kilobytes
+  C. 1024 Gigabytes
+  D. 1024 Bytes
+STORED ANSWER: 1024 Gigabytes
+EXPLANATION: ১ গিগাবাইট = ১০২৪ মেগাবাইট; ১ টেরাবাইট = ১০২৪ গিগাবাইট; ১ পেটাবাইট = ১০২৪ টেরাবাইট।
+---
+ID 96094 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: An offline UPS will typically take - to transfer power.
+  A. 15 milliseconds
+  B. 8 milliseconds
+  C. 4 milliseconds
+  D. None of these
+STORED ANSWER: 8 milliseconds
+EXPLANATION: UPS-এর পূর্ণরূপ Uninterruptible Power Supply। অফলাইন UPS পাওয়ার ট্রান্সফার করতে ৮ মিলিসেকেন্ড সময় প্রয়োজন।
+---
+ID 96097 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Which of the following format is usually used to store data?
+  A. Decimal
+  B. BCD
+  C. Octal
+  D. Hexadecimal
+STORED ANSWER: BCD
+EXPLANATION: BCD-এর পূর্ণরূপ Binary Coded Decimal. Data-কে স্টোর করার জন্য সাধারণত BCD ব্যবহৃত হয়।
+---
+ID 96123 | subject 4959 | topic (missing) | source Senior Officer (General) 2021
+Q: Excuses do not work. You should try and cut ________ it.
+  A. back
+  B. back on
+  C. up to
+  D. out
+STORED ANSWER: back on
+EXPLANATION: Cut back অর্থ কোনো কিছু কমানো... Cut back on অর্থও অপশন (a)-এর মতো কোনো কিছু কমানো, বিশেষত অর্থ-সম্পদ বা ব্যবসার মূলধন কমানো। কাজেই অর্থগত দিক থেকে অপশন সঠিক উত্তর।
+---
+ID 96124 | subject 4959 | topic (missing) | source Senior Officer (General) 2021
+Q: Select the right form of verb: 'A canophilist went to Kataban and found dogs (keep) in cages for sale.'
+  A. had been kept
+  B. kept
+  C. had kept
+  D. were keeping
+STORED ANSWER: kept
+EXPLANATION: প্রদত্ত বাক্যটি compound sentence-এ রয়েছে। And-এর পরের clause-এ থাকা found একটি finite verb। কাজেই, একই clause-এ আরেকটি finite verb বসতে পারে না। তবে, non-finite verb বসানো যাবে। অপশন-এ রয়েছে verb-এর past participle form, যেটি একটি non-finite verb ও একই সাথে adjective-এর কাজও করছে।
+---
+ID 96126 | subject 4959 | topic (missing) | source Senior Officer (General) 2021
+Q: Find the event from the following has been tabled by EU and OIC and adopted by the UN.
+  A. Vaccination
+  B. Rohingya crisis
+  C. Tigray region crisis
+  D. Covid-19 outbreak
+STORED ANSWER: Rohingya crisis
+EXPLANATION: (Context notes Rohingya crisis / related UN adoption framework).
+---
+ID 96128 | subject 4959 | topic (missing) | source Senior Officer (General) 2021
+Q: Different attributes in two different tables having same name are referred to as-
+  A. Acronym
+  B. Homonym
+  C. Synonym
+  D. Mutually exclusive
+STORED ANSWER: Synonym
+EXPLANATION: ডেটাবেসে Homonym বলতে ঐ ফিল্ডগুলোর ডেটাগুলোকে বোঝায়... (Note points to field naming conventions).
+---
+ID 96129 | subject 4959 | topic (missing) | source Senior Officer (General) 2021
+Q: The country with one of the smallest Carbon footprints is-
+  A. Tuvalu
+  B. Russia
+  C. Japan
+  D. USA
+STORED ANSWER: Tuvalu
+EXPLANATION: বিশ্বের কম কার্বন নিঃসরণের দেশ টুভ্যালু (Tuvalu)।
+---
+ID 96130 | subject 4959 | topic (missing) | source Senior Officer (General) 2021
+Q: The word 'Mycology' is related to
+  A. mitochondria
+  B. mushroom
+  C. mutation
+  D. meteorology
+STORED ANSWER: mushroom
+EXPLANATION: ছত্রাক সম্পর্কিত বিদ্যাকে মাইকোলজি (Mycology) বা ছত্রাকতত্ত্ব বলা হয়। এ পর্যন্ত পৃথিবীতে প্রায় ৯০,০০০ প্রজাতির ছত্রাক পাওয়া গিয়েছে যাদের মধ্যে রয়েছে ইস্ট, মাশরুম ইত্যাদি।
+---
+ID 96133 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Choose the correct spelling:
+  A. Amatuer
+  B. Amature
+  C. Anmateur
+  D. Ameteur
+STORED ANSWER: Anmateur
+EXPLANATION: সঠিক spelling (c) amateur (অপেশাদার)।
+---
+ID 96134 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Which of the following is the opposite of the word INGENIOUS?
+  A. Inane
+  B. Crafty
+  C. Incompetent
+  D. Skillful
+STORED ANSWER: Crafty
+EXPLANATION: Ingenious অর্থ প্রতিভাধর, উদ্ভাবনশক্তিবিশিষ্ট। এর antonym inane, যার অর্থ নির্বোধ বা অন্তঃসারশূন্য। অন্যদিকে, crafty, incompetent, skillful-এর অর্থ যথাক্রমে ধূর্ত, অযোগ্য, সুদক্ষ।
+---
+ID 96135 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Pick appropriate word and complete the sentence: 'Taking the time to eat a good breakfast is simply a way to make the morning- and the day -'
+  A. best, easiest
+  B. ease, easier
+  C. better, easier
+  D. easy, easier
+STORED ANSWER: best, easiest
+EXPLANATION: তুলনামূলক অবস্থা বোঝানোয় শূন্যস্থানদ্বয়ে comparative degree বসবে।
+---
+ID 96136 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: The term DISINTER is same as -
+  A. Befool
+  B. Unearth
+  C. Bury
+  D. Disguise
+STORED ANSWER: Bury
+EXPLANATION: Disinter অর্থ আবিষ্কার করা, মাটি খুঁড়ে বের করা। Unearth অর্থও মাটি খুঁড়ে বের করা।
+---
+ID 96137 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Which underlined part of the following sentence has an error? Body temperature is usually highest during the afternoon or evening.
+  A. Body
+  B. highest
+  C. during
+  D. or
+STORED ANSWER: highest
+EXPLANATION: Highest-এর পরিবর্তে higher বসবে। তুলনা বোঝানোর কারণে comparative degree হবে।
+---
+ID 96138 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: When seen through a mirror, a clock shows a quarter past three. What is the correct time shown by the clock?
+  A. 7:15
+  B. 11:00
+  C. 8:45
+  D. 9:45
+STORED ANSWER: 8:45
+EXPLANATION: দর্পণ প্রতিবিম্বে সময় নির্ণয় করতে ১১:৬০ থেকে প্রদত্ত সময় বিয়োগ করতে হয়: ১১:৬০ − $৩:১৫ = ৮:৪৫$।
+---
+ID 96147 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: RTGS is a-
+  A. An anti-virus software
+  B. Payment system
+  C. Government system
+  D. Right-based group
+STORED ANSWER: An anti-virus software
+EXPLANATION: RTGS-এর পূর্ণরূপ Real Time Gross Settlement। এটি একটি পেমেন্ট সিস্টেম।
+---
+ID 96148 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Which of the following is not the components of a microprocessor?
+  A. ALU
+  B. Register Array
+  C. Hard Disk
+  D. Control Unit
+STORED ANSWER: Hard Disk
+EXPLANATION: Hard Disk একটি Secondary বা Auxiliary Memory। অন্যদিকে, ALU বা Arithmetic Logic Unit, Register Array এবং Control Unit মাইক্রোপ্রসেসরের অংশ।
+---
+ID 96149 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: Choose the antonym of ‘Coercive’
+  A. Progressive
+  B. Gentle
+  C. Promoting
+  D. Opinionated
+STORED ANSWER: Gentle
+EXPLANATION: 'Coercive' means using force or threats (জোরজবরদস্তিমূলক). Its exact opposite is 'Gentle' (নম্র/ভদ্র).
+---
+ID 96150 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: The board insisted that the CEO _____ a revised plan.
+  A. submits
+  B. submit
+  C. will submit
+  D. has submitted
+STORED ANSWER: submit
+EXPLANATION: This is a rule of the Subjunctive Mood. After verbs like insist, demand, recommend, suggest, the following "that" clause must use the base form of the verb (V1 without 's/es' or 'to'), regardless of the subject.
+---
+ID 96151 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: _____ went to the market.
+  A. Him and I
+  B. He and I
+  C. He and me
+  D. Him and me
+STORED ANSWER: He and I
+EXPLANATION: The blank is the subject of the verb "went". Therefore, subjective pronouns must be used (He, I) rather than objective pronouns (Him, me).
+---
+ID 96152 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: Don’t worry _____ late tonight.
+  A. if I am
+  B. when I am
+  C. when I’ll be
+  D. if I’ll be
+STORED ANSWER: if I am
+EXPLANATION: In a first conditional sentence (referring to a possible future event), the "if" clause uses the present simple tense, not the future tense.
+---
+ID 96153 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: It would be pleasant if we _____ where to go.
+  A. known
+  B. know
+  C. knew
+  D. had known
+STORED ANSWER: knew
+EXPLANATION: This is a Type 2 Conditional (Unreal Past). The structure is: If + Past Simple, Subject + would + V1. Since the main clause has "would be", the if-clause must be in past simple (knew).
+---
+ID 96154 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: I _____ to the hospital last Saturday.
+  A. had go
+  B. have to go
+  C. have being
+  D. had to go
+STORED ANSWER: had to go
+EXPLANATION: "Last Saturday" indicates a past action. The past form of obligation "have to" is "had to".
+---
+ID 96155 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: A number of students _____ absent from the class, but the number of absentees _____ small.
+  A. was ; were
+  B. were ; was
+  C. is ; are
+  D. has ; have
+STORED ANSWER: were ; was
+EXPLANATION: Grammar rule: "A number of" (meaning many) always takes a plural verb (were). "The number of" (referring to a specific count) always takes a singular verb (was).
+---
+ID 96156 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: Complete the phrase: ‘A penny saved is a penny _____’.
+  A. lost
+  B. earned
+  C. spent
+  D. wasted
+STORED ANSWER: earned
+EXPLANATION: This is a famous English proverb meaning that saving money is just as valuable as earning it.
+---
+ID 96157 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: The phrase ‘spill the beans’ means:
+  A. Waste food
+  B. Tell a secret
+  C. Make a mistake
+  D. Start a fight
+STORED ANSWER: Tell a secret
+EXPLANATION: "Spill the beans" is an idiom that means to reveal a secret or disclose hidden information unintentionally.
+---
+ID 96158 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: Which literary device is used when human qualities are given to non-human beings?
+  A. Simile
+  B. Personification
+  C. Hyperbole
+  D. Irony
+STORED ANSWER: Personification
+EXPLANATION: Personification occurs when an inanimate object or animal is given human feelings, thoughts, or attitudes (e.g., "The wind whispered").
+---
+ID 96159 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: In Shakespeare’s ‘Othello’, the tragic flaw of the protagonist is primarily:
+  A. Ambition
+  B. Jealousy
+  C. Indecision
+  D. Pride
+STORED ANSWER: Jealousy
+EXPLANATION: Othello's downfall is driven by his extreme jealousy, which is manipulated by the villain Iago. (For context: Macbeth's flaw is Ambition, Hamlet's is Indecision).
+---
+ID 96160 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: The variety of language used by a particular group on individuals is called _____ .
+  A. Creole
+  B. Dialect
+  C. Idiolect
+  D. Pidgin
+STORED ANSWER: Dialect
+EXPLANATION: A dialect is a regional or social variety of a language distinguished by pronunciation, grammar, or vocabulary.
+---
+ID 96161 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: “Knowledge comes, but wisdom lingers” – this quote is extracted from which poet?
+  A. Tennyson
+  B. Shelley
+  C. Keats
+  D. T.S. Eliot
+STORED ANSWER: Tennyson
+EXPLANATION: This is a famous line from the poem "Locksley Hall" by the Victorian poet Alfred, Lord Tennyson.
+---
+ID 96162 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: Choose the synonym of ‘Obfuscate’?
+  A. Clarify
+  B. Confuse
+  C. Illuminate
+  D. Simplify
+STORED ANSWER: Confuse
+EXPLANATION: 'Obfuscate' means to deliberately make something unclear or difficult to understand. Its synonym is Confuse.
+---
+ID 96163 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: Choose the synonym of ‘Pusillanimous’?
+  A. Courageous
+  B. Cowardly
+  C. Transparent
+  D. Loquacious
+STORED ANSWER: Cowardly
+EXPLANATION: 'Pusillanimous' means showing a lack of courage or determination; timid. Synonym is Cowardly.
+---
+ID 96164 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: Choose the synonym of ‘Perfunctory’?
+  A. Thorough
+  B. Cursory
+  C. Diligent
+  D. Meticulous
+STORED ANSWER: Cursory
+EXPLANATION: 'Perfunctory' means an action carried out with a minimum of effort or reflection (হেলাফেলাভাবে করা). 'Cursory' means hasty and therefore not thorough.
+---
+ID 96165 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: Choose the synonym of ‘Eloquent’?
+  A. Silent
+  B. Expressive
+  C. Confused
+  D. Ordinary
+STORED ANSWER: Expressive
+EXPLANATION: 'Eloquent' means fluent or persuasive in speaking or writing (বাগ্মী). 'Expressive' is the closest synonym.
+---
+ID 96166 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: Choose the antonym of ‘Loquacious’?
+  A. Verbose
+  B. Garrulous
+  C. Taciturn
+  D. Eloquent
+STORED ANSWER: Taciturn
+EXPLANATION: 'Loquacious' means very talkative (বাচাল). Its antonym is 'Taciturn', which means reserved or saying little (অল্পভাষী).
+---
+ID 96167 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: Choose the antonym of ‘Alacrity’?
+  A. Reluctance
+  B. Enthusiasm
+  C. Swiftness
+  D. Clarity
+STORED ANSWER: Reluctance
+EXPLANATION: 'Alacrity' means brisk and cheerful readiness or eagerness. Its exact opposite is 'Reluctance' (অনিচ্ছা). ■ বাংলা (Bengali) Section
+---
+ID 96169 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: If x + $\frac{1}{x}$ = 3, find the value of $x^{3}$ + $\frac{1}{x^{3}}$
+  A. 18
+  B. 21
+  C. 24
+  D. 27
+STORED ANSWER: 18
+EXPLANATION: Use the algebraic identity: $(x + \frac{1}{x})^{3}$ = $x^{3}$ + $\frac{1}{x^{3}}$ + 3(x + $\frac{1}{x}$). So, $x^{3}$ + $\frac{1}{x^{3}}$ = $3^{3}$ $- 3(3) = 27 - 9 = 18$.Exam Hall Shortcut: Just memorize the formula $a^{3}$ - 3a. Plug in a = 3: 27 - 9 = 18. (Time taken: 3 seconds).
+---
+ID 96173 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: How many distinct 5-digit numbers can be formed using the digits 0, 1, 2, 3, 4, and 5 such that the number is divisible by 5 and digits are not repeated?
+  A. 120
+  B. 216
+  C. 240
+  D. 256
+STORED ANSWER: 216
+EXPLANATION: Number must end in 0 or 5. Case 1 (Ends in 0): Remaining 4 places filled by 5 remaining digits = $5 * 4 * 3 * 2 = 120$. Case 2 (Ends in 5): The first digit cannot be 0, so 4 options. Remaining 3 places filled by 4 digits = $4 * 4 * 3 * 2 = 96$. Total = $120 + 96 = 216$.Exam Hall Shortcut: Total ending in 0 is always $5! = 120$. Total ending in 5 requires skipping zero for the first digit $(4 * 4! / 1! = 96). 120 + 96 = 216$.
+---
+ID 96174 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: How many trailing zeros are there at the end of the number 100! ?
+  A. 24
+  B. 20
+  C. 25
+  D. 26
+STORED ANSWER: 24
+EXPLANATION: Trailing zeros are determined by the number of pairs of 5 and 2. In factorials, 5s are always fewer. Count the 5s: $\frac{100}{5}$ + $\frac{100}{25}$ = $20 + 4 = 24$.Exam Hall Shortcut: Divide 100 by 5, which is 20. Divide 20 by 5, which is 4. Add them: $20 + 4 = 24$.
+---
+ID 96185 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: If x + y = a and x – $y = b$, then 2xy =
+  A. $\frac{b^{2} – a^{2}}{2}$
+  B. $\frac{a^{2} + b^{2}}{2}$
+  C. $\frac{a^{2} – b^{2}}{2}$
+  D. $\frac{a^{2}b^{2}}{2}$
+STORED ANSWER: $\frac{a^{2} – b^{2}}{2}$
+EXPLANATION: We know $(x + y)^{2}$ - $(x - y)^{2}$ = 4xy. Substituting a and b: $a^{2}$ - $b^{2}$ = 4xy. Dividing both sides by 2 gives 2xy = $\frac{a^{2} - b^{2}}{2.Exam}$ Hall Shortcut: Directly map the algebraic identity 4xy = $(x + y)^{2}$ - $(x - y)^{2}$. Halve it to get 2xy.
+---
+ID 96189 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: Payment of a cheque can be stopped by:
+  A. beneficiary
+  B. nominee
+  C. drawer
+  D. drawee
+STORED ANSWER: drawer
+EXPLANATION: The drawer is the person who writes and signs the cheque. Only they have the legal authority to instruct the bank (drawee) to stop the payment.
+---
+ID 96190 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: Which one is the internal source of financing for a business?
+  A. bond
+  B. share
+  C. T-bill
+  D. sinking fund
+STORED ANSWER: sinking fund
+EXPLANATION: A sinking fund is an internal cash reserve set aside by a company to pay off a debt or bond issue. Bonds, shares, and T-bills are external instruments.
+---
+ID 96193 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: Which one of these is not a negotiable instrument?
+  A. bank draft
+  B. cheque
+  C. promissory note
+  D. bill of exchange
+STORED ANSWER: bank draft
+EXPLANATION: Under the Negotiable Instruments Act, the three recognized statutory instruments are Promissory Notes, Bills of Exchange, and Cheques. A bank draft is basically a prepaid instrument drawn by a bank upon itself.
+---
+ID 96194 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: A collecting banker is given protection only when there is collecting:
+  A. crossed cheque
+  B. order cheque
+  C. bearer cheque
+  D. draft
+STORED ANSWER: crossed cheque
+EXPLANATION: Under banking laws, a collecting banker gets statutory protection against conversion charges only if they collect a crossed cheque in good faith and without negligence for a customer.
+---
+ID 96195 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: Banking businesses are run according to the Bank Company Act of:
+  A. 1991
+  B. 1993
+  C. 1972
+  D. 1994
+STORED ANSWER: 1991
+EXPLANATION: Commercial banks in Bangladesh are governed and regulated primarily under the Bank Company Act, 1991.
+---
+ID 96197 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: A bank cannot hold any immovable property, not acquired for its own use for a period exceeding _____ years.
+  A. 7
+  B. 5
+  C. 10
+  D. 15
+STORED ANSWER: 7
+EXPLANATION: As per the Bank Company Act 1991, a bank cannot hold non-banking assets (immovable property like land acquired against defaulted loans) for more than 7 years. ■ Analytical Skills Section
+---
+ID 96198 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: What is the 20th term of the sequence 2, 3, 5, 9, 17, …?
+  A. $2^{19}$ + 1
+  B. $2^{20}$ + 1
+  C. $2^{20}$
+  D. $2^{19}$
+STORED ANSWER: $2^{19}$ + 1
+EXPLANATION: Observe the pattern: 1st = $2^{0}$ + 1 = 2 2nd = $2^{1}$ + 1 = 3 3rd = $2^{2}$ + 1 = 5 4th = $2^{3}$ + 1 = 9 Therefore, the n-th term is $2^{n-1}$ + 1. The 20th term is $2^{19}$ + 1.Exam Hall Shortcut: The powers of 2 lag behind the term position by 1. For the 20th term, the power is 19.
+---
+ID 96199 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: A sequence S is defined by $S_{n}$ = $S_{n-1}$ + $S_{n-2}$ – 3 for each integer n ≥ 3. If $S_{1}$ = 5 and $S_{2}$ = 0, what is the value of $S_{6}$?
+  A. -6
+  B. -5
+  C. -3
+  D. -1
+STORED ANSWER: -6
+EXPLANATION: Calculate sequentially: $S_{3}$ = $0 + 5 - 3 = 2$. $S_{4}$ = $2 + 0 - 3 = -1$. $S_{5}$ = $-1 + 2 - 3 = -2$. $S_{6}$ = $-2 + (-1) - 3 = -6$.Exam Hall Shortcut: Rapid arithmetic without writing formulas: 5, 0 ➔ $(0 + 5 - 3) = 2$ ➔ $(2 + 0 - 3) = -1$ ➔ $(-1 + 2 - 3) = -2$ ➔ $(-2 - 1 - 3) = -6$.
+---
+ID 96200 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: The first three terms in an arithmetic sequence are 30, 33, and 36. What is the 80th term?
+  A. 269
+  B. 267
+  C. 271
+  D. 270
+STORED ANSWER: 267
+EXPLANATION: First term $a = 30$, common difference $d = 3$. Formula: $T_{n}$ = a + (n - 1)d. $T_{80}$ = $30 + 79(3) = 30 + 237 = 267$.Exam Hall Shortcut: $3 * 80 = 240$. The sequence is shifted up by 27 (since 1st term is 30, not 3). 240 + 27 = 267.
+---
+ID 96203 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: Identify the next term: 2, 4, 7, 12, 19, 30, _____?
+  A. 41
+  B. 43
+  C. 47
+  D. 49
+STORED ANSWER: 43
+EXPLANATION: Find the differences between terms: 2, 3, 5, 7, 11... These are prime numbers. The next prime number is 13. 30 + 13 = 43.Exam Hall Shortcut: Look at gaps: +2, +3, +5, +7, +11. Recognize primes instantly, add 13.
+---
+ID 96205 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: ♦n denotes the number obtained when n is rounded to the nearest tenth. For example, ♦ $4.31 = 4.3$; ♦ 0.089 – ♦1.135 =
+  A. 1.1
+  B. 1.2
+  C. -1.1
+  D. -1.0
+STORED ANSWER: -1.0
+EXPLANATION: ♦0.089 rounded to nearest tenth (one decimal place) is 0.1. ♦1.135 rounded is 1.1. So, 0.1 - 1.1 = -1.0.Exam Hall Shortcut: Do the rounding first before math$. 0.1 - 1.1 = -1.0$.
+---
+ID 96206 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: If y α x = $y^{2x}$ for all positive integers, then (3 α 4) α 2 =
+  A. $3^{32}$
+  B. $3^{16}$
+  C. $3^{64}$
+  D. $3^{24}$
+STORED ANSWER: $3^{32}$
+EXPLANATION: First, (3 α 4) = $3^{24}$ = $3^{8}$. Next, apply it again: ($3^{8}$ α 2) = $(3^{8})^{22}$ = $(3^{8})^{4}$ = $3^{32}$.Exam Hall Shortcut: Exponents multiply out. You are doing power of 2 * 4 = 8, then power of 2 * 2 = 4. 8 * 4 = 32. Base is 3. Result: $3^{32}$.
+---
+ID 96207 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: If x ⊕ y = $(x + y)^{2}$ – $(x – y)^{2}$. Then $\sqrt{5}$ ⊕ $\sqrt{5}$ =
+  A. 20
+  B. 5
+  C. 10
+  D. 15
+STORED ANSWER: 20
+EXPLANATION: Expand the algebra formula first: $(x + y)^{2}$ - $(x - y)^{2}$ = 4xy. So, $\sqrt{5}$ ⊕ $\sqrt{5}$ = 4 * ($\sqrt{5}$) * ($\sqrt{5}$) = $4 * 5 = 20$.Exam Hall Shortcut: Recognize the 4ab formula immediately. 4 * $\sqrt{5}$ * $\sqrt{5}$ = 20.
+---
+ID 96208 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: How many terms are there in the series -2, 4, -8, 16, …….., 1024?
+  A. 7
+  B. 8
+  C. 9
+  D. 10
+STORED ANSWER: 10
+EXPLANATION: This is a Geometric Progression with $a = -2$ and $r = -2$. Formula for nth term is $ar^{n-1}$ = (-2)$(-2)^{n-1}$ = $(-2)^{n}$. We need $(-2)^{n}$ = 1024. Since $2^{10}$ = $1024, n = 10$.Exam Hall Shortcut: Since the powers just go $2^{1}$, $2^{2}$, $2^{3}$... and you should know $2^{10}$ = 1024, there are exactly 10 terms.
+---
+ID 96211 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: If r, s, and t are positive integers and rst = 343, what is the value of t? $(I. r < s < t / II. rs = 7)$
+  A. Statement I alone is sufficient
+  B. Statement II alone is sufficient
+  C. Both I and II together are sufficient
+  D. Each statement alone is sufficient
+STORED ANSWER: Statement II alone is sufficient
+EXPLANATION: Note: 343 = $7^{3}$. Statement II says $rs = 7$. Substituting this into rst = 343 gives $7t = 343$ ➔ $t = 49$. This alone answers the question directly without any extra assumptions.Exam Hall Shortcut: See rst = 343 and $rs = 7. t$ = $\frac{343}{7}$ = 49. Done! II is sufficient.
+---
+ID 96212 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: If n is a positive integer, is n odd? (I. 3n is odd / II. (n + 3) is even)
+  A. Statement I alone is sufficient
+  B. Statement II alone is sufficient
+  C. Both I and II together are sufficient
+  D. Each statement alone is sufficient
+STORED ANSWER: Each statement alone is sufficient
+EXPLANATION: I: Odd * Even = Even. Odd * Odd = Odd. For 3n to be odd, n MUST be odd. Sufficient. II: Odd + Odd = Even. For (n + 3) to be even, n MUST be odd. Sufficient.Exam Hall Shortcut: Basic number properties. Both mathematically force n to be odd independently.
+---
+ID 96213 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: If a, b, and c are integers, is 2a – b + c greater than a – b – 2c? (I. a is positive / II. c is positive)
+  A. Statement I alone is sufficient
+  B. Statement II alone is sufficient
+  C. Both I and II together are sufficient
+  D. Each statement alone is sufficient
+STORED ANSWER: Both I and II together are sufficient
+EXPLANATION: Simplify the target question: Is 2a - b + c > a - b - 2c? Cancel -b on both sides: Is 2a + c > a - 2c? Subtract a and add 2c: Is a + 3c > 0? We need to know the signs of BOTH a and c to be sure it's > 0.Exam Hall Shortcut: Target is a + 3c > 0. You need both I (a > 0) and II (c > 0) to prove positive + positive > 0.
+---
+ID 96214 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: If x + y = 6, then what does x – y equal? (I. $x^{2}$ – $y^{2}$ = 12 / II. 2y + x = 8)
+  A. Statement I alone is sufficient
+  B. Statement II alone is sufficient
+  C. Both I and II together are sufficient
+  D. Each statement alone is sufficient
+STORED ANSWER: Each statement alone is sufficient
+EXPLANATION: I: $x^{2}$ - $y^{2}$ = 12 ➔ $(x + y)(x - y) = 12$ ➔ $6(x - y) = 12$ ➔ $(x - y) = 2$. Sufficient. II: Solves $2y + x = 8$ simultaneously with $x + y = 6$. Subtracting gives y = 2, so x = 4, and $x - y = 2$. Sufficient.Exam Hall Shortcut: I gives algebra shortcut ($\frac{12}{6}$ = 2). II provides a solvable 2-variable linear system. Both work independently.
+---
+ID 96217 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: Set J consists of terms {2, 7, 12, 17, a}. Is a > 7? (I. a is the median of set J / II. Set J does not have a mode)
+  A. Statement I alone is sufficient
+  B. Statement II alone is sufficient
+  C. Both I and II together are sufficient
+  D. Each statement alone is sufficient
+STORED ANSWER: Both I and II together are sufficient
+EXPLANATION: I: If a is the median, it must be the 3rd number when sorted. Order: 2, 7, a, 12, 17. So 7 ≤ a ≤ 12. Doesn't guarantee a > 7 (it could be 7). II: No mode means all numbers are distinct. So a cannot be 2, 7, 12, 17. Together: 7 ≤ a ≤ 12 AND a ≠ 7, 12. So 8 ≤ a ≤ 11. This guarantees a > 7.Exam Hall Shortcut: Median puts 'a' strictly between 7 and 12, inclusive. No mode eliminates 7. So 'a' must be > 7. Both needed. ■ ICT Section
+---
+ID 96218 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: The delay before data transfer begins is called:
+  A. Bandwidth
+  B. Latency
+  C. Throughput
+  D. Network Jitter
+STORED ANSWER: Latency
+EXPLANATION: Latency refers to the time delay between the cause and the effect of some physical change in the system being observed (i.e., clicking a link and waiting for data to start flowing).
+---
+ID 96220 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: Which of these is a widely used high-level programming language known for its readability?
+  A. Binary
+  B. Assembly
+  C. Python
+  D. Machine Code
+STORED ANSWER: Python
+EXPLANATION: Python is famous for its clean, English-like syntax and readability, making it an extremely popular high-level language. Binary and Machine code are low-level.
+---
+ID 96222 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: The basic unit of information in computing that is represented by a single ‘0’ or ‘1’ is called a-
+  A. Byte
+  B. Nibble
+  C. MS Word
+  D. Bit
+STORED ANSWER: Bit
+EXPLANATION: 'Bit' stands for Binary Digit. It is the most basic logical unit in computing, holding a value of either 0 or 1.
+---
+ID 96225 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: Which communication mode allows bidirectional flow, but only one way at a time?
+  A. Simplex
+  B. Half-duplex
+  C. Full-duplex
+  D. Multiplex
+STORED ANSWER: Half-duplex
+EXPLANATION: Half-duplex allows data to travel in both directions, but not simultaneously (e.g., a Walkie-Talkie). Full-duplex allows simultaneous bidirectional flow (e.g., telephone).
+---
+ID 96226 | subject 4959 | topic (missing) | source Senior Officer (General) 2025
+Q: Which protocol ensures reliable data transmission?
+  A. UDP
+  B. IP
+  C. TCP
+  D. ARP
+STORED ANSWER: TCP
+EXPLANATION: Transmission Control Protocol (TCP) is connection-oriented and ensures error-checked, reliable delivery of packets. UDP is faster but unreliable (no delivery guarantee).
+---
+ID 100662 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the correct alternative to complete the sentence? ‘He–to see us if he had been able to.’
+  A. would come
+  B. would have come
+  C. may have come
+  D. may come
+STORED ANSWER: would have come
+EXPLANATION: If যুক্ত clause-টি past perfect tense থাকলে অন্য clause-এ would/could/might + have + past participle form হয়।
+---
+ID 100663 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the appropriate alternative to complete the sentence. ‘He had a– of fever.’
+  A. strong attack
+  B. severe attack
+  C. serious kind
+  D. bad attack
+STORED ANSWER: severe attack
+EXPLANATION: strong– প্রবল, শক্তিশালী। কিন্তু এ শব্দটি সাধারণত ব্যক্তির সাথে কিংবা ব্যক্তিবাচক দোষ-গুণের সাথে বসে থাকে। আবার severe- কঠোর, প্রবল, প্রচণ্ড, তীব্র (এ শব্দটি বিশেষ ভাবে আবহাওয়াগত বৈশিষ্ট্য ও রোগের তীব্রতা প্রকাশে ব্যবহৃত হয়)। আবার serious- গম্ভীর, রাশভারী, চিন্তাশীল। শব্দটির ২নং অর্থ হচ্ছে গুরুতর, সঙ্গীন ইত্যাদি। শব্দটির সাথে রোগ বা এ বিষয়ের কোনো সংযুক্তি নেই। bad- মন্দ, দুষ্ট, খারাপ, অন্যায়। অর্থগত বৈশিষ্ট্য থেকে লক্ষণীয় যে, শব্দটি অসুখের তীব্রতা প্রকাশ অক্ষম।
+---
+ID 100664 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the correct sentence.
+  A. I asked Javed had he passéd
+  B. I asked Javed if he had passed
+  C. I asked Javed if you had passed
+  D. I asked Javed that had he passed
+STORED ANSWER: I asked Javed if he had passed
+EXPLANATION: Interrogative sentence এর direct narration কে indirect narration এ পরিবর্তন করার সময় reported speech এর পূর্বে if বা whether বসে।
+---
+ID 100667 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the correct answer. How long did you wait?
+  A. Till lunch time
+  B. Till he came
+  C. Until six o’clock
+  D. Since this morning
+STORED ANSWER: Till he came
+EXPLANATION: How long did you wait? — 'Till he came' (B) — duration until event; Till lunch/Until six o'clockও সম্ভব কিন্তু পরীক্ষার কী B।
+---
+ID 100668 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: What will be correct preposition to complete the sentence? ‘I am not bad ____ tennis’.
+  A. in
+  B. at
+  C. about
+  D. with
+STORED ANSWER: at
+EXPLANATION: কোনো বিষয়ে ভালো বা দক্ষ হলে হয় Good at। তদ্রুপ কোনো বিষয়ে খারাপ হলে সেক্ষেত্রে হয় bad at।
+---
+ID 100669 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: What is the antonym of ‘gentle’?
+  A. harsh
+  B. modest
+  C. clever
+  D. rude
+STORED ANSWER: rude
+EXPLANATION: Gentle– ভদ্র, নম্র, শান্ত। (ক) Harsh– কর্কশ, অমসৃণ (বিশেষত বস্তুর সাথে)। (খ) Modest– বিনয়ী, নম্র। (গ) Clever– চতুর, চালাক। (ঘ) Rude– অভদ্র, অমার্জিত, রূঢ়।
+---
+ID 100670 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: What is the synonym of ‘Jovial’?
+  A. Jolly
+  B. Gay
+  C. Jealous
+  D. Happy
+STORED ANSWER: Jolly
+EXPLANATION: Jovial = Jolly (A) — হাসিখুশি, আমুদে। Gay/Happyও সমার্থক কিন্তু পরীক্ষার নিকটতম Jolly।
+---
+ID 100671 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: What is the synonym of ‘Competent’?
+  A. Circumspect
+  B. Discrete
+  C. Capable
+  D. Prudent
+STORED ANSWER: Capable
+EXPLANATION: Competent– উপযুক্ত, সক্ষম, দক্ষ। Choice, (ক) Circumspect– সতর্ক। (খ) Discrete– পৃথক, আলাদা। (গ) Capable– সক্ষম, সমর্থ। (ঘ) Prudent– সতর্ক, দূরদর্শী, বিচক্ষণ।
+---
+ID 100672 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Who is the author of ‘A Farewell to Arms’?
+  A. H. G. Wells
+  B. George Orwel
+  C. Thomas Hardy
+  D. Ernest Hemingway
+STORED ANSWER: Ernest Hemingway
+EXPLANATION: Ernest Hemingway এর অন্যান্য উপন্যাস হলো The Old Man and The Sea, For Whom The Bell Tolls, The Sun Also Rises. তিনি The Old Man and The Sea উপন্যাসটির জন্য ১৯৫৪ সালে সাহিত্যে নোবেল পুরস্কার লাভ করেন।
+---
+ID 100673 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Who is the author of ‘Animal Farm’?
+  A. Thomas more
+  B. George Orwel
+  C. Boris Pasternak
+  D. Charles Dickens
+STORED ANSWER: George Orwel
+EXPLANATION: George Orwell হলো Eric Arthur Blair এর ছদ্মনাম। তার অন্যান্য উল্লেখযোগ্য উপন্যাস হলো Nineteen Eighty Four, Coming Up For Air, A Clergyman’s Daughter.
+---
+ID 100674 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Who is the author of ‘India Wins Freedom’?
+  A. Mahatma Gandhi
+  B. J. L. Nehru
+  C. Abul Kalam Azad
+  D. Moulana Akram Khan
+STORED ANSWER: Abul Kalam Azad
+EXPLANATION: ‘India Wins Freedom’ আবুল কালাম আজাদ রচিত একটি ঐতিহাসিক গ্রন্হ। তিনি এ গ্রন্হে ব্রিটিশ আমলে ভারতীয় উপমহাদেশের বিভিন্ন সমস্যা, ঘটনা এবং কীভাবে, কখন ভারত স্বাধীনতা অর্জন করে তা বিস্তারিতভাবে বর্ণনা করেছেন।
+---
+ID 100675 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: What kind of noun is ‘Cattle’?
+  A. Proper
+  B. Common
+  C. Collective
+  D. Material
+STORED ANSWER: Collective
+EXPLANATION: Class, Committee, Family, Group, Jury, Panel, Flock, Herd, Swarm, Bunch প্রভৃতি collective noun বা সমষ্টিবাচক বিশেষ্য।
+---
+ID 100676 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: What kind of noun is ‘Girl’?
+  A. Proper
+  B. Common
+  C. Collective
+  D. Material
+STORED ANSWER: Common
+EXPLANATION: যে সকল শব্দ শ্রেণিবাচক বা জাতিবাচক সাধারণ নামকে নির্দেশ কর, তাদেরকে Common noun বলে। যেমন- Boy, Girl, King, Queen, River, City, Country, Sheep, Cow etc.
+---
+ID 100677 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: What is the meaning of ‘White Elephant’?
+  A. An elephant of white colour
+  B. A very coslty or troublesome possession
+  C. A black marketer
+  D. A hoarder
+STORED ANSWER: A very coslty or troublesome possession
+EXPLANATION: White Elephant– কাজে আসে না অথচ দামি ও অসুবিধাজনক।
+---
+ID 100762 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: What is the synonym of ‘Incite’?
+  A. Instigate
+  B. Permit
+  C. Urge
+  D. Deceive
+STORED ANSWER: Instigate
+EXPLANATION: Incite- খেপানো, উত্তেজিত করা, উসকানি দেওয়া, উদ্দীপ্ত করা। Instigate –প্ররোচিত করা, উসকানি দেওয়া। Permit- অনুমোদন করা, অনুমতি দেয়া। Urge- তাড়া দেওয়া, গুরুত্বারোপ করা। Deceive- প্রতারণা করা, ঠকানো। কাজেই Incite-এর synonym হচ্ছে Instigate।
+---
+ID 100763 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: What is the antonym of ‘Honorary’?
+  A. Offical
+  B. Honorable
+  C. Salaried
+  D. Literary
+STORED ANSWER: Salaried
+EXPLANATION: Honorary- অবৈতনিক, বেতন-বিহীন, সম্মানসূচক। Official- আনুষ্ঠানিক, অফিসিয়াল। Honourable – মাননীয়, মান্য, শ্রদ্ধাভাজন। Salaried- বেতনভুক্ত, বেতন গ্রহণ করে এমন। Literary- সাহিত্য বিষয়ক, লেখক সংক্রান্ত। কাজেই Honorary শব্দের সঠিক বিপরীত শব্দ Salaried.
+---
+ID 100764 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: What is the verb of the word ‘Ability’?
+  A. Ableness
+  B. Able
+  C. Ably
+  D. Enable
+STORED ANSWER: Enable
+EXPLANATION: Ability সামর্থ্য। সুতরাং এর verb form হচ্ছে সমর্থ করে তোলে বা সক্ষম করা। তে প্রদত্ত enable- সক্ষম করা, ক্ষমতা দান করা, অন্য ৩টি choice-এর কোনোটিতেই verb form নেই।
+---
+ID 100765 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Who is the poet of the ‘Victorian Age’?
+  A. Helen Keller
+  B. Mathew arnold
+  C. Shakespeare
+  D. Robert Browning
+STORED ANSWER: Mathew arnold
+EXPLANATION: English language question - grammar verified
+---
+ID 100766 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Who is the author of ‘For Whom the Bell Tolls’?
+  A. Charles Dickens
+  B. Homer
+  C. Lord Tennison
+  D. Ernest Hemingway
+STORED ANSWER: Ernest Hemingway
+EXPLANATION: Ernest Hemingway একজন বিখ্যাত আমেরিকান ঔপন্যাসিক। ১৯৫৪ সালে তিনি নোবেল পুরস্কার লাভ করেন। তাঁর বিখ্যাত উপন্যাসগুলো হচ্ছে- The Sun Also Rises, The Old Man and the Sea, For Whom the bell Tolls A Farewell to arms, A Movable Feast.
+---
+ID 100767 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Fill in blank ‘ He has assured me ____ safety’
+  A. With
+  B. At
+  C. For
+  D. of
+STORED ANSWER: of
+EXPLANATION: Assure of –আশ্বস্ত করা, নিশ্চয়তা দেয়া। কিন্তু Assure শব্দটি উত্তর হিসেবে প্রদেয় অন্য কোন Preposition গ্রহণ করে না।
+---
+ID 100768 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: ‘May Allah help you’ What kind of sentence is this?
+  A. Optative
+  B. Imperative
+  C. Assertive
+  D. Exclamatory
+STORED ANSWER: Optative
+EXPLANATION: যে sentence দ্বারা মনের ইচ্ছা বা প্রার্থনা করা বুঝায় তাকে optative sentence বলে।
+---
+ID 100769 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: A rolling stone gathers no moss. What ‘rolling’ is?
+  A. Gerund
+  B. Verbal noun
+  C. Participle
+  D. Adjective
+STORED ANSWER: Participle
+EXPLANATION: (Verb+ing) adjective-এর কাজ করলে তাকে Participle বলে।
+---
+ID 100770 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: ‘He has been ill ____ Friday last’ Fill in the blank.
+  A. Since
+  B. In
+  C. From
+  D. On
+STORED ANSWER: Since
+EXPLANATION: Point of time (কোনো কাজ শুরুর সময়) এর পূর্বে Since বসে। যেহেতু সে গত শুক্রবার থেকে অসুস্থ, সুতরাং শুক্রবার এর পূর্বে Since ব্যবহার করাই শ্রেয়।
+---
+ID 100771 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Which is the noun of the word ‘beautiful’?
+  A. Beautious
+  B. Beauty
+  C. Beautifully
+  D. Beautify
+STORED ANSWER: Beauty
+EXPLANATION: Beautiful অর্থ সুন্দর। এটি একটি adjective যার noun হচ্ছে Beauty.
+---
+ID 100772 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: ‘Hold water’ means-
+  A. Keep water
+  B. Drink water
+  C. Bear examination
+  D. Store water
+STORED ANSWER: Bear examination
+EXPLANATION: Hold water –টিকে থাকা, চালিয়ে যাওয়া, ধারণ করা, অর্থাৎ বাদ না পড়া। Keep water –(Phrase/ idiom নয়) পানি সংরক্ষণ করা। Drink water –(Phrase/idiom নয়) পানি পান করা। Bear examination – পরীক্ষায় টিকে থাকা (পরীক্ষা হতে বাদ না পড়া)। Store water – (Phrase/idiom নয়) পানি জমিয়ে রাখা।
+---
+ID 100773 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: ‘Out and Out’ means–
+  A. Not at all
+  B. Thoroughly
+  C. To be last
+  D. Man of outside
+STORED ANSWER: Thoroughly
+EXPLANATION: Out and out – সম্পূর্ণরূপে, পুরোদস্তুর, তন্নতন্ন করে, শুরু থেকে শেষ পর্যন্ত। choice, not at all- আদৌ নয়। Thoroughly – তন্নতন্ন করে, আদি থেকে অন্ত পর্যন্ত। To be last –এ শব্দগুচ্ছটি কোনো বোধগম্য অর্থ দেয় না। Man of outside – লেফাফা দুরস্ত, বাহ্যদৃষ্টিতে ফিটফাট ব্যক্তি।
+---
+ID 100774 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the correct sentence–
+  A. Rice is not always happy
+  B. The rich is not always happy
+  C. The rich is not happy always
+  D. The rich are not always happy
+STORED ANSWER: The rich are not always happy
+EXPLANATION: The rich- ধনীগণ। The rice বলতে ধনী জাতি বা সকল ধনীকে বোঝায় বলে এটা Plural verb (are) গ্রহণ করে।
+---
+ID 100776 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: ‘Syntax’ means–
+  A. Manner of speech
+  B. Sentence building
+  C. Supplementary tax
+  D. Synchrounizing act
+STORED ANSWER: Sentence building
+EXPLANATION: ‘Syntax’ হলো grammar-এর একটি অংশ, যা sentence-এর গঠন নিয়ে আলোচনা করে।
+---
+ID 100777 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: ‘Justice delayed is justice denied’ was stated by-
+  A. Disraeli
+  B. Emerson
+  C. Gladstone
+  D. Shakespeare
+STORED ANSWER: Gladstone
+EXPLANATION: বৃটিশ নেতা William E. Gladstone বলেছেন- “ বিচারকার্য যত দেরি হয় তত এটি সুবিচার পায় না”/ Justice delayed is justice denied”. এছাড়া তাঁর আরেকটি বিখ্যাত উক্তি- “Justice hurried is justice barried”/ “বিচার দ্রুত সম্পন্ন মানে বিচারককে কবর দেওয়া”।
+---
+ID 100864 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: What is the verb of the word ‘Shortly’?
+  A. Short
+  B. Shorter
+  C. Shorten
+  D. Shortness
+STORED ANSWER: Shorten
+EXPLANATION: Shortly-সংক্ষেপে, অল্প কথায়। choice, (ক) short- ছোট, খাটো, (adjective)। (খ) Shorter- অপেক্ষাকৃত ছোট (Adjective)। (গ) Shorten- ছোট করা, সীমিত করা, সংক্ষিপ্ত করা (এটি Verb)। (ঘ) Shortness- ছোটত্ব, খাটত্ব (Noun)। সুতরাং সঠিক উত্তর (গ)।
+---
+ID 100865 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the correct sentence-
+  A. Let he and you be witnesses
+  B. Let you and him be witnesses
+  C. Let you and he be witnesses
+  D. Let you and he be witness
+STORED ANSWER: Let you and him be witnesses
+EXPLANATION: Let শব্দটির পর pronoun-এর objective form বসে। এখানে, he-এর objective form ‘him’ তাই সঠিক উত্তর (খ)। সাধারণত Pronoun সর্বদা প্রথমে 2nd, এর পর 3rd, সবশেষে 1st person অনুযায়ী বসে।
+---
+ID 100867 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Who, Which, What are –
+  A. Demonstrative pronoun
+  B. Relative pronoun
+  C. Reflaxive Pronoun
+  D. Indefinite pronoun
+STORED ANSWER: Relative pronoun
+EXPLANATION: এখানে (ক) Demonstrative Pronoun (নির্দেশক সর্বনাম): নির্দেশ করে। যেমন this, that, these, those প্রভৃতি। (খ) Relative Pronoun (সাপেক্ষ সর্বনাম): পূর্বপদের সাথে সম্পর্ক সৃষ্টি করে। যেমন who, which, what, whom, whose প্রভৃতি। (ঘ) Reflexive Pronoun (আত্মবাচক সর্বনাম) : কর্তাকে নির্দেশ করে। যেমন: myself, himself, herself ইত্যাদি। (গ) Indefinite Pronoun (অনির্দিষ্ট সর্বনাম) : One, someone, everyone, somebody, nobody ইত্যাদি।
+---
+ID 100868 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Choose the correct one–
+  A. Mispel
+  B. Misspell
+  C. Mispell
+  D. Misspel
+STORED ANSWER: Misspell
+EXPLANATION: Misspell শব্দের অর্থ ‘ভুল বানান’। Spell অর্থ ‘বানান’ এবং এর পূর্ব Miss বসে মূল শব্দ গঠিত হয়েছে।
+---
+ID 100869 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Fill in the blank ‘What is the time ____ your watch’?
+  A. by
+  B. in
+  C. at
+  D. with
+STORED ANSWER: by
+EXPLANATION: Watch-এর পূর্বে ‘by’ বসে।
+---
+ID 100870 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Fill in the blanks ‘Give my ____ to him’.
+  A. Warm compliment
+  B. Compliments
+  C. Best compliment
+  D. Heartiest compliment
+STORED ANSWER: Compliments
+EXPLANATION: Compliment- শ্রদ্ধাসূচক কথা, সৌজন্যসূচক কথা। কিন্তু Compliments- শুভেচ্ছা। সুতরাং (খ) তে s যুক্ত থাকায় সঠিক উত্তর (খ)
+---
+ID 100871 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: ‘Caesar and Cleopatra’ is-
+  A. a tragedy by Shakespeare
+  B. a play By G.B. Shaw
+  C. a poem by Lord Byron
+  D. a novel by S.T. Coleridge
+STORED ANSWER: a play By G.B. Shaw
+EXPLANATION: Caesar and Cleopatra : George Bernard shaw এর বিখ্যাত নাটক। Antony and Cleopatra : William Shakespeare এর বিখ্যাত নাটক।
+---
+ID 100872 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Who is the greatest modern English dramatist?
+  A. Verginia Woolf
+  B. George Bernard Shaw
+  C. P.B. Shelley
+  D. S.T. Coleridge
+STORED ANSWER: George Bernard Shaw
+EXPLANATION: ইংরেজি সাহিত্যাঙ্গনে আধুনিক যুগে যেসব নাট্যকার ছিলেন তাদের মধ্যে George Bernard Shaw ছিলেন সবচেয়ে খ্যাতিমান। তাকে Father of Modern English Drama বলা হয়। ১৯২৫ সালে তিনি সাহিত্যে নোবেল পুরস্কার লাভ করেন।
+---
+ID 100873 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Who is the modern philosopher who was awarded Nobel Prize for literature?
+  A. James Baker
+  B. Dr. Kissinger
+  C. Bertrand Russel
+  D. Lenin
+STORED ANSWER: Bertrand Russel
+EXPLANATION: Bertrand Russel একজন বিখ্যাত Philosopher ছিলেন। তিনি একই সাথে অনেক বই রচনা করেছেন, যা সাহিত্যগুণসম্পন্ন এবং খুবই বস্তুনিষ্ঠ। তিনি ১৯৫০ সালে সাহিত্যে নোবেল পুরস্কার পান। Marriage and Morals why I am not a christian Road to freedom তাঁর বিখ্যাত বই।
+---
+ID 100874 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Who is the author of ‘A Farewell to Arms’?
+  A. T.S.Eliot
+  B. John Milton
+  C. Plato
+  D. Ernest Hemingway
+STORED ANSWER: Ernest Hemingway
+EXPLANATION: ‘A Farewell to Arms’ Ernest Hemingway- এর একটি বিখ্যাত উপন্যাস। এ লেখায় তিনি তার যুদ্ধ দেখার অভিজ্ঞতা বর্ণনা করেন। তাঁর অন্যান্য উপন্যাস হচ্ছে- The Sun Also Rises, The Old Man and the Sea, For Whom the Bell Tolls.
+---
+ID 100875 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Who is the most famous satirist in English literature?
+  A. Alexander Pope
+  B. Jonathan Swift
+  C. William Wordsworth
+  D. Bulter
+STORED ANSWER: Jonathan Swift
+EXPLANATION: ইংরেজি সাহিত্যে যেসব satirist বা রম্যলেখক আছেন তাদের মধ্যে অন্যতম Jonathan Swift। তিনি তার Gulliver’s Travels- এর মাধ্যমে সেরা satirist- এর খ্যাতি অর্জন করেছেন। এছাড়াও A Tale of a Tub The Battle of the Book, A Modest Proposal রচনা করেছেন।
+---
+ID 100876 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: What is the synonym of- ‘Delude’?
+  A. Demand
+  B. Permit
+  C. Aggravate
+  D. Deceive
+STORED ANSWER: Deceive
+EXPLANATION: Delude- প্রতারিত করা, বিভ্রান্ত করা। এখানে (ক) Demand- দাবি করা। (খ) Permit- অনুমোদন করা। (গ) Aggravate- হীনতর করা, অবনতি ঘটানো। (ঘ) Deceive- প্রতারণা করা, বিভ্রান্ত করা।
+---
+ID 100877 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: What is the noun of the word ‘Waste’?
+  A. Waste
+  B. Wasting
+  C. Wastage
+  D. Wasteful
+STORED ANSWER: Wastage
+EXPLANATION: Waste- অপচয় করা (verb); Wastage-অপচয় (Noun); Wasteful- অপব্যয়ী, অপচয়ী (Adjective); Wasting- অপচয়, অপচয়ী (Gerund/participle).
+---
+ID 100878 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: What is the antonym of ‘Queer’?
+  A. Integrated
+  B. Orderly
+  C. Abnormal
+  D. Odd
+STORED ANSWER: Orderly
+EXPLANATION: Queer- অস্বাভাবিক, অদ্ভুত, বিচিত্র অসামঞ্জস্যপূর্ণ। choice (ক) Integrated- অখণ্ড, একীভূত, অঙ্গীভূত। (খ) Orderly- নিয়মমাফিক, স্বাভাবিক, সামঞ্জ্যস্যপূর্ণ। (গ) Abnormal- অস্বাভাবিক, ব্যতিক্রমী। (ঘ) Odd- অদ্ভুত, অস্বাভাবিক, দৃষ্টিকটু। কাজেই Queer এর বিপরীত শব্দ হচ্ছে Orderly।
+---
+ID 100879 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: What is the adjective of the word ‘Heart’?
+  A. Heart
+  B. Hearten
+  C. Heartening
+  D. Heartful
+STORED ANSWER: Heartening
+EXPLANATION: Heart শব্দটি Noun এবং এর verb রূপ হচ্ছে Hearten ও Adjective রূপ হচ্ছে Heartening.
+---
+ID 101014 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Select the answer of the word ‘stagflagation’.
+  A. controlled prices
+  B. economic slow down
+  C. a disintegrating government
+  D. cultural dullness
+STORED ANSWER: economic slow down
+EXPLANATION: Stagflagation- অর্থনৈতিক মন্দা (যে সময়ে মুদ্রাস্ফীতি হয় কিন্তু উৎপাদন বাড়ে না)। মূলত Stagnation (নিস্ক্রিয় অবস্থা, অচলাবস্থা) ও Inflation – (মুদ্রাস্ফীতি)- এই দুটি শব্দের মিলনে Stagflagation-শব্দটি গঠিত। এখানে Controlled price- নিয়ন্ত্রিত মূল্য। Economic slow down- অর্থনৈতিক মন্দা। A disintegrating government- একটি অসামঞ্জস্যপূর্ণ সরকার। Cultural dullness – সাংস্কৃতিক মন্দা।
+---
+ID 101015 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: What is the meaning of the word ‘scuttle’?
+  A. to tease
+  B. abandon
+  C. Pile up
+  D. gossip
+STORED ANSWER: abandon
+EXPLANATION: Scuttle শব্দটির ৬টি ভিন্ন অর্থ রয়েছে। (i) Noun হিসেবে- কয়লার ঝুড়ি, (ঘরের মধ্যে) অগ্নিকুণ্ডে কয়লা সরবরাহের পাত্র বিশেষ। (ii) Noun হিসেবে- ঢাকনাওয়ালা ছোট ছিদ্র (জাহাজে, বাড়ির ছাদে)। (iii) Noun হিসেবে – দ্রুত প্রস্থান, পলায়ন। (iv) Verb হিসেবে - তড়িঘড়ি পালানো, দ্রুত পরিত্যাগ করা। (v) Verb হিসেবে- কপাটিকা খুলে দেয়া। (vi) Verb হিসেবে – ফুটো করা , ফুটো করে জাহাজ ডুবিয়ে দেয়া। এখানে (ক) To tease – উত্যক্ত করা, বিরক্ত করা। Abandon- পরিত্যাগ করা, ছেড়ে দেয়া। Pile up- স্তুপ করা, জমা করা। Gossip- খোশগল্প করা, চুটকি রচনা করা। অতএব scuttle এর অর্থের সাথে Abandon এর মিল রয়েছে।
+---
+ID 101016 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: What is the meaning of the word‘stanch’?
+  A. to reinforce
+  B. be weak
+  C. smooth out
+  D. put an end to
+STORED ANSWER: put an end to
+EXPLANATION: Stanch- রোধ করা, বন্ধ করা, শেষ করা। To reinforce- শক্তিশালী করা, ক্ষমতা বৃদ্ধি করা, দৃঢ়তর করা। Be weak – দুর্বল হওয়া। Smooth out- মসৃণ করা, সমান করা। Put an end to- সাঙ্গ করা, শেষ করা, যবনিকা পাত করা। অর্থাৎ stanch এর অর্থের সাথে put an end to এর মিল রয়েছে।
+---
+ID 101017 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: What is the meaning of the word ‘belated’?
+  A. complaining
+  B. off hand
+  C. weak
+  D. tardy
+STORED ANSWER: tardy
+EXPLANATION: Belated- অতিশয় ধীরে চলা, খুব দেরিতে আসা, অতিশয় ধীর, মন্হর। Complaining –অভিযোগ করার মত। Off hand – তাৎক্ষণিক, উপস্থিত, পূর্বচিন্তা ছাড়া। Weak- দুর্বল, বলহীন। Tardy- ধীর, অতিশয় মন্হর। তাই belated এর প্রতিশব্দ Tardy.
+---
+ID 101018 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: What is the meaning of the word ‘sequences’?
+  A. to follow
+  B. round up
+  C. withdraw
+  D. question closely
+STORED ANSWER: to follow
+EXPLANATION: Sequences- ক্রমসমূহ, পরস্পরসমূহ আনুক্রমিক বিষয়াবলি। To follow – অনুসরণ করা, ক্রম অনুসরণ করা। Round up – একক করা, পূর্ণসংখ্যায় নিয়ে আসা। Withdraw- উত্তোলন করা, তুলে নেয়া। Question closely- ঘনিষ্ঠভাবে/দৃঢ়ভাবে প্রশ্ন করা।
+---
+ID 101019 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: What is the meaning of the word ‘euphemism’?
+  A. vague idea
+  B. inoffensive expression
+  C. verbal play
+  D. wise saying
+STORED ANSWER: inoffensive expression
+EXPLANATION: Euphemism- সুভাষণ, মধুর ভাষণ, পরিবর্তিত শব্দের দ্বারা ধ্বনি মাধুর্য, বর্ধন (যেমন মৃত্যুর পরিবর্তে পরলোক গমন। এখানে vague idea- অস্পষ্ট ধারণা। in-offensive expression- শালীন অভিব্যক্তি। verbal play- বিবৃতিমূলক/বাচনিক নাটক। wise saying – জ্ঞানগর্ভ প্রবাদ।
+---
+ID 101020 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: ‘The rainbow’ is-
+  A. a poem by Wordsworth
+  B. a short story by Somerst Maugham
+  C. a novel by D.H. Lawrence
+  D. a verse by Coleridge
+STORED ANSWER: a novel by D.H. Lawrence
+EXPLANATION: D.H. Lawrence এর অন্যান্য উপন্যাসগুলোর মধ্যে The White Peacock, Women in Love, Sons and Lovers, Lady Chatterley’s Lover উল্লেখযোগ্য।
+---
+ID 101021 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: ‘Tom Jones’ by Henry Fielding was first published in-
+  A. the 1st half of 19th century
+  B. the 2nd half of 18th century
+  C. the 1st half of 18th century
+  D. the 2nd half of 19th century
+STORED ANSWER: the 1st half of 19th century
+EXPLANATION: Henry Fielding কে ইংরেজি উপন্যাসের জনক বলা হয়। তার ছদ্মনাম Captain Hercules Vinegar. তার বিখ্যাত উপন্যাস হলো Tom Jones, Amelia এবং Joseph Andrews.
+---
+ID 101022 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The literary work ‘Kubla Khan’ is-
+  A. a history by Vincent Smith
+  B. a verse by Coleridge
+  C. a drama by Oscar Wilde
+  D. a short story by Somerst Maugham
+STORED ANSWER: a verse by Coleridge
+EXPLANATION: S. T. Coleridge ইংরেজি সাহিত্যের Romantic যুগের একজন বিখ্যাত কবি। William Wordsworth এর সাথে যৌথভাবে ‘Lyrical Ballads’ রচনার মাধ্যমে Romantic যুগের সূচনা করেন। তার বিখ্যাত সাহিত্যকর্মের মধ্যে ‘The Rime of the Ancient Mariner’, ‘Bibliographia Literaria’, ‘Christabell’, ‘Kubla Khan’, ‘Ode to Dejection’ উল্লেখযোগ্য।
+---
+ID 101023 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: T.S Eliot was born in-
+  A. Ireland
+  B. England
+  C. Wales
+  D. USA
+STORED ANSWER: USA
+EXPLANATION: T.S Eliot এর বিখ্যাত সাহিত্যকর্ম হলো- ‘The Waste Land’, ‘The Hollowmen’, ‘Murder in the Cathedral’, ‘The Family Reunion’, ‘The Cocktail Party’. তিনি ১৯৪৮ সালে সাহিত্যে নোবেল পুরষ্কার লাভ করেন।
+---
+ID 101024 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: What was the real name of the great American short writer, ‘O Henry?
+  A. Samuel L.Clemen
+  B. William Sydney Porter
+  C. Fitz-James O’Brien
+  D. William Huntington Wright
+STORED ANSWER: William Sydney Porter
+EXPLANATION: William Sydney Porter এর বিখ্যাত সাহিত্যকর্ম হলো- ‘The Gift of the Magi’, ‘Sixes and Sevens’, ‘Roads of Destiny’, ‘Rolling Stone’. ‘The Four Million’.
+---
+ID 101025 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Anything ‘Pernicious’ tends to injure or destroy. Something which has no such harmful effect is-
+  A. innocuous
+  B. innocent
+  C. immaculate
+  D. salutary
+STORED ANSWER: innocuous
+EXPLANATION: মূল sentence –এ বলা হয়েছে যে, Pernicious অর্থ ‘যা ক্ষতি করে বা ধ্বংস করে’ এবং যা অহিতকর বা ক্ষতি করে না তা কি জানতে চাওয়া হয়েছে। এখন প্রদত্ত Option –এর মধ্যে ‘innocuous’ –এর অর্থ ‘এমন কিছু যা কোনো অনিষ্ট করে না’।
+---
+ID 101026 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Do not worry, English grammar is not- to understand. Which of the following best fits in the blank space?
+  A. so difficult
+  B. very difficult
+  C. too difficult
+  D. difficult enough
+STORED ANSWER: too difficult
+EXPLANATION: English language question - grammar verified
+---
+ID 101027 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: We (not have) a holiday since the beginning of the year. -which of the following verb forms best completes the above sentence?
+  A. did not have
+  B. have not had
+  C. are not having
+  D. had not had
+STORED ANSWER: have not had
+EXPLANATION: since/for + time থাকলে বাক্যটিতে Present Perfect/Present Perfect Continuous Tense হয়।
+---
+ID 101028 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: If I were you, I (handle) the situation more carefully. -Which of the following verb forms best completes the above sentence?
+  A. would handle
+  B. will handle
+  C. handle
+  D. would have handled
+STORED ANSWER: would handle
+EXPLANATION: Conditional sentence- এ If দ্বারা সূচিত Clause টিতে ‘were’ থাকলে অপর Clause টিতে would/could/might + verb word ব্যবহার করতে হয়।
+---
+ID 101029 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: It’s time (you realize) your mistakes. Which of the following clause best fits in the above sentence?
+  A. you realized
+  B. that you realize
+  C. you would realize
+  D. you have realized
+STORED ANSWER: you realized
+EXPLANATION: It’s time, It is ligh time etc. Sentence এর শুরুতে থাকলে Principle verb past form এ হয়।
+---
+ID 101030 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: We have recently entered __ an agreement with the Inland Co-operative Society. -Which of the following best fits in the blank space?
+  A. no preposition
+  B. upon
+  C. in
+  D. into
+STORED ANSWER: into
+EXPLANATION: ভেতরে প্রবেশ করা বা আসা বোঝাতে enter –এর পর কোনো preposition বসে না। অধিকার লাভ করার ক্ষেত্রে enter-এর পর on/upon বসে। নথিভুক্ত করার ক্ষেত্রে enter- এর পর in বসে এবং চুক্তিতে সম্মত হওয়া বোঝাতে enter – এর পর into বসে।
+---
+ID 101031 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The boy from the village said, “I __ starve than beg.” -Which of the following best completes the above sentence?
+  A. better
+  B. rather
+  C. would rather
+  D. would better
+STORED ANSWER: would rather
+EXPLANATION: Rather → বরং মূল sentence টি এরূপ আমি বরং না খেয়ে থাকবো, তবুও ভিক্ষা করবো না। gap এ would rather বসালেই এরূপ অর্থ হয়।
+---
+ID 101032 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: It is too difficult to ‘tolearte’ bad temper for long. -Which of the following phrases best replaces ‘tolerate’ in the above sentence?
+  A. cope up with
+  B. put up with
+  C. stand up for
+  D. pull on with
+STORED ANSWER: put up with
+EXPLANATION: Tolerate- সহ্য করা, সওয়া মেনে নেয়া। এখানে Cope with- তাল মেলানো। Put up with- সহ্য করা, বিনা প্রতিবাদে মেনে নেয়া। Stand up for- সমর্থন করা, পক্ষ গ্রহণ করা। Pull on with- টান দেয়া, শোষণ করা।
+---
+ID 101033 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: I have never seen such a slow coach like you, this small work has taken you three full months. - What does the idiom’ a slow coach’ mean?
+  A. an irrespomnsible person
+  B. a careless person
+  C. an unthoughtful person
+  D. a very lazy person
+STORED ANSWER: a very lazy person
+EXPLANATION: Slow coach- ধীর প্রকৃতির লোক, অলস লোক, সময় অপচয়কারী ব্যক্তি। এখানে an irresponsible person – দায়িত্ব জ্ঞানহীন লোক। a careless person – বেপরোয়া লোক। an unthoughtful person হঠকারী ব্যক্তি, অচিন্ত্যপূর্ব/অচিন্ত্যশীল ব্যক্তি। a very lazy person- অত্যন্ত অলস ব্যক্তি।
+---
+ID 101049 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: You should show good manners. in the company of young Iadies. –Which is the appropriate phrase for the underline expression above?
+  A. behave gently
+  B. practise manners
+  C. behave yourself
+  D. do not talk rudely
+STORED ANSWER: behave gently
+EXPLANATION: Show good manners – ভালো আচরণ বা ব্যবহার প্রদর্শন করা। অর্থাৎ বিনম্র ব্যবহার করা। behave gently- নম্রভাবে ব্যবহার করা; practice manners – প্রথা বা পদ্ধতি চর্চা করা; behave yourself- নিজে ব্যবহার করা (নিজের মত); do not talk rudely- কথা বলো না (অভদ্রভাবে)।
+---
+ID 101050 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The invention of computer has turned over a new leaf in the history of modern technology. –––– Which of the following is nearest in meaning to the italicized idiom above?
+  A. created a new history
+  B. began a new civiliztion
+  C. opened a new chapter
+  D. created a sensation
+STORED ANSWER: opened a new chapter
+EXPLANATION: Turn over a new leaf- নতুন পাতা উল্টানো। অর্থাৎ নতুন অধ্যায়ের সূচনা করা। Created a new history- নতুন ইতিহাস সৃষ্টি করেছে। Began a new civilization- নতুন সভ্যতার সূচনা করেছে। Opened a new chapter- নতুন অধ্যায়ের সূচনা করেছে। Created a sensation – নতুন উত্তেজনাকর ঘটনার সৃষ্টি করেছে।
+---
+ID 101051 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Trying unitedly we were able to have our project approved against strong oppositions. -which of the following says nearly the same as ‘against’ above?
+  A. in the wake of
+  B. in the guise of
+  C. in the plea of
+  D. in the teeth of
+STORED ANSWER: in the teeth of
+EXPLANATION: Against strong opposition- শক্তিশালী প্রতিপক্ষের বিপরীতে। এখানে against- কবল, খপ্পর, বিপক্ষ, বিপরীতক্রম। in the wake of- পেছন পেছন। in the guise of – ছদ্মবেশে চলে। in the plea of – অজুহাতে, কৈফিয়তে। in the teeth of – প্রবল শক্তির বিরুদ্ধে, কারো শক্ত বিরোধিতার বিপরীতে।
+---
+ID 101052 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Not many people can commit such a heinous crime in cold blood. -What does the italicized idiom above mean?
+  A. in cool brain and calculated thought
+  B. so patiently and thoughtfully
+  C. so impatintly and thoughtlessly
+  D. stirred by sudden emotion
+STORED ANSWER: in cool brain and calculated thought
+EXPLANATION: In cold blood – ঠাণ্ডা মাথায় চিন্তাভাবনা করে, বিনা উত্তেজনায়। in cool brain and calculated thought- ঠাণ্ডা মাথায় এবং পরিকল্পিত চিন্তায় হিসাব- নিকাশ। so patiently and thoughtfully- খুবই ধৈর্যসহ এবং বিবেচনা সহকারে। so impatiently and thoughtlessly- খুবই অধৈর্যভাবে এবং অবিবেচনা প্রসূতভাবে। stirred by sudden emotion – হঠাৎ আবেগে জেগে উঠে বা উত্তেজিত হয়ে।
+---
+ID 101053 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The condition of most slum dwellers is so miserable that it cannot be described in words. -Which is the best phrase for the underlined expression above?
+  A. beggars description
+  B. cuts to the quick
+  C. boils down to this
+  D. keeps open house
+STORED ANSWER: beggars description
+EXPLANATION: So miserable that it can not be described in words- এত দুর্দশাপূর্ণ যে ভাষায় প্রকাশ করা অসম্ভব। beggar (s) description- বর্ণনাতীত অর্থাৎ বর্ণনা সম্ভব নয়। cut (s) of the quick- মনে কষ্ট দেয়া। boil (s) down (to this) – আয়তনে কমানো, সার-সংক্ষেপ করা। keep (s) open house- গৃহস্থালির দায়িত্ব পালন করা।
+---
+ID 101078 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: A speech full of too many word is–
+  A. A big speech
+  B. Maiden speech
+  C. An unimportant speech
+  D. A verbose speech
+STORED ANSWER: A verbose speech
+EXPLANATION: যে বক্তব্যে অনেক বেশি শব্দ (words) বা বাগাড়ম্বর থাকে, সাহিত্যের ভাষায় তাকে বলে Verbose Speech । সুতরাং সঠিক উত্তর (ঘ)।
+---
+ID 101079 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: To meet trouble half-way means–
+  A. To be puzzled
+  B. To get nervous
+  C. To be disappointed
+  D. To bear up
+STORED ANSWER: To be puzzled
+EXPLANATION: To meet trouble- সমস্যা মোকাবেলা করা এবং halfway- অর্ধেক। অর্থাৎ পুরোপুরি মোকাবেলার আগেই হাল ছেড়ে দেয়া। অর্থাৎ হতবুদ্ধি হওয়া। অপশন (ক) To be puzzled – হতবুদ্ধি হওয়া। (খ) To get nervous- ভয় পাওয়া। (গ) To be disappointed – হতাশ হওয়া। (ঘ) To bear up- (নিজেকে) শক্ত রাখা। সুতরাং সঠিক উত্তর (ক)।
+---
+ID 101080 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: ‘Paradise Lost’ attempted to–
+  A. Justify the ways o man to God
+  B. Justify the ways of God to man
+  C. Show that the Satan and God have equal power
+  D. Explain why good and evil are necessary
+STORED ANSWER: Justify the ways of God to man
+EXPLANATION: Paradise Lost ইংরেজ কবি John Milton এর একটি epic. এ epic এর বিষয়বস্তু হচ্ছে “Justify the ways of God to man”.
+---
+ID 101081 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: What is the meaning of the idiom ‘a round dozen’?
+  A. a little less than a dozen
+  B. a little more than a dozen
+  C. a full dozen
+  D. round about a dozen
+STORED ANSWER: a full dozen
+EXPLANATION: A round dozen – পূর্ণ ডজন/১২টি অর্থাৎ A full dozen.
+---
+ID 101082 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: What is the meaning of ‘Soft Soap’?
+  A. Flatter for self motives
+  B. To speak ill of others
+  C. To speak high of others
+  D. To recognise other’s good deeds
+STORED ANSWER: Flatter for self motives
+EXPLANATION: Soft Soap মোসাহেবি করা, তোষামোদ করা। অপশন (ক) Flatter for self motives- নিজ অভিপ্রায়ে/অভিসন্ধিতে তোষামোদ করা। (খ) To speak ill of others –অন্যের নিন্দা করা। (গ) To speak high of others- অন্যদের সম্পর্কে উঁচু কথা বলা। (ঘ) To recognize other’s good deeds- অন্যের ভালো কাজসমূহ বুঝাতে পারা বা স্বীকৃতি দেয়া।
+---
+ID 101115 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: People who assume that no evil can befall them are foolishly–
+  A. ardent
+  B. complacent
+  C. confident
+  D. apprehensive
+STORED ANSWER: complacent
+EXPLANATION: প্রশ্নে প্রদত্ত বাক্যটির অর্থ ঐ সকল লোক, যারা মনে করে কোনো পাপই তাদের পতন ঘটাতে পারবে না, বোকার মতো, Ardent – অতিশয় আকুল, অতি উৎসাহী। Complacent- আত্মতুষ্ট, পরিতৃপ্ত। Confident- আত্মবিশ্বাসী। Apprehensive- উদ্বিগ্ন, শঙ্কিত, উৎকুণ্ঠিত। যেহেতু তারা ধরে নিচ্ছে, তাদের পতন ঘটা সম্ভব নয়, কাজেই তারা নিজেদের অর্জনে সন্তুষ্ট বা পরিতৃপ্ত।
+---
+ID 101116 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: One who unduly forwards in rendering services for others is not generally liked in society. -Which of the following words represents truely the character of the person mentioned above?
+  A. Benevolent
+  B. Offical
+  C. Officious
+  D. Bureaucratic
+STORED ANSWER: Officious
+EXPLANATION: যে ব্যক্তি অসঙ্গতভাবে অপরের জন্য এগিয়ে আসে তাকে সাধারণভাবে সবাই অপছন্দ করে। Benevolent- দয়ালু, সদাশয়, জনহিতৈষী। Official- রীতিমাফিক, আনুষ্ঠানিক। Officious- গায়ে পড়ে সাহায্য করে এমন, কর্তৃত্বপরায়ণ। Bureaucratic- আমলাতান্ত্রিক। যেহেতু সে অসঙ্গতভাবে সাহায্য করে, কাজেই সে দয়ালু নয় কিংবা অফিশিয়ালও নয়। আবার আমলাতান্ত্রিকতার বিষয়টি অপরের ধামাধরার সদৃশ বা নেতা/কর্মকর্তার তোষামোদ বিষয়ক।
+---
+ID 101117 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: What kind of man is quite the opposite type of ‘supercilious’?
+  A. Affable
+  B. Haughty
+  C. Disdainful
+  D. Wicked
+STORED ANSWER: Affable
+EXPLANATION: Suppercilious-অহংকারী, Affable-বন্ধুত্ব পূর্ণ আচরণ, Haughty- অহংকারী, Wicked- দুর্বৃত্ত।
+---
+ID 101118 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: How many eggs have your hens__ this month? ____ Which of the following words best completes the above sentence?
+  A. lain
+  B. laid
+  C. lay
+  D. lied
+STORED ANSWER: laid
+EXPLANATION: Have এর পর verb এর past participle হয়। আর যেহেতু কর্তা মুরগি, কাজেই বিষয়টি ডিম পাড়ার সাথে সম্পৃক্ত। এখন, Lay- ডিমপাড়া, Past – laid, past Participle – laid, Lie- মিথ্যা বলা, Past – lied, Past Participle – lied। যেহেতু ডিম পাড়া (lay) এর Past Participle হবে।
+---
+ID 101119 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The walls of our house have been painted ___ green. -Which is the correct preposition in the blank above?
+  A. no preposition
+  B. by
+  C. in
+  D. with
+STORED ANSWER: no preposition
+EXPLANATION: এই বাক্যে verb এর পর কোন object এর ব্যবহার হয়নি Green এর পর কোন word থাকলে Preposition.
+---
+ID 101135 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Can you tell me where____? -Which of the following is the best clause in the above sentence?
+  A. Does Mr. Ali live
+  B. Mr. Ali does live
+  C. Mr. Ali lives
+  D. Lives Mr. Ali
+STORED ANSWER: Mr. Ali lives
+EXPLANATION: WH question word (When, Where, While) বাক্যের মধ্যে বসলে এর পর সরাসরি Verb বসে না। বরং নতুন করে Subject + Verb বসে।
+---
+ID 101136 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: What is the full name of the great American short story writer O’Henry?
+  A. Walt Whitman
+  B. William Sydney Porter
+  C. Marjorie Kinnan Rawlings
+  D. Mark Twain
+STORED ANSWER: William Sydney Porter
+EXPLANATION: William Sydney Porter এর বিখ্যাত সাহিত্যকর্ম হলো- ‘The Gift of the Magi’, ‘Sixes and Sevens’, ‘Roads of Destiny’, ‘Rolling Stone’.
+---
+ID 101137 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Now-a-days many villages are lit____ electricity. -Which is the correct preposition in the above blank?
+  A. With
+  B. by
+  C. from
+  D. on
+STORED ANSWER: by
+EXPLANATION: Transitive verb হিসেবে light এর পর by/with দুটি preposition ই বসে। তবে by সর্বাধিক গ্রহণযোগ্য।
+---
+ID 101138 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The second anniversary celebration of our college will be held on December 15. -Which of the following is the correct phrase for ‘will be held’ above?
+  A. takes off
+  B. comes off
+  C. will bring about
+  D. will come round
+STORED ANSWER: comes off
+EXPLANATION: Will be held- অনুষ্ঠিত হবে। অপশন Take (s) off- উড্ডয়ন করা, উল্লম্ফন। Come (s) off – সংঘটিত হওয়া, অনুষ্ঠিত হওয়া। Bring about- দুর্ঘটনা ঘটানো, দিক পরিবর্তন করানো। Come round – আরোগ্য লাভ করা, কাটিয়ে ওঠা।
+---
+ID 101139 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Dog days means –
+  A. a period of being carefree
+  B. a period of having youthful flings
+  C. a period of misfortune
+  D. hot weather
+STORED ANSWER: hot weather
+EXPLANATION: Dog days- বছরের উষ্ণতম সময়। অপশন A period of being carefree- নিরুদ্বিগ্ন সময়। A period of having youthful flings- বেপরোয়া আমোদফূর্তির সময়। A period of misfortune- দুর্ভাগ্যের সময়। Hot weather- উষ্ণ আবহাওয়া।
+---
+ID 101152 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The speaker failed to make the audience__ to him patiently. - Which of the following is the correct verb form in the blank above?
+  A. to listen
+  B. listening
+  C. listened
+  D. listen
+STORED ANSWER: listen
+EXPLANATION: make শব্দটির পর ব্যক্তি/বস্তু বসলে এর পর verb-এর মূলরূপটি ব্যবহৃত হয়। সুতরাং make the audience listen হবে।
+---
+ID 101153 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Which of the following ages in literary history is the latest?
+  A. The Augustan Age
+  B. The Victorian Age
+  C. The Georgian Age
+  D. The Restoration Age
+STORED ANSWER: The Georgian Age
+EXPLANATION: Literary age-গুলো সাজালে বুঝা যায়, Georgian age হলো প্রদত্ত age গুলোর মধ্যে সর্বশেষ।Augustan age হলো ১৭০০ থেকে ১৭৯৮ পর্যন্ত, Victorian age হলো ১৮৩২ থেকে ১৯০০ পর্যন্ত, Georgian age হলো ১৯১০ থেকে ১৯৩৬ পর্যন্ত এবং Restoration Age হলো ১৬৬০ থেকে ১৭০০ পর্যন্ত। প্রদত্ত age গুলোর মধ্যে Georgian হলো latest। সঠিক উত্তর ‘গ’।
+---
+ID 101155 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The first English dictionary was completed by-
+  A. Iazak Walton
+  B. Samuel Johnson
+  C. Samuel Butler
+  D. Sir Thomas Browne
+STORED ANSWER: Samuel Johnson
+EXPLANATION: Samuel Johnson কে ‘Father of the English Dictionary’ বলা হয়। তিনি শেক্সপিয়রের একজন সমালোচক ছিলেন। শেক্সপিয়রকে নিয়ে লেখা তার সমালোচনা গ্রন্হের নাম ‘Preface to Shakespeare’.
+---
+ID 101164 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: My uncle has three sons, ___ work in the same office. Which of the following is the best form of pronoun in the above sentence?
+  A. All of them
+  B. Who all
+  C. They all
+  D. All of whom
+STORED ANSWER: All of whom
+EXPLANATION: ‘My uncle has three sons অংশটি একটি clause. আবার, work in the same office আরেকটি clause, যা কমা (,) দ্বারা যুক্ত হয়েছে। তাই উভয়ের মধ্যে একটি clause maker (conjunction বা relative pronoun) দরকার। (ক) ও (গ)-তে relative pronoun নেই বলে এগুলো গ্রহণযোগ্য নয়। এখন (খ) ও (ঘ) থেকে সহজেই (ঘ) –কে নেওয়া যায় কারণ। all of whom অর্থ যাদের সকলেই। কিন্তু who all ব্যবহার করা নিয়ম সিদ্ধ নয়। কারণ বাক্যের মধ্যে who (relative pronoun) হিসেবে বসলে এর পর সরাসরি verb ব্যবহার করতে হয়। তাই Who all ভুল।
+---
+ID 101165 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: People always remember patriots. Which of the following is the best passive form of the above sentence?
+  A. The patriots will always be remembered by people
+  B. The patriots are always being remembered
+  C. People are always remembered by the patriots
+  D. The patriots are always remembered
+STORED ANSWER: The patriots are always remembered
+EXPLANATION: English language question - grammar verified
+---
+ID 101176 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: What is the meaning of the word ‘intrepid’?
+  A. arrogant
+  B. belligerent
+  C. questioning
+  D. fearless
+STORED ANSWER: fearless
+EXPLANATION: Intrepid- সাহসী, নির্ভীক, ভয়হীন। arrogant- উদ্ধত, বেয়াদব। belligerent – যুদ্ধরত, যুদ্ধমান। questioning- জিজ্ঞাসু। fearless- ভয়হীন, নির্ভীক।
+---
+ID 101177 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: What is the meaning of the expression ‘bottom line’?
+  A. The final step
+  B. The end of a road
+  C. The last line of a book
+  D. The essential point
+STORED ANSWER: The essential point
+EXPLANATION: Bottom line –এর অর্থ নির্দিষ্ট পরিমাণ অর্থ যা ব্যবসায়ে লাভ বা ক্ষতি হয়েছে। বা কোনো গুরুত্বপূর্ণ বিষয়/ঘটনা, অথবা সর্বনিম্ন পরিমাণ অর্থ যা ক্রেতা পণ্যের জন্য দিতে কিংবা বিক্রেতা নিতে রাজি থাকে। the final step –চূড়ান্ত পদক্ষেপ; the end of a road –রাস্তার শেষ প্রান্ত; the last line of a book –কোনো বইয়ের শেষ লাইন; the essential point- গুরুত্বপূর্ণ প্রসঙ্গ বা বিষয়।
+---
+ID 101178 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The word ‘plurality’ means-
+  A. The letter ‘S’
+  B. Men and women
+  C. Chaos and confusion
+  D. The holding of more than one office at a time
+STORED ANSWER: The holding of more than one office at a time
+EXPLANATION: Plurality- বহুত্ব, একের অধিক। বাণিজ্যিক পরিভাষায় একের অধিক ব্যবসায়/অফিস।
+---
+ID 101179 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: ‘Paediatric’ relates to the treatment of-
+  A. Adults
+  B. Children
+  C. Old people
+  D. Women
+STORED ANSWER: Children
+EXPLANATION: Paediatric অর্থ শিশু বিষয়ক চিকিৎসা বিজ্ঞান।
+---
+ID 101180 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: ‘Boot leg’ means to-
+  A. distribute
+  B. export
+  C. import
+  D. smuggle
+STORED ANSWER: smuggle
+EXPLANATION: Boot leg- চোরা কারবার করা, বেআইনিভাবে পণ্য পরিবহন। (ক) distribute- বিতরণ করা; (খ) export- আমদানি করা; (গ) import – রপ্তানি করা; (ঘ) smuggle- চোরা কারবার করা।
+---
+ID 101193 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Are you doing anything special ___ the weekend? -Fill in the gap with appropriate preposition.
+  A. in
+  B. for
+  C. on
+  D. at
+STORED ANSWER: at
+EXPLANATION: The weekend-সাপ্তাহিক ছুটি এর পূর্বে at বসে। কারণ the weekend অর্থ at the end of the week. End এর পূর্বে at বসে বলেই Weekend এর পূর্বেও at বসে।
+---
+ID 101204 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Whcih of the following is a correct sentence?
+  A. He was too clever not to miss the point
+  B. He was so clever to miss the point
+  C. He was too clever to miss the point
+  D. He was too clever to grasp the point
+STORED ANSWER: He was too clever to miss the point
+EXPLANATION: আমরা জানি, So + adjective + that clause. আর, too + adjective + to + verb word. কিন্তু (খ) তে so থাকলেও that নেই। আবার, too clever to miss the point অর্থ এত চতুর যে বিষয়টি বাদ দেবে না। অর্থাৎ too + adj + to যুক্ত বাক্যে একটি hidden বা উহ্য no/not থাকে। ফলে not ব্যবহারের প্রয়োজন হয় না। তাই (ক) সঠিক নয়। আবার, চতুর হলে বিষয়টি বাদ দেওয়ার কথা নয়। এজন্য (গ) কে নেয়া যায়। কিন্তু grasp – আঁকড়ে ধরা। অর্থাৎ too clever to grasp the point অর্থ এত চতুর যে বিষয়টি আঁকড়ে ধরতে পারে না। কিন্তু চতুর হলে বরং বিষয়টি আঁকড়ে ধরার কথা। অর্থাৎ বাদ না দেওয়াটাই স্বাভাবিক তাই সঠিক উত্তর (গ)
+---
+ID 101205 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The ‘Poet Laureate’ is -
+  A. the best poet of the country
+  B. a winner of the Noble Prize in poetry
+  C. the Court Poet England
+  D. a classicla poet
+STORED ANSWER: the Court Poet England
+EXPLANATION: ইংল্যান্ডের রাজ কবিকে poet laureate বলা হয়। এর অন্যনাম court poet. কয়েকজন Poet Laureate- 1. John Dryden, 2. Robert Southey, 3. William Wordsworth, 4. Alfred Lord Tennyson.
+---
+ID 101206 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Which of the following school of literary writings is connected with a medical theory?
+  A. Comedy of Manners
+  B. Theater of the Absurd
+  C. Heroic Tragedy
+  D. Comedy of Humours
+STORED ANSWER: Comedy of Humours
+EXPLANATION: Comedy of Humours এক ধরনের বিশেষ নাট্যরূপ যেখানে মানুষের আচার আচরণের ব্যাপারে আলোকপাত করা হয়, তাই এটি Medical theory এর সাথে সম্পর্কযুক্ত।
+---
+ID 101207 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Who of the following was both a poet and painter?
+  A. Keats
+  B. Donne
+  C. Blake
+  D. Spenser
+STORED ANSWER: Blake
+EXPLANATION: English language question - grammar verified
+---
+ID 101236 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: What is the synonym of ‘incredible’?
+  A. Unbelievable
+  B. Unthinkable
+  C. Unlikely
+  D. Unthinking
+STORED ANSWER: Unbelievable
+EXPLANATION: Incredible –অবিশ্বাস্য, বিষ্ময়কর, উদ্ভট। এর synonym – Unbelievable, Astonishing, Fantastic, তাছাড়া Unthinkable- অচিন্তনীয়। Unlikely- অসম্ভব। Unthinking –অচিন্ত্যপূর্ব।
+---
+ID 101237 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: What is the antonym of ‘famous’?
+  A. Opaque
+  B. Illiterate
+  C. Obscure
+  D. Immature
+STORED ANSWER: Obscure
+EXPLANATION: Famous – বিখ্যাত, সুবিদিত, সুপরিচিত। এর antonyms হচ্ছে Infamous, Obscure, Unknown প্রভৃতি। Obscure –অস্পষ্ট, গুপ্ত, অখ্যাত, অপরিচিত, অজ্ঞাত। কিন্তু Opaque –আলো নিরোধক, অনচ্ছ। Illiterate – নিরক্ষর, অশিক্ষিত, মূর্খ। Immature – অপ্রাপ্তবয়স্ক।
+---
+ID 101238 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: ‘Plebiscite’ is a term related to ____?
+  A. Medicine
+  B. Technlogy
+  C. Law
+  D. Politics
+STORED ANSWER: Politics
+EXPLANATION: Plebiscite অর্থ-গণভোট।
+---
+ID 101239 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Who wrote ‘beauty is truth, truth is beauty’?
+  A. Shakespeare
+  B. Wordsworth
+  C. Keats
+  D. Eliot
+STORED ANSWER: Keats
+EXPLANATION: ‘Poet of beauty’ নামে খ্যাত John keats তার ‘Ode on a Grecian Urn’ নামক কবিতায় এই উক্তিটি করেছেন।
+---
+ID 101240 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Many islands make up ____.
+  A. an isles
+  B. an archipelago
+  C. a peninsula
+  D. a continent
+STORED ANSWER: an archipelago
+EXPLANATION: Island-দ্বীপ, Peninsula- উপদ্বীপ, Isles- উপদ্বীপ, Continent- মহাদেশ Archipelago- দ্বীপপুঞ্জ। অনেকগুলো দ্বীপ মিলে একটি দ্বীপপুঞ্জ গঠিত হয়।
+---
+ID 101244 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Which of the following sentences is correct?
+  A. I forbade him from going
+  B. I forbade him to go
+  C. I forbade him going
+  D. I forbade him not to go
+STORED ANSWER: I forbade him from going
+EXPLANATION: Forbid somebody from doing something অর্থ- কাউকে কোনো কিছু করা থেকে বারণ করা। অর্থাৎ বাক্যের গঠন Forbid + object + from + verb + ing.
+---
+ID 101245 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Which of the following is a correct proverb?
+  A. Fools rush in where angels fear to tread.
+  B. Fools rush in where an angel fears to tread.
+  C. A fools rushes in where an angle fears to tread
+  D. Fools rush in where the angels fear to tread.
+STORED ANSWER: Fools rush in where angels fear to tread.
+EXPLANATION: proverb টিতে parallesim ব্যবহার হয়েছে। সে কারণে প্রথম verb plural হলে পরের verb ও plural হয়।
+---
+ID 101246 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Which of the following sentences is correct ?
+  A. Why you have done this?
+  B. Why did you have done this?
+  C. Why have you done this?
+  D. why you had done this?
+STORED ANSWER: Why have you done this?
+EXPLANATION: প্রশ্নবোধক বাক্যে interrogative, প্রথমে auxiliary verb, এর পর subject এবং তার পর মূল verb বসে। why question + auxiliary + sub + base from.
+---
+ID 101248 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The correct passive of ‘Sheila was writing a letter’ is––
+  A. A letter was writing by Sheila
+  B. A letter was being writing by Sheila
+  C. A letter was being written by Sheila
+  D. A letter was been written by Sheila
+STORED ANSWER: A letter was being written by Sheila
+EXPLANATION: বাক্যটি past continuous tense বলে এর passive রূপ হবে sub (ob) + was + being + v. (p.p) by + ob (sub). Structure অনুযায়ী সঠিক রূপটি রয়েছে (গ) তে।
+---
+ID 101283 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Which of the following sentences correct?
+  A. One of my friends are a lawyer
+  B. One of my friends is a lawyer
+  C. One of my friend is a lawyer
+  D. One of my friends are lawyers
+STORED ANSWER: One of my friends is a lawyer
+EXPLANATION: One of the এর পর সব সময় plural countable noun বসে। কিন্তু one শব্দটির কারণে পরবর্তী verbটি singular হয়ে যায়। কারণ এর অর্থ দাঁড়ায় ‘অনেকের মধ্যে একজন’। যে কারণে সঠিক উত্তর (খ)।
+---
+ID 101284 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The word ‘ecological’ is related to––
+  A. atmosphare
+  B. pollusion
+  C. environment
+  D. demography
+STORED ANSWER: environment
+EXPLANATION: Ecological- অর্থ বাস্তুবিদ্যা সংক্রান্ত/পরিবেশ দূষণ সংক্রান্ত। সুতরাং বিষয়টি অবশ্যই পরিবেশের সাথে সম্পৃক্ত।
+---
+ID 101285 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The synonym of ‘genesis’ is––
+  A. introduction
+  B. preface
+  C. beginning
+  D. foreword
+STORED ANSWER: beginning
+EXPLANATION: Genesis- সূচনা, প্রারম্ভিক বিন্দু। কাজেই এর synonym হবে beginning.
+---
+ID 101286 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The word ‘homogeneous’ means––
+  A. of the same kind
+  B. of the same place
+  C. of the same race
+  D. of the same density
+STORED ANSWER: of the same kind
+EXPLANATION: Homogeneous- সমজাতীয়/সমজাতিক।
+---
+ID 101287 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The word ‘imbibe’ means––
+  A. to learn
+  B. to tinge
+  C. to drink
+  D. to acquire
+STORED ANSWER: to drink
+EXPLANATION: Imbibe- পান করা, শুষে নেওয়া, হজম করা। যার অন্য অর্থ to drink.
+---
+ID 101298 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Something which is obnoxious means that it is-
+  A. very dangerous
+  B. very pleasant
+  C. very ugly
+  D. very unpleasant
+STORED ANSWER: very unpleasant
+EXPLANATION: Obnoxious- আপত্তিকর, নোংরা, অস্বস্তিকর। এখানে (ঘ) very unpleasant এর অর্থও অস্বস্তিকর।
+---
+ID 101299 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: A pilgrim is a person who undertakes a journey to a-
+  A. holy place
+  B. a mosque
+  C. a bazar
+  D. a new country
+STORED ANSWER: holy place
+EXPLANATION: pilgrim- শব্দটির অর্থ ‘তীর্থযাত্রী’। আর তীর্থযাত্রা কোনো পবিত্র স্থানের লক্ষ্যেই হয়। এই উত্তর holy place বা পবিত্র স্থান হবে।
+---
+ID 101300 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Shakespeare is known mostly for his-
+  A. poetry
+  B. novels
+  C. autobiography
+  D. plays
+STORED ANSWER: plays
+EXPLANATION: Shakespeare যে পরিচয়ে সবচেয়ে বেশি পরিচিত তা হলো তিনি একজন নাট্যকার । নাট্যকার হিসেবেই তিনি সাহিত্য জগতে সবচেয়ে খ্যাত।
+---
+ID 101301 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: A person who writes about his own life writes-
+  A. a chronicle
+  B. an autobiography
+  C. a diary
+  D. a biography
+STORED ANSWER: an autobiography
+EXPLANATION: Autobiography এর অর্থ আত্মজীবনী। কোনো লেখক যখন তার নিজ জীবন সম্পর্কে লিখেন তখন সেটা হবে autobiography.
+---
+ID 101302 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: In which century was the Victorian period?
+  A. 17th century
+  B. 18th century
+  C. 19th century
+  D. 20th century
+STORED ANSWER: 19th century
+EXPLANATION: ইংরেজি সাহিত্যে victorian age শুরু হয়েছে ১৮৩২ সালে, সে কারণে এর সমস্ত লেখাই 19th century এর অন্তর্গত।
+---
+ID 101333 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The antonym of ‘indifference’ is–
+  A. ardour
+  B. compassion
+  C. anxiety
+  D. concern
+STORED ANSWER: ardour
+EXPLANATION: Indifference - অনীহা, নিস্পৃহা, উদাসীনতা। ardour - উৎসাহ, ব্যাকুলতা, আবেগ, স্পৃহা। compassion - করুণা, সমবেদনা। anxiety- উদ্বেগ, উৎকণ্ঠা। concern - উদ্বেগ, সম্পৃক্ততা। কাজেই অর্থগত দিক থেকে বিপরীতধর্মী বলে। difference এর antonym হবে ardour.
+---
+ID 101334 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Three Score is–
+  A. thirty times
+  B. three hundred times
+  C. three times twenty
+  D. more than three
+STORED ANSWER: three times twenty
+EXPLANATION: Three Score - ষাট, ৬০। thirty times - ৩০ গুণ। three hundred times - ৩০০ গুণ। three times twenty- ষাট, ৬০(২০ + ২০ + ২০)। more than three- ৩ এর অধিক।
+---
+ID 101335 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: An Ordinance is–
+  A. a book
+  B. an arms factory
+  C. a news paper journal
+  D. a law
+STORED ANSWER: a law
+EXPLANATION: Ordinance - অধ্যাদেশ, বিশেষ ক্ষমতা বলে প্রণীত আইন। কাজেই এটি (ঘ) এর law বা আইন এর সমার্থক।
+---
+ID 101336 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: A fantasy is–
+  A. an imaginary story
+  B. a funny film
+  C. a history record
+  D. a real-life event
+STORED ANSWER: an imaginary story
+EXPLANATION: Fantasy - অলিক, অবাস্তব, কাল্পনিক গল্প। কাজেই এটি ‘an imaginary story’-এর সমার্থক। কারণ imaginary অর্থও কাল্পনিক।
+---
+ID 101337 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Something that is ‘fresh’ is something–
+  A. recently printed or published
+  B. in fairly good condition
+  C. disrespectful
+  D. pleasant
+STORED ANSWER: in fairly good condition
+EXPLANATION: Fresh- টাটকা, তাজা, ভালো অবস্থা, সমৃদ্ধ। in fairly good condition বলতেও বেশ ভালো অবস্থাকেই বুঝায়।
+---
+ID 101364 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The sentence with correct punctuations-
+  A. Maria, my student, is on leave to-day
+  B. Maria my student, is on leave to-day
+  C. Maria my student is on leave to-day
+  D. Maria my student is, on leave to-day
+STORED ANSWER: Maria, my student, is on leave to-day
+EXPLANATION: Appositive comma rule: 'Maria, my student, is on leave to-day.' — my student হলো non-restrictive appositive, উভয় পাশে কমা। অন্য বিকল্পগুলোতে কমা স্থান ভুল। উত্তর A।
+---
+ID 101365 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The antonym for ‘inimical’-
+  A. Hostile
+  B. Friendly
+  C. Indifferent
+  D. Agnry
+STORED ANSWER: Friendly
+EXPLANATION: inimical- বৈরী, প্রতিকূল, ক্ষতিকর । এখন, (ক) তে আছে, Hostile- শত্রুভাবাপন্ন, বৈরী (সমার্থক)। (খ) তে আছে, Friendly- বন্ধুভাবাপন্ন, অনুকূল (বিপরীতার্থক)। (গ) তে আছে, Indifferent- অনীহ, নিরুৎসক, উদাসীন (সম্পর্কহীন)। (ঘ) তে আছে, Angry- রাগান্বিত (সম্পর্কহীন)।
+---
+ID 101366 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The synonym for ‘efface’-
+  A. Improve
+  B. Exhaust
+  C. Rub out
+  D. Cut out
+STORED ANSWER: Rub out
+EXPLANATION: Efface- মুছে ফেলা, নিশ্চিহ্ন করা, বিলোপ করা। choice (ক) তে আছে, Improve – উন্নতি সাধন করা, উন্নতর করা (সমার্থক নয়) (খ) তে আছে, Exhaust- নিঃশেষ করা (সমার্থক নয়)। (গ) তে আছে, Rub out- মুছে ফেলা (সমার্থক)। (ঘ) তে আছে, Cut out- থেমে যাওয়া, কেটে নেয়া (সমার্থক নয়) ।
+---
+ID 101367 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The best passive form fo the sentence: ‘We don’t like idle people’-
+  A. we are not liked by idle people
+  B. Idle people are not like us
+  C. Idle people are not liked by us
+  D. Idle people are not of our liking
+STORED ANSWER: Idle people are not liked by us
+EXPLANATION: এ বাক্যটি Present indefinite tense দ্বারা গঠিত। সে কারণে, এ tense এর negative বাক্যের passive voice এর গঠন হচ্ছে: Subject + be + not + verb (past participle form) + by + object এ Structure অনুসারে সঠিক বাক্যটি রয়েছে choice (গ) তে ।
+---
+ID 101368 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The correct sentence of the followings-
+  A. The Nile is longest river in Africa
+  B. The Nile is longest river in the Africa
+  C. Nile is longest river in Africa
+  D. The Nile is the longest river in Africa
+STORED ANSWER: The Nile is the longest river in Africa
+EXPLANATION: Nile- নীলনদ। যেকোনো নদীর নামের পূর্বে The বসে। আবার longest শব্দটি superlative বলে এর পূর্বেও the বসবে। choice (ঘ) তে The Nile এবং the longest আছে বলে এটিই সঠিক উত্তর।
+---
+ID 101399 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Browning was the composer of any of the following poems-
+  A. Two Voice
+  B. The Scholar Gipsy
+  C. Andreadel Sarto
+  D. Oneone
+STORED ANSWER: Andreadel Sarto
+EXPLANATION: Tueo voice → Lord Tennyson The scholar Gipsy → Mathew Arnold, Oneone → Lord Tennyson.
+---
+ID 101400 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The right word to fill in the gap of the following sentence - ‘Give her a telephone number to ring ____ she gets lost’-
+  A. Whether
+  B. Incase
+  C. Unless
+  D. Perhaps
+STORED ANSWER: Incase
+EXPLANATION: পূর্ব সর্তকতা অবলম্বন করার ক্ষেত্রে Incase ব্যবহৃত হয়।
+---
+ID 101401 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The synonym of ‘Franchise’-
+  A. Privilege
+  B. Utility
+  C. French
+  D. Frankness
+STORED ANSWER: Privilege
+EXPLANATION: Franchise- অধিকার ভোটাধিকার Privilege- সুবিধা, Utility- উপযোগিতা, French- ফরাসি ভাষা, Frankness- খোলাখুলি।
+---
+ID 101402 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The opposite word of ‘sluggish’-
+  A. Animated
+  B. Dull
+  C. Heavy
+  D. Slow
+STORED ANSWER: Animated
+EXPLANATION: Sluggish- মন্দ, মন্থর, ধীর, Animated- প্রানবন্ত উদ্দীপ্ত। Dull-মুর্খ, Heavy-ভারী, slow-ধীরে।
+---
+ID 101403 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: The correct spelling is-
+  A. Humourous
+  B. Humourious
+  C. Humorous
+  D. Humorious
+STORED ANSWER: Humorous
+EXPLANATION: Humorous- কৌতুকপূর্ণ।
+---
+ID 101404 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: ‘Equivocation’ means-
+  A. A true statement
+  B. Equal opportunity to get a job
+  C. Free expression of opinions
+  D. Two contrary things in the same statement
+STORED ANSWER: Two contrary things in the same statement
+EXPLANATION: ‘Equivocation’ – এর অর্থ- দুটি অর্থ প্রকাশ করে এমন বা বিপরীত ধর্মী বিষয় ভিন্নধর্মী বিষয় একত্রে কখন বা বাকচাতুরী।
+---
+ID 101416 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: When a person says he’s ‘all in’, it means-
+  A. He is very tired
+  B. He has arrived
+  C. He has finished packing
+  D. He has got everything
+STORED ANSWER: He is very tired
+EXPLANATION: All in- অত্যন্ত পরিশ্রান্ত, যার ইংরেজি very tired.
+---
+ID 101417 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: ‘Bill of fare’ is -
+  A. A chart of bus fare
+  B. A price list
+  C. A valuable document
+  D. A list of dishes at a restaurant
+STORED ANSWER: A list of dishes at a restaurant
+EXPLANATION: Bill of fare→Restaurant-এ খাদ্যের মূল্য তালিকা, A chart of bus fare→ বাস ভাড়ার তালিকা, A price list → মূল্য তালিকা। A valuable document → একটি মূল্যবান নথি, A list of dishy at restaurant→ restaurant এ খাদ্যের মূল্য তালিকা।
+---
+ID 101418 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: A ‘bull market’ means, that share prices are-
+  A. Falling
+  B. Rising
+  C. Moving
+  D. Static
+STORED ANSWER: Rising
+EXPLANATION: ‘Bull market’ (শেয়ারের ক্ষেত্রে) ঊর্ধ্বগামী, অর্থাৎ বাড়ছে এমন বাজার।
+---
+ID 101419 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: ‘Blue chips’ are
+  A. Securities issued by the government
+  B. Industrial shares considered to be a safe investment
+  C. Industrial shares considered to be a risky investment
+  D. Flat plastic counters used as money tokens
+STORED ANSWER: Industrial shares considered to be a safe investment
+EXPLANATION: ‘Blue chips’ নির্ভরযোগ্য ও মূল্যবান।
+---
+ID 101420 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: ‘Razzmatazz’ means-
+  A. A musical instrument
+  B. A well-planned programme
+  C. A noisy activity
+  D. A musical drama
+STORED ANSWER: A noisy activity
+EXPLANATION: ‘Razzmatazz’শোরগোলপূর্ণ/ হৈচৈপূর্ণ/ হুল্লোড়পূর্ণ/ ব্যস্ত কাজকর্ম- যা অন্য মানুষকে আকর্ষণ করার জন্য করা হয়। অর্থাৎ Noisy activity.
+---
+ID 101434 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: ‘Blockbuster’ means-
+  A. A large solid piece of stone
+  B. A device to cut off a person’s head as a punishment
+  C. Something that makes movement difficult
+  D. A powerful explosive to demolish buildings
+STORED ANSWER: A powerful explosive to demolish buildings
+EXPLANATION: Blockbuster- শক্তিশালী বিস্ফোরক বা বোমা যা একত্রে অনেক বাড়ি-ঘর ধ্বংস করতে পারে।
+---
+ID 101435 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: Any one of the following pairs are literary collaborators-
+  A. Eliot and Pound
+  B. Yeats and Eliot
+  C. Pope and Dryden
+  D. Shelly and Keats
+STORED ANSWER: Shelly and Keats
+EXPLANATION: Collaborators অর্থ সহযোগী বা সমসাময়িক। Shelley and Keats দুজনই romantie poet হিসেবে একই যুগে কাজ চর্চা করেন।
+---
+ID 101437 | subject 602 | topic (missing) | source BCS প্রিলিমিনারি
+Q: ‘To read between the lines’ means-
+  A. To read carefully
+  B. To read only some lines
+  C. To read quickly to save time
+  D. To read carefully to find out any hidden meaning
+STORED ANSWER: To read carefully to find out any hidden meaning
+EXPLANATION: To read between the lines অর্থ অত্যন্ত গুরুত্বের সাথে খুঁটিয়ে খুঁটিয়ে পাঠ করে অন্তর্নিহিত অর্থ উদ্‌ঘাটন করা।
+---

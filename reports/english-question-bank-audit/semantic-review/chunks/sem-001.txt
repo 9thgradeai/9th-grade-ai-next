@@ -1,0 +1,2700 @@
+ID 20798 | subject 602 | topic PART-I_Language | source BCS
+Q: Who is considered the greatest playwright of the Elizabethan Age?
+  A. Christopher Marlowe
+  B. Ben Jonson
+  C. William Shakespeare
+  D. John Webster
+STORED ANSWER: William Shakespeare
+EXPLANATION: Shakespeare (১৫৬৪-১৬১৬) এলিজাবেথান যুগের সবচেয়ে শ্রেষ্ঠ এবং প্রভাবশালী নাট্যকার হিসেবে স্বীকৃত।
+---
+ID 20799 | subject 602 | topic PART-I_Language | source BCS
+Q: The highly influential modernist poem "The Waste Land" was written by:
+  A. W. B. Yeats
+  B. T. S. Eliot
+  C. Ezra Pound
+  D. Robert Frost
+STORED ANSWER: T. S. Eliot
+EXPLANATION: ১৯২২ সালে প্রকাশিত "The Waste Land" টি. এস. এলিয়টের অন্যতম শ্রেষ্ঠ মডার্নিস্ট কবিতা।
+---
+ID 20800 | subject 602 | topic PART-I_Language | source BCS
+Q: The Romantic Age in English literature generally began in the year:
+  A. 1789
+  B. 1798
+  C. 1832
+  D. 1850
+STORED ANSWER: 1798
+EXPLANATION: ১৭৯৮ সালে Wordsworth ও Coleridge-এর "Lyrical Ballads" প্রকাশের মাধ্যমে রোমান্টিক যুগের সূচনা ধরা হয়।
+---
+ID 20801 | subject 602 | topic PART-I_Language | source BCS
+Q: "To be, or not to be: that is the question" is a famous quote from which of Shakespeare's plays?
+  A. Macbeth
+  B. Othello
+  C. Hamlet
+  D. King Lear
+STORED ANSWER: Hamlet
+EXPLANATION: এটি শেক্সপিয়রের বিখ্যাত ট্র্যাজেডি 'Hamlet' (অ্যাক্ট ৩, সিন ১)-এর প্রিন্স হ্যামলেটের একটি স্বগতোক্তি (Soliloquy)।
+---
+ID 20802 | subject 602 | topic PART-I_Language | source BCS
+Q: Who is widely considered the father of the English novel?
+  A. Henry Fielding
+  B. Geoffrey Chaucer
+  C. Daniel Defoe
+  D. Jonathan Swift
+STORED ANSWER: Henry Fielding
+EXPLANATION: Henry Fielding-কে আধুনিক ইংরেজি উপন্যাসের জনক বলা হয়, যদিও অনেকে Daniel Defoe-কেও স্বীকৃতি দেন।
+---
+ID 20803 | subject 602 | topic PART-I_Language | source BCS
+Q: 'Pride and Prejudice' is a famous novel written by:
+  A. Charlotte Bronte
+  B. Emily Bronte
+  C. George Eliot
+  D. Jane Austen
+STORED ANSWER: Jane Austen
+EXPLANATION: ১৮১৩ সালে প্রকাশিত 'Pride and Prejudice' জেন অস্টেনের সবচেয়ে বিখ্যাত রোমান্টিক উপন্যাস।
+---
+ID 20804 | subject 602 | topic PART-I_Language | source BCS
+Q: "A thing of beauty is a joy forever" is the opening line of a poem by:
+  A. William Wordsworth B. P.
+  B. Shelley
+  C. John Keats
+  D. Lord Byron
+STORED ANSWER: John Keats
+EXPLANATION: এটি রোমান্টিক কবি জন কিটস-এর বিখ্যাত কবিতা 'Endymion'-এর প্রথম লাইন।
+---
+ID 20805 | subject 602 | topic PART-I_Language | source BCS
+Q: Which of the following poets belongs to the Victorian Age?
+  A. Alexander Pope
+  B. Alfred Tennyson
+  C. John Milton
+  D. John Dryden
+STORED ANSWER: Alfred Tennyson
+EXPLANATION: আলফ্রেড টেনিসন ভিক্টোরিয়ান যুগের একজন অন্যতম প্রধান কবি এবং তিনি ইংল্যান্ডের পোয়েট লরিয়েট ছিলেন।
+---
+ID 20806 | subject 602 | topic PART-I_Language | source BCS
+Q: The synonym of the word 'Candid' is:
+  A. Secretive
+  B. Reserved
+  C. Frank
+  D. Diplomatic
+STORED ANSWER: Frank
+EXPLANATION: 'Candid' অর্থ অকপট বা সত্যবাদী, যার সঠিক সমার্থক শব্দ হলো 'Frank'।
+---
+ID 20807 | subject 602 | topic PART-I_Language | source BCS
+Q: The antonym of the word 'Diligent' is:
+  A. Assiduous
+  B. Hardworking
+  C. Indolent
+  D. Active
+STORED ANSWER: Indolent
+EXPLANATION: 'Diligent' অর্থ পরিশ্রমী। 'Indolent' অর্থ অলস, যা এর সঠিক বিপরীত শব্দ।
+---
+ID 20808 | subject 602 | topic PART-I_Language | source BCS
+Q: A person who compiles a dictionary is professionally called a:
+  A. Cartographer
+  B. Lexicographer
+  C. Calligrapher
+  D. Cryptographer
+STORED ANSWER: Lexicographer
+EXPLANATION: যিনি অভিধান রচনা বা সংকলন করেন তাকে Lexicographer (অভিধানপ্রণেতা) বলা হয়।
+---
+ID 20809 | subject 602 | topic PART-I_Language | source BCS
+Q: Identify the correctly spelt word:
+  A. Accomodation
+  B. Acommodation
+  C. Accommodation
+  D. Accomodasion
+STORED ANSWER: Accommodation
+EXPLANATION: সঠিক বানান 'Accommodation' (ডাবল c এবং ডাবল m থাকে)।
+---
+ID 20810 | subject 602 | topic PART-I_Language | source BCS
+Q: Choose the appropriate preposition: You must abide _____ the rules of the institution.
+  A. in
+  B. by
+  C. with
+  D. on
+STORED ANSWER: by
+EXPLANATION: 'Abide by' একটি Appropriate Preposition যার অর্থ নিয়ম মেনে চলা।
+---
+ID 20811 | subject 602 | topic PART-I_Language | source BCS
+Q: "I know where he lives." The underlined clause in this sentence is a/an:
+  A. Noun clause
+  B. Adjective clause
+  C. Adverbial clause
+  D. Coordinate clause
+STORED ANSWER: Noun clause
+EXPLANATION: "where he lives" অংশটি 'know' verb-এর object হিসেবে কাজ করছে, তাই এটি Noun clause।
+---
+ID 20812 | subject 602 | topic PART-I_Language | source BCS
+Q: Identify the correct passive voice of the sentence: "Who broke the glass?"
+  A. By whom the glass was broken?
+  B. By who was the glass broken?
+  C. By whom was the glass broken?
+  D. Who was the glass broken by?
+STORED ANSWER: By whom was the glass broken?
+EXPLANATION: Who থাকলে Passive-এ By whom + auxiliary verb (was) + object (the glass) + V3 (broken) হয়।
+---
+ID 20813 | subject 602 | topic PART-I_Language | source BCS
+Q: Choose the correct indirect speech for: He said, "Alas! I am undone."
+  A. He said with sorrow that he was undone.
+  B. He exclaimed with sorrow that he was undone.
+  C. He cried that he is undone.
+  D. He exclaimed with joy that he was undone.
+STORED ANSWER: He exclaimed with sorrow that he was undone.
+EXPLANATION: 'Alas' থাকার কারণে exclaimed with sorrow হবে এবং present tense পরিবর্তন হয়ে past tense (was) হবে।
+---
+ID 20814 | subject 602 | topic PART-I_Language | source BCS
+Q: Fill in the blank with the right form of verb: It is high time you _____ your lifestyle.
+  A. change
+  B. changed
+  C. will change
+  D. are changing
+STORED ANSWER: changed
+EXPLANATION: 'It is high time'-এর পর subject থাকলে verb-এর Past form (V2) বসে।
+---
+ID 20815 | subject 602 | topic PART-I_Language | source BCS
+Q: The idiom 'Nip in the bud' means:
+  A. To destroy at the very beginning
+  B. To nurture carefully
+  C. To reveal a secret
+  D. To blossom late
+STORED ANSWER: To destroy at the very beginning
+EXPLANATION: 'Nip in the bud' অর্থ হলো অঙ্কুরে বিনষ্ট করা বা শুরুতেই শেষ করে দেওয়া।
+---
+ID 20816 | subject 602 | topic PART-I_Language | source BCS
+Q: Complete the conditional sentence: If I had known you were coming, I _____ you at the station.
+  A. would meet
+  B. had met
+  C. would have met
+  D. met
+STORED ANSWER: would have met
+EXPLANATION: এটি Third Conditional। If + Past Perfect (had known) থাকলে পরের অংশে Subject + would have/could have + V3 বসে।
+---
+ID 20817 | subject 602 | topic PART-I_Language | source BCS
+Q: The phrase 'A white elephant' refers to:
+  A. A rare and valuable artifact
+  B. A sign of good luck
+  C. An expensive but useless possession
+  D. An albino animal
+STORED ANSWER: An expensive but useless possession
+EXPLANATION: 'A white elephant' অর্থ হলো এমন কোনো বস্তু যা রক্ষণাবেক্ষণ করা ব্যয়বহুল কিন্তু কাজে আসে না।
+---
+ID 32468 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: Children must be ______ with love and care.
+  A. brought up
+  B. brought about
+  C. brought for
+  D. brought as
+STORED ANSWER: brought up
+EXPLANATION: Bring up with something অর্থ কোনো কিছু দিয়ে লালন পালন করা। Up যোগে বাক্যটির বাংলা : ছেলেমেয়েরা অবশ্যই ভালোবাসা এবং আদর দিয়ে লালিত-পালিত হওয়া উচিত।
+---
+ID 32469 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: The family looked for a double bedroom- for three days.
+  A. soot
+  B. suit
+  C. suite
+  D. sweet
+STORED ANSWER: suite
+EXPLANATION: Double bedroom suite অর্থ দ্বিশয়নকক্ষ বিশিষ্ট কক্ষসমষ্টি। সুতরাং শূন্যস্থানে suite বসবে।
+---
+ID 32470 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: It is natural in every man to wish-distinction.
+  A. on
+  B. for
+  C. of
+  D. to
+STORED ANSWER: for
+EXPLANATION: Wish for something অর্থ বিশেষত পাওয়া সম্ভব নয় বলে মনে হয় এবং কিংবা নিতান্তই ভাগ্যগুণে পাওয়া যেতে পারে এমন কিছুর আকাঙ্ক্ষা করা। For যোগে বাক্যটির বাংলা: শ্রেষ্ঠত্বের আকাঙ্ক্ষা করা প্রতিটি মানুষের ক্ষেত্রে স্বাভাবিক বিষয়।
+---
+ID 32471 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: I am exactly like my mother. I think I have-her.
+  A. taken to
+  B. taken off
+  C. taken over
+  D. taken after
+STORED ANSWER: taken after
+EXPLANATION: Take after somebody অর্থ কারো অনুরূপ হওয়া। Take after যোগে বাক্যটির বাংলা : আমি ঠিক আমার মায়ের মতো। আমি মনে করি আমি তার অনুরূপ হয়েছি।
+---
+ID 32472 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: Select the word or phrase that is most closely opposite in meaning to the original word. ACUTE
+  A. Sharp
+  B. Critical
+  C. Dull
+  D. Sensitive
+STORED ANSWER: Dull
+EXPLANATION: Acute (তীক্ষ্ণ; ক্ষিপ্র; সূক্ষ্ম)-এর বিপরীত dull (স্থূল বুদ্ধি; নির্বোধ)। তাছাড়া sharp অর্থ তীক্ষ্ণ, critical অর্থ জটিল আর sensitive অর্থ সংবেদনশীল; সুবেদী।
+---
+ID 32473 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: ORNERY
+  A. Straight-Forward
+  B. Easy
+  C. Complex
+  D. Plain
+STORED ANSWER: Easy
+EXPLANATION: Ornery অর্থ বশে আনা কঠিন এমন বা রগচটা আর easy অর্থ যন্ত্রণা, ঝঞ্ঝাট বা উদ্বেগ থেকে মুক্ত; শান্তিপূর্ণ। সুতরাং, শব্দ দুটি বিপরীত অর্থবোধক।
+---
+ID 32474 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: VOLUNTARY
+  A. Ordered
+  B. Alternative
+  C. Essential
+  D. Compulsory
+STORED ANSWER: Compulsory
+EXPLANATION: Voluntary (স্বেচ্ছাপ্রণোদিত; স্বেচ্ছাপ্রবৃত্ত)-এর বিপরীত শব্দ compulsory (বাধ্যতামূলক)।
+---
+ID 32476 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: Find the correctly spelt word
+  A. Efflorascence
+  B. Efllorescence
+  C. Efflorescence
+  D. Eflorescence
+STORED ANSWER: Efflorescence
+EXPLANATION: সঠিক বানানযুক্ত wordটি হলো efflorescence (এফলারেসনস্) যার অর্থ কুসুমের কাল; পুষ্পবিকাশ।
+---
+ID 32526 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: Each year World Red Cross and Red Crescent Day is celebrated on-
+  A. June 8
+  B. June 18
+  C. May 18
+  D. May 8
+STORED ANSWER: May 8
+EXPLANATION: রেডক্রস প্রতিষ্ঠিত হয় ১৮৬৩ সালে। রেডক্রসের প্রতিষ্ঠাতা হেনরি ডুনান্টের জন্মদিনকে (৮ মে) আন্তর্জাতিক রেডক্রস ও রেড ক্রিসেন্ট দিবস হিসেবে পালন করা হয় ১৯৪৮ সাল হতে। মুসলিম বিশ্বে রেডক্রসের নাম রেড ক্রিসেন্ট।
+---
+ID 32527 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: For seeing objects at the surface of water from a submarine under water, the instrument used is -
+  A. periscope
+  B. telescope
+  C. kaleidoscope
+  D. spectroscope
+STORED ANSWER: periscope
+EXPLANATION: সাবমেরিন হতে শত্রু জাহাজ পর্যবেক্ষণ, সামরিক বাহিনীর বাঙ্কার হতে শত্রুসেনাদের অবস্থান পর্যবেক্ষণ, পাকস্থলীর অঙ্গসমূহের অবস্থান নির্ণয়ে পেরিস্কোপ ব্যবহার করা হয়। অন্যদিকে টেলিস্কোপ, স্পেকটোস্কোপ ও ক্যালিডোস্কোপ যথাক্রমে দূরের বস্তু পর্যবেক্ষণ, আলোক বর্ণালী বিশ্লেষণ ও ফ্যাশন ডিজাইনে ব্যবহৃত হয়।
+---
+ID 32529 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: For galvanizing iron which of the following metal is used?
+  A. Zinc
+  B. Aluminium
+  C. Lead
+  D. Copper
+STORED ANSWER: Zinc
+EXPLANATION: লোহাকে মরিচা থেকে রক্ষা করতে তড়িৎ বিশ্লেষণ প্রক্রিয়ার মাধ্যমে জিংক (Zn) ধাতুর প্রলেপ দেওয়া হয়। এ প্রলেপ দেওয়ার প্রক্রিয়াকে গ্যালভানাইজিং বলে।
+---
+ID 32530 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: Study of life in outer space is known as-
+  A. neobiology
+  B. enterbiology
+  C. endbiology
+  D. exobiology
+STORED ANSWER: exobiology
+EXPLANATION: Exobiology (জ্যোতির্জীব বিজ্ঞান) বিজ্ঞানের এমন একটি ক্ষেত্র যেখানে সৌরজগৎ বা এর বাইরে জীবের উৎপত্তি, বিবর্তন ও ভবিষ্যৎ নিয়ে আলোচনা করা হয়।
+---
+ID 32531 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: The first man-made satellite, Sputnik I was launched by the former USSR in -
+  A. 1957
+  B. 1955
+  C. 1970
+  D. 1967
+STORED ANSWER: 1957
+EXPLANATION: পৃথিবীর প্রথম কৃত্রিম উপগ্রহ স্পুটনিক-১। ৪ অক্টোবর ১৯৫৭ সাবেক সোভিয়েত ইউনিয়ন সর্বপ্রথম এটি উৎক্ষেপণ করে।
+---
+ID 32534 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: The instrument used to measure electric current is -
+  A. electrometer
+  B. galvanometer
+  C. spectrometer
+  D. ammeter
+STORED ANSWER: ammeter
+EXPLANATION: বিদ্যুৎ প্রবাহ পরিমাপের যন্ত্র অ্যামিটার। গ্যালভানোমিটার ক্ষুদ্রমাপের বিদ্যুৎ প্রবাহ নির্ণায়ক যন্ত্র। স্পেকট্রোমিটার আলোক বর্ণালী বিশ্লেষণ যন্ত্রের নাম।
+---
+ID 32544 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: Which enables us to send the same letter to different persons?
+  A. mail merge
+  B. macros
+  C. template
+  D. None of these
+STORED ANSWER: mail merge
+EXPLANATION: একই তথ্য সম্বলিত কোনো ডকুমেন্ট বা চিঠি একাধিক ঠিকানায় পাঠাতে হলে ঠিকানাগুলি একসাথে লিখে mail merge ব্যবহার করা হয়।
+---
+ID 32568 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: The idiom 'hit the sack' means—
+  A. to go to bed
+  B. to reach the target
+  C. to solve a problem
+  D. to get a job
+STORED ANSWER: to go to bed
+EXPLANATION: 'Hit the sack' একটি idiom যার অর্থ হলো 'go to bed' or 'go to sleep'। যেমন— I am really tired after all that exercise. I am going to hit the sack.
+---
+ID 32569 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: Change into passive voice: 'People believe he is a scholar'.
+  A. He is believed scholar by the people.
+  B. He is a scholar as people believe.
+  C. He is believed to be a scholar.
+  D. He is being believed a scholar.
+STORED ANSWER: He is believed to be a scholar.
+EXPLANATION: প্রদত্ত বাক্যটির passive form হবে He is believed to be a scholar কারণ active sentence-এ যদি hear, believe, bid, dare, make, hear, see, feel, let, help, know, behold ইত্যাদি থাকে তাহলে passive করার সময় এদের পরে to বসে তাছাড়া 'be + believed + to be + ...' বসিয়ে passive sentence করা হয়।
+---
+ID 32570 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: Choose appropriate word to join: 'She was waiting for a taxi. She found car broken down'
+  A. and
+  B. as if
+  C. when
+  D. yet
+STORED ANSWER: when
+EXPLANATION: When-এর কয়েকটি নিয়মের মধ্যে একটি হলো— past continuous + when + past indefinite অর্থাৎ অতীতকালের দুটো clause যদি when দ্বারা যুক্ত থাকে, তাহলে একটি past continuous এবং আরেকটি past indefinite tense হয়।
+---
+ID 32572 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: Find the sentence that expresses a negative comment:
+  A. Joyee is a whiz at science.
+  B. They are tying the knot soon...
+  C. Shubho is so flakey.
+  D. I know that he has to cram tonight.
+STORED ANSWER: Shubho is so flakey.
+EXPLANATION: Whiz at science অর্থ বিজ্ঞানে দক্ষ। Flaky অর্থ ভঙ্গুর, এটা এক ধরনের slang। Tying the knot অর্থ হলো বিয়ে করা। আর cram শব্দের অর্থ ঠাসাঠাসি করে ভর্তি করা। বাক্যগুলোর শব্দগুলো বিশ্লেষণ করে বোঝা যাচ্ছে অপশন (c)-এর বাক্যটি negative comment প্রকাশ করে।
+---
+ID 32573 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: Aumia did ______ better in the examination ______ any of her classmates.
+  A. much, as
+  B. still, even
+  C. rather, than
+  D. far, from
+STORED ANSWER: rather, than
+EXPLANATION: সাধারণত যখন অবাক করার মতো কিছু ঘটে, তখন আমরা rather ব্যবহার করি আর অন্যদের থেকে তুলনামূলক ভালো সেক্ষেত্রে rather ... + than + extension ব্যবহার করি। যেমন— Aumia did rather better in the examination than any of her classmates.
+---
+ID 32575 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: Parents should not pressurize kids. They must not choose friends for their kids' ____.
+  A. too
+  B. as well
+  C. though
+  D. either
+STORED ANSWER: either
+EXPLANATION: একটি negative idea এরপর আরও একটি negative point বা statement যোগ করতে হলে either ব্যবহৃত হয়। অর্থাৎ negative + negative: either। too এবং as well হবে না কারণ দুটোই ব্যবহৃত হয় এমন একটি বাক্যে যেখানে দুটো অংশের একটি negative, অপরটি positive statement।
+---
+ID 32576 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: Health crisis ____ antibiotic overdose is a burning issue.
+  A. instead of
+  B. due to
+  C. in excess of
+  D. in lieu of
+STORED ANSWER: due to
+EXPLANATION: প্রদত্ত বাক্যে 'কারণ' বোঝাচ্ছে এমন phrase ব্যবহৃত হবে। সুতরাং due to (কারণে) বসালে বাক্যটি অর্থপূর্ণ হয়।
+---
+ID 32577 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: Identify the word class of the bold faced word: The dark skies cleared and the sun shone dazzlingly.
+  A. adjective
+  B. adverb
+  C. noun
+  D. verb
+STORED ANSWER: verb
+EXPLANATION: এখানে cleared শব্দটি main verb হিসেবে ব্যবহৃত হয়েছে।
+---
+ID 32579 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: Choose the correct spelling—
+  A. Pedestrian
+  B. Pedistrian
+  C. Pedistrean
+  D. Pedistriean
+STORED ANSWER: Pedestrian
+EXPLANATION: Pedestrian (পথচারী) হলো সঠিক বানান।
+---
+ID 32580 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: According to one of the most famous sonnets of Shakespeare, "Shall I compare thee to a summer's day?", the eternal beauty will—
+  A. become more colourful than a summer's day.
+  B. be more attractive than golden face.
+  C. live as long as the people read the sonnet.
+  D. be more stunning in course of time.
+STORED ANSWER: live as long as the people read the sonnet.
+EXPLANATION: William Shakespeare-এর বিখ্যাত Sonnet 18 কবিতায় কবি তার বন্ধুর সৌন্দর্যের প্রশংসা করেছেন এবং তিনি বলেছেন যে, পৃথিবীর সব সৌন্দর্যের একটা শেষ আছে কিন্তু তার বন্ধুর সৌন্দর্যের শেষ নেই। মানুষ যতদিন তার কবিতা পড়বে ততদিন পর্যন্ত কবির বন্ধুর সৌন্দর্য স্থায়ী থাকবে।
+---
+ID 32581 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: Haiku is a kind of—
+  A. short story
+  B. epic
+  C. poetry
+  D. novel
+STORED ANSWER: poetry
+EXPLANATION: Haiku হলো একধরনের ছোট কবিতা যার উৎপত্তি মূলত Japan-এ। সতেরো শতকে এর উৎপত্তি জাপানে হলেও ঊনবিংশ শতকে English literature-এ haiku কবিতা হিসেবে পরিচিতি পায়।
+---
+ID 32582 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: Find the correct question tag: Let us discuss, ____
+  A. can we?
+  B. do we?
+  C. shall we?
+  D. don't we?
+STORED ANSWER: shall we?
+EXPLANATION: Tag question-এর নিয়ম অনুযায়ী বাক্যে let us থাকলে question tagটি shall we হবে।
+---
+ID 32583 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: Which is an antonym of 'fantasy'?
+  A. figment
+  B. veracity
+  C. mirage
+  D. prefigure
+STORED ANSWER: veracity
+EXPLANATION: Fantasy (কল্পনা, অলীক)-এর antonym হলো veracity (সত্যতা, সত্যবাদিতা)। অন্যদিকে, figment (মিথ্যা উদ্ভাবন, কাল্পনিক), mirage (মরীচিকা), prefigure (আগেই কল্পনাকৃত কোনো কিছু) শব্দগুলো fantasy-এর synonym।
+---
+ID 32584 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: Find the figure of speech which is different from other options—
+  A. peace force
+  B. free market
+  C. only choice
+  D. golden years
+STORED ANSWER: golden years
+EXPLANATION: Using two contradictory terms together is called oxymoron অর্থাৎ পাশাপাশি দুটো বিপরীত শব্দ বসে যদি বিশেষ অর্থ সৃষ্টি করে তবে তাকে oxymoron বলে। যেমন: peace force, free market, only choice ইত্যাদি। কিন্তু golden years হলো metaphor-এর উদাহরণ।
+---
+ID 32585 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: 'One man in his time plays many parts.' is a quote of—
+  A. William Shakespeare
+  B. Ben Jonson
+  C. Robert Frost
+  D. Thomas Kyd
+STORED ANSWER: William Shakespeare
+EXPLANATION: The poet of human nature, William Shakespeare-এর বিখ্যাত নাটক 'As You Like It'-এর একটি সুপরিচিত quotation হলো— "All the world's a stage, And all the men and women merely players... And one man in his time plays many parts."
+---
+ID 32587 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: Make indirect: The boy told the shopkeeper, "Can you give me a candy please?"
+  A. The boy asked the shopkeeper if he can give him a candy?
+  B. The boy said please to the shopkeeper and asked to give him a candy?
+  C. The boy requested the shopkeeper if he could give him a candy?
+  D. The boy said to the shopkeeper if he can give him a candy?
+STORED ANSWER: The boy requested the shopkeeper if he could give him a candy?
+EXPLANATION: প্রদত্ত বাক্যটির reported speech দ্বারা বোঝা যাচ্ছে বক্তা shopkeeper-কে অনুরোধ করছেন এবং interrogative sentence-এ কমার পরিবর্তে if অথবা whether বসবে + sub + obj এভাবে বসবে।
+---
+ID 32596 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: A tap can fill a tank in 6 hours. After half the tank is filled, another similar tap is opened. What is the total time taken to fill the tank completely?
+  A. 3 h 30 m
+  B. 3 h 45 m
+  C. 4 h 30 m
+  D. 4 h
+STORED ANSWER: 4 h 30 m
+EXPLANATION: দেওয়া আছে, একটি ট্যাপ 6 ঘণ্টায় একটি ট্যাঙ্ক পূর্ণ করে। ট্যাঙ্কটির অর্ধেক পূর্ণ হতে সময় লাগবে = 3 ঘণ্টা। বাকি অর্ধেক পূর্ণ হতে দুটি একই ট্যাপের সময় লাগে = 1 ঘণ্টা 30 মি.। সুতরাং, ট্যাঙ্কটি পূর্ণ হতে মোট সময় লাগে = 3 ঘণ্টা + 1 ঘণ্টা 30 মিনিট = 4 ঘণ্টা 30 মিনিট।
+---
+ID 32619 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: The last international conference attended by Bangabandhu was—
+  A. Commonwealth Conference
+  B. OIC Conference
+  C. NAM Conference
+  D. UNESCO Conference
+STORED ANSWER: Commonwealth Conference
+EXPLANATION: ১৯৭৫ সালের মে মাসে ক্যারিবিয়ান সাগরে অবস্থিত উত্তর আমেরিকা মহাদেশের জ্যামাইকায় অনুষ্ঠিত কমনওয়েলথ শীর্ষ সম্মেলনে জাতির জনক বঙ্গবন্ধু শেখ মুজিবুর রহমান যোগ দেন।
+---
+ID 32621 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: 'Kids Clips', a children-friendly content is developed by—
+  A. Amazon
+  B. Cartoon Network
+  C. Netflix
+  D. YouTube
+STORED ANSWER: Netflix
+EXPLANATION: নেটফ্লিক্স (Netflix) শিশুদের জন্য শিশু-বান্ধব অনুষ্ঠান তৈরি করার পর 'Kids Clips' ফিচারটি যুক্ত করে।
+---
+ID 32624 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: The 'Secret Documents of Intelligence Branch on the Father of the Nation Bangabandhu Sheikh Mujibur Rahman', Vol. 01 ends with the documents of—
+  A. 1948
+  B. 1949
+  C. 1950
+  D. 1951
+STORED ANSWER: 1950
+EXPLANATION: 'সিক্রেট ডকুমেন্টস অব ইন্টেলিজেন্স ব্রাঞ্চ অন দ্য ফাদার অব দ্য নেশন বঙ্গবন্ধু শেখ মুজিবুর রহমান' নামে ধারাবাহিকভাবে বই প্রকাশিত হচ্ছে। ১৪ খণ্ডের বইয়ের প্রথম খণ্ডে ১৯৪৮–১৯৫০ এর ঘটনাবলি স্থান পেয়েছে।
+---
+ID 32631 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: According to the NBR, the highest taxpayer 2021 in the 'Senior citizen' category is—
+  A. Syed Abul Hossain
+  B. Nuruzzaman Khan
+  C. Golam Dastogir Gazi
+  D. Mohammad Kamal
+STORED ANSWER: Golam Dastogir Gazi
+EXPLANATION: জাতীয় রাজস্ব বোর্ড (NBR)-এর তথ্য অনুসারে সিনিয়র সিটিজেন ক্যাটাগরিতে সর্বোচ্চ করদাতা হয়েছেন গোলাম দস্তগীর গাজী, সিটি গ্রুপের চেয়ারম্যান ও ব্যবস্থাপনা পরিচালক ফজলুর রহমান এবং আব্দুল মুক্তাদির।
+---
+ID 32633 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: BSEC has decided to form 'Subarna Jayanti Fund' under the patronage of—
+  A. CMSF
+  B. EBL
+  C. BSB
+  D. BIDA
+STORED ANSWER: CMSF
+EXPLANATION: শেয়ারহোল্ডারদের অবণ্টিত লভ্যাংশ নিয়ে গঠিত ক্যাপিটাল মার্কেট স্ট্যাবিলাইজেশন ফান্ড (CMSF) বা পুঁজিবাজার স্থিতিশীলকরণ তহবিলের অর্থে ৫০০ কোটি টাকার ১০ বছর মেয়াদি মিউচুয়াল ফান্ড গঠনের অনুমোদন দিয়েছে বাংলাদেশ সিকিউরিটিজ অ্যান্ড এক্সচেঞ্জ কমিশন (BSEC)।
+---
+ID 32634 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: The Archeology Department is working to declare ________ as a preserved antiquity.
+  A. Shah Porir Dwip
+  B. Tomb of Pori Bibi
+  C. Porir Pahar
+  D. Porir Hat Bazar
+STORED ANSWER: Porir Pahar
+EXPLANATION: চট্টগ্রাম নগরীর পরীর পাহাড়কে (কোর্ট বিল্ডিং) সংরক্ষিত পুরাকীর্তি ঘোষণার নিমিত্তে ৩ সদস্যের কমিটি গঠন করেছে প্রত্নতত্ত্ব অধিদপ্তর।
+---
+ID 32641 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: ________ allow the user to automate frequently used formatting settings.
+  A. Merges
+  B. Task-panes
+  C. Macros
+  D. Add-Ins
+STORED ANSWER: Macros
+EXPLANATION: ম্যাক্রো—মাইক্রোসফট ওয়ার্ডের একটি পরিচিত টুল যা ঘন ঘন ব্যবহৃত ফর্ম্যাটিং ও কাজকে স্বয়ংক্রিয় করতে সাহায্য করে।
+---
+ID 32674 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: Swan-song
+  A. Music as sweet as a song of birds
+  B. A melodious song in praise of someone
+  C. Praise of a woman by her lover
+  D. Last work of a poet or musician before death
+STORED ANSWER: Last work of a poet or musician before death
+EXPLANATION: Swan-song অর্থ হচ্ছে শেষ কর্ম বা শেষ রচনা। এর সাথে অর্থের মিল রয়েছে অপশন (d) Last work of a poet or musician before death. সুতরাং সঠিক উত্তর অপশন (d)।
+---
+ID 32675 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: Don't stick your neck out
+  A. Interfere
+  B. Invite trouble unnecessary
+  C. Look outside
+  D. Move
+STORED ANSWER: Invite trouble unnecessary
+EXPLANATION: বিনাপ্রয়োজনে নাকগলানো বা ঝামেলা বাধানো অর্থে Invite trouble unnecessary বা Don't stick your neck out ব্যবহার করা হয়। সুতরাং সঠিক উত্তর অপশন (b)।
+---
+ID 32676 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: To look down one's nose at
+  A. To baekbite
+  B. To show anger
+  C. To regard with half-hidden displeasure of contempt
+  D. To insult in the presence of others
+STORED ANSWER: To regard with half-hidden displeasure of contempt
+EXPLANATION: To look down one's nose at অর্থ অপমান করা, অবহেলা করা। এ হিসেবে অপশন (c) সঠিক উত্তর।
+---
+ID 32677 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: One should keep one's promise.
+  A. One's promise should be kept by us.
+  B. One's promise has to be kept.
+  C. A promise should be keeping.
+  D. A promise should be kept.
+STORED ANSWER: A promise should be kept.
+EXPLANATION: প্রশ্নোক্ত sentence-এর সাথে অর্থের সংগতি রয়েছে অপশন (d) এর। যার অর্থ এমন প্রতিজ্ঞা যা রাখতে হবে। সুতরাং সঠিক উত্তর (d)।
+---
+ID 32678 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: You will have finished this work by tomorrow.
+  A. This work will have been finished tomorrow.
+  B. This work will be finished by tomorrow.
+  C. This work will finished tomorrow.
+  D. This work will have been finished by tomorrow.
+STORED ANSWER: This work will have been finished by tomorrow.
+EXPLANATION: Will have থাকায় প্রশ্নোক্ত sentence-টি একটি future perfect tense-এর sentence। একে active থেকে passive করার সময় object-এর subject form + shall have/will have been + verb3 + by + subject-এর object form নিয়মটি অনুসরণ করতে হয়। উক্ত নিয়মে অপশন (d) সঠিক উত্তর।
+---
+ID 32679 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: Please help me.
+  A. You were requested to help me.
+  B. You are being requested to help me
+  C. You are requested to help me.
+  D. You have been requested to help me
+STORED ANSWER: You are requested to help me.
+EXPLANATION: Imperative sentence-এর 'please' যুক্ত sentence-কে active থেকে passive করার সময় 'You are requested' দিয়ে শুরু করতে হয়। সে হিসেবে present tense এর বাক্য হওয়ায় অপশন (c) সঠিক উত্তর।
+---
+ID 32680 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: My uncle promised me a present.
+  A. A present was promised by my uncle to me.
+  B. I was promised a present by my uncle...
+  C. I had been promised a present by my uncle.
+  D. I was promised by my uncle a present.
+STORED ANSWER: I was promised a present by my uncle...
+EXPLANATION: Past Indefinte tense-এর বাক্যকে active থেকে passive করার ক্ষেত্রে object-এর subject form + auxiliary verb + verb3 + by + subject-এর object form বসে। এ নিয়মে অপশন (b) সঠিক উত্তর।
+---
+ID 32681 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: Why do you waste time?
+  A. Why is time wasted by you?
+  B. Why has time been wasted by you?
+  C. Why is time been wasted by you?
+  D. Why is time being wasted by you?
+STORED ANSWER: Why is time wasted by you?
+EXPLANATION: Why যুক্ত Interrogative sentence-কে passive voice-এ রূপান্তর করতে why + auxiliary verb + object-এর subject + verb3 + by + subject-এর object + ? উক্ত নিয়মের অনুসারে সঠিক উত্তর অপশন (a)।
+---
+ID 32682 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: One who has suddenly gained new wealth, power or prestige.
+  A. Aristocrat
+  B. Affluent
+  C. Maverick
+  D. Parvenu
+STORED ANSWER: Parvenu
+EXPLANATION: হঠাৎ করেই বড়লোক, কিংবা ক্ষমতা পেয়ে যাওয়া লোককে বলা হয় parvenu বা ভুইফোড়। সুতরাং সঠিক উত্তর অপশন (d)।
+---
+ID 32683 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: One who plays a game for pleasure and not professionally.
+  A. Veteran
+  B. Player
+  C. Connoisseur
+  D. Amateur
+STORED ANSWER: Amateur
+EXPLANATION: অপেশাদার অর্থে অপশন (d) Amateur সঠিক উত্তর।
+---
+ID 32684 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: The conclusions derived from experiments showed deviation from the common ne...
+  A. Strange
+  B. Heterogeneity
+  C. Anomaly
+  D. Anonymity
+STORED ANSWER: Anomaly
+EXPLANATION: Anomaly অর্থ ব্যতিক্রম, ব্যত্যয়। তাই এটিই সঠিক উত্তর।
+---
+ID 32685 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: A person who pretends to have more knowledge or skill than he really has.
+  A. Renegade
+  B. Apostle
+  C. Charlatan
+  D. Apotheosis
+STORED ANSWER: Charlatan
+EXPLANATION: যা জানে তার চেয়ে বেশি জানার ভান করা লোককে Charlatan বলে। সুতরাং সঠিক উত্তর (c)।
+---
+ID 32686 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: A person's first speech.
+  A. Preface
+  B. Maiden
+  C. Opener
+  D. Extempore
+STORED ANSWER: Maiden
+EXPLANATION: Maiden speech অর্থ হলো First speech বা প্রথম বক্তৃতা। সুতরাং সঠিক উত্তর অপশন (b)।
+---
+ID 32687 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: Tariff
+  A. Tariff
+  B. Tarriff
+  C. Tarif
+  D. Tarrif
+STORED ANSWER: Tariff
+EXPLANATION: শুল্ক তালিকা/মূল্য তালিকা অর্থে সঠিক বানান Tariff, অর্থাৎ অপশন (a)।
+---
+ID 32688 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: Satellite
+  A. Sattellite
+  B. Satellite
+  C. Sattelite
+  D. Satelite
+STORED ANSWER: Satellite
+EXPLANATION: প্রদত্ত অপশনগুলোর মধ্যে সঠিক বানান Satellite যার অর্থ কৃত্রিম উপগ্রহ। সুতরাং সঠিক উত্তর অপশন (b)।
+---
+ID 32689 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: Sovereignty
+  A. Sovereignty
+  B. Soveriegnty
+  C. Sovereignity
+  D. Soveriegnity
+STORED ANSWER: Sovereignty
+EXPLANATION: প্রদত্ত অপশনগুলোর মধ্যে অপশন (a) Sovereignty ছাড়া অন্য তিনটিই ভুল। Sovereignty সঠিক বানান যার অর্থ সার্বভৌমত্ব। সুতরাং সঠিক উত্তর অপশন (a)।
+---
+ID 32691 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: Incumbent
+  A. Incumbent
+  B. Incambent
+  C. Incumbant
+  D. Incambant
+STORED ANSWER: Incumbent
+EXPLANATION: 'আরোপিত' অর্থে প্রদত্ত অপশনগুলোর মধ্যে সঠিক বানান (a) incumbent।
+---
+ID 32693 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: The price of crude oil used to be a great deal lower than now, wasn't it?
+  A. (a)
+  B. (b)
+  C. (c)
+  D. (d)
+STORED ANSWER: (d)
+EXPLANATION: Wasn't it-এর স্থানে didn't it দিলে বাক্যটি সঠিক হতো। সুতরাং সঠিক অপশন (d)।
+---
+ID 32694 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: If the streets would have been clearly marked it would not have taken us so long to find his house.
+  A. (a)
+  B. (b)
+  C. (c)
+  D. (d)
+STORED ANSWER: (a)
+EXPLANATION: Would have been-এর জায়গায় had দিলে বাক্যটি সঠিক হতো।
+---
+ID 32695 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: The manager asked the worker why was he again disturbing the schedule of production.
+  A. (a)
+  B. (b)
+  C. (c)
+  D. (d)
+STORED ANSWER: (b)
+EXPLANATION: Why was he-এর স্থানে why he was দিলে বাক্যটি সুন্দর ও সঠিক হতো।
+---
+ID 32696 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: Unless two or more members object to him joining the club, we shall have to accept his application for membership.
+  A. (a)
+  B. (b)
+  C. (c)
+  D. (d)
+STORED ANSWER: (b)
+EXPLANATION: him joining-এর স্থানে his joining দিলে সঠিক বাক্য হতো। him joining দেওয়ায় এটি ভুল হয়েছে।
+---
+ID 32704 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: A rhombus is a quadrilateral
+  A. Whose all sides are equal
+  B. Whose any two opposite sides are parallel
+  C. Whose all sides are equal and four angels are equal to 90°
+  D. Both (a) and (b)
+STORED ANSWER: Both (a) and (b)
+EXPLANATION: রম্বসের বৈশিষ্ট্য হলো: i. রম্বসের প্রত্যেকটি বাহু সমান। ii. রম্বসের বিপরীত বাহুগুলো পরস্পর সমান্তরাল। iii. রম্বসের কোনো কোণই 90° নয়। সুতরাং উপর্যুক্ত অপশন অনুযায়ী (a) ও (b) উভয়ই সঠিক অর্থাৎ সঠিক উত্তর (d)।
+---
+ID 32718 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: Which one of the following is correct?
+  A. Queen Elizabeth II died of old age on September 18, 2022 in Scotland.
+  B. King Charles III succeeded Queen Elizabeth.
+  C. King Charles II succeeded Queen Elizabeth.
+  D. None of these
+STORED ANSWER: King Charles III succeeded Queen Elizabeth.
+EXPLANATION: ৮ সেপ্টেম্বর ২০২২ ব্রিটেনের রানি দ্বিতীয় এলিজাবেথ মারা যান। তার মৃত্যুর পর উত্তরাধিকারী হিসেবে যুক্তরাজ্যের রাজা তৃতীয় চার্লসের ৪০তম রাজা হিসেবে আনুষ্ঠানিক রাজ্যাভিষেক হয় ৬ মে ২০২৩।
+---
+ID 32719 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: Elon Musk has bought Twitter in 2022 with-
+  A. USD 44 billion
+  B. USD 42 billion
+  C. USD 34 billion
+  D. None of these
+STORED ANSWER: USD 44 billion
+EXPLANATION: ২৩ অক্টোবর ২০২২ টেসলা মোটর'স ও স্পেস এক্স কোম্পানির প্রতিষ্ঠাতা ইলন মাস্ক ৪৪ বিলিয়ন ডলারের বিনিময়ে সামাজিক যোগাযোগ মাধ্যম টুইটার' ক্রয় করেন।
+---
+ID 32720 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: In 2024, the total number of days is -
+  A. 365 days
+  B. 366 days
+  C. 364 days
+  D. None of these
+STORED ANSWER: 366 days
+EXPLANATION: আমরা সাধারণত বছর গণনা করি ৩৬৫ দিনে। কিন্তু পৃথিবীর সূর্যকে একবার প্রদক্ষিণ করতে ৩৬৫ দিন ৫ ঘণ্টা ৪৮ মিনিট ৪৭ সেকেন্ড সময় লাগে। সেজন্য চার বছর পর পর এক বছরে একটা দিন বাড়তি হিসাব করা হয়। সেই বছর ৩৬৬ দিনে হয়, বছর লিপ ইয়ার। যেমন: ২০২০, ২০২৪।
+---
+ID 32722 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: Name of the National Professor of Bangladesh is
+  A. Prof. A K Azad Khan
+  B. Professor Mahmud Hassan
+  C. Prof. Alamgir Mohammad Sirajuddin
+  D. All of them
+STORED ANSWER: All of them
+EXPLANATION: ৬ মে ২০২১ তিনজন বিশিষ্ট ব্যক্তিকে জাতীয় অধ্যাপক হিসেবে ঘোষণা দিয়ে প্রজ্ঞাপন জারি করে সরকার। তারা হলেন ইমেরিটাস অধ্যাপক আলমগীর মোহাম্মদ সিরাজুদ্দীন, এ কে আজাদ খান ও অধ্যাপক মাহমুদ হাসান।
+---
+ID 32723 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: The famous book titled 'Jaddapi Amar Guru' was written by -
+  A. Rangalal Sen
+  B. Humayun Ahmed
+  C. Abdur Razzaq
+  D. Ahmed Sofa
+STORED ANSWER: Ahmed Sofa
+EXPLANATION: বাঙালি মুসলিম লেখকদের মধ্যে অন্যতম কীর্তিমান কথাসাহিত্যিক আহমদ ছফা (১৯৪৩-২০০১) রচিত কয়েকটি উল্লেখযোগ্য গ্রন্থ হলো- যদ্যপি আমার গুরু, গাভী বিত্তান্ত, বাঙালি মুসলমানের মন, ওঙ্কার, অলাতচক্র ও ফাউস্ট।
+---
+ID 32727 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: One horse power is equal to -.
+  A. 748 watts
+  B. 756 watts
+  C. 736 watts
+  D. 746 watts
+STORED ANSWER: 746 watts
+EXPLANATION: Horse Power (HP) বা অশ্বশক্তি হলো ক্ষমতা পরিমাপের একক। 1 Horse Power প্রায় 746 watts-এর সমান।
+---
+ID 32731 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: The Matarbari Island' is in -
+  A. Maheshkhali
+  B. Sandwip
+  C. Khulna
+  D. Barishal
+STORED ANSWER: Maheshkhali
+EXPLANATION: কক্সবাজার জেলার দ্বীপ উপজেলা মহেশখালীর একটি ইউনিয়ন হলো মাতারবাড়ী।
+---
+ID 32735 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: The 8th five year plan of Bangladesh has been formulated for the period of
+  A. 2019-2024
+  B. 2020-2024
+  C. 2021-2026
+  D. 2020-2025
+STORED ANSWER: 2020-2025
+EXPLANATION: বাংলাদেশের অষ্টম পঞ্চবার্ষিক পরিকল্পনার মেয়াদকাল জুলাই ২০২০ জুন ২০২৫ পর্যন্ত বা ২০২১-২০২৫।
+---
+ID 32741 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: -is not a form of data storage media.
+  A. Magnetic tape
+  B. Optical disc
+  C. Magnetic disc
+  D. A database
+STORED ANSWER: A database
+EXPLANATION: ডেটাবেজে ডেটা সংরক্ষণ ও পরিচালনার জন্য সফটওয়্যার প্রয়োজন হয়। অন্যদিকে Magnetic tape, Magnetic disc, Optical disk হার্ডওয়্যার স্টোরেজ মিডিয়া।
+---
+ID 32772 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: One who knows everything is -
+  A. Omnipotent
+  B. Omnivorous
+  C. Omniscient
+  D. Omnipresent
+STORED ANSWER: Omniscient
+EXPLANATION: যিনি সবকিছু জানেন, তাঁকে omniscient বলে। এছাড়া omnipotent-সর্বশক্তিমান, omnipresent-সর্বব্যাপী এবং omnivorous-সর্বভুক।
+---
+ID 32773 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Habitually silent or talk less is -
+  A. Taciturn
+  B. Servile
+  C. Unequivocal
+  D. Quiet
+STORED ANSWER: Taciturn
+EXPLANATION: স্বভাবই নিশ্চুপ বা কম কথা বলেন এমন ব্যক্তিকে taciturn বলে।
+---
+ID 32774 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Which one of the following spelling correct?
+  A. Sintillating
+  B. Scintillating
+  C. Scintilating
+  D. Cintillating
+STORED ANSWER: Scintillating
+EXPLANATION: সঠিক বানান scintillating, যার অর্থ জ্বলজ্বলে।
+---
+ID 32775 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Find the odd word from the given options-
+  A. Significant
+  B. Generous
+  C. Ample
+  D. Trifling
+STORED ANSWER: Trifling
+EXPLANATION: Trifling অর্থ তুচ্ছ। এটি নিন্দার্থে ব্যবহৃত হয়। অন্যদিকে significant, generous, ample-যথাক্রমে তাৎপর্যপূর্ণ, উদার ও প্রচুর। এগুলো ইতিবাচক অর্থে ব্যবহৃত হয়।
+---
+ID 32777 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Choose the correct spelling:
+  A. Amatuer
+  B. Amature
+  C. Anmateur
+  D. Ameteur
+STORED ANSWER: Anmateur
+EXPLANATION: সঠিক spelling (c) amateur (অপেশাদার)।
+---
+ID 32778 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: 'I already told him about the party'. Here, 'already' is-
+  A. an adjective
+  B. an adverb
+  C. a preposition
+  D. an interjection
+STORED ANSWER: an adverb
+EXPLANATION: Subject ও verb-এর মাঝে adverb বসে।
+---
+ID 32779 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Choose the correct prefix/suffix from the following-
+  A. Unassuming
+  B. Unabated
+  C. Undaunted
+  D. None of these
+STORED ANSWER: None of these
+EXPLANATION: Unassuming, unabated, undaunted শব্দসমূহের Prefix সঠিকভাবে ব্যবহৃত হয়েছে। যা সবগুলোই সঠিক শব্দ।
+---
+ID 32780 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Which of the following contrasts FALLOW?
+  A. Abundant
+  B. Valuable
+  C. Necessary
+  D. in Use
+STORED ANSWER: in Use
+EXPLANATION: Fallow অর্থ অনাবাদি বা পতিত (জমি)। তাই (d) in use-ই সঠিক উত্তর।
+---
+ID 32781 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Which of the following is the opposite of the word INGENIOUS?
+  A. Inane
+  B. Crafty
+  C. Incompetent
+  D. Skillful
+STORED ANSWER: Inane
+EXPLANATION: Ingenious অর্থ প্রতিভাধর, উদ্ভাবনশক্তিবিশিষ্ট। এর antonym inane, যার অর্থ নির্বোধ বা অন্তঃসারশূন্য। অন্যদিকে, crafty, incompetent, skillful-এর অর্থ যথাক্রমে ধূর্ত, অযোগ্য, সুদক্ষ।
+---
+ID 32782 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Pick appropriate word and complete the sentence: 'Taking the time to eat a good breakfast is simply a way to make the morning- and the day -'
+  A. best, easiest
+  B. ease, easier
+  C. better, easier
+  D. easy, easier
+STORED ANSWER: best, easiest
+EXPLANATION: তুলনামূলক অবস্থা বোঝানোয় শূন্যস্থানদ্বয়ে comparative degree বসবে।
+---
+ID 32783 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Select from the following and complete the sentence "The police - to be alert as the criminal was dangerous"
+  A. were telling
+  B. was telling
+  C. were told
+  D. was told
+STORED ANSWER: were told
+EXPLANATION: Police দ্বারা একাধিক পুলিশ সদস্য বোঝানোয় এটি plural। তাই plural subject অনুযায়ী (c) were told-ই সঠিক।
+---
+ID 32784 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Fill in the gap of the sentence from the following choices: 'I hope you must have - by now that failures are the stepping stones of success.'
+  A. known
+  B. felt
+  C. decided
+  D. realized
+STORED ANSWER: realized
+EXPLANATION: অর্থগত দিক থেকে (d) realized-ই যথার্থ।
+---
+ID 32785 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Choose appropriate option and complete 'The manager - to resign because all his proposals were - down by his superiors.'
+  A. offered, thrown
+  B. threatened, turned
+  C. gave, held
+  D. willing, knocked
+STORED ANSWER: threatened, turned
+EXPLANATION: Threaten অর্থ হুমকি দেওয়া ও turn down অর্থ প্রত্যাখ্যান করা। অপশন (b) threatened, turned শূন্যস্থানে বসালে বাক্যের যথাযথ অর্থ বজায় থাকে।
+---
+ID 32786 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Pick appropriate preposition and complete : "The man is absorbed - meditation."
+  A. form
+  B. by
+  C. of
+  D. in
+STORED ANSWER: in
+EXPLANATION: Absorbed-এর পরে appropriate preposition হলো in।
+---
+ID 32787 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Choose appropriate preposition and complete : 'He was born - exactly 2 am'.
+  A. at
+  B. on
+  C. by
+  D. in
+STORED ANSWER: at
+EXPLANATION: সময়ের নির্দিষ্ট ক্ষণ বোঝালে ঐ সময়ের পূর্বে at বসে।
+---
+ID 32788 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: The term DISINTER is same as -
+  A. Befool
+  B. Unearth
+  C. Bury
+  D. Disguise
+STORED ANSWER: Unearth
+EXPLANATION: Disinter অর্থ আবিষ্কার করা, মাটি খুঁড়ে বের করা। Unearth অর্থও মাটি খুঁড়ে বের করা।
+---
+ID 32789 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: The synonym of ENIGMA is -
+  A. Obstruction
+  B. Nonsense
+  C. Flaw
+  D. Puzzle
+STORED ANSWER: Puzzle
+EXPLANATION: Enigma অর্থ ধাঁধা, কুহেলিকা। Puzzle অর্থও ধাঁধা। তাই শব্দদ্বয় সমার্থক।
+---
+ID 32790 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Which underlined part of the following sentence has an error? Body temperature is usually highest during the afternoon or evening.
+  A. Body
+  B. highest
+  C. during
+  D. or
+STORED ANSWER: highest
+EXPLANATION: Highest-এর পরিবর্তে higher বসবে। তুলনা বোঝানোর কারণে comparative degree হবে।
+---
+ID 32791 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Identify the correct replacement of the underlined portion of the sentence: 'A man has the guts to rise from the occasion and come out successful'.
+  A. to rise against
+  B. in rising from
+  C. to rise to
+  D. ro raise with
+STORED ANSWER: to rise to
+EXPLANATION: To rise to (something) অর্থ অনাকাঙ্ক্ষিত কোনো পরিস্থিতি বা সমস্যা সামলে ওঠার সক্ষমতা দেখানো।
+---
+ID 32792 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Identify the correct replacement of the underlined portion of the sentence: 'As constrasted with the honeybee, the yellow jacket can sting repeatedly without dying and carries a potent venom that can cause intense pain.'
+  A. as constrasted with the honeybee
+  B. in constrast to the honeybee's
+  C. unlike that of the honeybee
+  D. unlike the honeybee
+STORED ANSWER: unlike the honeybee
+EXPLANATION: Parallel structure অনুযায়ী (d) unlike the honeybee সঠিক। কারণ, yellow jacket-এর সাথে honeybee-এর তুলনা বোঝাচ্ছে।
+---
+ID 32793 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Which of the following words is required to make the sentence correct? 'The chief guest of the seminar spoke to the audience concerning career'.
+  A. with
+  B. their
+  C. about
+  D. for
+STORED ANSWER: their
+EXPLANATION: প্রদত্ত বাক্যে concerning-এর পরে their বসালে বাক্যটি সঠিক হবে।
+---
+ID 32794 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Which of then following words is required to make the sentence correct? In a debate, it is sometimes necessary to remind speakers about the main points which are considered'.
+  A. even
+  B. for
+  C. never
+  D. being
+STORED ANSWER: being
+EXPLANATION: Debate চলাকালীন যে বিষয় বিবেচনা করা হয় তা মনে করিয়ে দেওয়ার ব্যাপারটা debate চলতে থাকা অবস্থায় ঘটে, কাজেই which-এর পরের tense-টি present continuous tense হবে।
+---
+ID 32796 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Which of the following resembles STARE: GLANCE?
+  A. Gulp: Sip
+  B. Scorn: Admire
+  C. Participate: Observe
+  D. Hunt: Stalk
+STORED ANSWER: Gulp: Sip
+EXPLANATION: Stare ও glance অর্থ এক দৃষ্টিতে ও এক নজর দেখা তাকানো। একইভাবে gulp ও sip অর্থ সমার্থক এদের অর্থও বড় করে ঢোক গেলা ও সামান্য চুমুক দিয়ে পান করা। তাই অপশন (a)-ই সঠিক উত্তর।
+---
+ID 32801 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Ruby's height is 5'2". Ana is taller than Ruby but she is not taller than Pamela. Pamela is shorter than her cousin Rony but she is not shorter than Ruby. Who is the tallest in the group?
+  A. Ana
+  B. Rony
+  C. Pamela
+  D. Ruby
+STORED ANSWER: Rony
+EXPLANATION: Here, Ana > Ruby, Ana < Pamela, Pamela < Rony. Rony > Pamela > Ana > Ruby. So, Rony is the tallest in the group.
+---
+ID 32821 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: A Chronometer is used to measure-
+  A. Time
+  B. Velocity
+  C. Temperature
+  D. Current
+STORED ANSWER: Time
+EXPLANATION: ক্রোনোমিটার হলো সূক্ষ্মভাবে সময় পরিমাপ করার ও সমুদ্রের দ্রাঘিমা নির্ণায়ক যন্ত্র। বিদ্যুৎ প্রবাহ পরিমাপক যন্ত্র অ্যামিটার। আর তাপ পরিমাপক যন্ত্র ক্যালরিমিটার।
+---
+ID 32830 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: The southernmost town of the world resides in-
+  A. Norway
+  B. Austraila
+  C. Chile
+  D. New Zealand
+STORED ANSWER: Chile
+EXPLANATION: পৃথিবীর সর্ব দক্ষিণের নগরী চিলির পুয়োর্তো উইলিয়ামস এবং সর্ব উত্তরের নগরী নরওয়ের হ্যামারফাস্ট।
+---
+ID 32838 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: RTGS is a-
+  A. An anti-virus software
+  B. Payment system
+  C. Government system
+  D. Right-based group
+STORED ANSWER: Payment system
+EXPLANATION: RTGS-এর পূর্ণরূপ Real Time Gross Settlement। এটি একটি পেমেন্ট সিস্টেম।
+---
+ID 32839 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: An offline UPS will typically take - to transfer power.
+  A. 15 milliseconds
+  B. 8 milliseconds
+  C. 4 milliseconds
+  D. None of these
+STORED ANSWER: 8 milliseconds
+EXPLANATION: UPS-এর পূর্ণরূপ Uninterruptible Power Supply। অফলাইন UPS পাওয়ার ট্রান্সফার করতে ৮ মিলিসেকেন্ড সময় প্রয়োজন।
+---
+ID 32842 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Which of the following format is usually used to store data?
+  A. Decimal
+  B. BCD
+  C. Octal
+  D. Hexadecimal
+STORED ANSWER: BCD
+EXPLANATION: BCD-এর পূর্ণরূপ Binary Coded Decimal. Data-কে স্টোর করার জন্য সাধারণত BCD ব্যবহৃত হয়।
+---
+ID 37250 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: Find the correctly spelt word
+  A. Adventitious
+  B. Adventitus
+  C. Adventituous
+  D. Adventitous
+STORED ANSWER: Adventitious
+EXPLANATION: Optionগুলোর মধ্যে সঠিক বানানযুক্ত word হলো adventitious (অ্যাডভেনটিশাস) যার অর্থ দৈবাগত; দৈবিক।
+---
+ID 37251 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: Find the correctly spelt word
+  A. Aberrant
+  B. Abberant
+  C. Aberant
+  D. Abbarant
+STORED ANSWER: Aberrant
+EXPLANATION: Aberrant (বিপথগমন; বিপথগামিতা) হলো একমাত্র সঠিক বানানযুক্ত word।
+---
+ID 37252 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: Find the correctly spelt word
+  A. Capricious
+  B. Carisuous
+  C. Caprisious
+  D. Cappricious
+STORED ANSWER: Capricious
+EXPLANATION: Capricious (খেয়ালি; চপল; অস্থিরমতি) হলো সঠিক বানানযুক্ত word।
+---
+ID 37298 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: For seeing objects at the surface of water from a submarine under water, the instrument used is -
+  A. periscope
+  B. telescope
+  C. kaleidoscope
+  D. spectroscope
+STORED ANSWER: periscope
+EXPLANATION: সাবমেরিন হতে শত্রু জাহাজ পর্যবেক্ষণ, সামরিক বাহিনীর বাঙ্কার হতে শত্রুসেনাদের অবস্থান পর্যবেক্ষণ, পাকস্থলীর অঙ্গসমূহের অবস্থান নির্ণয়ে পেরিস্কোপ ব্যবহার করা হয়। অন্যদিকে টেলিস্কোপ, স্পেকটোস্কোপ ও ক্যালিডোস্কোপ যথাক্রমে দূরের বস্তু পর্যবেক্ষণ, আলোক বর্ণালী বিশ্লেষণ ও ফ্যাশন ডিজাইনে ব্যবহৃত হয়।
+---
+ID 37300 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: For galvanizing iron which of the following metal is used?
+  A. Zinc
+  B. Aluminium
+  C. Lead
+  D. Copper
+STORED ANSWER: Zinc
+EXPLANATION: লোহাকে মরিচা থেকে রক্ষা করতে তড়িৎ বিশ্লেষণ প্রক্রিয়ার মাধ্যমে জিংক (Zn) ধাতুর প্রলেপ দেওয়া হয়। এ প্রলেপ দেওয়ার প্রক্রিয়াকে গ্যালভানাইজিং বলে।
+---
+ID 37302 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: The first man-made satellite, Sputnik I was launched by the former USSR in -
+  A. 1957
+  B. 1955
+  C. 1970
+  D. 1967
+STORED ANSWER: 1957
+EXPLANATION: পৃথিবীর প্রথম কৃত্রিম উপগ্রহ স্পুটনিক-১। ৪ অক্টোবর ১৯৫৭ সাবেক সোভিয়েত ইউনিয়ন সর্বপ্রথম এটি উৎক্ষেপণ করে।
+---
+ID 37313 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: Which enables us to send the same letter to different persons?
+  A. mail merge
+  B. macros
+  C. template
+  D. None of these
+STORED ANSWER: mail merge
+EXPLANATION: একই তথ্য সম্বলিত কোনো ডকুমেন্ট বা চিঠি একাধিক ঠিকানায় পাঠাতে হলে ঠিকানাগুলি একসাথে লিখে mail merge ব্যবহার করা হয়।
+---
+ID 37340 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: Aumia did ______ better in the examination ______ any of her classmates.
+  A. much, as
+  B. still, even
+  C. rather, than
+  D. far, from
+STORED ANSWER: rather, than
+EXPLANATION: সাধারণত যখন অবাক করার মতো কিছু ঘটে, তখন আমরা rather ব্যবহার করি আর অন্যদের থেকে তুলনামূলক ভালো সেক্ষেত্রে rather ... + than + extension ব্যবহার করি। যেমন— Aumia did rather better in the examination than any of her classmates.
+---
+ID 37342 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: Parents should not pressurize kids. They must not choose friends for their kids' ____.
+  A. too
+  B. as well
+  C. though
+  D. either
+STORED ANSWER: either
+EXPLANATION: একটি negative idea এরপর আরও একটি negative point বা statement যোগ করতে হলে either ব্যবহৃত হয়। অর্থাৎ negative + negative: either। too এবং as well হবে না কারণ দুটোই ব্যবহৃত হয় এমন একটি বাক্যে যেখানে দুটো অংশের একটি negative, অপরটি positive statement।
+---
+ID 37361 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: A tap can fill a tank in 6 hours. After half the tank is filled, another similar tap is opened. What is the total time taken to fill the tank completely?
+  A. 3 h 30 m
+  B. 3 h 45 m
+  C. 4 h 30 m
+  D. 4 h
+STORED ANSWER: 4 h 30 m
+EXPLANATION: দেওয়া আছে, একটি ট্যাপ 6 ঘণ্টায় একটি ট্যাঙ্ক পূর্ণ করে। ট্যাঙ্কটির অর্ধেক পূর্ণ হতে সময় লাগবে = 3 ঘণ্টা। বাকি অর্ধেক পূর্ণ হতে দুটি একই ট্যাপের সময় লাগে = 1 ঘণ্টা 30 মি.। সুতরাং, ট্যাঙ্কটি পূর্ণ হতে মোট সময় লাগে = 3 ঘণ্টা + 1 ঘণ্টা 30 মিনিট = 4 ঘণ্টা 30 মিনিট।
+---
+ID 37388 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: The 'Secret Documents of Intelligence Branch on the Father of the Nation Bangabandhu Sheikh Mujibur Rahman', Vol. 01 ends with the documents of—
+  A. 1948
+  B. 1949
+  C. 1950
+  D. 1951
+STORED ANSWER: 1950
+EXPLANATION: 'সিক্রেট ডকুমেন্টস অব ইন্টেলিজেন্স ব্রাঞ্চ অন দ্য ফাদার অব দ্য নেশন বঙ্গবন্ধু শেখ মুজিবুর রহমান' নামে ধারাবাহিকভাবে বই প্রকাশিত হচ্ছে। ১৪ খণ্ডের বইয়ের প্রথম খণ্ডে ১৯৪৮–১৯৫০ এর ঘটনাবলি স্থান পেয়েছে।
+---
+ID 37394 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: According to the NBR, the highest taxpayer 2021 in the 'Senior citizen' category is—
+  A. Syed Abul Hossain
+  B. Nuruzzaman Khan
+  C. Golam Dastogir Gazi
+  D. Mohammad Kamal
+STORED ANSWER: Golam Dastogir Gazi
+EXPLANATION: জাতীয় রাজস্ব বোর্ড (NBR)-এর তথ্য অনুসারে সিনিয়র সিটিজেন ক্যাটাগরিতে সর্বোচ্চ করদাতা হয়েছেন গোলাম দস্তগীর গাজী, সিটি গ্রুপের চেয়ারম্যান ও ব্যবস্থাপনা পরিচালক ফজলুর রহমান এবং আব্দুল মুক্তাদির।
+---
+ID 37396 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: BSEC has decided to form 'Subarna Jayanti Fund' under the patronage of—
+  A. CMSF
+  B. EBL
+  C. BSB
+  D. BIDA
+STORED ANSWER: CMSF
+EXPLANATION: শেয়ারহোল্ডারদের অবণ্টিত লভ্যাংশ নিয়ে গঠিত ক্যাপিটাল মার্কেট স্ট্যাবিলাইজেশন ফান্ড (CMSF) বা পুঁজিবাজার স্থিতিশীলকরণ তহবিলের অর্থে ৫০০ কোটি টাকার ১০ বছর মেয়াদি মিউচুয়াল ফান্ড গঠনের অনুমোদন দিয়েছে বাংলাদেশ সিকিউরিটিজ অ্যান্ড এক্সচেঞ্জ কমিশন (BSEC)।
+---
+ID 37397 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: The Archeology Department is working to declare ________ as a preserved antiquity.
+  A. Shah Porir Dwip
+  B. Tomb of Pori Bibi
+  C. Porir Pahar
+  D. Porir Hat Bazar
+STORED ANSWER: Porir Pahar
+EXPLANATION: চট্টগ্রাম নগরীর পরীর পাহাড়কে (কোর্ট বিল্ডিং) সংরক্ষিত পুরাকীর্তি ঘোষণার নিমিত্তে ৩ সদস্যের কমিটি গঠন করেছে প্রত্নতত্ত্ব অধিদপ্তর।
+---
+ID 37401 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: ________ allow the user to automate frequently used formatting settings.
+  A. Merges
+  B. Task-panes
+  C. Macros
+  D. Add-Ins
+STORED ANSWER: Macros
+EXPLANATION: ম্যাক্রো—মাইক্রোসফট ওয়ার্ডের একটি পরিচিত টুল যা ঘন ঘন ব্যবহৃত ফর্ম্যাটিং ও কাজকে স্বয়ংক্রিয় করতে সাহায্য করে।
+---
+ID 37441 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: The conclusions derived from experiments showed deviation from the common ne...
+  A. Strange
+  B. Heterogeneity
+  C. Anomaly
+  D. Anonymity
+STORED ANSWER: Anomaly
+EXPLANATION: Anomaly অর্থ ব্যতিক্রম, ব্যত্যয়। তাই এটিই সঠিক উত্তর।
+---
+ID 37442 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: A person who pretends to have more knowledge or skill than he really has.
+  A. Renegade
+  B. Apostle
+  C. Charlatan
+  D. Apotheosis
+STORED ANSWER: Charlatan
+EXPLANATION: যা জানে তার চেয়ে বেশি জানার ভান করা লোককে Charlatan বলে। সুতরাং সঠিক উত্তর (c)।
+---
+ID 37449 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: The price of crude oil used to be a great deal lower than now, wasn't it?
+  A. (a)
+  B. (b)
+  C. (c)
+  D. (d)
+STORED ANSWER: (d)
+EXPLANATION: Wasn't it-এর স্থানে didn't it দিলে বাক্যটি সঠিক হতো। সুতরাং সঠিক অপশন (d)।
+---
+ID 37450 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: If the streets would have been clearly marked it would not have taken us so long to find his house.
+  A. (a)
+  B. (b)
+  C. (c)
+  D. (d)
+STORED ANSWER: (a)
+EXPLANATION: Would have been-এর জায়গায় had দিলে বাক্যটি সঠিক হতো।
+---
+ID 37451 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: The manager asked the worker why was he again disturbing the schedule of production.
+  A. (a)
+  B. (b)
+  C. (c)
+  D. (d)
+STORED ANSWER: (b)
+EXPLANATION: Why was he-এর স্থানে why he was দিলে বাক্যটি সুন্দর ও সঠিক হতো।
+---
+ID 37452 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: Unless two or more members object to him joining the club, we shall have to accept his application for membership.
+  A. (a)
+  B. (b)
+  C. (c)
+  D. (d)
+STORED ANSWER: (b)
+EXPLANATION: him joining-এর স্থানে his joining দিলে সঠিক বাক্য হতো। him joining দেওয়ায় এটি ভুল হয়েছে।
+---
+ID 37474 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: Which one of the following is correct?
+  A. Queen Elizabeth II died of old age on September 18, 2022 in Scotland.
+  B. King Charles III succeeded Queen Elizabeth.
+  C. King Charles II succeeded Queen Elizabeth.
+  D. None of these
+STORED ANSWER: King Charles III succeeded Queen Elizabeth.
+EXPLANATION: ৮ সেপ্টেম্বর ২০২২ ব্রিটেনের রানি দ্বিতীয় এলিজাবেথ মারা যান। তার মৃত্যুর পর উত্তরাধিকারী হিসেবে যুক্তরাজ্যের রাজা তৃতীয় চার্লসের ৪০তম রাজা হিসেবে আনুষ্ঠানিক রাজ্যাভিষেক হয় ৬ মে ২০২৩।
+---
+ID 37483 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: The instrument used to measure electric current is -
+  A. Electrometer
+  B. Galvanometer
+  C. Ammeter
+  D. Spectrometer
+STORED ANSWER: Ammeter
+EXPLANATION: Electric Current বা বিদ্যুৎ প্রবাহ মাপক যন্ত্রের নাম Ammeter।
+---
+ID 37486 | subject 4959 | topic (missing) | source Senior Officer (General) 2023
+Q: The 8th five year plan of Bangladesh has been formulated for the period of
+  A. 2019-2024
+  B. 2020-2024
+  C. 2021-2026
+  D. 2020-2025
+STORED ANSWER: 2020-2025
+EXPLANATION: বাংলাদেশের অষ্টম পঞ্চবার্ষিক পরিকল্পনার মেয়াদকাল জুলাই ২০২০ জুন ২০২৫ পর্যন্ত বা ২০২১-২০২৫।
+---
+ID 37520 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Which one of the following spelling correct?
+  A. Sintillating
+  B. Scintillating
+  C. Scintilating
+  D. Cintillating
+STORED ANSWER: Scintillating
+EXPLANATION: সঠিক বানান scintillating, যার অর্থ জ্বলজ্বলে।
+---
+ID 37525 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Which of the following contrasts FALLOW?
+  A. Abundant
+  B. Valuable
+  C. Necessary
+  D. in Use
+STORED ANSWER: in Use
+EXPLANATION: Fallow অর্থ অনাবাদি বা পতিত (জমি)। তাই (d) in use-ই সঠিক উত্তর।
+---
+ID 37536 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Identify the correct replacement of the underlined portion of the sentence: 'A man has the guts to rise from the occasion and come out successful'.
+  A. to rise against
+  B. in rising from
+  C. to rise to
+  D. ro raise with
+STORED ANSWER: to rise to
+EXPLANATION: To rise to (something) অর্থ অনাকাঙ্ক্ষিত কোনো পরিস্থিতি বা সমস্যা সামলে ওঠার সক্ষমতা দেখানো।
+---
+ID 37538 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Which of the following words is required to make the sentence correct? 'The chief guest of the seminar spoke to the audience concerning career'.
+  A. with
+  B. their
+  C. about
+  D. for
+STORED ANSWER: their
+EXPLANATION: প্রদত্ত বাক্যে concerning-এর পরে their বসালে বাক্যটি সঠিক হবে।
+---
+ID 37541 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Which of the following resembles STARE: GLANCE?
+  A. Gulp: Sip
+  B. Scorn: Admire
+  C. Participate: Observe
+  D. Hunt: Stalk
+STORED ANSWER: Gulp: Sip
+EXPLANATION: Stare ও glance অর্থ এক দৃষ্টিতে ও এক নজর দেখা তাকানো। একইভাবে gulp ও sip অর্থ সমার্থক এদের অর্থও বড় করে ঢোক গেলা ও সামান্য চুমুক দিয়ে পান করা। তাই অপশন (a)-ই সঠিক উত্তর।
+---
+ID 37546 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Ruby's height is 5'2". Ana is taller than Ruby but she is not taller than Pamela. Pamela is shorter than her cousin Rony but she is not shorter than Ruby. Who is the tallest in the group?
+  A. Ana
+  B. Rony
+  C. Pamela
+  D. Ruby
+STORED ANSWER: Rony
+EXPLANATION: Here, Ana > Ruby, Ana < Pamela, Pamela < Rony. Rony > Pamela > Ana > Ruby. So, Rony is the tallest in the group.
+---
+ID 37578 | subject 4959 | topic (missing) | source Senior Officer (General)-II 2023
+Q: Which of the following format is usually used to store data?
+  A. Decimal
+  B. BCD
+  C. Octal
+  D. Hexadecimal
+STORED ANSWER: BCD
+EXPLANATION: BCD-এর পূর্ণরূপ Binary Coded Decimal. Data-কে স্টোর করার জন্য সাধারণত BCD ব্যবহৃত হয়।
+---
+ID 38218 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The board of directors objected to *his presenting the audit report without prior review*. The underlined part is a/an:
+  A. Present Participle Phrase
+  B. Adverbial Phrase
+  C. Gerund Phrase
+  D. Adjective Clause
+STORED ANSWER: Gerund Phrase
+EXPLANATION: **Speed Shortcut:** Preposition ("to") + possessive adjective ("his") MUST be followed by a noun/gerund. The "-ing" phrase acts as a noun object here.
+---
+ID 38219 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *That the inflation rate would double* was anticipated by the leading economists. The underlined part functions as a/an:
+  A. Adverbial Clause of Reason
+  B. Noun Clause
+  C. Adjective Clause
+  D. Absolute Phrase
+STORED ANSWER: Noun Clause
+EXPLANATION: **Speed Shortcut:** It occupies the subject position before the main verb "was". Only Noun Clauses (or noun phrases/pronouns) can act as the subject of a sentence.
+---
+ID 38220 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The financial analyst, *a veteran of the 2008 market crash*, advised against speculative trading. The underlined part is a/an:
+  A. Adjective Clause
+  B. Appositive Phrase
+  C. Absolute Phrase
+  D. Adverb Phrase
+STORED ANSWER: Appositive Phrase
+EXPLANATION: **Speed Shortcut:** It is a noun phrase set off by commas that renames or identifies the adjacent noun ("analyst") without using a verb.
+---
+ID 38221 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: Which of the following sentences contains a dangling modifier?
+  A. Having reviewed the balance sheet, the auditor found several discrepancies.
+  B. To secure the loan, collateral must be provided by the applicant.
+  C. While drafting the policy, the committee considered all risks.
+  D. Burdened by debt, the company filed for bankruptcy.
+STORED ANSWER: To secure the loan, collateral must be provided by the applicant.
+EXPLANATION: **Speed Shortcut:** "To secure the loan" (infinitive phrase) modifies the subject. "Collateral" cannot secure a loan; the *applicant* secures it. The modifier is dangling.
+---
+ID 38222 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The central bank will intervene in the forex market *whenever the currency depreciates beyond the threshold*. The underlined part is a/an:
+  A. Noun Clause
+  B. Adjective Clause
+  C. Adverb Clause of Condition
+  D. Adverb Clause of Time
+STORED ANSWER: Adverb Clause of Time
+EXPLANATION: **Speed Shortcut:** "Whenever" answers the question "When?" regarding the main verb "intervene". Thus, it's an Adverb Clause of Time.
+---
+ID 38223 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The CEO demanded *that the quarterly targets be met by Friday*. The underlined part is a/an:
+  A. Adverb Clause of Purpose
+  B. Adjective Clause
+  C. Noun Clause
+  D. Infinitive Phrase
+STORED ANSWER: Noun Clause
+EXPLANATION: **Speed Shortcut:** Demanded *what*? Answers to "what" after a transitive verb indicate a Noun Clause. (Note the subjunctive mood "be met").
+---
+ID 38224 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The contract contains a strict clause, *violating which* will result in immediate termination. The underlined part is a/an:
+  A. Adverbial Clause
+  B. Adjective Clause
+  C. Participle Phrase
+  D. Absolute Phrase
+STORED ANSWER: Adjective Clause
+EXPLANATION: **Speed Shortcut:** "Violating which" contains a relative pronoun ("which") relating back to "clause" and a verb structure, making it an Adjective/Relative Clause.
+---
+ID 38225 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *Weather permitting*, the treasury department will host the annual summit outdoors. The underlined part is a/an:
+  A. Adverb Clause
+  B. Appositive Phrase
+  C. Present Participle Phrase
+  D. Absolute Phrase
+STORED ANSWER: Absolute Phrase
+EXPLANATION: **Speed Shortcut:** Noun ("Weather") + Participle ("permitting") with no grammatical link to the main clause subject = Absolute Phrase.
+---
+ID 38226 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The HR manager is looking for a candidate *who has a strong background in risk management*. The underlined clause is:
+  A. Restrictive Adjective Clause
+  B. Non-restrictive Adjective Clause
+  C. Noun Clause
+  D. Adverbial Clause
+STORED ANSWER: Restrictive Adjective Clause
+EXPLANATION: **Speed Shortcut:** It defines *which* candidate is needed and has no commas. Restrictive clauses are essential to the sentence's meaning.
+---
+ID 38227 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *To mitigate credit risk during the recession* was the bank's primary objective. The underlined part is a/an:
+  A. Adverb Phrase
+  B. Infinitive Phrase acting as a Subject
+  C. Prepositional Phrase
+  D. Gerund Phrase
+STORED ANSWER: Infinitive Phrase acting as a Subject
+EXPLANATION: **Speed Shortcut:** It starts with "To + V1" and sits directly in the subject slot before the linking verb "was".
+---
+ID 38228 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: We are fully aware of *why the syndicate manipulated the stock prices*. The underlined part is a/an:
+  A. Adjective Clause
+  B. Adverb Clause of Reason
+  C. Noun Clause
+  D. Prepositional Phrase
+STORED ANSWER: Noun Clause
+EXPLANATION: **Speed Shortcut:** It follows a preposition ("of"). Only a Noun Clause can act as the object of a preposition.
+---
+ID 38229 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The government introduced subsidies *so that the agricultural sector could survive the drought*. The underlined part is an Adverb Clause of:
+  A. Reason
+  B. Condition
+  C. Result
+  D. Purpose
+STORED ANSWER: Purpose
+EXPLANATION: **Speed Shortcut:** "So that + modal (could/might/would)" always indicates Purpose (the intention behind the action).
+---
+ID 38230 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *Exhausted from the relentless auditing process*, the accountant finally submitted his resignation. The underlined part is a/an:
+  A. Past Participle Phrase
+  B. Absolute Phrase
+  C. Gerund Phrase
+  D. Adjective Clause
+STORED ANSWER: Past Participle Phrase
+EXPLANATION: **Speed Shortcut:** Starts with a V3 ("Exhausted") and modifies the subject "accountant". It acts as an adjective, making it a Participle Phrase.
+---
+ID 38231 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: Identify the sentence with a Noun Clause acting as an Appositive:
+  A. The rumor that the bank is insolvent caused a panic.
+  B. The bank that went insolvent caused a panic.
+  C. He told me that the bank is insolvent.
+  D. That the bank is insolvent is a known fact.
+STORED ANSWER: The rumor that the bank is insolvent caused a panic.
+EXPLANATION: **Speed Shortcut:** "That the bank is insolvent" is a fact that directly renames "The rumor" (Rumor = insolvency). Option B is an Adjective Clause.
+---
+ID 38232 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The manager is the only person *whom the board trusts with the confidential files*. The underlined part is a/an:
+  A. Noun Clause
+  B. Adjective Clause
+  C. Adverb Clause
+  D. Appositive Phrase
+STORED ANSWER: Adjective Clause
+EXPLANATION: **Speed Shortcut:** "Whom" refers back to the noun "person". Any clause modifying a noun is an Adjective Clause.
+---
+ID 38233 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *Standing by the printer*, the quarterly financial report was accidentally shredded. What is the grammatical error here?
+  A. Misplaced Noun Clause
+  B. Dangling Participle Phrase
+  C. Faulty Parallelism
+  D. Split Infinitive
+STORED ANSWER: Dangling Participle Phrase
+EXPLANATION: **Speed Shortcut:** "Standing by the printer" modifies the subject "report." A report cannot stand. The modifier is dangling.
+---
+ID 38234 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The investors were hesitant to fund the startup, *for it lacked a sustainable revenue model*. The underlined part is a/an:
+  A. Noun Clause
+  B. Adverb Clause of Reason
+  C. Independent Clause
+  D. Adjective Clause
+STORED ANSWER: Independent Clause
+EXPLANATION: **Speed Shortcut:** "For" is a coordinating conjunction (FANBOYS). It joins two Independent Clauses, creating a compound sentence.
+---
+ID 38235 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *Whatever decision the monetary committee makes today* will impact the inflation rate for years. The underlined part is a/an:
+  A. Adverb Clause of Concession
+  B. Adjective Clause
+  C. Noun Clause
+  D. Absolute Phrase
+STORED ANSWER: Noun Clause
+EXPLANATION: **Speed Shortcut:** Substitute the whole clause with "It". ("It will impact..."). If "It" fits as the subject, it's a Noun Clause.
+---
+ID 38236 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: She spoke in such a low voice *that the stenographer could not record her testimony*. The underlined part is an Adverb Clause of:
+  A. Purpose
+  B. Result/Consequence
+  C. Manner
+  D. Comparison
+STORED ANSWER: Result/Consequence
+EXPLANATION: **Speed Shortcut:** "Such... that" or "So... that" always introduces a Result/Consequence clause.
+---
+ID 38237 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The officer was suspended for *accepting bribes from loan defaulters*. The underlined part is a/an:
+  A. Infinitive Phrase
+  B. Present Participle Phrase
+  C. Gerund Phrase
+  D. Adverb Phrase
+STORED ANSWER: Gerund Phrase
+EXPLANATION: **Speed Shortcut:** Preposition ("for") MUST be followed by an object (noun). "Accepting" is an -ing verb acting as a noun, hence a Gerund Phrase.
+---
+ID 38238 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *Whoever leaked the sensitive customer data* must face immediate legal action. The underlined part is a/an:
+  A. Adverb Clause
+  B. Noun Clause
+  C. Adjective Clause
+  D. Relative Phrase
+STORED ANSWER: Noun Clause
+EXPLANATION: **Speed Shortcut:** Acts as the subject of the verb "must face". Clauses functioning as subjects are always Noun Clauses.
+---
+ID 38239 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The new software is highly efficient; *nevertheless, it requires extensive employee training*. The underlined part is a/an:
+  A. Dependent Adverb Clause
+  B. Independent Clause
+  C. Noun Clause
+  D. Adjective Clause
+STORED ANSWER: Independent Clause
+EXPLANATION: **Speed Shortcut:** "Nevertheless" is a conjunctive adverb joining two Independent Clauses separated by a semicolon.
+---
+ID 38240 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *Given the volatile market conditions*, we advise against heavy equity investments. The underlined part is a/an:
+  A. Prepositional Phrase
+  B. Absolute Phrase
+  C. Participle Phrase
+  D. Adverb Clause
+STORED ANSWER: Prepositional Phrase
+EXPLANATION: **Speed Shortcut:** "Given" acts as a preposition here (meaning "considering"). It is followed by a noun phrase, making it a Prepositional Phrase.
+---
+ID 38241 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The candidate answered the interview questions *as if he had memorized the corporate manual*. The underlined part is an Adverb Clause of:
+  A. Condition
+  B. Time
+  C. Manner
+  D. Concession
+STORED ANSWER: Manner
+EXPLANATION: **Speed Shortcut:** "As if" and "as though" answer the question "How?" regarding the verb, indicating Manner.
+---
+ID 38242 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: My primary responsibility is *approving all outward remittances*. The underlined part is a/an:
+  A. Gerund Phrase acting as Subject Complement
+  B. Present Participle Phrase acting as Adjective
+  C. Infinitive Phrase
+  D. Noun Clause
+STORED ANSWER: Gerund Phrase acting as Subject Complement
+EXPLANATION: **Speed Shortcut:** Follows a linking verb ("is") and renames the subject ("responsibility" = "approving"). It acts as a noun complement.
+---
+ID 38243 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The building *where the central bank's headquarters is located* was constructed in 1960. The underlined part is a/an:
+  A. Adverb Clause of Place
+  B. Noun Clause
+  C. Adjective Clause
+  D. Prepositional Phrase
+STORED ANSWER: Adjective Clause
+EXPLANATION: **Speed Shortcut:** It modifies the noun "building". Even though it starts with "where" (often an adverb marker), when it modifies a noun, it's an Adjective Clause.
+---
+ID 38244 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *Provided that the collateral is verified*, the loan will be disbursed within 24 hours. The underlined part is an Adverb Clause of:
+  A. Time
+  B. Reason
+  C. Condition
+  D. Concession
+STORED ANSWER: Condition
+EXPLANATION: **Speed Shortcut:** "Provided that" is synonymous with "If". "If" dictates an Adverb Clause of Condition.
+---
+ID 38245 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *Their application having been rejected*, the promoters sought alternative financing. The underlined part is a/an:
+  A. Adverbial Clause
+  B. Gerund Phrase
+  C. Appositive Phrase
+  D. Absolute Phrase
+STORED ANSWER: Absolute Phrase
+EXPLANATION: **Speed Shortcut:** Noun ("Their application") + Participle ("having been rejected") modifying the whole sentence without being the subject = Absolute Phrase.
+---
+ID 38246 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The notion *that cryptocurrency will replace fiat money* is highly debated. The underlined part is a/an:
+  A. Adjective Clause
+  B. Noun Clause in Apposition
+  C. Adverb Clause of Result
+  D. Participle Phrase
+STORED ANSWER: Noun Clause in Apposition
+EXPLANATION: **Speed Shortcut:** It answers "what is the notion?" It renames the abstract noun "notion" (Notion = crypto will replace fiat).
+---
+ID 38247 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: She will not sign the merger agreement *unless all her demands are met*. The underlined part is an Adverb Clause of:
+  A. Concession
+  B. Purpose
+  C. Condition
+  D. Time
+STORED ANSWER: Condition
+EXPLANATION: **Speed Shortcut:** "Unless" means "if not". It sets a condition for the main clause.
+---
+ID 38248 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The firm hired a consultant *to streamline their supply chain operations*. The underlined part is a/an:
+  A. Infinitive Phrase acting as an Adverb
+  B. Infinitive Phrase acting as an Adjective
+  C. Gerund Phrase
+  D. Prepositional Phrase
+STORED ANSWER: Infinitive Phrase acting as an Adverb
+EXPLANATION: **Speed Shortcut:** It answers "Why did they hire?" Answering "Why?" modifies the verb, making it an Adverbial Infinitive Phrase.
+---
+ID 38249 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: Identify the correct sentence regarding clause structure:
+  A. The client asked when will the funds be transferred?
+  B. The client asked when the funds would be transferred.
+  C. The client asked that when the funds would be transferred.
+  D. The client asked when would the funds be transferred.
+STORED ANSWER: The client asked when the funds would be transferred.
+EXPLANATION: **Speed Shortcut:** In indirect speech (Noun Clause as object), the structure must be affirmative (Subject + Verb), not interrogative (Verb + Subject). Drop the "that" before wh-words.
+---
+ID 38250 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The board members, *most of whom are senior economists*, voted against the proposal. The underlined part is a/an:
+  A. Noun Clause
+  B. Absolute Phrase
+  C. Non-restrictive Adjective Clause
+  D. Adverb Clause
+STORED ANSWER: Non-restrictive Adjective Clause
+EXPLANATION: **Speed Shortcut:** "Whom" relates to "board members" (modifies the noun). It is set off by commas, meaning it adds non-essential info (Non-restrictive).
+---
+ID 38251 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *Before signing the legally binding contract*, you must read the terms and conditions. The underlined part is a/an:
+  A. Adverb Clause
+  B. Gerund Phrase
+  C. Prepositional Phrase
+  D. Present Participle Phrase
+STORED ANSWER: Prepositional Phrase
+EXPLANATION: **Speed Shortcut:** "Before" is a preposition here, followed by a gerund ("signing"). A preposition + its object forms a Prepositional Phrase. (Note: Not a clause because there is no subject-verb pair).
+---
+ID 38252 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The company's profits plunged, *which resulted in massive layoffs*. The underlined part is a/an:
+  A. Noun Clause
+  B. Adjective Clause modifying the previous clause
+  C. Adverb Clause of Result
+  D. Absolute Phrase
+STORED ANSWER: Adjective Clause modifying the previous clause
+EXPLANATION: **Speed Shortcut:** The relative pronoun "which" modifies the entire preceding independent clause. It acts as an Adjective Clause.
+---
+ID 38253 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: Which of the following is a complex sentence?
+  A. The market crashed, and many investors lost their savings.
+  B. Due to the market crash, many investors lost their savings.
+  C. Many investors lost their savings because the market crashed.
+  D. The market having crashed, many investors lost their savings.
+STORED ANSWER: Many investors lost their savings because the market crashed.
+EXPLANATION: **Speed Shortcut:** Complex sentences require one independent clause and at least one dependent clause. "Because" introduces a dependent Adverb Clause.
+---
+ID 38254 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: He acts *as though he owns the entire corporation*. The underlined part is an Adverb Clause of:
+  A. Condition
+  B. Supposition/Manner
+  C. Time
+  D. Result
+STORED ANSWER: Supposition/Manner
+EXPLANATION: **Speed Shortcut:** "As though" acts exactly like "as if," showing an unreal manner or supposition.
+---
+ID 38255 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *Reading financial statements accurately* requires years of practice. The underlined part is a/an:
+  A. Present Participle Phrase
+  B. Gerund Phrase
+  C. Adjective Clause
+  D. Infinitive Phrase
+STORED ANSWER: Gerund Phrase
+EXPLANATION: **Speed Shortcut:** The -ing phrase sits in the subject slot of the verb "requires". Noun function = Gerund.
+---
+ID 38256 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *Though he had a stellar credit score*, his loan application was denied. The underlined part is an Adverb Clause of:
+  A. Contrast/Concession
+  B. Reason
+  C. Condition
+  D. Time
+STORED ANSWER: Contrast/Concession
+EXPLANATION: **Speed Shortcut:** "Though", "Although", and "Even though" always introduce Adverb Clauses of Concession (showing unexpected contrast).
+---
+ID 38257 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The gold standard, *a monetary system abandoned in the 1970s*, is still debated by scholars. The underlined part is a/an:
+  A. Adjective Clause
+  B. Absolute Phrase
+  C. Appositive Phrase
+  D. Participial Phrase
+STORED ANSWER: Appositive Phrase
+EXPLANATION: **Speed Shortcut:** A noun phrase ("a monetary system") placed directly beside another noun ("gold standard") to explain it, without a verb, is an Appositive.
+---
+ID 38258 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: Tell me *how you managed to balance the ledger so quickly*. The underlined part is a/an:
+  A. Adjective Clause
+  B. Adverb Clause of Manner
+  C. Noun Clause
+  D. Prepositional Phrase
+STORED ANSWER: Noun Clause
+EXPLANATION: **Speed Shortcut:** Tell me *what*? The clause acts as the direct object of the verb "tell". Object = Noun Clause.
+---
+ID 38259 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *Written in cryptic legal jargon*, the contract confused both parties. The underlined part is a/an:
+  A. Past Participle Phrase
+  B. Gerund Phrase
+  C. Adverb Clause
+  D. Absolute Phrase
+STORED ANSWER: Past Participle Phrase
+EXPLANATION: **Speed Shortcut:** "Written" is a V3 modifying the subject "contract". V3 modifying a noun = Past Participle Phrase.
+---
+ID 38260 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The shareholders demanded an explanation for *why the dividend was slashed*. The underlined part is a/an:
+  A. Adjective Clause
+  B. Adverb Clause
+  C. Noun Clause
+  D. Infinitive Phrase
+STORED ANSWER: Noun Clause
+EXPLANATION: **Speed Shortcut:** It is the object of the preposition "for". Only a Noun Clause can be an object of a preposition.
+---
+ID 38261 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The central bank will raise interest rates *in order that inflation may be curbed*. The underlined part is an Adverb Clause of:
+  A. Reason
+  B. Condition
+  C. Purpose
+  D. Result
+STORED ANSWER: Purpose
+EXPLANATION: **Speed Shortcut:** "In order that" implies intent or purpose, exactly like "so that".
+---
+ID 38262 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *It is a widely accepted fact* that continuous deficit financing leads to inflation. The underlined part is a/an:
+  A. Independent Clause
+  B. Noun Clause
+  C. Adjective Clause
+  D. Dependent Clause
+STORED ANSWER: Independent Clause
+EXPLANATION: **Speed Shortcut:** "It is a widely accepted fact" can stand alone as a complete sentence. It's the Independent Clause (with a dummy subject "It").
+---
+ID 38263 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: Find the error: The executive committee agreed to enthusiastically support the new merger.
+  A. Split Infinitive
+  B. Dangling Participle
+  C. Misplaced Modifier
+  D. Clause Fragment
+STORED ANSWER: Split Infinitive
+EXPLANATION: **Speed Shortcut:** "to enthusiastically support" places an adverb directly between "to" and the V1. This is a Split Infinitive.
+---
+ID 38264 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: I will buy the company's shares *as long as the P/E ratio remains below 15*. The underlined part is an Adverb Clause of:
+  A. Time
+  B. Condition
+  C. Reason
+  D. Comparison
+STORED ANSWER: Condition
+EXPLANATION: **Speed Shortcut:** "As long as" sets a prerequisite/condition for buying the shares (same as "provided that" or "if").
+---
+ID 38265 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *Not knowing the password*, the auditor could not access the server. The underlined part is a/an:
+  A. Present Participle Phrase
+  B. Gerund Phrase
+  C. Adverb Clause
+  D. Absolute Phrase
+STORED ANSWER: Present Participle Phrase
+EXPLANATION: **Speed Shortcut:** "-ing" phrase modifying the subject "auditor" and answering "why?" but structurally acting as an adjective = Participle Phrase.
+---
+ID 38266 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *Whomever the board appoints as the new MD* will inherit a massive debt crisis. The underlined part is a/an:
+  A. Adjective Clause
+  B. Adverb Clause
+  C. Noun Clause
+  D. Appositive Clause
+STORED ANSWER: Noun Clause
+EXPLANATION: **Speed Shortcut:** The entire clause serves as the Subject for the verb "will inherit". Subject = Noun Clause.
+---
+ID 38267 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: He submitted the report to the manager, *who immediately forwarded it to the CEO*. The underlined part is a/an:
+  A. Restrictive Adjective Clause
+  B. Non-restrictive Adjective Clause
+  C. Noun Clause
+  D. Adverb Clause of Result
+STORED ANSWER: Non-restrictive Adjective Clause
+EXPLANATION: **Speed Shortcut:** "Who" modifies "manager". The comma indicates the information is supplementary (Non-restrictive).
+---
+ID 38268 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *Much as I respect his financial acumen*, I cannot support his risky investment strategy. The underlined part is an Adverb Clause of:
+  A. Reason
+  B. Condition
+  C. Concession
+  D. Manner
+STORED ANSWER: Concession
+EXPLANATION: **Speed Shortcut:** "Much as" means "Even though" or "Although". This marks an Adverb Clause of Concession.
+---
+ID 38269 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The bank's failure was caused by *its extending too many bad loans*. The underlined part is a/an:
+  A. Gerund Phrase
+  B. Participle Phrase
+  C. Absolute Phrase
+  D. Noun Clause
+STORED ANSWER: Gerund Phrase
+EXPLANATION: **Speed Shortcut:** The preposition "by" requires a noun object. "Extending" is a gerund, modified by the possessive "its".
+---
+ID 38270 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The building *whose roof collapsed during the storm* was uninsured. The underlined part is a/an:
+  A. Noun Clause
+  B. Adjective Clause
+  C. Adverb Clause of Time
+  D. Prepositional Phrase
+STORED ANSWER: Adjective Clause
+EXPLANATION: **Speed Shortcut:** "Whose" is a relative pronoun showing possession, and the clause modifies the noun "building". Modifies a noun = Adjective Clause.
+---
+ID 38271 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *To be completely honest*, the bank's liquidity ratio is alarmingly low. The underlined part is a/an:
+  A. Infinitive Phrase acting independently
+  B. Prepositional Phrase
+  C. Adverb Clause
+  D. Gerund Phrase
+STORED ANSWER: Infinitive Phrase acting independently
+EXPLANATION: **Speed Shortcut:** It's an infinitive ("To be") acting as a parenthetical or sentence adverb (modifying the whole sentence independently).
+---
+ID 38272 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The officers *working in the cash department* must balance the vault daily. The underlined part is a/an:
+  A. Adjective Clause
+  B. Present Participle Phrase
+  C. Gerund Phrase
+  D. Adverb Phrase
+STORED ANSWER: Present Participle Phrase
+EXPLANATION: **Speed Shortcut:** "Working" modifies the noun "officers" directly without a relative pronoun. It's a reduced adjective clause = Participle Phrase.
+---
+ID 38273 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The rumor *that the CEO is resigning* is affecting the stock price. The underlined part is a/an:
+  A. Adjective Clause
+  B. Adverb Clause of Reason
+  C. Noun Clause in Apposition
+  D. Absolute Phrase
+STORED ANSWER: Noun Clause in Apposition
+EXPLANATION: **Speed Shortcut:** "That the CEO is resigning" equals the "rumor". It does not describe the rumor; it *is* the rumor. Appositive Noun Clause.
+---
+ID 38274 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: He locked the vault *lest a thief should steal the cash reserves*. The underlined part is an Adverb Clause of:
+  A. Reason
+  B. Result
+  C. Purpose (Negative)
+  D. Condition
+STORED ANSWER: Purpose (Negative)
+EXPLANATION: **Speed Shortcut:** "Lest" means "for fear that" or "so that... not". It shows a negative Purpose.
+---
+ID 38275 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: Identify the phrase in this sentence: *In spite of the heavy penalty*, the corporation continued to pollute the river.
+  A. The corporation continued
+  B. to pollute the river
+  C. In spite of the heavy penalty
+  D. Both B and C
+STORED ANSWER: Both B and C
+EXPLANATION: **Speed Shortcut:** "In spite of the heavy penalty" is a Prepositional Phrase. "to pollute the river" is an Infinitive Phrase.
+---
+ID 38276 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *Whatever you decide regarding the merger* is fine with the board. The underlined part is a/an:
+  A. Adjective Clause
+  B. Noun Clause
+  C. Adverb Clause of Condition
+  D. Prepositional Phrase
+STORED ANSWER: Noun Clause
+EXPLANATION: **Speed Shortcut:** It acts as the subject of the linking verb "is". Subject = Noun Clause.
+---
+ID 38277 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The problem is *that we do not have enough capital*. The underlined part is a/an:
+  A. Adjective Clause
+  B. Noun Clause acting as Subject Complement
+  C. Adverb Clause of Reason
+  D. Appositive
+STORED ANSWER: Noun Clause acting as Subject Complement
+EXPLANATION: **Speed Shortcut:** Follows a linking verb ("is") and identifies the subject ("problem"). Function = Noun Subject Complement.
+---
+ID 38278 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *The treasury bills having been sold*, the government raised enough funds for the quarter. The underlined part is a/an:
+  A. Gerund Phrase
+  B. Present Participle Phrase
+  C. Absolute Phrase
+  D. Adverb Clause of Time
+STORED ANSWER: Absolute Phrase
+EXPLANATION: **Speed Shortcut:** Subject ("treasury bills") + Participle ("having been sold") disconnected from the main clause subject ("government") = Absolute Phrase.
+---
+ID 38279 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The manager rejected the proposal, *which surprised the entire team*. The relative clause here modifies:
+  A. The proposal
+  B. The manager
+  C. The entire main clause
+  D. The team
+STORED ANSWER: The entire main clause
+EXPLANATION: **Speed Shortcut:** The relative pronoun "which" preceded by a comma at the end of a sentence often refers to the entire preceding action (the rejection itself), not just the adjacent noun.
+---
+ID 38280 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: She is studying advanced statistics *to qualify for the data analyst role*. The underlined part is a/an:
+  A. Noun Phrase
+  B. Infinitive Phrase acting as an Adverb
+  C. Prepositional Phrase
+  D. Gerund Phrase
+STORED ANSWER: Infinitive Phrase acting as an Adverb
+EXPLANATION: **Speed Shortcut:** "To + V1" answering "why" she is studying. Modifies the verb = Adverbial Infinitive.
+---
+ID 38281 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: They will locate the new branch *wherever there is high foot traffic*. The underlined part is an Adverb Clause of:
+  A. Condition
+  B. Time
+  C. Place
+  D. Reason
+STORED ANSWER: Place
+EXPLANATION: **Speed Shortcut:** "Wherever" answers "Where?" indicating an Adverb Clause of Place.
+---
+ID 38282 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *Since the fiscal deficit increased*, the government has cut public spending. The underlined part is an Adverb Clause of:
+  A. Time
+  B. Reason
+  C. Concession
+  D. Condition
+STORED ANSWER: Reason
+EXPLANATION: **Speed Shortcut:** "Since" here means "Because". It answers "Why?" indicating Reason.
+---
+ID 38283 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The documents *required for the KYC verification* must be submitted today. The underlined part is a/an:
+  A. Past Participle Phrase
+  B. Present Participle Phrase
+  C. Adjective Clause
+  D. Gerund Phrase
+STORED ANSWER: Past Participle Phrase
+EXPLANATION: **Speed Shortcut:** "Required" is a V3 modifying the noun "documents" (reduced from "which are required"). V3 = Past Participle Phrase.
+---
+ID 38284 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: He behaves *as if he were the owner of the bank*. The underlined part is an Adverb Clause of:
+  A. Condition
+  B. Manner/Supposition
+  C. Reason
+  D. Concession
+STORED ANSWER: Manner/Supposition
+EXPLANATION: **Speed Shortcut:** "As if" shows the unreal manner in which he behaves. Note the subjunctive "were".
+---
+ID 38285 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: She asked the teller *if her check had cleared*. The underlined part is a/an:
+  A. Adverb Clause of Condition
+  B. Noun Clause
+  C. Adjective Clause
+  D. Prepositional Phrase
+STORED ANSWER: Noun Clause
+EXPLANATION: **Speed Shortcut:** Asked *what*? The clause is the direct object of the transitive verb "asked". (It acts as an indirect question).
+---
+ID 38286 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: We consider *implementing digital banking* to be a priority. The underlined part is a/an:
+  A. Present Participle Phrase
+  B. Infinitive Phrase
+  C. Gerund Phrase
+  D. Noun Clause
+STORED ANSWER: Gerund Phrase
+EXPLANATION: **Speed Shortcut:** "Implementing" is an "-ing" word acting as the direct object of "consider". Noun function = Gerund.
+---
+ID 38287 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: He was so aggressive *that he alienated his top clients*. The underlined part is an Adverb Clause of:
+  A. Reason
+  B. Concession
+  C. Result
+  D. Manner
+STORED ANSWER: Result
+EXPLANATION: **Speed Shortcut:** "So [adjective] that..." sets up the Result or consequence of being aggressive.
+---
+ID 38288 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: Identify the dependent clause: "Because the server was down, no transactions could be processed."
+  A. no transactions could be processed
+  B. Because the server was down
+  C. the server was down
+  D. could be processed
+STORED ANSWER: Because the server was down
+EXPLANATION: **Speed Shortcut:** Look for the subordinating conjunction. "Because" makes the entire clause dependent (Adverb Clause of Reason).
+---
+ID 38289 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *To err is human; to forgive, divine.* What types of phrases act as subjects here?
+  A. Gerund Phrases
+  B. Infinitive Phrases
+  C. Prepositional Phrases
+  D. Participle Phrases
+STORED ANSWER: Infinitive Phrases
+EXPLANATION: **Speed Shortcut:** "To err" and "to forgive" are To + V1 structures acting as the subjects.
+---
+ID 38290 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The bank closed the account *after the customer defaulted on three payments*. The underlined part is an Adverb Clause of:
+  A. Reason
+  B. Condition
+  C. Time
+  D. Result
+STORED ANSWER: Time
+EXPLANATION: **Speed Shortcut:** "After" answers "When?" indicating an Adverb Clause of Time.
+---
+ID 38291 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: I remember *locking the vault yesterday*. The underlined part is a/an:
+  A. Gerund Phrase
+  B. Present Participle Phrase
+  C. Infinitive Phrase
+  D. Adverb Phrase
+STORED ANSWER: Gerund Phrase
+EXPLANATION: **Speed Shortcut:** Remember *what*? The "-ing" phrase acts as the noun object of "remember." Noun = Gerund.
+---
+ID 38292 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *The economy booming*, retail sales hit a ten-year high. The underlined part is a/an:
+  A. Noun Clause
+  B. Adverbial Clause
+  C. Absolute Phrase
+  D. Gerund Phrase
+STORED ANSWER: Absolute Phrase
+EXPLANATION: **Speed Shortcut:** Noun ("economy") + Participle ("booming") modifying the rest of the sentence contextually = Absolute Phrase.
+---
+ID 38293 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: Choose the correct sentence containing an Adjective Clause:
+  A. The fact that she resigned shocked everyone.
+  B. I know that she resigned yesterday.
+  C. The letter that she resigned with was abrupt.
+  D. She resigned so that she could start a business.
+STORED ANSWER: The letter that she resigned with was abrupt.
+EXPLANATION: **Speed Shortcut:** In C, "that" replaces "letter" (the letter with which she resigned). A and B are Noun Clauses; D is an Adverb Clause of Purpose.
+---
+ID 38294 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *What you invest today* will yield returns tomorrow. The underlined part is a/an:
+  A. Noun Clause
+  B. Adjective Clause
+  C. Adverb Clause of Time
+  D. Participle Phrase
+STORED ANSWER: Noun Clause
+EXPLANATION: **Speed Shortcut:** The entire clause sits in the subject slot before the verb "will yield". Subject = Noun Clause.
+---
+ID 38295 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The loan officer, *having checked the applicant’s CIB report*, approved the mortgage. The underlined part is a/an:
+  A. Absolute Phrase
+  B. Perfect Participle Phrase
+  C. Gerund Phrase
+  D. Adverb Clause
+STORED ANSWER: Perfect Participle Phrase
+EXPLANATION: **Speed Shortcut:** "Having + V3" modifying the subject "loan officer" indicates a completed action acting as an adjective = Perfect Participle.
+---
+ID 38296 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: I will not release the funds *unless the guarantor signs the document*. The underlined part is an Adverb Clause of:
+  A. Concession
+  B. Condition
+  C. Time
+  D. Purpose
+STORED ANSWER: Condition
+EXPLANATION: **Speed Shortcut:** "Unless" states a negative condition ("if not").
+---
+ID 38297 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The board is doubtful *whether the startup will survive the year*. The underlined part is a/an:
+  A. Adverb Clause of Condition
+  B. Noun Clause
+  C. Adjective Clause
+  D. Prepositional Phrase
+STORED ANSWER: Noun Clause
+EXPLANATION: **Speed Shortcut:** Follows the adjective "doubtful" and answers "doubtful about *what*?". It acts as a noun complement.
+---
+ID 38298 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *By investing heavily in government bonds*, the bank reduced its risk profile. The underlined part is a/an:
+  A. Gerund Phrase
+  B. Participle Phrase
+  C. Infinitive Phrase
+  D. Absolute Phrase
+STORED ANSWER: Gerund Phrase
+EXPLANATION: **Speed Shortcut:** "By" is a preposition. A preposition must be followed by a noun object. The "-ing" phrase is therefore a Gerund Phrase.
+---
+ID 38299 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The man *to whom you transferred the money* is a known fraudster. The underlined part is a/an:
+  A. Noun Clause
+  B. Adjective Clause
+  C. Adverb Clause
+  D. Prepositional Phrase
+STORED ANSWER: Adjective Clause
+EXPLANATION: **Speed Shortcut:** Modifies the noun "man". Uses relative pronoun "whom". Modifies noun = Adjective Clause.
+---
+ID 38300 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *As the inflation rate rose*, purchasing power declined. The underlined part is an Adverb Clause of:
+  A. Reason
+  B. Time / Proportion
+  C. Condition
+  D. Concession
+STORED ANSWER: Time / Proportion
+EXPLANATION: **Speed Shortcut:** "As" here means "while" or "in proportion to the time that", indicating Time/Proportion.
+---
+ID 38301 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *Tired of the constant micromanagement*, she applied for a transfer. The underlined part is a/an:
+  A. Past Participle Phrase
+  B. Absolute Phrase
+  C. Prepositional Phrase
+  D. Gerund Phrase
+STORED ANSWER: Past Participle Phrase
+EXPLANATION: **Speed Shortcut:** "Tired" is a past participle modifying "she". Modifies noun/pronoun = Participle Phrase.
+---
+ID 38302 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: My advice is *that you diversify your portfolio immediately*. The underlined part is a/an:
+  A. Adjective Clause
+  B. Adverb Clause of Purpose
+  C. Noun Clause
+  D. Appositive Phrase
+STORED ANSWER: Noun Clause
+EXPLANATION: **Speed Shortcut:** Follows linking verb "is" and renames the subject "advice". Acts as a Subject Complement (Noun function).
+---
+ID 38303 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *Walking to the vault*, the alarm suddenly went off. What is the grammatical error?
+  A. Run-on sentence
+  B. Split infinitive
+  C. Dangling modifier
+  D. Comma splice
+STORED ANSWER: Dangling modifier
+EXPLANATION: **Speed Shortcut:** "Walking" modifies the subject "alarm". An alarm cannot walk. The modifier is dangling.
+---
+ID 38304 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The committee debated *whether they should lower the interest rate*. The underlined part is a/an:
+  A. Adverb Clause of Condition
+  B. Noun Clause
+  C. Adjective Clause
+  D. Absolute Phrase
+STORED ANSWER: Noun Clause
+EXPLANATION: **Speed Shortcut:** Debated *what*? The clause is the direct object of the verb "debated". Object = Noun Clause.
+---
+ID 38305 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: Identify the Adverb Clause of Concession:
+  A. Because the bank failed, depositors lost money.
+  B. Even if the bank fails, your deposit is insured.
+  C. If the bank fails, depositors will protest.
+  D. When the bank failed, regulators intervened.
+STORED ANSWER: Even if the bank fails, your deposit is insured.
+EXPLANATION: **Speed Shortcut:** "Even if" (and although/though) introduces a Concession, showing a contrasting or unexpected relationship.
+---
+ID 38306 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *The CEO having resigned*, the stock price plummeted. The underlined part is a/an:
+  A. Gerund Phrase
+  B. Noun Clause
+  C. Absolute Phrase
+  D. Perfect Participle Phrase
+STORED ANSWER: Absolute Phrase
+EXPLANATION: **Speed Shortcut:** Noun ("CEO") + Participle ("having resigned") modifying the whole sentence without grammatical attachment to the main subject ("stock price") = Absolute Phrase.
+---
+ID 38307 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *To avoid a penalty*, you must maintain a minimum balance. The underlined part is a/an:
+  A. Infinitive Phrase
+  B. Prepositional Phrase
+  C. Gerund Phrase
+  D. Adverb Clause
+STORED ANSWER: Infinitive Phrase
+EXPLANATION: **Speed Shortcut:** "To + V1" (To avoid) functioning to explain "why" (Adverbial purpose). It is an Infinitive Phrase.
+---
+ID 38308 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The fact *that he embezzled funds* was discovered during the audit. The underlined part is a/an:
+  A. Adjective Clause
+  B. Noun Clause in Apposition
+  C. Adverb Clause of Reason
+  D. Participial Phrase
+STORED ANSWER: Noun Clause in Apposition
+EXPLANATION: **Speed Shortcut:** It explains what the "fact" is. Fact = he embezzled. Renaming a noun without describing it is a Noun Clause in Apposition.
+---
+ID 38309 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The manager will promote *whomever the supervisor recommends*. The underlined part is a/an:
+  A. Adjective Clause
+  B. Noun Clause
+  C. Adverb Clause
+  D. Prepositional Phrase
+STORED ANSWER: Noun Clause
+EXPLANATION: **Speed Shortcut:** Promote *whom*? The entire clause acts as the direct object of the verb "promote". Direct Object = Noun Clause.
+---
+ID 38310 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: She worked late *so that she could finish the reconciliation report*. The underlined part is an Adverb Clause of:
+  A. Time
+  B. Purpose
+  C. Result
+  D. Concession
+STORED ANSWER: Purpose
+EXPLANATION: **Speed Shortcut:** "So that + could/would/might" always denotes Purpose (the intention behind working late).
+---
+ID 38311 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *Caught in the financial scandal*, the director was forced to step down. The underlined part is a/an:
+  A. Past Participle Phrase
+  B. Gerund Phrase
+  C. Absolute Phrase
+  D. Noun Clause
+STORED ANSWER: Past Participle Phrase
+EXPLANATION: **Speed Shortcut:** "Caught" is a V3 acting as an adjective modifying "the director". Adjective function = Participle Phrase.
+---
+ID 38312 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: It is crucial *that the compliance officer review this file*. The underlined part is a/an:
+  A. Adverb Clause of Purpose
+  B. Noun Clause
+  C. Adjective Clause
+  D. Independent Clause
+STORED ANSWER: Noun Clause
+EXPLANATION: **Speed Shortcut:** "It" is a dummy subject. The real subject is the Noun Clause (That the compliance officer review this file is crucial).
+---
+ID 38313 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The bank, *seeking to expand its retail base*, launched a new credit card. The underlined part is a/an:
+  A. Present Participle Phrase
+  B. Gerund Phrase
+  C. Appositive Phrase
+  D. Adjective Clause
+STORED ANSWER: Present Participle Phrase
+EXPLANATION: **Speed Shortcut:** "Seeking" is an "-ing" verb modifying the noun "bank". Modifying a noun = Participle Phrase. (It is NOT an adjective clause because it has no subject/finite verb).
+---
+ID 38314 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: We will process the transaction *once the signature is verified*. The underlined part is an Adverb Clause of:
+  A. Condition
+  B. Time
+  C. Reason
+  D. Concession
+STORED ANSWER: Time
+EXPLANATION: **Speed Shortcut:** "Once" means "as soon as". It answers "When?", marking an Adverb Clause of Time.
+---
+ID 38315 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: His primary objection, *that the project was underfunded*, was ignored. The underlined part is a/an:
+  A. Adjective Clause
+  B. Noun Clause in Apposition
+  C. Adverb Clause
+  D. Absolute Phrase
+STORED ANSWER: Noun Clause in Apposition
+EXPLANATION: **Speed Shortcut:** It renames the "objection". Objection = project was underfunded. Renaming a noun = Noun Clause in Apposition.
+---
+ID 38316 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *Without consulting the legal team*, the manager signed the MOU. The underlined part is a/an:
+  A. Infinitive Phrase
+  B. Gerund Phrase
+  C. Participle Phrase
+  D. Prepositional Phrase containing a Gerund
+STORED ANSWER: Prepositional Phrase containing a Gerund
+EXPLANATION: **Speed Shortcut:** "Without" is a preposition. "Consulting" is a gerund acting as its object. The whole unit is a Prepositional Phrase.
+---
+ID 38317 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: He is the applicant *whose resume stood out the most*. The underlined part is a/an:
+  A. Noun Clause
+  B. Adjective Clause
+  C. Adverb Clause
+  D. Appositive Clause
+STORED ANSWER: Adjective Clause
+EXPLANATION: **Speed Shortcut:** "Whose" is a relative pronoun showing possession, and the clause describes the noun "applicant". Describes a noun = Adjective Clause.
+---
+ID 38318 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The compliance officer demanded to know *who had authorized the unsecured loan*. The underlined part is a/an:
+  A. Adjective Clause
+  B. Noun Clause
+  C. Adverb Clause of Reason
+  D. Infinitive Phrase
+STORED ANSWER: Noun Clause
+EXPLANATION: **Speed Shortcut:** Know *what*? The clause functions as the direct object of the verb "know". Objects are always Noun Clauses.
+---
+ID 38319 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *Stripped of his executive privileges*, the former director left the premises immediately. The underlined part is a/an:
+  A. Absolute Phrase
+  B. Present Participle Phrase
+  C. Past Participle Phrase
+  D. Gerund Phrase
+STORED ANSWER: Past Participle Phrase
+EXPLANATION: **Speed Shortcut:** Starts with a V3 ("Stripped") modifying the subject ("director"). V3 modifying a noun = Past Participle Phrase.
+---
+ID 38320 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The bank will waive the processing fee *provided that the applicant maintains a premium account*. The underlined part is an Adverb Clause of:
+  A. Purpose
+  B. Time
+  C. Condition
+  D. Concession
+STORED ANSWER: Condition
+EXPLANATION: **Speed Shortcut:** "Provided that" is a formal substitute for "If". "If" always introduces a Condition.
+---
+ID 38321 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: Identify the grammatical error in the following sentence: *To successfully pass the probationary period, regular attendance is required of all junior tellers.*
+  A. Split Infinitive
+  B. Dangling Modifier
+  C. Faulty Parallelism
+  D. Both A and B
+STORED ANSWER: Both A and B
+EXPLANATION: **Speed Shortcut:** "To successfully pass" splits the infinitive (To + adverb + V1). Also, the phrase modifies the subject "attendance", but "attendance" cannot pass a probationary period. The teller does. Both errors exist.
+---
+ID 38322 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The phenomenon *where hyperinflation destroys a nation's currency* has been documented extensively. The underlined part is a/an:
+  A. Adjective Clause
+  B. Noun Clause
+  C. Adverb Clause of Place
+  D. Appositive Phrase
+STORED ANSWER: Adjective Clause
+EXPLANATION: **Speed Shortcut:** Although it starts with "where" (a relative adverb), it directly modifies the noun "phenomenon". Clauses modifying nouns are Adjective Clauses.
+---
+ID 38323 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *Whoever approves this faulty ledger* will be held personally liable by the auditors. The underlined part is a/an:
+  A. Adjective Clause
+  B. Adverb Clause of Condition
+  C. Noun Clause
+  D. Independent Clause
+STORED ANSWER: Noun Clause
+EXPLANATION: **Speed Shortcut:** The entire clause sits in the subject slot for the verb phrase "will be held". A clause acting as a subject is a Noun Clause.
+---
+ID 38324 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The central bank’s decision, *while unpopular among retail investors*, stabilized the volatile market. The underlined part is an Adverb Clause of:
+  A. Time
+  B. Condition
+  C. Concession
+  D. Reason
+STORED ANSWER: Concession
+EXPLANATION: **Speed Shortcut:** "While" used in the middle of a sentence setting up a contrast means "although". "Although" signals Concession.
+---
+ID 38325 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *Their capital severely depleted*, the startup had to seek a buyout. The underlined part is a/an:
+  A. Participle Phrase
+  B. Absolute Phrase
+  C. Adverbial Phrase
+  D. Noun Phrase
+STORED ANSWER: Absolute Phrase
+EXPLANATION: **Speed Shortcut:** Noun ("Their capital") + Participle ("depleted") functioning independently of the main clause subject ("the startup") = Absolute Phrase.
+---
+ID 38326 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The management team is debating *whether to declare a dividend this quarter*. The underlined part is a/an:
+  A. Noun Clause
+  B. Infinitive Phrase acting as a Noun
+  C. Adverb Clause of Condition
+  D. Prepositional Phrase
+STORED ANSWER: Infinitive Phrase acting as a Noun
+EXPLANATION: **Speed Shortcut:** It starts with a wh-word but lacks a subject-verb pair. Instead, it uses "to declare" (To + V1). It is an Infinitive Phrase acting as the object of "debating".
+---
+ID 38327 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The CFO resigned *so that a more experienced leader could navigate the restructuring*. The underlined part is an Adverb Clause of:
+  A. Result
+  B. Purpose
+  C. Reason
+  D. Condition
+STORED ANSWER: Purpose
+EXPLANATION: **Speed Shortcut:** "So that + could/would" answers the question "for what intent?" identifying it as Purpose.
+---
+ID 38328 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The committee will select *whichever vendor offers the most robust cybersecurity protocol*. The underlined part is a/an:
+  A. Adjective Clause
+  B. Noun Clause
+  C. Adverb Clause
+  D. Prepositional Phrase
+STORED ANSWER: Noun Clause
+EXPLANATION: **Speed Shortcut:** Select *what*? The clause is the direct object of the verb "select". Object = Noun Clause.
+---
+ID 38329 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *Alarmed by the sudden drop in liquidity*, the branch manager paused all cash disbursements. The underlined part is a/an:
+  A. Past Participle Phrase
+  B. Absolute Phrase
+  C. Gerund Phrase
+  D. Appositive Phrase
+STORED ANSWER: Past Participle Phrase
+EXPLANATION: **Speed Shortcut:** "Alarmed" is a V3 modifying the subject "manager". V3 modifying a noun = Past Participle Phrase.
+---
+ID 38330 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: Which of the following sentences contains a Noun Clause acting as a Subject Complement?
+  A. The reality is that the inflation rate will not drop soon.
+  B. That the inflation rate will not drop soon is a reality.
+  C. We accept the reality that the inflation rate will not drop soon.
+  D. The inflation rate, a harsh reality, will not drop soon.
+STORED ANSWER: The reality is that the inflation rate will not drop soon.
+EXPLANATION: **Speed Shortcut:** Follows a linking verb ("is") and renames the subject ("reality"). Option C is an Appositive Noun Clause; Option B is a Subject Noun Clause.
+---
+ID 38331 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The investors were furious *because the quarterly earnings were artificially inflated*. The underlined part is an Adverb Clause of:
+  A. Condition
+  B. Result
+  C. Reason
+  D. Concession
+STORED ANSWER: Reason
+EXPLANATION: **Speed Shortcut:** "Because" directly answers "Why were they furious?" indicating an Adverb Clause of Reason.
+---
+ID 38332 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *To hedge against currency fluctuations*, the firm purchased foreign exchange futures. The underlined part is a/an:
+  A. Gerund Phrase
+  B. Prepositional Phrase
+  C. Infinitive Phrase acting as an Adverb
+  D. Infinitive Phrase acting as a Noun
+STORED ANSWER: Infinitive Phrase acting as an Adverb
+EXPLANATION: **Speed Shortcut:** "To hedge" (To + V1) answers "Why did the firm purchase?" Modifying a verb makes it an Adverbial Infinitive Phrase.
+---
+ID 38333 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The audit revealed the extent *to which the funds had been misappropriated*. The underlined part is a/an:
+  A. Noun Clause
+  B. Adjective Clause
+  C. Adverb Clause of Degree
+  D. Prepositional Phrase
+STORED ANSWER: Adjective Clause
+EXPLANATION: **Speed Shortcut:** It modifies the noun "extent". "To which" acts as a relative pronoun unit. Modifying a noun = Adjective Clause.
+---
+ID 38334 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *Before authorizing the wire transfer*, ensure the SWIFT code is correct. The underlined part is a/an:
+  A. Gerund Phrase
+  B. Prepositional Phrase
+  C. Participle Phrase
+  D. Adverb Clause
+STORED ANSWER: Prepositional Phrase
+EXPLANATION: **Speed Shortcut:** "Before" is a preposition here, taking the gerund "authorizing" as its object. The entire unit is a Prepositional Phrase. (No subject-verb pair exists).
+---
+ID 38335 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The syndicate operated *as if they were immune to regulatory oversight*. The underlined part is an Adverb Clause of:
+  A. Manner
+  B. Concession
+  C. Condition
+  D. Reason
+STORED ANSWER: Manner
+EXPLANATION: **Speed Shortcut:** "As if" and "as though" answer "How did they operate?", marking an Adverb Clause of Manner (using the subjunctive "were").
+---
+ID 38336 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: We object to *your accessing the mainframe without clearance*. The underlined part is a/an:
+  A. Present Participle Phrase
+  B. Infinitive Phrase
+  C. Noun Clause
+  D. Gerund Phrase
+STORED ANSWER: Gerund Phrase
+EXPLANATION: **Speed Shortcut:** Follows a preposition ("to") and is preceded by a possessive adjective ("your"). Possessives modify nouns, so the "-ing" word is a Gerund.
+---
+ID 38337 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The board requested *that the financial projections be recalculated*. The underlined part is a/an:
+  A. Adjective Clause
+  B. Adverb Clause of Purpose
+  C. Noun Clause
+  D. Independent Clause
+STORED ANSWER: Noun Clause
+EXPLANATION: **Speed Shortcut:** Requested *what*? The clause is the object of the verb "requested". Direct Object = Noun Clause. (Note the subjunctive "be").
+---
+ID 38338 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *The merger having been finalized*, both companies saw a surge in stock prices. The underlined part is a/an:
+  A. Absolute Phrase
+  B. Appositive Phrase
+  C. Perfect Participle Phrase
+  D. Adverbial Clause
+STORED ANSWER: Absolute Phrase
+EXPLANATION: **Speed Shortcut:** Noun ("The merger") + Perfect Participle ("having been finalized") acting independently of the main clause subject ("both companies") = Absolute Phrase.
+---
+ID 38339 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: Identify the error: *Looking through the financial records, a glaring discrepancy was found by the auditor.*
+  A. Misplaced Noun Clause
+  B. Dangling Participle
+  C. Split Infinitive
+  D. Faulty Parallelism
+STORED ANSWER: Dangling Participle
+EXPLANATION: **Speed Shortcut:** "Looking through the records" modifies the subject "a glaring discrepancy." A discrepancy cannot look through records. The auditor does. The modifier is dangling.
+---
+ID 38340 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: He will not sign the NDA *unless his lawyer reviews the termination clause*. The underlined part is an Adverb Clause of:
+  A. Condition
+  B. Concession
+  C. Reason
+  D. Time
+STORED ANSWER: Condition
+EXPLANATION: **Speed Shortcut:** "Unless" states a negative condition (meaning "if not").
+---
+ID 38341 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The hypothesis *that tax cuts stimulate economic growth* remains controversial. The underlined part is a/an:
+  A. Adjective Clause
+  B. Noun Clause in Apposition
+  C. Adverb Clause of Result
+  D. Subject Complement
+STORED ANSWER: Noun Clause in Apposition
+EXPLANATION: **Speed Shortcut:** It explains what the "hypothesis" is (Hypothesis = tax cuts stimulate growth). Renaming a noun without describing it = Noun Clause in Apposition.
+---
+ID 38342 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *Considering the high risk involved*, the investment committee rejected the proposal. The underlined part is a/an:
+  A. Prepositional Phrase
+  B. Absolute Phrase
+  C. Gerund Phrase
+  D. Participle Phrase
+STORED ANSWER: Prepositional Phrase
+EXPLANATION: **Speed Shortcut:** "Considering" functions as a preposition here (meaning "in view of"). It takes a noun object, forming a Prepositional Phrase.
+---
+ID 38343 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The branch manager, *a veteran with thirty years of experience*, resolved the dispute swiftly. The underlined part is a/an:
+  A. Adjective Clause
+  B. Appositive Phrase
+  C. Absolute Phrase
+  D. Adverb Phrase
+STORED ANSWER: Appositive Phrase
+EXPLANATION: **Speed Shortcut:** A noun phrase placed beside another noun ("branch manager") to rename or describe it without a verb = Appositive.
+---
+ID 38344 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: I am uncertain *whether the central bank will intervene today*. The underlined part is a/an:
+  A. Adverb Clause of Condition
+  B. Adjective Clause
+  C. Noun Clause
+  D. Prepositional Phrase
+STORED ANSWER: Noun Clause
+EXPLANATION: **Speed Shortcut:** Follows an adjective ("uncertain") to complete its meaning (answers "uncertain about what?"). Adjective complement = Noun Clause.
+---
+ID 38345 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The penalty was so severe *that the company filed for bankruptcy the next day*. The underlined part is an Adverb Clause of:
+  A. Concession
+  B. Manner
+  C. Reason
+  D. Result
+STORED ANSWER: Result
+EXPLANATION: **Speed Shortcut:** "So [adjective] that..." introduces the Result or consequence of the severity.
+---
+ID 38346 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *Falsifying loan documents* is a federal offense. The underlined part is a/an:
+  A. Present Participle Phrase
+  B. Gerund Phrase
+  C. Adjective Clause
+  D. Infinitive Phrase
+STORED ANSWER: Gerund Phrase
+EXPLANATION: **Speed Shortcut:** The "-ing" phrase acts as the subject of the verb "is". A subject must be a noun, hence a Gerund Phrase.
+---
+ID 38347 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The software is designed *to flag any suspicious transactions automatically*. The underlined part is a/an:
+  A. Infinitive Phrase acting as an Adverb
+  B. Infinitive Phrase acting as a Noun
+  C. Gerund Phrase
+  D. Prepositional Phrase
+STORED ANSWER: Infinitive Phrase acting as an Adverb
+EXPLANATION: **Speed Shortcut:** "To flag" answers "why" the software is designed. Modifying a verb (designed) makes it an Adverbial Infinitive Phrase.
+---
+ID 38348 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The client *whose account was frozen yesterday* is threatening legal action. The underlined part is a/an:
+  A. Noun Clause
+  B. Adverb Clause of Reason
+  C. Adjective Clause
+  D. Appositive Clause
+STORED ANSWER: Adjective Clause
+EXPLANATION: **Speed Shortcut:** "Whose" is a relative pronoun modifying the noun "client". Modifying a noun = Adjective Clause.
+---
+ID 38349 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *Even though the balance sheet looked healthy*, the underlying cash flow was negative. The underlined part is an Adverb Clause of:
+  A. Reason
+  B. Condition
+  C. Concession
+  D. Time
+STORED ANSWER: Concession
+EXPLANATION: **Speed Shortcut:** "Even though" sets up a contrast to the main clause, defining an Adverb Clause of Concession.
+---
+ID 38350 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The board's priority is *restoring investor confidence immediately*. The underlined part is a/an:
+  A. Gerund Phrase
+  B. Present Participle Phrase
+  C. Infinitive Phrase
+  D. Noun Clause
+STORED ANSWER: Gerund Phrase
+EXPLANATION: **Speed Shortcut:** The "-ing" phrase follows a linking verb ("is") and renames the subject ("priority"). Noun Subject Complement = Gerund Phrase.
+---
+ID 38351 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: Determine the error: *To secure the mortgage, a high credit score was demanded by the bank.*
+  A. Misplaced modifier
+  B. Dangling infinitive phrase
+  C. Split infinitive
+  D. Prepositional error
+STORED ANSWER: Dangling infinitive phrase
+EXPLANATION: **Speed Shortcut:** "To secure the mortgage" modifies the subject "credit score". A credit score cannot secure a mortgage; the applicant does. The phrase is dangling.
+---
+ID 38352 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: We will implement the new policy *wherever it is logistically feasible*. The underlined part is an Adverb Clause of:
+  A. Condition
+  B. Place
+  C. Manner
+  D. Time
+STORED ANSWER: Place
+EXPLANATION: **Speed Shortcut:** "Wherever" answers "Where?" indicating Place.
+---
+ID 38353 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The assumption *that markets are perfectly efficient* is fundamental to this model. The underlined part is a/an:
+  A. Adjective Clause
+  B. Noun Clause in Apposition
+  C. Adverb Clause of Reason
+  D. Subject Complement
+STORED ANSWER: Noun Clause in Apposition
+EXPLANATION: **Speed Shortcut:** It explains what the "assumption" is (Assumption = markets are efficient). Renaming a noun = Noun Clause in Apposition.
+---
+ID 38354 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *Having reviewed the internal audit*, the CEO ordered an external investigation. The underlined part is a/an:
+  A. Absolute Phrase
+  B. Gerund Phrase
+  C. Perfect Participle Phrase
+  D. Prepositional Phrase
+STORED ANSWER: Perfect Participle Phrase
+EXPLANATION: **Speed Shortcut:** "Having + V3" modifies the subject "CEO" to show an action completed before the main verb. Modifies noun = Perfect Participle Phrase.
+---
+ID 38355 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The officer insisted on *my signing the clearance form in person*. The underlined part is a/an:
+  A. Participle Phrase
+  B. Noun Clause
+  C. Gerund Phrase
+  D. Infinitive Phrase
+STORED ANSWER: Gerund Phrase
+EXPLANATION: **Speed Shortcut:** Follows a preposition ("on") and the possessive "my". An "-ing" word acting as an object of a preposition is a Gerund.
+---
+ID 38356 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: Tell the IT department *what caused the server crash*. The underlined part is a/an:
+  A. Adjective Clause
+  B. Adverb Clause of Reason
+  C. Noun Clause
+  D. Prepositional Phrase
+STORED ANSWER: Noun Clause
+EXPLANATION: **Speed Shortcut:** Tell the IT department *what*? The clause is the direct object of the verb "tell". Object = Noun Clause.
+---
+ID 38357 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The government issued bonds *lest it should default on its sovereign debt*. The underlined part is an Adverb Clause of:
+  A. Concession
+  B. Condition
+  C. Reason
+  D. Purpose
+STORED ANSWER: Purpose
+EXPLANATION: **Speed Shortcut:** "Lest" indicates a negative intent ("so that... not"). Intent = Purpose.
+---
+ID 38358 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *His reputation ruined by the scandal*, the trader moved to another country. The underlined part is a/an:
+  A. Past Participle Phrase
+  B. Absolute Phrase
+  C. Noun Clause
+  D. Appositive Phrase
+STORED ANSWER: Absolute Phrase
+EXPLANATION: **Speed Shortcut:** Noun ("His reputation") + Participle ("ruined") operating independently from the main clause subject ("trader") = Absolute Phrase.
+---
+ID 38359 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The contract stipulates *that any breach will result in heavy fines*. The underlined part is a/an:
+  A. Noun Clause
+  B. Adjective Clause
+  C. Adverb Clause of Result
+  D. Independent Clause
+STORED ANSWER: Noun Clause
+EXPLANATION: **Speed Shortcut:** Stipulates *what*? It acts as the direct object of the verb. Direct Object = Noun Clause.
+---
+ID 38360 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *As the deficit widened*, the currency depreciated rapidly. The underlined part is an Adverb Clause of:
+  A. Condition
+  B. Time/Proportion
+  C. Manner
+  D. Reason
+STORED ANSWER: Time/Proportion
+EXPLANATION: **Speed Shortcut:** "As" denotes "while" or a simultaneous progression over time, making it Time/Proportion.
+---
+ID 38361 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The CFO, *known for his aggressive cost-cutting measures*, boosted the profit margins. The underlined part is a/an:
+  A. Appositive Phrase
+  B. Adjective Clause
+  C. Past Participle Phrase
+  D. Absolute Phrase
+STORED ANSWER: Past Participle Phrase
+EXPLANATION: **Speed Shortcut:** "Known" is a V3 modifying the subject "CFO". V3 acting as an adjective = Past Participle Phrase. (It is not an appositive because "known" is not a noun).
+---
+ID 38362 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The reason he was fired is *that he disclosed confidential data to a competitor*. The underlined part is a/an:
+  A. Adverb Clause of Reason
+  B. Adjective Clause
+  C. Noun Clause acting as Subject Complement
+  D. Appositive Clause
+STORED ANSWER: Noun Clause acting as Subject Complement
+EXPLANATION: **Speed Shortcut:** Follows the linking verb "is" and identifies the subject "reason". Identifies subject = Subject Complement Noun Clause.
+---
+ID 38363 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: Identify the independent clause: *Although the yield curve inverted, the stock market continued to rally, which confused many analysts.*
+  A. Although the yield curve inverted
+  B. the stock market continued to rally
+  C. which confused many analysts
+  D. the yield curve inverted
+STORED ANSWER: the stock market continued to rally
+EXPLANATION: **Speed Shortcut:** "Although" creates a dependent adverb clause. "Which" creates a dependent adjective clause. Only B can stand alone as a sentence.
+---
+ID 38364 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The protocol is *to encrypt all outgoing transactions immediately*. The underlined part is a/an:
+  A. Prepositional Phrase
+  B. Noun Clause
+  C. Infinitive Phrase acting as a Noun
+  D. Gerund Phrase
+STORED ANSWER: Infinitive Phrase acting as a Noun
+EXPLANATION: **Speed Shortcut:** "To + V1" following a linking verb ("is") to rename the subject ("protocol"). Functioning as a noun = Infinitive Noun Phrase.
+---
+ID 38365 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: They acted *as though the regulatory changes did not affect them*. The underlined part is an Adverb Clause of:
+  A. Concession
+  B. Condition
+  C. Manner
+  D. Result
+STORED ANSWER: Manner
+EXPLANATION: **Speed Shortcut:** "As though" answers "How did they act?", denoting an unreal Manner.
+---
+ID 38366 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *Faced with a hostile takeover bid*, the board adopted a poison pill strategy. The underlined part is a/an:
+  A. Absolute Phrase
+  B. Past Participle Phrase
+  C. Gerund Phrase
+  D. Adverb Clause
+STORED ANSWER: Past Participle Phrase
+EXPLANATION: **Speed Shortcut:** "Faced" is a V3 modifying the subject "the board". Adjective function = Past Participle Phrase.
+---
+ID 38367 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The supervisor approved the loan *because the guarantor provided sufficient collateral*. The underlined part is an Adverb Clause of:
+  A. Result
+  B. Condition
+  C. Reason
+  D. Purpose
+STORED ANSWER: Reason
+EXPLANATION: **Speed Shortcut:** "Because" directly answers "Why did the supervisor approve?", marking Reason.
+---

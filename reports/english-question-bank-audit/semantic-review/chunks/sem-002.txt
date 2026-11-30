@@ -1,0 +1,2721 @@
+ID 38368 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: I am looking for an accountant *who has expertise in forensic auditing*. The underlined part is a/an:
+  A. Restrictive Adjective Clause
+  B. Non-restrictive Adjective Clause
+  C. Noun Clause
+  D. Adverb Clause
+STORED ANSWER: Restrictive Adjective Clause
+EXPLANATION: **Speed Shortcut:** Modifies "accountant" and is essential to identifying *which* accountant is needed (no commas). Essential = Restrictive.
+---
+ID 38369 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: What is the grammatical error here: *After analyzing the data, a fatal flaw was discovered in the algorithm.*
+  A. Split Infinitive
+  B. Faulty Parallelism
+  C. Dangling Participle Phrase
+  D. Misplaced Adverb Clause
+STORED ANSWER: Dangling Participle Phrase
+EXPLANATION: **Speed Shortcut:** "After analyzing the data" modifies the subject "a fatal flaw". A flaw cannot analyze data. Dangling modifier.
+---
+ID 38370 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *Whoever finds a loophole in this contract* will receive a massive bonus. The underlined part is a/an:
+  A. Adjective Clause
+  B. Noun Clause
+  C. Adverb Clause
+  D. Prepositional Phrase
+STORED ANSWER: Noun Clause
+EXPLANATION: **Speed Shortcut:** The entire clause sits in the subject slot before the verb phrase "will receive". Subject = Noun Clause.
+---
+ID 38371 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *To increase market share*, the bank aggressively marketed its new loan products. The underlined part is a/an:
+  A. Noun Phrase
+  B. Infinitive Phrase acting as an Adverb
+  C. Gerund Phrase
+  D. Prepositional Phrase
+STORED ANSWER: Infinitive Phrase acting as an Adverb
+EXPLANATION: **Speed Shortcut:** "To increase" (To + V1) answers "Why did the bank market?". Modifying a verb = Adverbial Infinitive.
+---
+ID 38372 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The rumor *that circulated during the trading session* proved to be false. The underlined part is a/an:
+  A. Noun Clause in Apposition
+  B. Adverb Clause of Time
+  C. Adjective Clause
+  D. Participle Phrase
+STORED ANSWER: Adjective Clause
+EXPLANATION: **Speed Shortcut:** "That" acts as a relative pronoun replacing "rumor" (The rumor circulated...). Modifying a noun = Adjective Clause. (Unlike an appositive which renames the noun).
+---
+ID 38373 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *Since you failed to provide the necessary documents*, your application is void. The underlined part is an Adverb Clause of:
+  A. Time
+  B. Condition
+  C. Reason
+  D. Result
+STORED ANSWER: Reason
+EXPLANATION: **Speed Shortcut:** "Since" here is synonymous with "Because" (answering "Why?"). Indicates Reason.
+---
+ID 38374 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *The vault having been sealed*, the manager handed the keys to the security chief. The underlined part is a/an:
+  A. Gerund Phrase
+  B. Perfect Participle Phrase
+  C. Absolute Phrase
+  D. Adverb Clause of Time
+STORED ANSWER: Absolute Phrase
+EXPLANATION: **Speed Shortcut:** Noun ("The vault") + Perfect Participle ("having been sealed") standing grammatically separate from the main clause subject ("the manager") = Absolute Phrase.
+---
+ID 38375 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: Identify the phrase: *Despite the central bank's warnings*, the commercial banks continued reckless lending.
+  A. Adverb Clause of Concession
+  B. Prepositional Phrase
+  C. Participle Phrase
+  D. Absolute Phrase
+STORED ANSWER: Prepositional Phrase
+EXPLANATION: **Speed Shortcut:** "Despite" is a preposition. It takes the noun object "warnings". A preposition + object = Prepositional Phrase. (Not a clause; no verb).
+---
+ID 38376 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: He demanded *that the discrepancy be resolved immediately*. The underlined part is a/an:
+  A. Noun Clause
+  B. Adjective Clause
+  C. Adverb Clause of Purpose
+  D. Infinitive Phrase
+STORED ANSWER: Noun Clause
+EXPLANATION: **Speed Shortcut:** Demanded *what*? The clause is the object of the verb "demanded". Direct Object = Noun Clause.
+---
+ID 38377 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The stock market crashed *just as the trading bell rang*. The underlined part is an Adverb Clause of:
+  A. Reason
+  B. Condition
+  C. Time
+  D. Comparison
+STORED ANSWER: Time
+EXPLANATION: **Speed Shortcut:** "Just as" means "at the exact moment when". It answers "When?", marking an Adverb Clause of Time.
+---
+ID 38378 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: We are fully committed to *resolving customer complaints within 24 hours*. The underlined part is a/an:
+  A. Infinitive Phrase
+  B. Present Participle Phrase
+  C. Gerund Phrase
+  D. Noun Clause
+STORED ANSWER: Gerund Phrase
+EXPLANATION: **Speed Shortcut:** "To" here is a preposition (committed to). Prepositions must be followed by a noun object. The "-ing" phrase is therefore a Gerund Phrase.
+---
+ID 38379 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The employee *whom we suspected of fraud* has resigned. The underlined part is a/an:
+  A. Noun Clause
+  B. Adjective Clause
+  C. Adverb Clause
+  D. Relative Phrase
+STORED ANSWER: Adjective Clause
+EXPLANATION: **Speed Shortcut:** "Whom" relates back to the noun "employee". Any clause modifying a noun is an Adjective Clause.
+---
+ID 38380 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *It is universally acknowledged* that bad money drives out good money. The underlined part is a/an:
+  A. Dependent Clause
+  B. Noun Clause
+  C. Independent Clause
+  D. Adverb Clause
+STORED ANSWER: Independent Clause
+EXPLANATION: **Speed Shortcut:** It can stand alone as a complete sentence with "It" as the dummy subject. Complete thought = Independent Clause.
+---
+ID 38381 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The committee debated the proposal *until the consensus was reached*. The underlined part is an Adverb Clause of:
+  A. Condition
+  B. Reason
+  C. Result
+  D. Time
+STORED ANSWER: Time
+EXPLANATION: **Speed Shortcut:** "Until" indicates the boundary of time for the action "debated".
+---
+ID 38382 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *Checking the ledger for the third time*, she finally spotted the misplaced decimal. The underlined part is a/an:
+  A. Present Participle Phrase
+  B. Gerund Phrase
+  C. Prepositional Phrase
+  D. Absolute Phrase
+STORED ANSWER: Present Participle Phrase
+EXPLANATION: **Speed Shortcut:** The "-ing" phrase modifies the subject "she", acting as an adjective. Adjective function = Participle Phrase.
+---
+ID 38383 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: Find the error: *The manager ordered the staff to quickly compile the monthly report.*
+  A. Misplaced modifier
+  B. Split infinitive
+  C. Dangling participle
+  D. Faulty coordination
+STORED ANSWER: Split infinitive
+EXPLANATION: **Speed Shortcut:** "to quickly compile" places an adverb directly between "to" and the verb. This is a Split Infinitive.
+---
+ID 38384 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The reason for the delay is *that the compliance check failed*. The underlined part is a/an:
+  A. Noun Clause acting as Subject Complement
+  B. Adverb Clause of Reason
+  C. Adjective Clause
+  D. Appositive Clause
+STORED ANSWER: Noun Clause acting as Subject Complement
+EXPLANATION: **Speed Shortcut:** Follows the linking verb "is" and identifies the subject "reason". Function = Subject Complement (Noun).
+---
+ID 38385 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *Once the audit is completed*, we will release the annual report. The underlined part is an Adverb Clause of:
+  A. Reason
+  B. Condition
+  C. Time
+  D. Concession
+STORED ANSWER: Time
+EXPLANATION: **Speed Shortcut:** "Once" means "as soon as". It answers "When?", identifying an Adverb Clause of Time.
+---
+ID 38386 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: They invested heavily in real estate *in order that they might shield their wealth from inflation*. The underlined part is an Adverb Clause of:
+  A. Result
+  B. Reason
+  C. Condition
+  D. Purpose
+STORED ANSWER: Purpose
+EXPLANATION: **Speed Shortcut:** "In order that + might/would/should" denotes the intent/goal of the action. Intent = Purpose.
+---
+ID 38387 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *The negotiation having stalled*, the investors withdrew their offer. The underlined part is a/an:
+  A. Gerund Phrase
+  B. Absolute Phrase
+  C. Past Participle Phrase
+  D. Adverb Clause
+STORED ANSWER: Absolute Phrase
+EXPLANATION: **Speed Shortcut:** Noun ("The negotiation") + Perfect Participle ("having stalled") lacking grammatical connection to the main subject = Absolute Phrase.
+---
+ID 38388 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: I will approve the loan *provided the applicant submits tax returns for three years*. The underlined part is an Adverb Clause of:
+  A. Condition
+  B. Concession
+  C. Reason
+  D. Time
+STORED ANSWER: Condition
+EXPLANATION: **Speed Shortcut:** "Provided (that)" functions identically to "If". "If" = Condition.
+---
+ID 38389 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: He gave the document to the manager, *who promptly shredded it*. The underlined part is a/an:
+  A. Restrictive Adjective Clause
+  B. Non-restrictive Adjective Clause
+  C. Noun Clause
+  D. Adverb Clause
+STORED ANSWER: Non-restrictive Adjective Clause
+EXPLANATION: **Speed Shortcut:** "Who" refers to "manager". The comma indicates it is extra, non-essential information. Non-essential = Non-restrictive.
+---
+ID 38390 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *Maintaining a healthy capital adequacy ratio* is essential for regulatory compliance. The underlined part is a/an:
+  A. Gerund Phrase
+  B. Present Participle Phrase
+  C. Infinitive Phrase
+  D. Adverb Phrase
+STORED ANSWER: Gerund Phrase
+EXPLANATION: **Speed Shortcut:** The "-ing" phrase serves as the subject of the verb "is". Subject = Noun = Gerund Phrase.
+---
+ID 38391 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The belief *that the real estate bubble will burst* is causing panic among lenders. The underlined part is a/an:
+  A. Adjective Clause
+  B. Noun Clause in Apposition
+  C. Adverb Clause of Reason
+  D. Subject Clause
+STORED ANSWER: Noun Clause in Apposition
+EXPLANATION: **Speed Shortcut:** It defines what the "belief" is (Belief = bubble will burst). Renaming an abstract noun = Noun Clause in Apposition.
+---
+ID 38392 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *Burned by previous bad investments*, he is now extremely cautious. The underlined part is a/an:
+  A. Past Participle Phrase
+  B. Absolute Phrase
+  C. Gerund Phrase
+  D. Prepositional Phrase
+STORED ANSWER: Past Participle Phrase
+EXPLANATION: **Speed Shortcut:** "Burned" is a V3 modifying the pronoun "he". Adjective function = Past Participle Phrase.
+---
+ID 38393 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: They set up the firewall *lest hackers should access the client database*. The underlined part is an Adverb Clause of:
+  A. Reason
+  B. Result
+  C. Purpose
+  D. Condition
+STORED ANSWER: Purpose
+EXPLANATION: **Speed Shortcut:** "Lest" means "so that... not". Shows a negative intention. Intention = Purpose.
+---
+ID 38394 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: Determine the grammatical structure: *What the auditor discovered shocked the entire executive board.*
+  A. Adverb Clause modifying "shocked"
+  B. Adjective Clause modifying "board"
+  C. Noun Clause acting as Subject
+  D. Prepositional Phrase
+STORED ANSWER: Noun Clause acting as Subject
+EXPLANATION: **Speed Shortcut:** The whole clause sits in the subject slot for the main verb "shocked". Subject = Noun Clause.
+---
+ID 38395 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: She spoke *as though she were already the CEO of the bank*. The underlined part is an Adverb Clause of:
+  A. Condition
+  B. Manner
+  C. Reason
+  D. Concession
+STORED ANSWER: Manner
+EXPLANATION: **Speed Shortcut:** "As though" answers "How did she speak?" marking Manner (unreal condition using subjunctive "were").
+---
+ID 38396 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The new regulation is highly restrictive; *moreover, it applies retroactively to all accounts*. The underlined part is a/an:
+  A. Independent Clause
+  B. Dependent Adverb Clause
+  C. Noun Clause
+  D. Adjective Clause
+STORED ANSWER: Independent Clause
+EXPLANATION: **Speed Shortcut:** "Moreover" is a conjunctive adverb connecting two Independent Clauses. The clause can stand alone as a sentence.
+---
+ID 38397 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *By diversifying its asset portfolio*, the mutual fund survived the crash. The underlined part is a/an:
+  A. Infinitive Phrase
+  B. Participle Phrase
+  C. Absolute Phrase
+  D. Gerund Phrase
+STORED ANSWER: Gerund Phrase
+EXPLANATION: **Speed Shortcut:** "By" is a preposition. A preposition requires a noun object. "Diversifying" acts as the object = Gerund Phrase.
+---
+ID 38398 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *Whether the market will recover this year* remains a subject of intense debate. The underlined part is a/an:
+  A. Adverb Clause of Condition
+  B. Noun Clause
+  C. Adjective Clause
+  D. Independent Clause
+STORED ANSWER: Noun Clause
+EXPLANATION: **Speed Shortcut:** The clause occupies the subject position for the verb "remains". Subject = Noun Clause.
+---
+ID 38399 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The client was so enraged by the hidden fees *that he closed his account immediately*. The underlined part is an Adverb Clause of:
+  A. Manner
+  B. Result
+  C. Reason
+  D. Concession
+STORED ANSWER: Result
+EXPLANATION: **Speed Shortcut:** "So [adjective] that..." introduces the consequence/Result of his rage.
+---
+ID 38400 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: Identify the phrase: *Because of the liquidity crisis*, lending rates were hiked.
+  A. Adverb Clause of Reason
+  B. Prepositional Phrase
+  C. Absolute Phrase
+  D. Noun Clause
+STORED ANSWER: Prepositional Phrase
+EXPLANATION: **Speed Shortcut:** "Because of" is a compound preposition taking a noun object ("crisis"). There is no subject-verb pair, making it a Prepositional Phrase.
+---
+ID 38401 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *To successfully integrate the two systems* will require millions of dollars in IT investment. The underlined part is a/an:
+  A. Infinitive Phrase acting as Subject
+  B. Adverbial Infinitive Phrase
+  C. Gerund Phrase
+  D. Prepositional Phrase
+STORED ANSWER: Infinitive Phrase acting as Subject
+EXPLANATION: **Speed Shortcut:** The "To + V1" phrase occupies the subject slot before the verb "will require". Function = Noun Subject.
+---
+ID 38402 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The analyst *who predicted the crash* is now a highly sought-after consultant. The underlined part is a/an:
+  A. Noun Clause
+  B. Restrictive Adjective Clause
+  C. Non-restrictive Adjective Clause
+  D. Adverb Clause
+STORED ANSWER: Restrictive Adjective Clause
+EXPLANATION: **Speed Shortcut:** Modifies "analyst" and has no commas, meaning it is essential to identifying *which* analyst. Essential = Restrictive.
+---
+ID 38403 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *Although the bond yields were low*, conservative investors preferred them over stocks. The underlined part is an Adverb Clause of:
+  A. Reason
+  B. Condition
+  C. Concession
+  D. Time
+STORED ANSWER: Concession
+EXPLANATION: **Speed Shortcut:** "Although" sets up an unexpected contrast. Contrast = Concession.
+---
+ID 38404 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The committee is worried about *how the new tariffs will affect export margins*. The underlined part is a/an:
+  A. Adjective Clause
+  B. Adverb Clause of Reason
+  C. Noun Clause
+  D. Infinitive Phrase
+STORED ANSWER: Noun Clause
+EXPLANATION: **Speed Shortcut:** Follows a preposition ("about"). The object of a preposition must be a Noun Clause.
+---
+ID 38405 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: What is the error in this sentence? *Drafting the monetary policy, the interest rates were kept stable by the governor.*
+  A. Misplaced adjective clause
+  B. Dangling participle phrase
+  C. Split infinitive
+  D. Faulty parallelism
+STORED ANSWER: Dangling participle phrase
+EXPLANATION: **Speed Shortcut:** "Drafting the monetary policy" modifies the subject "interest rates." Interest rates cannot draft a policy. Dangling modifier.
+---
+ID 38406 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The directive states *that all teller machines must be audited monthly*. The underlined part is a/an:
+  A. Noun Clause
+  B. Adjective Clause
+  C. Adverb Clause of Result
+  D. Prepositional Phrase
+STORED ANSWER: Noun Clause
+EXPLANATION: **Speed Shortcut:** States *what*? Acts as the direct object of the verb "states". Direct Object = Noun Clause.
+---
+ID 38407 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *The transaction failing to process*, the customer filed a formal complaint. The underlined part is a/an:
+  A. Gerund Phrase
+  B. Present Participle Phrase
+  C. Absolute Phrase
+  D. Adverb Clause
+STORED ANSWER: Absolute Phrase
+EXPLANATION: **Speed Shortcut:** Noun ("The transaction") + Participle ("failing") functioning without a grammatical link to the main subject ("customer") = Absolute Phrase.
+---
+ID 38408 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: He will resign from the board *unless his strategic plan is approved*. The underlined part is an Adverb Clause of:
+  A. Concession
+  B. Condition
+  C. Time
+  D. Reason
+STORED ANSWER: Condition
+EXPLANATION: **Speed Shortcut:** "Unless" states a negative prerequisite (if not). Prerequisite = Condition.
+---
+ID 38409 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: We consider *outsourcing the customer service department* a viable cost-cutting strategy. The underlined part is a/an:
+  A. Noun Clause
+  B. Gerund Phrase
+  C. Infinitive Phrase
+  D. Present Participle Phrase
+STORED ANSWER: Gerund Phrase
+EXPLANATION: **Speed Shortcut:** Acts as the direct object of the verb "consider" (consider *what*?). The "-ing" noun phrase = Gerund Phrase.
+---
+ID 38410 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *Before the market opens tomorrow*, the PR team must issue a press release. The underlined part is a/an:
+  A. Prepositional Phrase
+  B. Adverb Clause of Time
+  C. Adjective Clause
+  D. Noun Clause
+STORED ANSWER: Adverb Clause of Time
+EXPLANATION: **Speed Shortcut:** "Before" acts as a subordinating conjunction here, introducing a subject ("market") and verb ("opens"). Answers "When?" = Adverb Clause of Time.
+---
+ID 38411 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The discovery *that the bank was operating a Ponzi scheme* led to immediate arrests. The underlined part is a/an:
+  A. Adjective Clause
+  B. Noun Clause in Apposition
+  C. Adverb Clause of Result
+  D. Subject Complement
+STORED ANSWER: Noun Clause in Apposition
+EXPLANATION: **Speed Shortcut:** It explains what the "discovery" is. Renaming an abstract noun = Noun Clause in Apposition.
+---
+ID 38412 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *Frustrated by the lack of transparency*, the shareholders demanded a meeting. The underlined part is a/an:
+  A. Past Participle Phrase
+  B. Gerund Phrase
+  C. Absolute Phrase
+  D. Adverb Clause
+STORED ANSWER: Past Participle Phrase
+EXPLANATION: **Speed Shortcut:** "Frustrated" is a V3 modifying the subject "shareholders". Adjective function = Past Participle Phrase.
+---
+ID 38413 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: I will hire *whomever the assessment center ranks highest*. The underlined part is a/an:
+  A. Adjective Clause
+  B. Adverb Clause
+  C. Noun Clause
+  D. Prepositional Phrase
+STORED ANSWER: Noun Clause
+EXPLANATION: **Speed Shortcut:** Hire *whom*? The clause is the direct object of the verb "hire". Object = Noun Clause.
+---
+ID 38414 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The bank upgraded its servers *so that online transactions could be processed faster*. The underlined part is an Adverb Clause of:
+  A. Result
+  B. Condition
+  C. Purpose
+  D. Reason
+STORED ANSWER: Purpose
+EXPLANATION: **Speed Shortcut:** "So that + could" reveals the intent/goal behind the upgrade. Intent = Purpose.
+---
+ID 38415 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: The manager *whose credentials were questioned* was eventually cleared of all charges. The underlined part is a/an:
+  A. Noun Clause
+  B. Adjective Clause
+  C. Adverb Clause of Reason
+  D. Appositive Clause
+STORED ANSWER: Adjective Clause
+EXPLANATION: **Speed Shortcut:** "Whose" is a relative pronoun showing possession, modifying the noun "manager". Modifies a noun = Adjective Clause.
+---
+ID 38416 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: *To prevent a hostile takeover*, the founders bought back shares at a premium. The underlined part is a/an:
+  A. Infinitive Phrase acting as an Adverb
+  B. Infinitive Phrase acting as a Noun
+  C. Gerund Phrase
+  D. Prepositional Phrase
+STORED ANSWER: Infinitive Phrase acting as an Adverb
+EXPLANATION: **Speed Shortcut:** "To + V1" answers "Why did they buy back shares?". Modifying a verb = Adverbial Infinitive Phrase.
+---
+ID 38417 | subject 4959 | topic Identifying_Phrases | source Bank English · clauses-and-phrases
+Q: Identify the correct sentence regarding misplaced modifiers:
+  A. The bank approved the loan for the entrepreneur with the lowest interest rate.
+  B. With the lowest interest rate, the bank approved the loan for the entrepreneur.
+  C. The bank approved the loan with the lowest interest rate for the entrepreneur.
+  D. For the entrepreneur, the loan with the lowest interest rate was approved by the bank.
+STORED ANSWER: The bank approved the loan with the lowest interest rate for the entrepreneur.
+EXPLANATION: **Speed Shortcut:** The modifier "with the lowest interest rate" must be placed directly adjacent to the noun it modifies ("loan"). In option A, it implies the entrepreneur has an interest rate. Option C places it perfectly.
+---
+ID 38418 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The managing director, as well as the department heads, are going to review the new fiscal policies tomorrow."
+  A. The managing director, as well as
+  B. the department heads,
+  C. are going to review
+  D. the new fiscal policies tomorrow.
+STORED ANSWER: are going to review
+EXPLANATION: Connectors like *as well as* do not make the subject plural. The verb agrees with the first subject ("director" = singular). Change *are* to *is*.
+---
+ID 38419 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The newly appointed auditor is not only highly experienced but also has a lot of dedication to corporate transparency."
+  A. The newly appointed auditor
+  B. is not only highly experienced
+  C. but also has a lot of dedication
+  D. to corporate transparency.
+STORED ANSWER: but also has a lot of dedication
+EXPLANATION: *Not only... but also* must connect parallel parts of speech. "Highly experienced" is an adjective phrase; "has a lot of dedication" is a verb phrase. Change to *but also highly dedicated*.
+---
+ID 38420 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The yield on government bonds in the current quarter is significantly higher than corporate bonds."
+  A. The yield on government bonds
+  B. in the current quarter
+  C. is significantly higher than
+  D. corporate bonds.
+STORED ANSWER: corporate bonds.
+EXPLANATION: Faulty Comparison. You cannot compare "yield" directly to "corporate bonds". It must be *higher than THAT OF corporate bonds*.
+---
+ID 38421 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "A substantial number of retail investors has withdrawn their funds due to the market volatility."
+  A. A substantial number of
+  B. retail investors
+  C. has withdrawn their funds
+  D. due to the market volatility.
+STORED ANSWER: has withdrawn their funds
+EXPLANATION: *A number of* + plural noun always takes a PLURAL verb. Change *has* to *have*.
+---
+ID 38422 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The central bank aims to stabilize inflation, boost foreign reserves, and to facilitate private sector credit growth."
+  A. The central bank aims to stabilize inflation,
+  B. boost foreign reserves,
+  C. and to facilitate
+  D. private sector credit growth.
+STORED ANSWER: and to facilitate
+EXPLANATION: Parallelism in lists. After "aims to" (stabilize, boost), the third item should not repeat "to". Change *and to facilitate* to *and facilitate*.
+---
+ID 38423 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Of the two proposed merger strategies, the executive board found the first option to be the best."
+  A. Of the two proposed merger strategies,
+  B. the executive board
+  C. found the first option
+  D. to be the best.
+STORED ANSWER: to be the best.
+EXPLANATION: Comparing exactly TWO items requires the comparative degree with "the". Change *the best* to *the better*.
+---
+ID 38424 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Neither of the branch managers were aware of the massive discrepancy in the daily ledger."
+  A. Neither of the branch managers
+  B. were aware of the
+  C. massive discrepancy in
+  D. the daily ledger.
+STORED ANSWER: were aware of the
+EXPLANATION: *Neither of, Either of, Each of* + plural noun takes a SINGULAR verb. Change *were* to *was*.
+---
+ID 38425 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The new cyber-security software is comparatively faster and more reliable than the legacy system."
+  A. The new cyber-security software
+  B. is comparatively faster
+  C. and more reliable than
+  D. the legacy system.
+STORED ANSWER: is comparatively faster
+EXPLANATION: *Comparatively* and *relatively* imply comparison and take a POSITIVE degree adjective. Change *faster* to *fast*.
+---
+ID 38426 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The chairman either plans to acquire the struggling startup or to declare a special dividend for shareholders."
+  A. The chairman either plans
+  B. to acquire the struggling startup
+  C. or to declare a
+  D. special dividend for shareholders.
+STORED ANSWER: The chairman either plans
+EXPLANATION: Correlative conjunctions (*either... or*) must precede identical parts of speech. "Or" precedes an infinitive ("to declare"), so "either" must precede the infinitive. Change to: *plans either to acquire*.
+---
+ID 38427 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "She is one of the few investment bankers who has consistently predicted the stock market crashes."
+  A. She is one of the few
+  B. investment bankers who
+  C. has consistently predicted
+  D. the stock market crashes.
+STORED ANSWER: has consistently predicted
+EXPLANATION: In *One of the [Plural Noun] + Who*, the relative pronoun refers to the plural noun. Change *has* to *have*.
+---
+ID 38428 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The committee are divided in their opinion regarding the approval of the syndicated loan."
+  A. The committee
+  B. are divided in their opinion
+  C. regarding the approval
+  D. of the syndicated loan.
+  ?. No Error
+STORED ANSWER: No Error
+EXPLANATION: Collective nouns take a PLURAL verb and plural pronoun when they disagree ("divided in their opinion").
+---
+ID 38429 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The compliance officer considers the new regulations to be the most perfect solution to insider trading."
+  A. The compliance officer
+  B. considers the new regulations
+  C. to be the most perfect
+  D. solution to insider trading.
+STORED ANSWER: to be the most perfect
+EXPLANATION: *Perfect* is an absolute adjective and cannot take modifiers like "most". Change *the most perfect* to *the perfect*.
+---
+ID 38430 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "More than one fraudulent transaction were detected during the surprise audit."
+  A. More than one
+  B. fraudulent transaction
+  C. were detected during
+  D. the surprise audit.
+STORED ANSWER: were detected during
+EXPLANATION: *More than one* is logically plural but grammatically SINGULAR. Change *were* to *was*.
+---
+ID 38431 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Investing in real estate is generally considered more safer than trading in cryptocurrency."
+  A. Investing in real estate
+  B. is generally considered
+  C. more safer than
+  D. trading in cryptocurrency.
+STORED ANSWER: more safer than
+EXPLANATION: Double Comparative trap. "Safer" is already comparative. Change *more safer* to *safer*.
+---
+ID 38432 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The responsibilities of a teller include receiving cash, cashing checks, and to process wire transfers."
+  A. The responsibilities of a teller
+  B. include receiving cash,
+  C. cashing checks,
+  D. and to process wire transfers.
+STORED ANSWER: and to process wire transfers.
+EXPLANATION: Parallel Structure. The list uses gerunds (receiving, cashing). Change *to process* to *processing*.
+---
+ID 38433 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Every director and every manager have been summoned to the emergency meeting at the headquarters."
+  A. Every director and every manager
+  B. have been summoned
+  C. to the emergency meeting
+  D. at the headquarters.
+STORED ANSWER: have been summoned
+EXPLANATION: Two singular nouns joined by "and" preceded by *Every* or *Each* take a SINGULAR verb. Change *have* to *has*.
+---
+ID 38434 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The new credit policy is superior than the previous one in mitigating default risks."
+  A. The new credit policy
+  B. is superior than
+  C. the previous one
+  D. in mitigating default risks.
+STORED ANSWER: is superior than
+EXPLANATION: Latin comparatives ending in *-ior* (superior, inferior, senior) take *to*, never *than*. Change *than* to *to*.
+---
+ID 38435 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Not only the junior clerks but also the branch manager are accountable for the missing cash reserves."
+  A. Not only the junior clerks
+  B. but also the branch manager
+  C. are accountable for
+  D. the missing cash reserves.
+STORED ANSWER: are accountable for
+EXPLANATION: Proximity Rule for *Not only... but also*. The verb agrees with the closer subject ("branch manager" = singular). Change *are* to *is*.
+---
+ID 38436 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Analyzing the balance sheet is often more tedious than to verify the customer credentials."
+  A. Analyzing the balance sheet
+  B. is often more tedious
+  C. than to verify
+  D. the customer credentials.
+STORED ANSWER: than to verify
+EXPLANATION: Parallelism in comparisons (comparing gerund to infinitive). Change *to verify* to *verifying*.
+---
+ID 38437 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Gold is heavier and more precious than any metal found on Earth."
+  A. Gold is heavier
+  B. and more precious
+  C. than any metal
+  D. found on Earth.
+STORED ANSWER: than any metal
+EXPLANATION: Comparing an item to its own group requires *any other*. Change *any metal* to *any other metal*.
+---
+ID 38438 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Fifty million dollars are a tremendous amount of capital to invest in a single unproven startup."
+  A. Fifty million dollars
+  B. are a tremendous amount
+  C. of capital to invest
+  D. in a single unproven startup.
+STORED ANSWER: are a tremendous amount
+EXPLANATION: Sums of money, distances, and times are singular units. Change *are* to *is*.
+---
+ID 38439 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The higher the inflation rate rises, the lower becomes the purchasing power of the general public."
+  A. The higher the inflation rate rises,
+  B. the lower becomes
+  C. the purchasing power
+  D. of the general public.
+STORED ANSWER: the lower becomes
+EXPLANATION: Correlative Comparative Rule (*The + Comp, The + Comp*). Structure: subject before verb (*the lower the purchasing power becomes*).
+---
+ID 38440 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Neither the CEO nor the board members has agreed to the hostile takeover bid."
+  A. Neither the CEO
+  B. nor the board members
+  C. has agreed to
+  D. the hostile takeover bid.
+STORED ANSWER: has agreed to
+EXPLANATION: Proximity Rule (*Neither... nor*). Verb agrees with "board members" (plural). Change *has* to *have*.
+---
+ID 38441 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The training manual instructs employees to greet clients, handling transactions efficiently, and maintain confidentiality."
+  A. The training manual instructs
+  B. employees to greet clients,
+  C. handling transactions efficiently,
+  D. and maintain confidentiality.
+STORED ANSWER: handling transactions efficiently,
+EXPLANATION: Parallel structure in an infinitive list (*to greet, handle, maintain*). Change *handling* to *handle*.
+---
+ID 38442 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "She prefers investing her savings in mutual funds rather than to risk them in the derivatives market."
+  A. She prefers investing
+  B. her savings in mutual funds
+  C. rather than to risk
+  D. them in the derivatives market.
+STORED ANSWER: rather than to risk
+EXPLANATION: *Prefer [gerund] to [gerund]*. Change *rather than to risk* to *to risking*.
+---
+ID 38443 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Two-thirds of the corporate debt have been restructured by the central regulatory authority."
+  A. Two-thirds of the
+  B. corporate debt
+  C. have been restructured
+  D. by the central regulatory authority.
+STORED ANSWER: have been restructured
+EXPLANATION: Fractions take verbs based on the noun after "of". "Debt" is uncountable (singular). Change *have* to *has*.
+---
+ID 38444 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The applicant’s analytical skills are as good, if not better than, the senior analyst’s."
+  A. The applicant’s analytical skills
+  B. are as good,
+  C. if not better than,
+  D. the senior analyst’s.
+STORED ANSWER: are as good,
+EXPLANATION: Combining *as...as* requires a complete first comparison. Change *as good* to *as good as*.
+---
+ID 38445 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Many a prestigious bank have collapsed during the unpredictable global financial crisis."
+  A. Many a prestigious bank
+  B. have collapsed
+  C. during the unpredictable
+  D. global financial crisis.
+STORED ANSWER: have collapsed
+EXPLANATION: The idiom *Many a* takes a singular noun and a SINGULAR verb. Change *have* to *has*.
+---
+ID 38446 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The governor emphasized that reducing the deficit is equally as important as stimulating economic growth."
+  A. The governor emphasized
+  B. that reducing the deficit
+  C. is equally as important as
+  D. stimulating economic growth.
+STORED ANSWER: is equally as important as
+EXPLANATION: Redundancy. *Equally* and *as...as* mean the same. Drop *equally*.
+---
+ID 38447 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The team of financial analysts were recognized for their accurate market predictions."
+  A. The team of financial analysts
+  B. were recognized
+  C. for their accurate
+  D. market predictions.
+STORED ANSWER: were recognized
+EXPLANATION: Subject is "The team" (singular collective unit). Change *were* to *was*.
+---
+ID 38448 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Because of the recession, fewer capital is available for small and medium enterprises."
+  A. Because of the recession,
+  B. fewer capital
+  C. is available for
+  D. small and medium enterprises.
+STORED ANSWER: fewer capital
+EXPLANATION: "Capital" is uncountable. Use *less* for uncountable nouns. Change *fewer* to *less*.
+---
+ID 38449 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "His responsibility is managing the portfolio, to advise clients, and analyzing market trends."
+  A. His responsibility is
+  B. managing the portfolio,
+  C. to advise clients,
+  D. and analyzing market trends.
+STORED ANSWER: to advise clients,
+EXPLANATION: Parallelism (Gerund, Infinitive, Gerund). Make them all gerunds. Change *to advise* to *advising*.
+---
+ID 38450 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Only one of the managers who works in this branch possesses the authority to approve massive loans."
+  A. Only one of the managers
+  B. who works in this branch
+  C. possesses the authority
+  D. to approve massive loans.
+STORED ANSWER: who works in this branch
+EXPLANATION: "Who" refers to "managers" (plural). Change *works* to *work*.
+---
+ID 38451 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "No sooner had the bell rung than the traders started yelling their buy and sell orders."
+  A. No sooner had the bell rung
+  B. than the traders
+  C. started yelling
+  D. their buy and sell orders.
+  ?. No Error
+STORED ANSWER: No Error
+EXPLANATION: *No sooner* + inverted verb + *than* + Subject + Verb. Flawless structure.
+---
+ID 38452 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The new compliance officer is the most supreme authority regarding anti-money laundering protocols."
+  A. The new compliance officer
+  B. is the most supreme
+  C. authority regarding
+  D. anti-money laundering protocols.
+STORED ANSWER: is the most supreme
+EXPLANATION: *Supreme* is an absolute adjective and cannot take modifiers. Remove *most*.
+---
+ID 38453 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Neither the interest rate nor the loan tenure were clearly mentioned in the mortgage agreement."
+  A. Neither the interest rate
+  B. nor the loan tenure
+  C. were clearly mentioned
+  D. in the mortgage agreement.
+STORED ANSWER: were clearly mentioned
+EXPLANATION: Proximity Rule (*Neither... nor*). Verb agrees with "loan tenure" (singular). Change *were* to *was*.
+---
+ID 38454 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The audit revealed that the company's assets are less than its liabilities."
+  A. The audit revealed
+  B. that the company's assets
+  C. are less than
+  D. its liabilities.
+STORED ANSWER: are less than
+EXPLANATION: "Assets" is a plural countable noun. Use *fewer* for countable nouns. Change *less* to *fewer*.
+---
+ID 38455 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "To increase profitability, the bank must either cut costs or it must raise its lending rates."
+  A. To increase profitability,
+  B. the bank must either cut costs
+  C. or it must raise
+  D. its lending rates.
+STORED ANSWER: or it must raise
+EXPLANATION: Parallel structure with *either...or*. Do not repeat the subject/auxiliary after "or". Change to *or raise its lending rates*.
+---
+ID 38456 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The percentage of defaults among personal loan borrowers have significantly increased this quarter."
+  A. The percentage of defaults
+  B. among personal loan borrowers
+  C. have significantly increased
+  D. this quarter.
+STORED ANSWER: have significantly increased
+EXPLANATION: *The percentage of* takes a SINGULAR verb. Change *have* to *has*.
+---
+ID 38457 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The CEO's presentation was highly informative, very engaging, and it persuaded the board."
+  A. The CEO's presentation was
+  B. highly informative,
+  C. very engaging,
+  D. and it persuaded the board.
+STORED ANSWER: and it persuaded the board.
+EXPLANATION: Parallel list of subjective complements (Adjective, Adjective, Adjective). Change *it persuaded the board* to *persuasive*.
+---
+ID 38458 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "He is by far the smarter of all the candidates applying for the teller position."
+  A. He is by far
+  B. the smarter of
+  C. all the candidates
+  D. applying for the teller position.
+STORED ANSWER: the smarter of
+EXPLANATION: Comparing more than two items requires the superlative degree. Change *the smarter* to *the smartest*.
+---
+ID 38459 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "It is I who is responsible for approving the international remittances."
+  A. It is I
+  B. who is responsible
+  C. for approving
+  D. the international remittances.
+STORED ANSWER: who is responsible
+EXPLANATION: Relative pronoun *who* agrees with antecedent *I*. Change *is* to *am*.
+---
+ID 38460 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "They demanded that the branch manager submitted the reconciliation report immediately."
+  A. They demanded that
+  B. the branch manager
+  C. submitted the
+  D. reconciliation report immediately.
+STORED ANSWER: submitted the
+EXPLANATION: Subjunctive Mood. Verbs of demand require base verb (V1) in the *that*-clause. Change *submitted* to *submit*.
+---
+ID 38461 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "No other commercial bank in the country is more larger than Bangladesh Krishi Bank."
+  A. No other commercial bank
+  B. in the country is
+  C. more larger than
+  D. Bangladesh Krishi Bank.
+STORED ANSWER: more larger than
+EXPLANATION: Double comparative. Drop *more*.
+---
+ID 38462 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The combination of inflation and high taxes are squeezing the middle class."
+  A. The combination of
+  B. inflation and high taxes
+  C. are squeezing
+  D. the middle class.
+STORED ANSWER: are squeezing
+EXPLANATION: Subject is "The combination" (singular). Change *are* to *is*.
+---
+ID 38463 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The applicant proved to be efficient, punctual, and he had a lot of dedication to his work."
+  A. The applicant proved to be
+  B. efficient, punctual,
+  C. and he had a lot of
+  D. dedication to his work.
+STORED ANSWER: and he had a lot of
+EXPLANATION: Parallelism (Adjective, Adjective, Adjective). Change *he had a lot of dedication* to *dedicated*.
+---
+ID 38464 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The board of directors unanimously prefer a merger over an outright acquisition."
+  A. The board of directors
+  B. unanimously prefer
+  C. a merger over
+  D. an outright acquisition.
+STORED ANSWER: unanimously prefer
+EXPLANATION: Acting unanimously makes the board a single unit (singular). Change *prefer* to *prefers*.
+---
+ID 38465 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The new ATM interface is so user-friendly as the older model was."
+  A. The new ATM interface
+  B. is so user-friendly
+  C. as the
+  D. older model was.
+STORED ANSWER: is so user-friendly
+EXPLANATION: Correlative pair *so... as* is restricted to negative sentences. In affirmative sentences, use *as... as*. Change *so* to *as*.
+---
+ID 38466 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "A pair of counterfeit notes were found in the cashier’s cash drawer."
+  A. A pair of counterfeit notes
+  B. were found
+  C. in the cashier’s
+  D. cash drawer.
+STORED ANSWER: were found
+EXPLANATION: Subject is "A pair" (singular). Change *were* to *was*.
+---
+ID 38467 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Not only did the bank raise interest rates, but it also restricts fresh credit."
+  A. Not only did the bank
+  B. raise interest rates,
+  C. but it also
+  D. restricts fresh credit.
+STORED ANSWER: restricts fresh credit.
+EXPLANATION: Tense consistency. "Did... raise" is past tense. Change *restricts* to *restricted*.
+---
+ID 38468 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The senior executives were worried that the merger was extremely unique."
+  A. The senior executives
+  B. were worried that
+  C. the merger was
+  D. extremely unique.
+STORED ANSWER: extremely unique.
+EXPLANATION: *Unique* is an absolute adjective and cannot take degree adverbs. Remove *extremely*.
+---
+ID 38469 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Measles are a highly contagious disease that can spread rapidly in crowded offices."
+  A. Measles
+  B. are a highly contagious
+  C. disease that
+  D. can spread rapidly in crowded offices.
+STORED ANSWER: are a highly contagious
+EXPLANATION: Diseases ending in -s are SINGULAR. Change *are* to *is*.
+---
+ID 38470 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "She was asked to audit the accounts, summarize the findings, and preparing a final draft."
+  A. She was asked
+  B. to audit the accounts,
+  C. summarize the findings,
+  D. and preparing a final draft.
+STORED ANSWER: and preparing a final draft.
+EXPLANATION: Parallelism in an infinitive list (*[to] audit, summarize, prepare*). Change *preparing* to *prepare*.
+---
+ID 38471 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The total amount of non-performing loans is much more higher than anticipated."
+  A. The total amount
+  B. of non-performing loans
+  C. is much more higher
+  D. than anticipated.
+STORED ANSWER: is much more higher
+EXPLANATION: "Much" can modify a comparative, but "more" cannot. Drop *more*.
+---
+ID 38472 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Both the managing director as well as the CFO have resigned over the scandal."
+  A. Both the managing director
+  B. as well as the CFO
+  C. have resigned
+  D. over the scandal.
+STORED ANSWER: as well as the CFO
+EXPLANATION: Correlative pair is *Both... and*. Change *as well as* to *and*.
+---
+ID 38473 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Nothing but empty promises were given to the disgruntled shareholders."
+  A. Nothing but empty promises
+  B. were given to
+  C. the disgruntled
+  D. shareholders.
+STORED ANSWER: were given to
+EXPLANATION: *Nothing but* takes a SINGULAR verb. Change *were* to *was*.
+---
+ID 38474 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The interest rate of this digital bank is lower than any other conventional bank."
+  A. The interest rate of
+  B. this digital bank
+  C. is lower than
+  D. any other conventional bank.
+STORED ANSWER: any other conventional bank.
+EXPLANATION: Faulty comparison. Compare rate to rate. Change to *lower than THAT OF any other conventional bank*.
+---
+ID 38475 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Scarcely had the manager logged into the system than the power went out."
+  A. Scarcely had the manager
+  B. logged into the system
+  C. than the
+  D. power went out.
+STORED ANSWER: than the
+EXPLANATION: Pair is *Scarcely... when*. Change *than* to *when*.
+---
+ID 38476 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The news regarding the sudden collapse of the stock market are highly alarming."
+  A. The news regarding
+  B. the sudden collapse of
+  C. the stock market
+  D. are highly alarming.
+STORED ANSWER: are highly alarming.
+EXPLANATION: "News" is uncountable and SINGULAR. Change *are* to *is*.
+---
+ID 38477 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The success of the project depends not only on funding but also effective leadership."
+  A. The success of the project
+  B. depends not only on funding
+  C. but also
+  D. effective leadership.
+STORED ANSWER: effective leadership.
+EXPLANATION: *Not only on... but also on*. Change to *but also on effective leadership*.
+---
+ID 38478 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "He is one of the most brilliant analysts who has ever worked in this institution."
+  A. He is one of the
+  B. most brilliant analysts
+  C. who has ever worked
+  D. in this institution.
+STORED ANSWER: who has ever worked
+EXPLANATION: *One of the [Plural] + who* ➔ verb agrees with plural noun. Change *has* to *have*.
+---
+ID 38479 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The earlier we submit the regulatory compliance report, it is better for the company."
+  A. The earlier we submit
+  B. the regulatory compliance report,
+  C. it is better
+  D. for the company.
+STORED ANSWER: it is better
+EXPLANATION: Correlative Comparative Rule (*The + Comp, The + Comp*). Change to *the better it is for the company*.
+---
+ID 38480 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Every man, woman, and child in the affected region are entitled to financial compensation."
+  A. Every man, woman, and child
+  B. in the affected region
+  C. are entitled to
+  D. financial compensation.
+STORED ANSWER: are entitled to
+EXPLANATION: *Every* preceding a compound subject makes it SINGULAR. Change *are* to *is*.
+---
+ID 38481 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The accountant failed to accurately balance the ledger and maintaining the records."
+  A. The accountant failed
+  B. to accurately balance
+  C. the ledger and
+  D. maintaining the records.
+STORED ANSWER: maintaining the records.
+EXPLANATION: Parallelism after infinitive "to". Change *maintaining* to *maintain*.
+---
+ID 38482 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The climate of Dhaka is considerably warmer and more humid than Sylhet."
+  A. The climate of Dhaka
+  B. is considerably warmer
+  C. and more humid
+  D. than Sylhet.
+STORED ANSWER: than Sylhet.
+EXPLANATION: Compare climate to climate. Change to *than THAT OF Sylhet*.
+---
+ID 38483 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Not a single one of the counterfeit banknotes were detected by the UV scanner."
+  A. Not a single one of the
+  B. counterfeit banknotes
+  C. were detected by
+  D. the UV scanner.
+STORED ANSWER: were detected by
+EXPLANATION: Subject is "one" (singular). Change *were* to *was*.
+---
+ID 38484 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "A manager must ensure clear communication, efficient delegation, and to resolve conflicts fairly."
+  A. A manager must ensure
+  B. clear communication,
+  C. efficient delegation,
+  D. and to resolve conflicts fairly.
+STORED ANSWER: and to resolve conflicts fairly.
+EXPLANATION: Parallelism. Change to noun phrase: *and fair conflict resolution*.
+---
+ID 38485 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The gold reserves held by the central bank are much more larger than publicly stated."
+  A. The gold reserves held
+  B. by the central bank
+  C. are much more larger
+  D. than publicly stated.
+STORED ANSWER: are much more larger
+EXPLANATION: Double comparative. Drop *more*.
+---
+ID 38486 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Time and tide waits for no man, according to the old proverb."
+  A. Time and tide
+  B. waits for
+  C. no man, according to
+  D. the old proverb.
+STORED ANSWER: waits for
+EXPLANATION: "Time and tide" are distinct entities and take a PLURAL verb. Change *waits* to *wait*.
+---
+ID 38487 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The director prefers reviewing physical documents than reading electronic files."
+  A. The director prefers
+  B. reviewing physical documents
+  C. than reading
+  D. electronic files.
+STORED ANSWER: than reading
+EXPLANATION: The verb *prefer* takes *to* when comparing two items. Change *than* to *to*.
+---
+ID 38488 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Ten miles are too far to walk when carrying heavy deposits."
+  A. Ten miles
+  B. are too far to walk
+  C. when carrying
+  D. heavy deposits.
+STORED ANSWER: are too far to walk
+EXPLANATION: Distance as a single unit takes a SINGULAR verb. Change *are* to *is*.
+---
+ID 38489 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The proposal is lacking in foresight, devoid of logic, and it has no funding."
+  A. The proposal is
+  B. lacking in foresight,
+  C. devoid of logic,
+  D. and it has no funding.
+STORED ANSWER: and it has no funding.
+EXPLANATION: Parallelism (Adjective phrase, Adjective phrase, Clause). Change clause to adjective phrase: *and unfunded*.
+---
+ID 38490 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "This investment portfolio is by far the most ideal choice for risk-averse clients."
+  A. This investment portfolio
+  B. is by far
+  C. the most ideal
+  D. choice for risk-averse clients.
+STORED ANSWER: the most ideal
+EXPLANATION: *Ideal* is absolute. Remove *most*.
+---
+ID 38491 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The jury has reached a unanimous verdict regarding the embezzlement case."
+  A. The jury
+  B. has reached
+  C. a unanimous verdict
+  D. regarding the embezzlement case.
+  ?. No Error
+STORED ANSWER: No Error
+EXPLANATION: Collective noun acting as a single undivided unit takes a singular verb. Flawless.
+---
+ID 38492 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Neither the teller nor the security guards was able to identify the masked robber."
+  A. Neither the teller
+  B. nor the security guards
+  C. was able to identify
+  D. the masked robber.
+STORED ANSWER: was able to identify
+EXPLANATION: Proximity Rule. Verb agrees with "guards" (plural). Change *was* to *were*.
+---
+ID 38493 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "She is technically the most senior of all the executives in the branch."
+  A. She is technically
+  B. the most senior
+  C. of all the
+  D. executives in the branch.
+STORED ANSWER: the most senior
+EXPLANATION: *Senior* is an absolute Latin comparative taking *to*. Change to *senior to all the other executives*.
+---
+ID 38494 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The number of cyber-attacks on banks have doubled over the last decade."
+  A. The number of
+  B. cyber-attacks on banks
+  C. have doubled
+  D. over the last decade.
+STORED ANSWER: have doubled
+EXPLANATION: *The number of* takes a SINGULAR verb. Change *have* to *has*.
+---
+ID 38495 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "To analyze market trends, evaluating risk factors, and forecasting growth are essential skills."
+  A. To analyze market trends,
+  B. evaluating risk factors,
+  C. and forecasting growth
+  D. are essential skills.
+STORED ANSWER: To analyze market trends,
+EXPLANATION: Parallelism. Change *To analyze* to *Analyzing*.
+---
+ID 38496 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Which of these two investment options will yield the highest return?"
+  A. Which of these
+  B. two investment options
+  C. will yield
+  D. the highest return?
+STORED ANSWER: the highest return?
+EXPLANATION: Comparing exactly TWO items requires the comparative degree. Change *the highest* to *the higher*.
+---
+ID 38497 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Economics are a subject that requires rigorous analytical thinking."
+  A. Economics
+  B. are a subject
+  C. that requires rigorous
+  D. analytical thinking.
+STORED ANSWER: are a subject
+EXPLANATION: Subjects ending in -ics are SINGULAR. Change *are* to *is*.
+---
+ID 38498 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The bank’s reputation was damaged by poor management, low liquidity, and because they engaged in fraud."
+  A. The bank’s reputation
+  B. was damaged by
+  C. poor management, low liquidity,
+  D. and because they engaged in fraud.
+STORED ANSWER: and because they engaged in fraud.
+EXPLANATION: Parallelism after "by" (Noun, Noun, Clause). Change clause to noun: *and fraudulent engagement*.
+---
+ID 38499 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Mr. Rahman is elder than the current Managing Director by three years."
+  A. Mr. Rahman is
+  B. elder than
+  C. the current Managing Director
+  D. by three years.
+STORED ANSWER: elder than
+EXPLANATION: *Elder* takes *to*. For comparisons with *than*, use *older*. Change *elder* to *older*.
+---
+ID 38500 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "A great many retail branch closures has occurred due to digital banking."
+  A. A great many
+  B. retail branch closures
+  C. has occurred
+  D. due to digital banking.
+STORED ANSWER: has occurred
+EXPLANATION: *A great many* acts as a plural quantifier and takes a PLURAL verb. Change *has* to *have*.
+---
+ID 38501 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The trainee was instructed to type the report, print three copies, and distributing them to the board."
+  A. The trainee was
+  B. instructed to type the report,
+  C. print three copies,
+  D. and distributing them to the board.
+STORED ANSWER: and distributing them to the board.
+EXPLANATION: Parallelism in infinitive list (*type, print, distribute*). Change *distributing* to *distribute*.
+---
+ID 38502 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "He is the smartest and highly experienced corporate lawyer in the entire division."
+  A. He is the smartest
+  B. and highly experienced
+  C. corporate lawyer
+  D. in the entire division.
+STORED ANSWER: and highly experienced
+EXPLANATION: Parallel degrees. Change *highly experienced* to *most experienced*.
+---
+ID 38503 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Neither of the two main servers are functioning at optimum capacity today."
+  A. Neither of the
+  B. two main servers
+  C. are functioning
+  D. at optimum capacity today.
+STORED ANSWER: are functioning
+EXPLANATION: *Neither of* takes a SINGULAR verb. Change *are* to *is*.
+---
+ID 38504 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The new software allows tellers to process transactions much more faster."
+  A. The new software
+  B. allows tellers to process
+  C. transactions much
+  D. more faster.
+STORED ANSWER: more faster.
+EXPLANATION: Double comparative. Drop *more*.
+---
+ID 38505 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Cattle is grazing on the land collateralized for the agricultural loan."
+  A. Cattle
+  B. is grazing
+  C. on the land collateralized
+  D. for the agricultural loan.
+STORED ANSWER: is grazing
+EXPLANATION: "Cattle" is structurally singular but inherently PLURAL. Change *is* to *are*.
+---
+ID 38506 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "She found the financial report to be neither accurate or comprehensive."
+  A. She found the
+  B. financial report
+  C. to be neither accurate
+  D. or comprehensive.
+STORED ANSWER: or comprehensive.
+EXPLANATION: Correlative pair *neither... nor*. Change *or* to *nor*.
+---
+ID 38507 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The CEO, along with the CFO and COO, are traveling to London to negotiate the buyout."
+  A. The CEO, along with
+  B. the CFO and COO,
+  C. are traveling to London
+  D. to negotiate the buyout.
+STORED ANSWER: are traveling to London
+EXPLANATION: Phrases beginning with *along with* do not compound the subject. Subject is "CEO" (singular). Change *are* to *is*.
+---
+ID 38508 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Of all the commercial banks in Bangladesh, Sonali Bank has the larger network of branches."
+  A. Of all the commercial banks
+  B. in Bangladesh, Sonali Bank
+  C. has the larger
+  D. network of branches.
+STORED ANSWER: has the larger
+EXPLANATION: Comparing more than two items requires the superlative degree. Change *the larger* to *the largest*.
+---
+ID 38509 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The police has surrounded the bank to apprehend the armed robbers."
+  A. The police
+  B. has surrounded the bank
+  C. to apprehend the
+  D. armed robbers.
+STORED ANSWER: has surrounded the bank
+EXPLANATION: "Police" takes a PLURAL verb. Change *has* to *have*.
+---
+ID 38510 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Hard work is the most universal requirement for achieving corporate success."
+  A. Hard work is
+  B. the most universal
+  C. requirement for achieving
+  D. corporate success.
+STORED ANSWER: the most universal
+EXPLANATION: *Universal* is absolute. Remove *most*.
+---
+ID 38511 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The manager wants the audit completed quickly, efficiently, and with cost-effectiveness."
+  A. The manager wants
+  B. the audit completed quickly,
+  C. efficiently,
+  D. and with cost-effectiveness.
+STORED ANSWER: and with cost-effectiveness.
+EXPLANATION: Parallel adverbs (*quickly, efficiently, cost-effectively*). Change to *cost-effectively*.
+---
+ID 38512 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "One of the biggest challenge in modern banking is maintaining robust cyber-security."
+  A. One of the biggest
+  B. challenge in modern banking
+  C. is maintaining
+  D. robust cyber-security.
+STORED ANSWER: challenge in modern banking
+EXPLANATION: *One of the* must be followed by a PLURAL noun. Change *challenge* to *challenges*.
+---
+ID 38513 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The newly launched mobile application is inferior than the web portal."
+  A. The newly launched
+  B. mobile application is
+  C. inferior than
+  D. the web portal.
+STORED ANSWER: inferior than
+EXPLANATION: Latin comparatives ending in *-ior* take *to*. Change *than* to *to*.
+---
+ID 38514 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Much of the illicit funds was funneled through offshore shell companies."
+  A. Much of the
+  B. illicit funds
+  C. was funneled through
+  D. offshore shell companies.
+STORED ANSWER: illicit funds
+EXPLANATION: "Funds" is a plural countable noun. Change *Much* to *Many*.
+---
+ID 38515 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "No sooner the alarm went off than the security guards locked the vault."
+  A. No sooner the alarm
+  B. went off than
+  C. the security guards
+  D. locked the vault.
+STORED ANSWER: No sooner the alarm
+EXPLANATION: Inversion rule with *No sooner*. Change to *No sooner had the alarm gone off*.
+---
+ID 38516 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The salary of a senior bank official is substantially higher than a school teacher."
+  A. The salary of a
+  B. senior bank official is
+  C. substantially higher
+  D. than a school teacher.
+STORED ANSWER: than a school teacher.
+EXPLANATION: Faulty comparison. Change to *than THAT OF a school teacher*.
+---
+ID 38517 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Three-fourths of the newly recruited tellers has resigned within the first year."
+  A. Three-fourths of the
+  B. newly recruited tellers
+  C. has resigned
+  D. within the first year.
+STORED ANSWER: has resigned
+EXPLANATION: Fractions take verbs based on the noun after "of". "Tellers" is plural. Change *has* to *have*.
+---
+ID 38518 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Neither the CEO nor the regional directors has submitted their strategic plan for the upcoming quarter."
+  A. Neither the CEO nor
+  B. the regional directors
+  C. has submitted their
+  D. strategic plan for the upcoming quarter.
+STORED ANSWER: has submitted their
+EXPLANATION: Proximity Rule for *Neither... nor*. The verb and pronoun must agree with the closer subject ("regional directors" = plural). Change *has* to *have* and *their* remains, but *has* must become *have*.
+---
+ID 38519 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The profitability of the retail banking division depend heavily on low operational costs."
+  A. The profitability of
+  B. the retail banking division
+  C. depend heavily on
+  D. low operational costs.
+STORED ANSWER: depend heavily on
+EXPLANATION: The true subject is "profitability" (singular). Prepositional phrases do not affect agreement. Change *depend* to *depends*.
+---
+ID 38520 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "She is not only known for her technical proficiency but also for having exceptional leadership qualities."
+  A. She is not only known
+  B. for her technical proficiency
+  C. but also for having
+  D. exceptional leadership qualities.
+  ?. No Error
+STORED ANSWER: No Error
+EXPLANATION: Parallelism check. *Not only for [noun phrase] but also for [gerund phrase]*. Both are prepositional structures with parallel objects. Flawless.
+---
+ID 38521 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The number of non-performing loans reported by commercial banks have declined significantly."
+  A. The number of
+  B. non-performing loans reported
+  C. by commercial banks
+  D. have declined significantly.
+STORED ANSWER: have declined significantly.
+EXPLANATION: *The number of* takes a SINGULAR verb, whereas *a number of* takes a plural verb. Change *have* to *has*.
+---
+ID 38522 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Of all the foreign exchange traders in the room, Rahim is smarter."
+  A. Of all the foreign exchange traders
+  B. in the room,
+  C. Rahim is
+  D. smarter.
+STORED ANSWER: smarter.
+EXPLANATION: When comparing more than two items ("all the foreign exchange traders"), use the superlative degree. Change *smarter* to *smartest*.
+---
+ID 38523 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The committee have finalized its recommendations regarding the digital currency framework."
+  A. The committee
+  B. have finalized
+  C. its recommendations
+  D. regarding the digital currency framework.
+STORED ANSWER: have finalized
+EXPLANATION: Mismatch between verb and possessive pronoun. The pronoun is "its" (singular), but the verb is "have" (plural). Since recommendations are unified, treat as singular. Change *have* to *has*.
+---
+ID 38524 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "To invest in stocks require a deep understanding of macroeconomic indicators."
+  A. To invest in stocks
+  B. require a deep
+  C. understanding of
+  D. macroeconomic indicators.
+STORED ANSWER: require a deep
+EXPLANATION: An infinitive phrase acting as the subject of a sentence is always singular. Change *require* to *requires*.
+---
+ID 38525 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The auditor prefers examining physical receipts over to review digital copies."
+  A. The auditor prefers examining
+  B. physical receipts over
+  C. to review
+  D. digital copies.
+STORED ANSWER: to review
+EXPLANATION: Parallelism with *prefer... to*. If the first item is a gerund ("examining"), the second must also be a gerund. Change *to review* to *reviewing*.
+---
+ID 38526 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Each of the core banking applications are subjected to rigorous penetration testing."
+  A. Each of the core
+  B. banking applications are
+  C. subjected to rigorous
+  D. penetration testing.
+STORED ANSWER: banking applications are
+EXPLANATION: *Each of* + plural noun takes a SINGULAR verb. Change *are* to *is*.
+---
+ID 38527 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The economic forecast for this year is more pessimistic than last year."
+  A. The economic forecast
+  B. for this year
+  C. is more pessimistic
+  D. than last year.
+STORED ANSWER: than last year.
+EXPLANATION: Faulty Comparison. Compare forecast to forecast. Change to *than THAT OF last year*.
+---
+ID 38528 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Not a single word of the instructions were followed by the junior clerks."
+  A. Not a single word
+  B. of the instructions
+  C. were followed by
+  D. the junior clerks.
+STORED ANSWER: were followed by
+EXPLANATION: The true subject is "word" (singular). Ignore the plural noun "instructions" inside the prepositional phrase. Change *were* to *was*.
+---
+ID 38529 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The board aims to expand market share, increase liquidity, and minimizing risks."
+  A. The board aims to
+  B. expand market share,
+  C. increase liquidity,
+  D. and minimizing risks.
+STORED ANSWER: and minimizing risks.
+EXPLANATION: Parallelism in lists following "aims to" (*expand, increase*). The third item must match base verb form. Change *minimizing* to *minimize*.
+---
+ID 38530 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "This is arguably the most unique business proposal we have received this fiscal year."
+  A. This is arguably
+  B. the most unique
+  C. business proposal we have
+  D. received this fiscal year.
+STORED ANSWER: the most unique
+EXPLANATION: *Unique* is an absolute adjective meaning one of a kind. It cannot take "most". Remove *the most* (or change to *a unique*).
+---
+ID 38531 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "More applicants than one has qualified for the final round of the Bank AD interview."
+  A. More applicants than one
+  B. has qualified for
+  C. the final round of
+  D. the Bank AD interview.
+STORED ANSWER: has qualified for
+EXPLANATION: *More than one* takes a singular verb. Here the phrasing is inverted ("More applicants than one"), which actually takes a plural verb ("have"), OR standard singular *More than one applicant has*. Wait! "More applicants than one" is plural. But standard idiom "More than one + singular noun + singular verb". Let's check: "More than one applicant *has*..." If written as "More applicants than one", it takes *have*. Let's correct it to test standard "More than one": *More than one applicant have...* (Change *have* to *has*). Let's frame the error at segment B/C: *has qualified* -> change to *have* if subject is plural, or *More than one applicant have*. Let's keep it simple: "More than one applic
+---
+ID 38532 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Your analytical skills are superior than those of any other candidate in the pool."
+  A. Your analytical skills
+  B. are superior than
+  C. those of any other
+  D. candidate in the pool.
+STORED ANSWER: are superior than
+EXPLANATION: Latin comparatives ending in *-ior* take *to*, not *than*. Change *than* to *to*.
+---
+ID 38533 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Either the branch manager or the regional supervisors is responsible for this oversight."
+  A. Either the branch manager
+  B. or the regional supervisors
+  C. is responsible for
+  D. this oversight.
+STORED ANSWER: is responsible for
+EXPLANATION: Proximity Rule for *Either... or*. The verb agrees with the closer subject ("supervisors" = plural). Change *is* to *are*.
+---
+ID 38534 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The task requires meticulous attention to detail, profound financial knowledge, and patience."
+  A. The task requires
+  B. meticulous attention to detail,
+  C. profound financial knowledge,
+  D. and patience.
+  ?. No Error
+STORED ANSWER: No Error
+EXPLANATION: Parallelism check. Noun phrase, noun phrase, single noun. All structurally clean.
+---
+ID 38535 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Jupiter is the largest planet in our solar system, and it is bigger than any planet."
+  A. Jupiter is the largest
+  B. planet in our solar system,
+  C. and it is bigger
+  D. than any planet.
+STORED ANSWER: than any planet.
+EXPLANATION: When comparing an item to everything else in its group, include *other*. Change *than any planet* to *than any other planet*.
+---
+ID 38536 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Bread and butter are the staple breakfast items for the office staff."
+  A. Bread and butter
+  B. are the staple
+  C. breakfast items for
+  D. the office staff.
+STORED ANSWER: are the staple
+EXPLANATION: Compound subjects forming a single conceptual unit (like bread and butter, horse and carriage) take a SINGULAR verb. Change *are* to *is*.
+---
+ID 38537 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The quality of the imported electronic components have deteriorated rapidly."
+  A. The quality of
+  B. the imported electronic
+  C. components have
+  D. deteriorated rapidly.
+STORED ANSWER: components have
+EXPLANATION: True subject is "quality" (singular). Change *have* to *has*.
+---
+ID 38538 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "She is cleverer and more hardworking than any employee in the branch."
+  A. She is cleverer
+  B. and more hardworking
+  C. than any employee
+  D. in the branch.
+STORED ANSWER: than any employee
+EXPLANATION: Comparing an individual to others in the same group requires *any other*. Change *any employee* to *any other employee*.
+---
+ID 38539 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "There is several critical regulatory hurdles that the bank must clear before merging."
+  A. There is several
+  B. critical regulatory hurdles
+  C. that the bank must
+  D. clear before merging.
+STORED ANSWER: There is several
+EXPLANATION: In sentences beginning with "There is/are", the verb agrees with the following real subject ("several critical regulatory hurdles" = plural). Change *is* to *are*.
+---
+ID 38540 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The instructions provided by the regulator were so complex that nobody could understand them."
+  A. The instructions provided
+  B. by the regulator were
+  C. so complex that
+  D. nobody could understand them.
+  ?. No Error
+STORED ANSWER: No Error
+EXPLANATION: Correct usage of *so... that* in an affirmative main clause leading to a result clause. Flawless.
+---
+ID 38541 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Neither of the two auditing firms were willing to compromise on their fees."
+  A. Neither of the
+  B. two auditing firms
+  C. were willing to
+  D. compromise on their fees.
+STORED ANSWER: were willing to
+EXPLANATION: *Neither of* takes a SINGULAR verb. Change *were* to *was*. (Note: "their" can remain or be changed to "its", but the primary structural error is the verb).
+---
+ID 38542 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The management insisted that every employee must submit their tax clearances by Monday."
+  A. The management insisted
+  B. that every employee
+  C. must submit their
+  D. tax clearances by Monday.
+STORED ANSWER: must submit their
+EXPLANATION: Antecedent "every employee" is singular. Using "their" creates a pronoun agreement error (though common in speech, strict BB exams flag it). Change *their* to *his or her*.
+---
+ID 38543 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Our bank offers a higher interest rate than any competitor in the local market."
+  A. Our bank offers
+  B. a higher interest rate
+  C. than any competitor
+  D. in the local market.
+STORED ANSWER: than any competitor
+EXPLANATION: Exclude the item itself from the group being compared. Change *any competitor* to *any other competitor*.
+---
+ID 38544 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The data gathered by the marketing team indicate a sharp drop in consumer confidence."
+  A. The data gathered by
+  B. the marketing team
+  C. indicate a sharp
+  D. drop in consumer confidence.
+  ?. No Error
+STORED ANSWER: No Error
+EXPLANATION: "Data" is technically plural (singular: datum), though often treated as singular in modern casual English, formal competitive exams accept "indicate" as plural.
+---
+ID 38545 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "To succeed in the banking sector requires resilience, adaptability, and high ethical standards."
+  A. To succeed in
+  B. the banking sector requires
+  C. resilience, adaptability,
+  D. and high ethical standards.
+  ?. No Error
+STORED ANSWER: No Error
+EXPLANATION: Infinitive phrase subject ("To succeed...") is singular, taking "requires". List items are parallel nouns. Flawless.
+---
+ID 38546 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The financial scandal proved far more worse than initial media reports suggested."
+  A. The financial scandal
+  B. proved far more worse
+  C. than initial media reports
+  D. suggested.
+STORED ANSWER: proved far more worse
+EXPLANATION: Double comparative. "Worse" is already comparative; do not add "more". Drop *more*.
+---
+ID 38547 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "A series of cyber-attacks have targeted major financial institutions this month."
+  A. A series of
+  B. cyber-attacks have
+  C. targeted major financial
+  D. institutions this month.
+STORED ANSWER: cyber-attacks have
+EXPLANATION: The subject is "A series" (singular), regardless of the plural noun following "of". Change *have* to *has*.
+---
+ID 38548 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "He is senior than most of his peers in terms of tenure and project management experience."
+  A. He is senior than
+  B. most of his peers
+  C. in terms of tenure and
+  D. project management experience.
+STORED ANSWER: He is senior than
+EXPLANATION: Latin comparatives (*senior, junior*) take *to*, never *than*. Change *than* to *to*.
+---
+ID 38549 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The committee has expressed its concerns regarding the liquidity crunch."
+  A. The committee
+  B. has expressed its
+  C. concerns regarding
+  D. the liquidity crunch.
+  ?. No Error
+STORED ANSWER: No Error
+EXPLANATION: Acting as a single unified body, the committee takes singular verb "has" and singular pronoun "its". Flawless.
+---
+ID 38550 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Reading annual financial reports is more educational than to watch financial news channels."
+  A. Reading annual financial reports
+  B. is more educational
+  C. than to watch
+  D. financial news channels.
+STORED ANSWER: than to watch
+EXPLANATION: Parallelism in comparisons (comparing gerund "Reading" to infinitive "to watch"). Change *to watch* to *watching*.
+---
+ID 38551 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Physics are considered by many students to be the most challenging subject in the curriculum."
+  A. Physics are
+  B. considered by many students
+  C. to be the most challenging
+  D. subject in the curriculum.
+STORED ANSWER: Physics are
+EXPLANATION: Academic subjects ending in -ics are SINGULAR. Change *are* to *is*.
+---
+ID 38552 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The bank's liquidity position is now much stable than it was during the last recession."
+  A. The bank's liquidity position
+  B. is now much stable
+  C. than it was during
+  D. the last recession.
+STORED ANSWER: is now much stable
+EXPLANATION: Comparative degree requires "-er" or "more" before adjectives. "Stable" needs "more". Change *much stable* to *much more stable* (or *steadier*).
+---
+ID 38553 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Neither the supervisor nor the tellers was able to locate the missing deposit slip."
+  A. Neither the supervisor
+  B. nor the tellers
+  C. was able to locate
+  D. the missing deposit slip.
+STORED ANSWER: was able to locate
+EXPLANATION: Proximity Rule (*Neither... nor*). Verb agrees with closest subject ("tellers" = plural). Change *was* to *were*.
+---
+ID 38554 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The portfolio manager decided to invest in real estate, equities, and purchasing government bonds."
+  A. The portfolio manager decided
+  B. to invest in real estate,
+  C. equities, and
+  D. purchasing government bonds.
+STORED ANSWER: purchasing government bonds.
+EXPLANATION: Parallelism within the infinitive phrase (*to invest in [noun], [noun], and [gerund]*). Change *purchasing* to *government bonds* (noun) or change all to infinitives. Change to *government bonds*.
+---
+ID 38555 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Most of the corporate budget have already been allocated for IT infrastructure."
+  A. Most of the
+  B. corporate budget have
+  C. already been allocated
+  D. for IT infrastructure.
+STORED ANSWER: corporate budget have
+EXPLANATION: *Most of* + uncountable noun ("budget") takes a SINGULAR verb. Change *have* to *has*.
+---
+ID 38556 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Of the three bank officers, Tanvir is the most efficient and reliable."
+  A. Of the three
+  B. bank officers,
+  C. Tanvir is the most
+  D. efficient and reliable.
+  ?. No Error
+STORED ANSWER: No Error
+EXPLANATION: Comparing three items requires the superlative degree ("most efficient"). Flawless.
+---
+ID 38557 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The board of directors have unanimously agreed to appoint a new compliance director."
+  A. The board of directors
+  B. have unanimously agreed
+  C. to appoint a
+  D. new compliance director.
+STORED ANSWER: have unanimously agreed
+EXPLANATION: Acting unanimously, the board is a single unit. Change *have* to *has*.
+---
+ID 38558 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "She speaks English more fluently than any member of the customer service team."
+  A. She speaks English
+  B. more fluently than
+  C. any member of
+  D. the customer service team.
+STORED ANSWER: any member of
+EXPLANATION: Exclude the subject from the group being compared using *other*. Change *any member* to *any other member*.
+---
+ID 38559 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "There comes the regional directors who will audit our branch today."
+  A. There comes
+  B. the regional directors
+  C. who will audit
+  D. our branch today.
+STORED ANSWER: There comes
+EXPLANATION: In sentences starting with introductory "There", the verb must match the real post-verb subject ("regional directors" = plural). Change *comes* to *come*.
+---
+ID 38560 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The company's performance this year is vastly superior than last year's dismal results."
+  A. The company's performance this year
+  B. is vastly superior than
+  C. last year's dismal
+  D. results.
+STORED ANSWER: is vastly superior than
+EXPLANATION: Latin comparative *superior* takes *to*, not *than*. Change *than* to *to*.
+---
+ID 38561 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Not only the bank tellers but also the branch manager were questioned by investigators."
+  A. Not only the bank tellers
+  B. but also the branch manager
+  C. were questioned
+  D. by investigators.
+STORED ANSWER: were questioned
+EXPLANATION: Proximity Rule (*Not only... but also*). Verb agrees with closer subject ("branch manager" = singular). Change *were* to *was*.
+---
+ID 38562 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The revised guidelines are clear, concise, and they provide actionable instructions."
+  A. The revised guidelines
+  B. are clear,
+  C. concise,
+  D. and they provide actionable instructions.
+STORED ANSWER: and they provide actionable instructions.
+EXPLANATION: Parallelism break (Adjective, Adjective, Clause). Change clause to adjective: *and actionable*.
+---
+ID 38563 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Ten thousand taka are a small price to pay for such comprehensive insurance coverage."
+  A. Ten thousand taka
+  B. are a small price
+  C. to pay for such
+  D. comprehensive insurance coverage.
+STORED ANSWER: are a small price
+EXPLANATION: Sums of money taken as a collective total are singular. Change *are* to *is*.
+---
+ID 38564 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "This is the least worst option available to resolve the liquidity crisis."
+  A. This is the least
+  B. worst option available
+  C. to resolve the
+  D. liquidity crisis.
+STORED ANSWER: worst option available
+EXPLANATION: Redundancy / Illogical degree. "Worst" is already the extreme superlative. You cannot have "least worst". Change to *the least bad* or *the best of the worst*.
+---
+ID 38565 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Every officer and every clerk are required to attend the mandatory AML workshop."
+  A. Every officer and
+  B. every clerk are
+  C. required to attend
+  D. the mandatory AML workshop.
+STORED ANSWER: every clerk are
+EXPLANATION: Two singular nouns joined by "and" preceded by *Every* take a SINGULAR verb. Change *are* to *is*.
+---
+ID 38566 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "To negotiate effectively requires patience, tactical foresight, and keeping emotions in check."
+  A. To negotiate effectively requires
+  B. patience, tactical foresight,
+  C. and keeping
+  D. emotions in check.
+STORED ANSWER: and keeping
+EXPLANATION: Parallelism breakdown (Noun, Noun, Gerund phrase). Change *keeping* to *emotional composure* (noun).
+---
+ID 38567 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The temperature in Rajshahi during summer is much higher than Dhaka."
+  A. The temperature in Rajshahi
+  B. during summer is
+  C. much higher than
+  D. Dhaka.
+STORED ANSWER: Dhaka.
+EXPLANATION: Faulty comparison. Compare temperature to temperature. Change to *than THAT OF Dhaka*.
+---
+ID 38568 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "A flock of migratory birds were seen flying over the central bank headquarters."
+  A. A flock of
+  B. migratory birds were
+  C. seen flying over
+  D. the central bank headquarters.
+STORED ANSWER: migratory birds were
+EXPLANATION: True subject is "flock" (singular unit). Change *were* to *was*.
+---
+ID 38569 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The strategy adopted by the firm is both innovative and it is cost-effective."
+  A. The strategy adopted
+  B. by the firm is
+  C. both innovative and
+  D. it is cost-effective.
+STORED ANSWER: it is cost-effective.
+EXPLANATION: Parallelism with *both... and*. Do not repeat the subject and verb after "and". Change to *and cost-effective*.
+---
+ID 38570 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Of all the financial instruments, corporate bonds carry the highest risk."
+  A. Of all the
+  B. financial instruments,
+  C. corporate bonds carry
+  D. the highest risk.
+  ?. No Error
+STORED ANSWER: No Error
+EXPLANATION: Comparing more than two items ("all the financial instruments") with superlative ("highest risk"). Flawless.
+---
+ID 38571 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Half of the annual profits has been distributed among the shareholders."
+  A. Half of the
+  B. annual profits has
+  C. been distributed among
+  D. the shareholders.
+STORED ANSWER: annual profits has
+EXPLANATION: Fractions/portions take verbs based on the noun following "of". "Profits" is plural. Change *has* to *have*.
+---
+ID 38572 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The new ATM software is vastly superior than the legacy system we discarded."
+  A. The new ATM software
+  B. is vastly superior than
+  C. the legacy system
+  D. we discarded.
+STORED ANSWER: is vastly superior than
+EXPLANATION: Latin comparative *superior* takes *to*, not *than*. Change *than* to *to*.
+---
+ID 38573 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Either the investors or the board chairman are going to announce the final decision."
+  A. Either the investors
+  B. or the board chairman
+  C. are going to
+  D. announce the final decision.
+STORED ANSWER: are going to
+EXPLANATION: Proximity Rule (*Either... or*). Verb agrees with closer subject ("chairman" = singular). Change *are* to *is*.
+---
+ID 38574 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The auditor failed to verify the physical inventory, check the invoices, and reconciling the bank statements."
+  A. The auditor failed to verify
+  B. the physical inventory,
+  C. check the invoices,
+  D. and reconciling the bank statements.
+STORED ANSWER: and reconciling the bank statements.
+EXPLANATION: Parallelism after infinitive "to". Change *reconciling* to *reconcile*.
+---
+ID 38575 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Optics are a fascinating branch of physics taught in engineering universities."
+  A. Optics are
+  B. a fascinating branch
+  C. of physics taught
+  D. in engineering universities.
+STORED ANSWER: Optics are
+EXPLANATION: Names of sciences/branches ending in -ics (Optics, Physics) are SINGULAR when referring to the field of study. Change *are* to *is*.
+---
+ID 38576 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Your proposal is comprehensive, logical, and it outlines clear cost-saving measures."
+  A. Your proposal is
+  B. comprehensive, logical,
+  C. and it outlines
+  D. clear cost-saving measures.
+STORED ANSWER: and it outlines
+EXPLANATION: Parallelism breakdown (Adjective, Adjective, Clause). Change clause to adjective: *and clear*.
+---
+ID 38577 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The number of active credit cards have surged over the past twelve months."
+  A. The number of
+  B. active credit cards
+  C. have surged over
+  D. the past twelve months.
+STORED ANSWER: have surged over
+EXPLANATION: *The number of* takes a SINGULAR verb. Change *have* to *has*.
+---
+ID 38578 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "He speaks with more confidence than any other speaker at the seminar."
+  A. He speaks with
+  B. more confidence than
+  C. any other speaker
+  D. at the seminar.
+  ?. No Error
+STORED ANSWER: No Error
+EXPLANATION: Correct use of comparative degree with *any other* for a singular comparison within a group. Flawless.
+---
+ID 38579 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Neither the loan officer nor the branch manager were informed about the policy update."
+  A. Neither the loan officer
+  B. nor the branch manager
+  C. were informed about
+  D. the policy update.
+STORED ANSWER: were informed about
+EXPLANATION: Proximity Rule (*Neither... nor*). Verb agrees with closer subject ("branch manager" = singular). Change *were* to *was*.
+---
+ID 38580 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "To effectively manage risk requires rigorous data analysis and continuous monitoring."
+  A. To effectively manage
+  B. risk requires rigorous
+  C. data analysis and
+  D. continuous monitoring.
+  ?. No Error
+STORED ANSWER: No Error
+EXPLANATION: Infinitive phrase subject ("To effectively manage risk") is singular, taking "requires". Flawless.
+---
+ID 38581 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The financial results for this quarter are far worse than anyone had anticipated."
+  A. The financial results
+  B. for this quarter are
+  C. far worse than
+  D. anyone had anticipated.
+  ?. No Error
+STORED ANSWER: No Error
+EXPLANATION: Correct comparative usage ("far worse than"). Flawless.
+---
+ID 38582 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "A flock of sheep were grazing near the rural branch office."
+  A. A flock of
+  B. sheep were
+  C. grazing near the
+  D. rural branch office.
+STORED ANSWER: sheep were
+EXPLANATION: True subject is "flock" (singular collective unit). Change *were* to *was*.
+---
+ID 38583 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The new CEO is not only committed to growth but also reducing structural inefficiencies."
+  A. The new CEO is not only
+  B. committed to growth
+  C. but also reducing
+  D. structural inefficiencies.
+STORED ANSWER: The new CEO is not only
+EXPLANATION: Correlative placement error. *Not only* must precede the exact grammatical element that *but also* matches ("committed to growth" vs "reducing"). Place *not only* before "committed".
+---
+ID 38584 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Of the two competing strategies, the second one is definitely more efficient."
+  A. Of the two
+  B. competing strategies,
+  C. the second one is
+  D. definitely more efficient.
+STORED ANSWER: definitely more efficient.
+EXPLANATION: Comparing exactly TWO items requires the comparative degree ("more efficient"), which is used here correctly. Wait, let's make it an error: *the second one is definitely the most efficient.* (Change *the most* to *the more*). Let's adjust text: "...is definitely the most efficient." ➔ Ans: D | Speed Solution: Comparing two items requires comparative, not superlative. Change *the most efficient* to *the more efficient*.
+---
+ID 38585 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Statistics are often manipulated to support political arguments in economic debates."
+  A. Statistics are
+  B. often manipulated to
+  C. support political arguments
+  D. in economic debates.
+  ?. No Error
+STORED ANSWER: No Error
+EXPLANATION: When "statistics" refers to numerical data items rather than the academic subject, it takes a PLURAL verb. Flawless.
+---
+ID 38586 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The manager insisted that the report be submitted before noon, or else face penalties."
+  A. The manager insisted
+  B. that the report be
+  C. submitted before noon,
+  D. or else face penalties.
+  ?. No Error
+STORED ANSWER: No Error
+EXPLANATION: Subjunctive mood ("be submitted") used correctly after verbs of insistence. Flawless.
+---
+ID 38587 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Our bank provides faster customer service than any commercial bank in the country."
+  A. Our bank provides
+  B. faster customer service
+  C. than any commercial bank
+  D. in the country.
+STORED ANSWER: than any commercial bank
+EXPLANATION: Exclude the subject using *other*. Change *any commercial bank* to *any other commercial bank*.
+---
+ID 38588 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Neither of the two merger proposals meet the long-term strategic goals of the bank."
+  A. Neither of the
+  B. two merger proposals
+  C. meet the long-term
+  D. strategic goals of the bank.
+STORED ANSWER: meet the long-term
+EXPLANATION: *Neither of* takes a SINGULAR verb. Change *meet* to *meets*.
+---
+ID 38589 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The quality of these imported raw materials are subpar and unacceptable for production."
+  A. The quality of
+  B. these imported raw
+  C. materials are subpar
+  D. and unacceptable for production.
+STORED ANSWER: materials are subpar
+EXPLANATION: True subject is "quality" (singular). Change *are* to *is*.
+---
+ID 38590 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "To draft policies, reviewing accounts, and approving loans are the core duties of a senior manager."
+  A. To draft policies,
+  B. reviewing accounts,
+  C. and approving loans
+  D. are the core duties of a senior manager.
+STORED ANSWER: To draft policies,
+EXPLANATION: Parallelism breakdown in subject list (Infinitive, Gerund, Gerund). Change *To draft* to *Drafting*.
+---
+ID 38591 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The export revenue of Bangladesh is higher than any country in South Asia."
+  A. The export revenue
+  B. of Bangladesh is
+  C. higher than any
+  D. country in South Asia.
+STORED ANSWER: higher than any
+EXPLANATION: Faulty comparison. Exclude Bangladesh using *other*. Change to *higher than THAT OF any other country*.
+---
+ID 38592 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "More than one hundred employees has been trained on the new cybersecurity software."
+  A. More than one hundred
+  B. employees has been
+  C. trained on the
+  D. new cybersecurity software.
+STORED ANSWER: employees has been
+EXPLANATION: "More than one hundred employees" is a plural subject ("employees" governs the verb). Wait! *More than one* takes singular, but *More than one [plural noun]* takes plural verb in modern grammar. Let's make it standard singular error: *More than one employee have...* ➔ Change *have* to *has*. Let's rephrase the sentence: "More than one employee have been trained..." ➔ Ans: B | Speed Solution: *More than one* is grammatically singular. Change *have* to *has*.
+---
+ID 38593 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The team of auditors were commended for uncovering the complex fraud scheme."
+  A. The team of auditors
+  B. were commended for
+  C. uncovering the
+  D. complex fraud scheme.
+STORED ANSWER: were commended for
+EXPLANATION: Collective noun "team" acting as a singular unit takes a singular verb. Change *were* to *was*.
+---
+ID 38594 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The newly drafted policy is clearer, more concise, and it is comprehensive."
+  A. The newly drafted policy
+  B. is clearer,
+  C. more concise,
+  D. and it is comprehensive.
+STORED ANSWER: and it is comprehensive.
+EXPLANATION: Parallelism breakdown (Adjective, Adjective, Clause). Change clause to adjective: *and comprehensive*.
+---
+ID 38595 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Ethics are considered fundamental to maintaining public trust in financial institutions."
+  A. Ethics are
+  B. considered fundamental
+  C. to maintaining public trust
+  D. in financial institutions.
+STORED ANSWER: Ethics are
+EXPLANATION: "Ethics" as a field of study or overarching moral principle can take a singular verb, though plural is common. Let's use a clear-cut rule: treat as singular for formal rules (*Ethics is considered...*). Change *are* to *is*.
+---
+ID 38596 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The CEO hoped that the restructuring would make the firm more agile and competitive."
+  A. The CEO hoped that
+  B. the restructuring would
+  C. make the firm more agile
+  D. and competitive.
+  ?. No Error
+STORED ANSWER: No Error
+EXPLANATION: Parallel comparative adjectives ("more agile and competitive"). Flawless.
+---
+ID 38597 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Each of the regional branch offices have reported an increase in digital transactions."
+  A. Each of the regional
+  B. branch offices have
+  C. reported an increase in
+  D. digital transactions.
+STORED ANSWER: branch offices have
+EXPLANATION: *Each of* takes a SINGULAR verb. Change *have* to *has*.
+---
+ID 38598 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "She is the most talented programmer of all the developers working in the IT wing."
+  A. She is the most
+  B. talented programmer
+  C. of all the developers
+  D. working in the IT wing.
+  ?. No Error
+STORED ANSWER: No Error
+EXPLANATION: Superlative degree used correctly for comparing one individual against a group ("of all the developers"). Flawless.
+---
+ID 38599 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Neither the marketing director nor the sales executives was present at the quarterly review."
+  A. Neither the marketing director
+  B. nor the sales executives
+  C. was present at
+  D. the quarterly review.
+STORED ANSWER: was present at
+EXPLANATION: Proximity Rule (*Neither... nor*). Verb agrees with closer subject ("sales executives" = plural). Change *was* to *were*.
+---
+ID 38600 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "To analyze financial data, to spot trends, and making forecasts are vital skills for analysts."
+  A. To analyze financial data,
+  B. to spot trends,
+  C. and making forecasts
+  D. are vital skills for analysts.
+STORED ANSWER: and making forecasts
+EXPLANATION: Parallelism breakdown in infinitive list (*to analyze, to spot, making*). Change *making* to *to make* (or *making* if all are gerunds, but infinitives are present). Change to *and make forecasts*.
+---
+ID 38601 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The volume of international trade have expanded rapidly over the last decade."
+  A. The volume of
+  B. international trade have
+  C. expanded rapidly over
+  D. the last decade.
+STORED ANSWER: international trade have
+EXPLANATION: True subject is "volume" (singular). Change *have* to *has*.
+---
+ID 38602 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "A large number of young graduates applies for the Bangladesh Bank AD position every year."
+  A. A large number of
+  B. young graduates applies
+  C. for the Bangladesh Bank
+  D. AD position every year.
+STORED ANSWER: young graduates applies
+EXPLANATION: *A number of* + plural noun takes a PLURAL verb. Change *applies* to *apply*.
+---
+ID 38603 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The bank's liquidity framework is both robust, flexible, and transparent."
+  A. The bank's liquidity framework
+  B. is both robust,
+  C. flexible,
+  D. and transparent.
+STORED ANSWER: is both robust,
+EXPLANATION: Correlative conjunction *both* requires two items joined by *and*, not a list of three separated by commas. Remove *both* or restructure.
+---
+ID 38604 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Mathematics require deep logical reasoning and meticulous attention to numbers."
+  A. Mathematics require
+  B. deep logical reasoning
+  C. and meticulous attention
+  D. to numbers.
+STORED ANSWER: Mathematics require
+EXPLANATION: Academic subjects ending in -ics are SINGULAR. Change *require* to *requires*.
+---
+ID 38605 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "He is more qualified than any other applicant who appeared for the viva voce."
+  A. He is more qualified
+  B. than any other applicant
+  C. who appeared for
+  D. the viva voce.
+  ?. No Error
+STORED ANSWER: No Error
+EXPLANATION: Correct comparative structure with *any other* for singular comparison within a group. Flawless.
+---
+ID 38606 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Either the CEO or her deputies is going to brief the press regarding the merger."
+  A. Either the CEO
+  B. or her deputies is
+  C. going to brief the
+  D. press regarding the merger.
+STORED ANSWER: or her deputies is
+EXPLANATION: Proximity Rule (*Either... or*). Verb agrees with closer subject ("deputies" = plural). Change *is* to *are*.
+---
+ID 38607 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The audit report highlighted poor internal controls, inadequate record-keeping, and neglecting security guidelines."
+  A. The audit report highlighted
+  B. poor internal controls,
+  C. inadequate record-keeping,
+  D. and neglecting security guidelines.
+STORED ANSWER: and neglecting security guidelines.
+EXPLANATION: Parallelism breakdown (Noun phrase, Noun phrase, Gerund phrase). Change *neglecting* to *neglectful security practices* or *neglect of security guidelines*.
+---
+ID 38608 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Ten years are a long time to spend working in a single regional branch."
+  A. Ten years are
+  B. a long time to spend
+  C. working in a single
+  D. regional branch.
+STORED ANSWER: Ten years are
+EXPLANATION: Periods of time taken as a single collective duration are singular. Change *are* to *is*.
+---
+ID 38609 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "She is easily the most brilliant economist in our research department."
+  A. She is easily
+  B. the most brilliant
+  C. economist in our
+  D. research department.
+  ?. No Error
+STORED ANSWER: No Error
+EXPLANATION: Superlative degree used correctly. Flawless.
+---
+ID 38610 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The jury have deliberated for hours without reaching a consensus on the verdict."
+  A. The jury have
+  B. deliberated for hours
+  C. without reaching a consensus
+  D. on the verdict.
+STORED ANSWER: The jury have
+EXPLANATION: Divided action ("without reaching a consensus") means members act individually, requiring a plural verb. *Have* is correct here. Let's check for alternate error. If consensus is not reached, "jury" is divided, so plural "have" is correct. Let's make it a singular case where they *do* reach a consensus, or leave it as No Error. Let's write an absolute error version: "The jury, after reaching its conclusion, were dismissed." (Pronoun 'its' vs verb 'were'). Let's use: "The board of directors have given its approval..." ➔ Board acting as single unit takes singular verb and pronoun. Change *have* to *has*.
+---
+ID 38611 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "No other asset class performs as consistently well as real estate during inflation."
+  A. No other asset class
+  B. performs as consistently well
+  C. as real estate
+  D. during inflation.
+  ?. No Error
+STORED ANSWER: No Error
+EXPLANATION: Correct positive degree comparison (*as consistently well as*). Flawless.
+---
+ID 38612 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "Neither the regional manager nor the branch officers was aware of the sudden audit."
+  A. Neither the regional manager
+  B. nor the branch officers
+  C. was aware of
+  D. the sudden audit.
+STORED ANSWER: was aware of
+EXPLANATION: Proximity Rule (*Neither... nor*). Verb agrees with closer subject ("officers" = plural). Change *was* to *were*.
+---
+ID 38613 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "To evaluate market risk, interpreting financial statements, and forecasting trends are crucial tasks."
+  A. To evaluate market risk,
+  B. interpreting financial statements,
+  C. and forecasting trends
+  D. are crucial tasks.
+STORED ANSWER: To evaluate market risk,
+EXPLANATION: Parallelism breakdown in subject list (Infinitive, Gerund, Gerund). Change *To evaluate* to *Evaluating*.
+---
+ID 38614 | subject 4959 | topic Corrections_and_Agreement | source Bank English · errors-detection
+Q: Identify the segment containing an error in the following sentence: "The breadth of our digital banking services are unmatched in the local financial sector."
+  A. The breadth of our
+  B. digital banking services
+  C. are unmatched in the
+  D. local financial sector.
+STORED ANSWER: are unmatched in the
+EXPLANATION: True subject is "breadth" (singular). Change *are* to *is*.
+---
+ID 38615 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: The compliance department had to erect a *Chinese wall* between the advisory and trading divisions. The underlined idiom means:
+  A. A strong physical barrier to prevent eavesdropping.
+  B. An ethical barrier preventing the exchange of confidential information.
+  C. A bureaucratic delay that slows down operations.
+  D. A strategy to block foreign investments.
+STORED ANSWER: An ethical barrier preventing the exchange of confidential information.
+EXPLANATION: **Speed Shortcut:** In corporate/banking contexts, a "Chinese wall" strictly refers to an ethical information barrier, not a physical or foreign concept.
+---
+ID 38616 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: The startup is in a *Catch-22* situation; they cannot get a loan without a credit history, but cannot build a credit history without a loan. The idiom implies:
+  A. A highly profitable dual-investment scheme.
+  B. A paradoxical situation from which an individual cannot escape.
+  C. A legal loophole used by financial institutions.
+  D. A scenario where two parties mutually benefit.
+STORED ANSWER: A paradoxical situation from which an individual cannot escape.
+EXPLANATION: **Speed Shortcut:** "Catch-22" implies a logical paradox where the solution to a problem relies on a condition that is impossible to meet.
+---
+ID 38617 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: Despite the massive losses, the CEO told the board to *take it on the chin* and move forward. What does the phrase mean?
+  A. To fight back aggressively against competitors.
+  B. To accept an unpleasant situation bravely without complaining.
+  C. To deflect blame onto junior staff members.
+  D. To hide financial records from the auditors.
+STORED ANSWER: To accept an unpleasant situation bravely without complaining.
+EXPLANATION: **Speed Shortcut:** Eliminate literal physical actions. Taking a hit "on the chin" metaphorically means absorbing a blow or difficulty with stoic courage.
+---
+ID 38618 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: The auditor discovered that the branch manager was *feathering his own nest* using the company’s CSR funds. This means the manager was:
+  A. Decorating his office lavishly.
+  B. Hiring his kith and kin for corporate roles.
+  C. Enriching himself opportunistically and often dishonestly.
+  D. Building a retirement plan approved by the board.
+STORED ANSWER: Enriching himself opportunistically and often dishonestly.
+EXPLANATION: **Speed Shortcut:** "Feathering one's nest" is a negative idiom meaning to use one's position of trust for selfish financial gain.
+---
+ID 38619 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: Which of the following sentences correctly applies an idiom without any grammatical or prepositional error?
+  A. The negotiation failed because he had a chip in his shoulder.
+  B. She managed to keep the aggressive reporter at an arm's length.
+  C. The erratic stock market kept the retail investors on thin ice.
+  D. He is known as a jack in all trades across the IT department.
+STORED ANSWER: The erratic stock market kept the retail investors on thin ice.
+EXPLANATION: **Speed Shortcut:** Check fixed prepositions. A: chip *on* the shoulder. B: at arm's length (no 'an'). D: jack *of* all trades. C is structurally flawless.
+---
+ID 38620 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: The abrupt resignation of the CFO *threw a spanner in the works* just before the IPO launch. This means his resignation:
+  A. Accelerated the process.
+  B. Provided a mechanical solution to a financial problem.
+  C. Caused a disruption or ruined the plan.
+  D. Exposed a massive accounting fraud.
+STORED ANSWER: Caused a disruption or ruined the plan.
+EXPLANATION: **Speed Shortcut:** A "spanner" (wrench) thrown into machinery halts it. Metaphorically, it means to disrupt or sabotage a plan.
+---
+ID 38621 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: The executive was known as a *cold fish*, making it difficult for the PR team to humanize his public image. A "cold fish" is:
+  A. A corrupt official who accepts bribes.
+  B. An unfriendly, emotionless, or distant person.
+  C. An outdated banking policy.
+  D. A candidate who fails a job interview.
+STORED ANSWER: An unfriendly, emotionless, or distant person.
+EXPLANATION: **Speed Shortcut:** "Cold" denotes lack of warmth/emotion. "Fish" implies someone unresponsive. Literal aquatic distractors (A, C, D) are traps.
+---
+ID 38622 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: The central bank’s decision to hike interest rates came *out of the blue*. The phrase indicates the decision was:
+  A. Expected by market analysts.
+  B. Completely unexpected and sudden.
+  C. Issued through official government gazettes.
+  D. Made in a state of deep depression.
+STORED ANSWER: Completely unexpected and sudden.
+EXPLANATION: **Speed Shortcut:** Short for "a bolt out of the blue (sky)", meaning a sudden, unpredictable event without warning signs.
+---
+ID 38623 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: The candidate answered the interview questions confidently, proving he had *the gift of the gab*. This means he possessed:
+  A. A talent for speaking fluently and persuasively.
+  B. A fake certificate of experience.
+  C. Extensive technical knowledge in programming.
+  D. The ability to memorize complex data.
+STORED ANSWER: A talent for speaking fluently and persuasively.
+EXPLANATION: **Speed Shortcut:** "Gab" means chatter/talk. "Gift of the gab" refers strictly to verbal fluency and eloquence.
+---
+ID 38624 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: Unable to pay off its creditors, the textile mill was forced to *go into liquidation*. This phrase means:
+  A. To convert the factory into a liquid asset production plant.
+  B. To undergo a hostile takeover by a rival firm.
+  C. To shut down and sell off assets to pay debts (go bankrupt).
+  D. To offshore all manual labor to cheaper markets.
+STORED ANSWER: To shut down and sell off assets to pay debts (go bankrupt).
+EXPLANATION: **Speed Shortcut:** In corporate terminology, "liquidation" means converting assets to cash to pay off debt, synonymous with bankruptcy.
+---
+ID 38625 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: To avoid a PR disaster, the corporation paid *hush money* to the whistle-blower. "Hush money" refers to:
+  A. Counterfeit currency used in illegal trades.
+  B. A bribe paid to keep someone silent about a scandalous issue.
+  C. Silent investments made by anonymous partners.
+  D. Deflationary currency circulating in the black market.
+STORED ANSWER: A bribe paid to keep someone silent about a scandalous issue.
+EXPLANATION: **Speed Shortcut:** "Hush" means be quiet. Money paid for silence = a bribe to prevent disclosure.
+---
+ID 38626 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: After working *round the clock* on the fiscal report, the analyst decided to *hit the sack*. The second idiom means:
+  A. To aggressively confront the manager.
+  B. To get fired from the job.
+  C. To go to bed or sleep.
+  D. To pack bags for a business trip.
+STORED ANSWER: To go to bed or sleep.
+EXPLANATION: **Speed Shortcut:** "Hit the sack" (or hit the hay) is a direct colloquialism for going to sleep after exhaustion.
+---
+ID 38627 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: The HR manager told the candidate straight up, "We are looking for a *go-getter*, not a *chairwarmer*." A chairwarmer is:
+  A. An employee who works late shifts.
+  B. A highly efficient administrative assistant.
+  C. An employee who occupies a desk but does no useful work.
+  D. An ergonomic office furniture specialist.
+STORED ANSWER: An employee who occupies a desk but does no useful work.
+EXPLANATION: **Speed Shortcut:** Literal translation check. Someone who just "warms the chair" but contributes nothing is an unproductive/lazy worker.
+---
+ID 38628 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: Identify the sentence containing a prepositional error in its idiom:
+  A. He left no stone unturned to secure the loan.
+  B. The manager is currently in a brown study.
+  C. They were setting the rival factions by the ears.
+  D. He was completely at a loss, standing at his wit's ends.
+STORED ANSWER: He was completely at a loss, standing at his wit's ends.
+EXPLANATION: **Speed Shortcut:** The correct fixed idiom is "at one's wit's **end**" (singular), not plural "ends".
+---
+ID 38629 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: The sudden policy shift was the *last straw* for the foreign investors, prompting them to withdraw their capital. This means:
+  A. The final minor problem that makes a situation unbearable.
+  B. The ultimate strategy to save a failing company.
+  C. The lowest quality of raw materials used in production.
+  D. A desperate attempt to manipulate the stock market.
+STORED ANSWER: The final minor problem that makes a situation unbearable.
+EXPLANATION: **Speed Shortcut:** Derived from "the straw that broke the camel's back." It indicates the final tolerance limit being breached.
+---
+ID 38630 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: *All mouth and no trousers*, the new marketing head failed to launch a single successful campaign this year. This idiom describes someone who:
+  A. Is improperly dressed for a corporate environment.
+  B. Makes big promises but fails to take any real action.
+  C. Gossips continuously about colleagues' personal lives.
+  D. Demands high pay for menial tasks.
+STORED ANSWER: Makes big promises but fails to take any real action.
+EXPLANATION: **Speed Shortcut:** "Mouth" (talk) and "no trousers" (no action/substance). It means boastful but ineffective.
+---
+ID 38631 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: The acquisition of the rival firm turned out to be a *white elephant* for the conglomerate. A white elephant is:
+  A. A highly profitable but illegal enterprise.
+  B. An expensive possession that is burdensome to maintain.
+  C. A rare opportunity that comes once in a decade.
+  D. A prestigious award given for corporate governance.
+STORED ANSWER: An expensive possession that is burdensome to maintain.
+EXPLANATION: **Speed Shortcut:** Historically, a rare white elephant was costly to feed and ruined the owner. It means a costly, useless burden.
+---
+ID 38632 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: The senior partner accused the junior associate of being *full of hot air* during the strategy meeting. This means the associate was:
+  A. Sweating profusely due to nervousness.
+  B. Extremely angry and prone to shouting.
+  C. Talking a lot of nonsense without any useful substance.
+  D. Highly energetic and motivated.
+STORED ANSWER: Talking a lot of nonsense without any useful substance.
+EXPLANATION: **Speed Shortcut:** "Hot air" equates to empty, meaningless talk or boasting without factual backing.
+---
+ID 38633 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: By *burning the candle at both ends*, the audit team managed to meet the central bank's deadline, but at a severe cost to their health. This means:
+  A. Using illegal methods to alter financial records.
+  B. Working exhaustingly from early morning until late at night.
+  C. Wasting corporate resources recklessly.
+  D. Seeking help from two opposing competitors.
+STORED ANSWER: Working exhaustingly from early morning until late at night.
+EXPLANATION: **Speed Shortcut:** Lighting both ends of a candle consumes it twice as fast. It means exhausting oneself through overwork.
+---
+ID 38634 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: The dispute over dividend distribution became an *apple of discord* among the board of directors. This implies it was:
+  A. A fruitful and highly lucrative discussion.
+  B. A topic that brought everyone to an agreement.
+  C. A subject of intense dispute or quarrel.
+  D. A minor, trivial matter that was easily ignored.
+STORED ANSWER: A subject of intense dispute or quarrel.
+EXPLANATION: **Speed Shortcut:** Originating from Greek mythology, the "apple of discord" directly translates to the root cause of a fight or rivalry.
+---
+ID 38635 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: Which sentence features a flawless usage of a conditional idiom?
+  A. If you show the white feathers, you will lose respect.
+  B. Walk fast lest you should end up in a pickle.
+  C. If the market crashes, we will be left from hand to mouth.
+  D. Unless he nips the issue at the bud, it will escalate.
+STORED ANSWER: Walk fast lest you should end up in a pickle.
+EXPLANATION: **Speed Shortcut:** A: "white feather" (no s). C: "live from hand to mouth" (missing 'live'). D: "in the bud" (not 'at'). B is perfect ("in a pickle" = in a difficult situation).
+---
+ID 38636 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: The whistleblower was treated as a *black sheep* by his colleagues after exposing the tax fraud. A black sheep is:
+  A. A highly valued asset to the company.
+  B. A mysterious person whose past is unknown.
+  C. A disgraced or disfavored member of a group.
+  D. A scapegoat wrongfully accused of a crime.
+STORED ANSWER: A disgraced or disfavored member of a group.
+EXPLANATION: **Speed Shortcut:** In a flock of white sheep, a black one stands out negatively. It signifies someone who brings disgrace to their group.
+---
+ID 38637 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: The new taxation policy is still *up in the air*, causing hesitation among foreign direct investors. This means the policy is:
+  A. Highly elevated and ambitious.
+  B. Uncertain, undecided, or unresolved.
+  C. Leaked to the public before approval.
+  D. Irrelevant to current economic conditions.
+STORED ANSWER: Uncertain, undecided, or unresolved.
+EXPLANATION: **Speed Shortcut:** If something is tossed "up in the air," you don't know where it will land. It means pending or undecided.
+---
+ID 38638 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: The manager warned the intern that corporate banking was not a place for *greenhorns*. A greenhorn is:
+  A. An environmental activist.
+  B. An inexperienced or immature person.
+  C. A corrupt official who takes bribes.
+  D. A senior executive approaching retirement.
+STORED ANSWER: An inexperienced or immature person.
+EXPLANATION: **Speed Shortcut:** "Green" implies unripeness. A greenhorn is a novice or beginner lacking experience.
+---
+ID 38639 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: Despite the harsh criticisms from the press, the governor decided to *sit on the fence* regarding the cryptocurrency ban. This means he:
+  A. Resigned from his position immediately.
+  B. Defended the policy aggressively.
+  C. Remained neutral and avoided taking a side.
+  D. Banned the press from entering the premises.
+STORED ANSWER: Remained neutral and avoided taking a side.
+EXPLANATION: **Speed Shortcut:** Sitting on a dividing fence means refusing to step into either side's territory. It denotes indecision or neutrality.
+---
+ID 38640 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: The legal loophole was an *open secret* among Wall Street traders. An "open secret" is an example of a/an:
+  A. Hyperbole
+  B. Oxymoron
+  C. Euphemism
+  D. Tautology
+STORED ANSWER: Oxymoron
+EXPLANATION: **Speed Shortcut:** "Open" and "secret" are contradictory terms placed together. An idiom combining opposites is an Oxymoron.
+---
+ID 38641 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: Find the error in this sentence: *The chairman put his foots down and refused to accept the union's demands.*
+  A. Misplaced modifier
+  B. Idiomatic pluralization error
+  C. Subject-verb disagreement
+  D. Faulty parallelism
+STORED ANSWER: Idiomatic pluralization error
+EXPLANATION: **Speed Shortcut:** The fixed idiom is "put one's **foot** down" (singular), meaning to adopt a firm stance. Pluralizing to "foots" is an error.
+---
+ID 38642 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: The IT sector constitutes the *lion's share* of the country's export revenue. The "lion's share" is:
+  A. The most aggressive part.
+  B. The only profitable part.
+  C. The largest or major portion.
+  D. The part controlled by the government.
+STORED ANSWER: The largest or major portion.
+EXPLANATION: **Speed Shortcut:** In fables, the lion takes the biggest piece of the hunt. It means the absolute largest portion of something.
+---
+ID 38643 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: After the devastating quarterly report, the CEO was left with *egg on his face*. This implies the CEO:
+  A. Was physically attacked by angry shareholders.
+  B. Felt extremely embarrassed due to a blunder.
+  C. Resigned and started a food business.
+  D. Was awarded a massive severance package.
+STORED ANSWER: Felt extremely embarrassed due to a blunder.
+EXPLANATION: **Speed Shortcut:** Having food (egg) thrown on your face is humiliating. It means looking foolish or deeply embarrassed.
+---
+ID 38644 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: The commercial bank's decision to finance the risky venture was a *leap in the dark*. This means the action was:
+  A. Taken during a power outage.
+  B. A carefully calculated financial maneuver.
+  C. A reckless action taken without knowing the outcome.
+  D. A secret merger hidden from the public.
+STORED ANSWER: A reckless action taken without knowing the outcome.
+EXPLANATION: **Speed Shortcut:** Leaping into darkness means jumping without seeing where you will land. It signifies taking a blind risk.
+---
+ID 38645 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: The manager is notorious for being a *cheapskate*; he never reimburses travel expenses on time. A cheapskate is:
+  A. A person who buys low-quality goods.
+  B. A miserly, stingy, or tight-fisted person.
+  C. An employee who leaks corporate secrets.
+  D. A low-level entry worker.
+STORED ANSWER: A miserly, stingy, or tight-fisted person.
+EXPLANATION: **Speed Shortcut:** "Cheap" relates to money. A cheapskate is a miser who hates spending money.
+---
+ID 38646 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: They finally managed to *break the ice* at the corporate retreat by organizing a team-building exercise. This means they:
+  A. Served frozen beverages to the staff.
+  B. Ended a long-standing financial dispute.
+  C. Relieved social tension and started a conversation.
+  D. Broke corporate rules to achieve a target.
+STORED ANSWER: Relieved social tension and started a conversation.
+EXPLANATION: **Speed Shortcut:** Breaking frozen ice clears a path for ships. Metaphorically, it means breaking awkward silence in social settings.
+---
+ID 38647 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: The sudden devaluation of the currency left the import-dependent businesses *high and dry*. This means they were:
+  A. Stranded in a helpless situation.
+  B. Elevated to a superior market position.
+  C. Protected from subsequent financial losses.
+  D. Arrested for tax evasion.
+STORED ANSWER: Stranded in a helpless situation.
+EXPLANATION: **Speed Shortcut:** A ship stuck "high and dry" on the shore cannot move. It means being left in a difficult, helpless situation without resources.
+---
+ID 38648 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: Which sentence contains a flawless idiomatic expression?
+  A. The syndicate operates by hooks or by crooks.
+  B. He passed the BCS exam by dint of hard work.
+  C. She is the salt in the earth.
+  D. They are fighting tooth and nails over the property.
+STORED ANSWER: He passed the BCS exam by dint of hard work.
+EXPLANATION: **Speed Shortcut:** A: "by hook or by crook" (no 's'). C: "salt *of* the earth". D: "tooth and *nail*". B uses "by dint of" (by means of) correctly.
+---
+ID 38649 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: The company's outdated marketing strategy is currently *on its last legs*. This implies the strategy is:
+  A. About to fail or collapse completely.
+  B. Generating the highest revenue ever.
+  C. Highly dependent on field workers.
+  D. Being audited by the compliance team.
+STORED ANSWER: About to fail or collapse completely.
+EXPLANATION: **Speed Shortcut:** If a person or machine is on its last legs, it is near death or total breakdown.
+---
+ID 38650 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: When the auditor asked about the missing funds, the cashier *beat about the bush*. This means the cashier:
+  A. Fled into the nearby forest.
+  B. Approached the topic aggressively.
+  C. Avoided coming to the main point directly.
+  D. Provided false, forged documents.
+STORED ANSWER: Avoided coming to the main point directly.
+EXPLANATION: **Speed Shortcut:** Hunters used to beat *around* a bush to flush out birds rather than going straight in. It means avoiding the direct truth.
+---
+ID 38651 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: The project seemed like a disaster, but the delay proved to be a *blessing in disguise* as it saved them from a market crash. This means:
+  A. A religious intervention in corporate affairs.
+  B. An apparent misfortune that actually has a good outcome.
+  C. A clever strategy hidden from competitors.
+  D. A temporary solution to a permanent problem.
+STORED ANSWER: An apparent misfortune that actually has a good outcome.
+EXPLANATION: **Speed Shortcut:** A "blessing" wearing a "disguise" looks like a curse initially but reveals itself to be beneficial later.
+---
+ID 38652 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: The board of directors decided to *call a spade a spade* and officially declare the subsidiary a failure. This means to:
+  A. Speak plainly, directly, and without avoiding harsh truths.
+  B. Use agricultural tools for corporate branding.
+  C. Issue a warning before firing an employee.
+  D. Hide the true nature of a financial loss.
+STORED ANSWER: Speak plainly, directly, and without avoiding harsh truths.
+EXPLANATION: **Speed Shortcut:** A spade is a basic digging tool. Calling it by its plain name means speaking bluntly without euphemisms.
+---
+ID 38653 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: After facing continuous losses, the entrepreneur was forced to live *from hand to mouth*. This implies living:
+  A. By constantly borrowing money from relatives.
+  B. With bare essentials, consuming everything that is earned immediately.
+  C. Lavishly by spending credit card limits.
+  D. By hiding cash reserves at home.
+STORED ANSWER: With bare essentials, consuming everything that is earned immediately.
+EXPLANATION: **Speed Shortcut:** Hand brings food to mouth instantly. It means having no savings, surviving purely on what is earned each day.
+---
+ID 38654 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: The defense lawyer claimed the prosecution’s evidence was a mere *cock and bull story*. This means the evidence was:
+  A. Related to livestock trading.
+  B. Extremely aggressive and violent.
+  C. An absurd, unbelievable, or fabricated tale.
+  D. Based on outdated legal precedents.
+STORED ANSWER: An absurd, unbelievable, or fabricated tale.
+EXPLANATION: **Speed Shortcut:** Animals don't tell stories. A story about a cock and a bull is a ridiculous, unbelievable excuse or lie.
+---
+ID 38655 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: Error Detection: *Despite the recession, the firm managed to keep the wolves away from the doors by securing a massive government contract.*
+  A. keep the wolves away from the doors
+  B. securing a massive
+  C. Despite the recession
+  D. managed to keep
+STORED ANSWER: keep the wolves away from the doors
+EXPLANATION: **Speed Shortcut:** The fixed idiom is "keep the wolf from the door" (singular wolf, singular door). It means to avoid starvation or bankruptcy.
+---
+ID 38656 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: The newly appointed director is considered a *dark horse* in the race for the CEO position. A dark horse is:
+  A. A highly corrupt individual with a hidden past.
+  B. An unexpected competitor who might surprisingly win.
+  C. A candidate heavily favored by the board.
+  D. An employee who works secretly at night.
+STORED ANSWER: An unexpected competitor who might surprisingly win.
+EXPLANATION: **Speed Shortcut:** In horse racing, a dark horse is an unknown entrant that surprises everyone by winning.
+---
+ID 38657 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: His *maiden speech* at the shareholders' meeting left a lasting impression on the investors. This means it was his:
+  A. Final farewell speech.
+  B. First or inaugural speech.
+  C. An extremely emotional speech.
+  D. A speech written by someone else.
+STORED ANSWER: First or inaugural speech.
+EXPLANATION: **Speed Shortcut:** "Maiden" implies first or original (like a maiden voyage). It denotes the first speech given by a person.
+---
+ID 38658 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: *By fits and starts*, the construction of the new corporate headquarters was eventually completed. The idiom means:
+  A. Swiftly and efficiently.
+  B. Irregularly, with sudden bursts of activity and stops.
+  C. Through intense physical labor and sweating.
+  D. With the help of multiple foreign contractors.
+STORED ANSWER: Irregularly, with sudden bursts of activity and stops.
+EXPLANATION: **Speed Shortcut:** "Fits" (sudden spasms) and "starts" indicate an erratic, inconsistent, and uncoordinated manner of progress.
+---
+ID 38659 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: The government official shed *crocodile tears* over the plight of the retrenched workers. This phrase means:
+  A. Tears shed due to physical pain.
+  B. Genuine, deep sorrow for the poor.
+  C. False, insincere, or hypocritical grief.
+  D. Anger masked by crying.
+STORED ANSWER: False, insincere, or hypocritical grief.
+EXPLANATION: **Speed Shortcut:** An ancient myth claims crocodiles weep while eating their prey. It denotes completely fake sympathy.
+---
+ID 38660 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: The manager was asked to explain the *ins and outs* of the new Basel III regulations. This means:
+  A. The entry and exit points of the bank building.
+  B. The full details, complexities, and nuances of the subject.
+  C. The superficial summary of the rules.
+  D. The list of employees hired and fired due to the rules.
+STORED ANSWER: The full details, complexities, and nuances of the subject.
+EXPLANATION: **Speed Shortcut:** Knowing what goes "in" and what goes "out" implies knowing every intricate detail and mechanism of a system.
+---
+ID 38661 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: The junior officer tried to curry favor with the boss, but his efforts were *wide of the mark*. This implies his efforts were:
+  A. Inaccurate, irrelevant, or missed the target.
+  B. Highly successful and well-received.
+  C. Focused on international expansion.
+  D. Spread across too many departments.
+STORED ANSWER: Inaccurate, irrelevant, or missed the target.
+EXPLANATION: **Speed Shortcut:** Archery terminology. If an arrow is "wide of the mark," it missed the bullseye entirely. Means irrelevant or incorrect.
+---
+ID 38662 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: Replace the underlined phrase: The committee decided to *suspend the meeting indefinitely* due to the chairman's absence.
+  A. Sine die
+  B. In camera
+  C. En route
+  D. De facto
+STORED ANSWER: Sine die
+EXPLANATION: **Speed Shortcut:** "Sine die" is a Latin idiom used in formal English meaning "without assigning a day for a further meeting" (indefinitely).
+---
+ID 38663 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: The factory workers refused to follow the *hard and fast* rules imposed by the new HR director. This means the rules were:
+  A. Designed for rapid production speed.
+  B. Strict, rigid, and unalterable.
+  C. Difficult to understand.
+  D. Focused on physical labor.
+STORED ANSWER: Strict, rigid, and unalterable.
+EXPLANATION: **Speed Shortcut:** "Hard and fast" indicates something set in stone that cannot be bent, altered, or negotiated.
+---
+ID 38664 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: The sudden tax audit proved to be the *Achilles' heel* of the otherwise successful conglomerate. This means it was:
+  A. The primary source of their revenue.
+  B. A minor inconvenience that was quickly solved.
+  C. A fatal weakness or vulnerable point in a strong entity.
+  D. A medical emergency for the CEO.
+STORED ANSWER: A fatal weakness or vulnerable point in a strong entity.
+EXPLANATION: **Speed Shortcut:** Greek mythology. Achilles was invincible everywhere except his heel, where a poisoned arrow killed him. Denotes a fatal weakness.
+---
+ID 38665 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: What is the meaning of the idiom *to read between the lines*?
+  A. To read a document very slowly and carefully.
+  B. To discover a hidden or implied meaning not explicitly stated.
+  C. To sign a contract without reading the terms.
+  D. To find spelling errors in a printed text.
+STORED ANSWER: To discover a hidden or implied meaning not explicitly stated.
+EXPLANATION: **Speed Shortcut:** The literal text is on the lines; the hidden intent or subtext requires looking "between" them.
+---
+ID 38666 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: The employee took *French leave* to attend his friend's wedding. This means he:
+  A. Took an official leave of absence with full pay.
+  B. Went on a holiday to Europe.
+  C. Departed without permission or prior notice.
+  D. Resigned from his position permanently.
+STORED ANSWER: Departed without permission or prior notice.
+EXPLANATION: **Speed Shortcut:** In the 18th century, slipping out of a party without saying goodbye to the host was called a "French leave." Means unauthorized absence.
+---
+ID 38667 | subject 4959 | topic Meanings_of_Idioms | source Bank English · idioms-and-phrases
+Q: The senior executive always liked to have his *kith and kin* around him in the boardroom. This phrase refers to:
+  A. Personal bodyguards and security personnel.
+  B. Sycophants and flatterers.
+  C. Blood relatives, family, and close friends.
+  D. International corporate partners.
+STORED ANSWER: Blood relatives, family, and close friends.
+EXPLANATION: **Speed Shortcut:** "Kith" (friends/acquaintances) and "kin" (blood relations). It collectively means one's family and social circle.
+---

@@ -1,0 +1,2700 @@
+ID 57191 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sva-right-forms
+Q: None of the applicants _____ qualified for the post.
+  A. have
+  B. has
+  C. is
+  D. was
+STORED ANSWER: have
+EXPLANATION: When none refers to no members of a plural group, a plural verb is acceptable and natural. In this sentence, have qualified is correct.
+---
+ID 57192 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sva-right-forms
+Q: Every one of these machines _____ regularly maintained.
+  A. are
+  B. is
+  C. have
+  D. were
+STORED ANSWER: is
+EXPLANATION: Every one is singular and takes a singular verb.
+---
+ID 57193 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sva-right-forms
+Q: The principal, not the teachers, _____ responsible for the final decision.
+  A. are
+  B. have
+  C. is
+  D. were
+STORED ANSWER: is
+EXPLANATION: The actual subject is principal. The interrupting phrase not the teachers does not change the subject's number.
+---
+ID 57194 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sva-right-forms
+Q: Either of these books _____ suitable for beginners.
+  A. are
+  B. have
+  C. were
+  D. is
+STORED ANSWER: is
+EXPLANATION: Either is singular in this construction and takes is.
+---
+ID 57195 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sva-right-forms
+Q: The poet's works, rather than his personal life, _____ the focus of the study.
+  A. are
+  B. is
+  C. has
+  D. was
+STORED ANSWER: are
+EXPLANATION: The subject works is plural. The phrase rather than his personal life does not determine the verb.
+---
+ID 57196 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sva-right-forms
+Q: Fifty per cent of the population _____ below the poverty line.
+  A. live
+  B. lives
+  C. have lived
+  D. are living
+STORED ANSWER: lives
+EXPLANATION: Population is treated as a singular collective noun here. Percentage expressions agree with the noun following of.
+---
+ID 57197 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sva-right-forms
+Q: Fifty per cent of the workers _____ on temporary contracts.
+  A. works
+  B. is working
+  C. work
+  D. has worked
+STORED ANSWER: work
+EXPLANATION: The noun workers is plural, so the plural verb work is required.
+---
+ID 57198 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sva-right-forms
+Q: The United Arab Emirates _____ a federation of seven emirates.
+  A. are
+  B. have
+  C. were
+  D. is
+STORED ANSWER: is
+EXPLANATION: The United Arab Emirates is treated as one country and takes a singular verb.
+---
+ID 57199 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sva-right-forms
+Q: The Philippines _____ an archipelago in Southeast Asia.
+  A. is
+  B. are
+  C. have
+  D. were
+STORED ANSWER: is
+EXPLANATION: The name of the country is treated as singular when referring to the nation as one entity.
+---
+ID 57200 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sva-right-forms
+Q: The proceeds from the sale _____ donated to charity.
+  A. was
+  B. were
+  C. has been
+  D. is
+STORED ANSWER: were
+EXPLANATION: Proceeds, meaning money obtained from a transaction, is plural in standard usage and takes were.
+---
+ID 57201 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sva-right-forms
+Q: The outskirts of the city _____ rapidly expanding.
+  A. is
+  B. has
+  C. are
+  D. was
+STORED ANSWER: are
+EXPLANATION: Outskirts is a plural-form noun and normally takes a plural verb.
+---
+ID 57202 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sva-right-forms
+Q: The contents of the box _____ missing.
+  A. is
+  B. has
+  C. was
+  D. are
+STORED ANSWER: are
+EXPLANATION: Contents is plural in this sense and takes are.
+---
+ID 57203 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sva-right-forms
+Q: Neither of the two brothers, who _____ abroad, wants to sell the house.
+  A. live
+  B. lives
+  C. has lived
+  D. is living
+STORED ANSWER: live
+EXPLANATION: The relative pronoun who refers to the plural noun brothers, so live is correct. The main clause has the singular subject neither and takes wants.
+---
+ID 57204 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sva-right-forms
+Q: The manager is one of the officers who _____ been promoted this year.
+  A. has
+  B. have
+  C. is
+  D. was
+STORED ANSWER: have
+EXPLANATION: The relative clause refers to officers, so the plural auxiliary have is required.
+---
+ID 57205 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sva-right-forms
+Q: The manager is the only one of the officers who _____ been promoted this year.
+  A. have
+  B. are
+  C. has
+  D. were
+STORED ANSWER: has
+EXPLANATION: The only one singles out the manager. Therefore, the relative clause takes the singular auxiliary has.
+---
+ID 57206 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sva-right-forms
+Q: Not one of the participants _____ the correct answer.
+  A. know
+  B. have known
+  C. are knowing
+  D. knows
+STORED ANSWER: knows
+EXPLANATION: Not one is singular in standard examination grammar and takes a singular verb.
+---
+ID 57207 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sva-right-forms
+Q: Every one of the proposals, including the revised version, _____ merit.
+  A. has
+  B. have
+  C. are having
+  D. were having
+STORED ANSWER: has
+EXPLANATION: The subject every one is singular. The parenthetical phrase does not affect agreement.
+---
+ID 57208 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sva-right-forms
+Q: The majority of the committee _____ in favour of the motion.
+  A. is
+  B. are
+  C. has
+  D. was
+STORED ANSWER: are
+EXPLANATION: When the members of a collective body are emphasized individually, a plural verb is possible, especially in British English. If the majority is treated as one unified group, is may also be appropriate.
+---
+ID 57209 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sva-right-forms
+Q: The majority of the work _____ already been completed.
+  A. have
+  B. are
+  C. has
+  D. were
+STORED ANSWER: has
+EXPLANATION: The noun work is uncountable and singular. Therefore, has been completed is correct.
+---
+ID 57210 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sva-right-forms
+Q: The criteria for selection _____ clearly stated in the circular.
+  A. is
+  B. has been
+  C. was
+  D. are
+STORED ANSWER: are
+EXPLANATION: Criteria is the plural of criterion. It therefore takes a plural verb.
+---
+ID 57211 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sva-right-forms
+Q: The criterion for selection _____ clearly stated in the circular.
+  A. is
+  B. are
+  C. have
+  D. were
+STORED ANSWER: is
+EXPLANATION: Criterion is singular, whereas criteria is plural.
+---
+ID 57212 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sva-right-forms
+Q: The phenomenon _____ difficult to explain.
+  A. are
+  B. is
+  C. have
+  D. were
+STORED ANSWER: is
+EXPLANATION: Phenomenon is singular. Its plural form is phenomena.
+---
+ID 57213 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sva-right-forms
+Q: These phenomena _____ further investigation.
+  A. requires
+  B. has required
+  C. require
+  D. is requiring
+STORED ANSWER: require
+EXPLANATION: Phenomena is plural and takes the base-form plural verb require.
+---
+ID 57214 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sva-right-forms
+Q: The data _____ consistent with the hypothesis.
+  A. is
+  B. has
+  C. was
+  D. are
+STORED ANSWER: are
+EXPLANATION: In traditional formal scientific and examination usage, data is treated as the plural of datum. In general modern usage, singular data is also common.
+---
+ID 57215 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sva-right-forms
+Q: This species of bird _____ endangered.
+  A. is
+  B. are
+  C. have
+  D. were
+STORED ANSWER: is
+EXPLANATION: Species has the same form in singular and plural. Here, this species is singular.
+---
+ID 57216 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sva-right-forms
+Q: Several species of birds _____ found in this forest.
+  A. is
+  B. are
+  C. has
+  D. was
+STORED ANSWER: are
+EXPLANATION: The phrase several species refers to multiple kinds and takes a plural verb.
+---
+ID 57217 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sva-right-forms
+Q: The wages paid to the workers _____ insufficient.
+  A. is
+  B. has been
+  C. are
+  D. was
+STORED ANSWER: are
+EXPLANATION: Wages referring to payments or earnings is generally plural in this construction.
+---
+ID 57218 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sva-right-forms
+Q: The latest means of communication _____ available to the villagers.
+  A. are
+  B. have
+  C. were
+  D. is
+STORED ANSWER: is
+EXPLANATION: Means can be singular or plural. The phrase the latest means refers to one method here and takes a singular verb.
+---
+ID 57219 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sva-right-forms
+Q: Several means of communication _____ available in the area.
+  A. are
+  B. is
+  C. has
+  D. was
+STORED ANSWER: are
+EXPLANATION: Several means refers to multiple methods and takes a plural verb.
+---
+ID 57220 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sva-right-forms
+Q: What the employees need _____ better working conditions.
+  A. are
+  B. is
+  C. have been
+  D. were
+STORED ANSWER: is
+EXPLANATION: A what-clause functioning as the subject is often treated as singular when it denotes one general requirement or idea. The complement better working conditions does not control the verb.
+---
+ID 57221 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sva-right-forms
+Q: The only remaining issue _____ the shortage of funds.
+  A. are
+  B. have been
+  C. is
+  D. were
+STORED ANSWER: is
+EXPLANATION: The subject issue is singular. The noun phrase the shortage of funds is its complement, not the subject.
+---
+ID 57222 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sva-right-forms
+Q: Which sentence is grammatically correct?
+  A. Each of the employees have a personal account.
+  B. Neither the officers nor the manager are available.
+  C. The quality of the goods have deteriorated.
+  D. Every one of the applicants has received a confirmation email.
+STORED ANSWER: Every one of the applicants has received a confirmation email.
+EXPLANATION: Every one is singular and requires has. The other sentences contain agreement errors: each requires has, manager is the nearer singular subject in B, and quality requires has in C.
+---
+ID 57223 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: He usually _____ to the office by bus.
+  A. go
+  B. goes
+  C. going
+  D. have gone
+STORED ANSWER: goes
+EXPLANATION: The simple present describes a habitual action. With the third-person singular subject he, the verb takes -s.
+---
+ID 57224 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: Listen! Someone _____ at the door.
+  A. knocks
+  B. knocked
+  C. is knocking
+  D. has knocked
+STORED ANSWER: is knocking
+EXPLANATION: The present continuous describes an action happening at the moment of speaking. Listen! signals an ongoing event.
+---
+ID 57225 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: She _____ in Dhaka since 2020.
+  A. lives
+  B. lived
+  C. is living
+  D. has lived
+STORED ANSWER: has lived
+EXPLANATION: The present perfect is used with since to describe a state or situation that began in the past and continues into the present.
+---
+ID 57226 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: By the time we reached the station, the train _____.
+  A. had left
+  B. has left
+  C. leaves
+  D. will leave
+STORED ANSWER: had left
+EXPLANATION: The past perfect indicates that the train's departure occurred before another past event, our arrival.
+---
+ID 57227 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: If he _____ harder, he would have passed the examination.
+  A. studied
+  B. had studied
+  C. studies
+  D. would study
+STORED ANSWER: had studied
+EXPLANATION: The third conditional uses if + past perfect and would have + past participle to describe an unreal past condition.
+---
+ID 57228 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: I _____ him yesterday at the bank.
+  A. have met
+  B. had met
+  C. met
+  D. meet
+STORED ANSWER: met
+EXPLANATION: A completed action at a definite past time normally takes the simple past. Yesterday is incompatible with the usual present-perfect construction.
+---
+ID 57229 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: She _____ her assignment before the teacher entered the classroom.
+  A. completes
+  B. has completed
+  C. completed
+  D. had completed
+STORED ANSWER: had completed
+EXPLANATION: The past perfect marks an action completed before another past event.
+---
+ID 57230 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: By next December, he _____ here for ten years.
+  A. will have worked
+  B. has worked
+  C. had worked
+  D. works
+STORED ANSWER: will have worked
+EXPLANATION: The future perfect describes an action or state that will have continued for a specified period by a future point.
+---
+ID 57231 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: The earth _____ around the sun.
+  A. revolved
+  B. revolves
+  C. is revolving
+  D. has revolved
+STORED ANSWER: revolves
+EXPLANATION: The simple present expresses established scientific facts and universal truths.
+---
+ID 57232 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: I _____ for two hours when the electricity went out.
+  A. study
+  B. have studied
+  C. had been studying
+  D. will study
+STORED ANSWER: had been studying
+EXPLANATION: The past perfect continuous emphasizes the duration of an activity continuing up to a past event.
+---
+ID 57233 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: She said that she _____ tired.
+  A. is
+  B. will be
+  C. has been
+  D. was
+STORED ANSWER: was
+EXPLANATION: In traditional sequence-of-tenses rules, a present-tense verb often changes to the past in reported speech when the reporting verb is past.
+---
+ID 57234 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: The teacher said that the earth _____ around the sun.
+  A. revolves
+  B. revolved
+  C. had revolved
+  D. will revolve
+STORED ANSWER: revolves
+EXPLANATION: A universal truth normally remains in the simple present even in reported speech.
+---
+ID 57235 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: He told me that he _____ the work the previous day.
+  A. completes
+  B. had completed
+  C. has completed
+  D. will complete
+STORED ANSWER: had completed
+EXPLANATION: The past perfect indicates that the work was completed before the past reporting event.
+---
+ID 57236 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: When I arrived, they _____ dinner.
+  A. have
+  B. had had
+  C. were having
+  D. will have
+STORED ANSWER: were having
+EXPLANATION: The past continuous describes an activity in progress when another past event occurred.
+---
+ID 57237 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: No sooner had the meeting begun than the power _____ off.
+  A. goes
+  B. has gone
+  C. had gone
+  D. went
+STORED ANSWER: went
+EXPLANATION: The standard construction is no sooner…than. With no sooner had + subject + past participle, the following clause normally takes the simple past.
+---
+ID 57238 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: Hardly had he reached home when it _____ to rain.
+  A. began
+  B. begins
+  C. has begun
+  D. had begun
+STORED ANSWER: began
+EXPLANATION: The construction hardly had…when pairs the past perfect in the first clause with the simple past in the second.
+---
+ID 57239 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: I will call you as soon as I _____ home.
+  A. will reach
+  B. reach
+  C. reached
+  D. would reach
+STORED ANSWER: reach
+EXPLANATION: In a future-time clause introduced by as soon as, the simple present is normally used instead of will.
+---
+ID 57240 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: Wait here until the manager _____.
+  A. will arrive
+  B. arrived
+  C. arrives
+  D. would arrive
+STORED ANSWER: arrives
+EXPLANATION: Future-time clauses introduced by until generally take the simple present.
+---
+ID 57241 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: It is high time we _____ the matter seriously.
+  A. consider
+  B. will consider
+  C. have considered
+  D. considered
+STORED ANSWER: considered
+EXPLANATION: It is high time is traditionally followed by a past-tense form to express that an action is overdue. The meaning refers to the present or near future.
+---
+ID 57242 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: I wish I _____ more time to prepare for the examination.
+  A. had
+  B. have
+  C. will have
+  D. am having
+STORED ANSWER: had
+EXPLANATION: Wish + past simple expresses a present situation that is unreal or contrary to fact.
+---
+ID 57243 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source Bank English · sva-right-forms
+Q: He enjoys _____ novels in his spare time.
+  A. to read
+  B. reading
+  C. read
+  D. to reading
+STORED ANSWER: reading
+EXPLANATION: The verb enjoy is followed by a gerund, not an infinitive. Correct: enjoys reading.
+---
+ID 57244 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source Bank English · sva-right-forms
+Q: The officer decided _____ the report immediately.
+  A. submitting
+  B. submit
+  C. to submit
+  D. submitted
+STORED ANSWER: to submit
+EXPLANATION: Decide is followed by a to-infinitive when introducing the action chosen.
+---
+ID 57245 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source Bank English · sva-right-forms
+Q: She avoided _____ about the confidential matter.
+  A. to talk
+  B. talk
+  C. talked
+  D. talking
+STORED ANSWER: talking
+EXPLANATION: Avoid is followed by a gerund. Therefore, avoided talking is correct.
+---
+ID 57246 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source Bank English · sva-right-forms
+Q: The manager made the clerk _____ the document again.
+  A. rewrite
+  B. to rewrite
+  C. rewriting
+  D. rewritten
+STORED ANSWER: rewrite
+EXPLANATION: In the active voice, make + object is followed by the bare infinitive. In the passive, however, we say the clerk was made to rewrite the document.
+---
+ID 57247 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source Bank English · sva-right-forms
+Q: We look forward to _____ you soon.
+  A. meet
+  B. meeting
+  C. have met
+  D. be meeting
+STORED ANSWER: meeting
+EXPLANATION: In look forward to, to is a preposition, so it is followed by a noun or gerund.
+---
+ID 57248 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source Bank English · sva-right-forms
+Q: He is accustomed to _____ early.
+  A. get up
+  B. have got up
+  C. getting up
+  D. got up
+STORED ANSWER: getting up
+EXPLANATION: Be accustomed to uses to as a preposition and therefore takes a gerund.
+---
+ID 57249 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source Bank English · sva-right-forms
+Q: The teacher let the students _____ early.
+  A. to leave
+  B. leaving
+  C. left
+  D. leave
+STORED ANSWER: leave
+EXPLANATION: Let + object takes the bare infinitive: let the students leave.
+---
+ID 57250 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source Bank English · sva-right-forms
+Q: She stopped _____ when the phone rang.
+  A. writing
+  B. to writing
+  C. write
+  D. written
+STORED ANSWER: writing
+EXPLANATION: Stop + gerund means to cease an activity. Here, she ceased writing because the phone rang.
+---
+ID 57251 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source Bank English · sva-right-forms
+Q: He stopped _____ some medicine on his way home.
+  A. buying
+  B. to buy
+  C. bought
+  D. buy
+STORED ANSWER: to buy
+EXPLANATION: Stop + to-infinitive means to pause one activity in order to do another. He stopped in order to buy medicine.
+---
+ID 57252 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source Bank English · sva-right-forms
+Q: I remember _____ him at the conference last year.
+  A. to meet
+  B. meet
+  C. meeting
+  D. met
+STORED ANSWER: meeting
+EXPLANATION: Remember + gerund refers to recalling a past action. Remember to meet would mean not to forget a future obligation.
+---
+ID 57253 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source Bank English · sva-right-forms
+Q: Remember _____ the application before the deadline.
+  A. submitting
+  B. submitted
+  C. submit
+  D. to submit
+STORED ANSWER: to submit
+EXPLANATION: Remember + to-infinitive means to remember to perform an action that is still required.
+---
+ID 57254 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source Bank English · sva-right-forms
+Q: The house needs _____ before the rainy season.
+  A. repairing
+  B. repair
+  C. repaired
+  D. to repairing
+STORED ANSWER: repairing
+EXPLANATION: Need + gerund can have a passive meaning: the house needs repairing means the house needs to be repaired.
+---
+ID 57255 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source Bank English · sva-right-forms
+Q: He is too weak _____ the heavy box.
+  A. lifting
+  B. to lift
+  C. lift
+  D. lifted
+STORED ANSWER: to lift
+EXPLANATION: The construction too + adjective + to-infinitive expresses that something prevents an action.
+---
+ID 57256 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source Bank English · sva-right-forms
+Q: The question is difficult _____.
+  A. answering
+  B. answer
+  C. to answer
+  D. answered
+STORED ANSWER: to answer
+EXPLANATION: Adjectives such as difficult, easy, and hard can be followed by a to-infinitive.
+---
+ID 57257 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source Bank English · sva-right-forms
+Q: _____ the instructions carefully, he completed the task.
+  A. Read
+  B. Having readed
+  C. Have read
+  D. Having read
+STORED ANSWER: Having read
+EXPLANATION: The perfect participle having + past participle shows that one action was completed before another. The past participle of read is spelled read.
+---
+ID 57258 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source Bank English · sva-right-forms
+Q: The man _____ at the gate is our new accountant.
+  A. standing
+  B. stood
+  C. stands
+  D. to stand
+STORED ANSWER: standing
+EXPLANATION: The present participle standing modifies man and identifies which man is meant.
+---
+ID 57259 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source Bank English · sva-right-forms
+Q: _____ by the sudden noise, the child began to cry.
+  A. Frightening
+  B. Frightened
+  C. Having frightening
+  D. Frighten
+STORED ANSWER: Frightened
+EXPLANATION: The past participle expresses the child's state of being frightened. A participle must logically describe the subject.
+---
+ID 57260 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source Bank English · sva-right-forms
+Q: The report _____ yesterday contains several errors.
+  A. submitting
+  B. submit
+  C. submitted
+  D. to submit
+STORED ANSWER: submitted
+EXPLANATION: The past participle submitted modifies report and carries a passive meaning: the report that was submitted.
+---
+ID 57261 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source Bank English · sva-right-forms
+Q: I would rather _____ at home than go out in the rain.
+  A. staying
+  B. to stay
+  C. stayed
+  D. stay
+STORED ANSWER: stay
+EXPLANATION: Would rather + subject is followed by the bare infinitive when the subject remains the same.
+---
+ID 57262 | subject 4959 | topic Verb_Transitive_Intransitive_Non-finite_Gerund_Participle | source Bank English · sva-right-forms
+Q: She had better _____ a doctor immediately.
+  A. consult
+  B. to consult
+  C. consulting
+  D. consulted
+STORED ANSWER: consult
+EXPLANATION: Had better is followed by the bare infinitive, even though had appears to be a past-tense form.
+---
+ID 57263 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: You _____ obey the rules of the institution.
+  A. ought
+  B. must
+  C. may to
+  D. can to
+STORED ANSWER: must
+EXPLANATION: Must expresses obligation and is followed by the base form of the verb.
+---
+ID 57264 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: He _____ have missed the train; he left home very late.
+  A. should
+  B. ought
+  C. may
+  D. must to
+STORED ANSWER: may
+EXPLANATION: May have + past participle expresses a possibility about the past. Must have missed would express a stronger deduction.
+---
+ID 57265 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: You _____ have informed me earlier; now it is too late.
+  A. should
+  B. can
+  C. may
+  D. will
+STORED ANSWER: should
+EXPLANATION: Should have + past participle expresses an action that was advisable but was not performed.
+---
+ID 57266 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: If I _____ rich, I would help the poor.
+  A. am
+  B. were
+  C. had been
+  D. will be
+STORED ANSWER: were
+EXPLANATION: The second conditional uses a past-tense form in the if-clause and would + base verb in the result clause. Were is standard in formal hypothetical expressions.
+---
+ID 57267 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: If he had followed the advice, he _____ the loss.
+  A. avoids
+  B. would avoid
+  C. would have avoided
+  D. will avoid
+STORED ANSWER: would have avoided
+EXPLANATION: The third conditional describes an unreal past condition and its imagined result.
+---
+ID 57268 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: Unless you _____ hard, you will not succeed.
+  A. will work
+  B. worked
+  C. would work
+  D. work
+STORED ANSWER: work
+EXPLANATION: Unless means if…not. In future conditional sentences, its clause normally takes the simple present.
+---
+ID 57269 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: If water _____ 100°C at standard atmospheric pressure, it boils.
+  A. reaches
+  B. reached
+  C. will reach
+  D. would reach
+STORED ANSWER: reaches
+EXPLANATION: A zero conditional expresses a general truth, using the simple present in both clauses.
+---
+ID 57270 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: I suggest that he _____ the application without delay.
+  A. submits
+  B. submit
+  C. submitted
+  D. will submit
+STORED ANSWER: submit
+EXPLANATION: In formal English, verbs such as suggest, recommend, and insist can be followed by a mandative subjunctive with the base form.
+---
+ID 57271 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: It is essential that every candidate _____ present on time.
+  A. is
+  B. was
+  C. be
+  D. has been
+STORED ANSWER: be
+EXPLANATION: After expressions of necessity such as it is essential that, formal English uses the subjunctive base form be.
+---
+ID 57272 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: The doctor recommended that she _____ more rest.
+  A. takes
+  B. took
+  C. has taken
+  D. take
+STORED ANSWER: take
+EXPLANATION: The mandative subjunctive uses the base form after recommend that. Thus, she take is correct in this formal construction.
+---
+ID 57273 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: He behaves as if he _____ everything.
+  A. knew
+  B. knows
+  C. has known
+  D. will know
+STORED ANSWER: knew
+EXPLANATION: As if + past simple can express an unreal or hypothetical situation in the present.
+---
+ID 57274 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: She talks as though she _____ the owner of the company.
+  A. is
+  B. were
+  C. has been
+  D. will be
+STORED ANSWER: were
+EXPLANATION: As though + were is a formal hypothetical construction expressing a situation contrary to fact.
+---
+ID 57275 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: If he _____ earlier, he could catch the first bus.
+  A. arrived
+  B. will arrive
+  C. arrives
+  D. had arrived
+STORED ANSWER: arrives
+EXPLANATION: This is a real or open condition: the simple present in the if-clause can pair with a modal such as could in the main clause.
+---
+ID 57276 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: Had I known about the meeting, I _____ attended it.
+  A. will have
+  B. would
+  C. can have
+  D. would have
+STORED ANSWER: would have
+EXPLANATION: Inverted third conditionals omit if: Had I known means If I had known. The result clause takes would have + past participle.
+---
+ID 57277 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: Were I in your position, I _____ the offer.
+  A. would accept
+  B. will accept
+  C. accepted
+  D. have accepted
+STORED ANSWER: would accept
+EXPLANATION: Were I… is an inversion of If I were…, used in hypothetical situations. The result clause normally takes would + base verb.
+---
+ID 57278 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: The teacher asked the students _____ quiet.
+  A. keep
+  B. to keep
+  C. keeping
+  D. kept
+STORED ANSWER: to keep
+EXPLANATION: Ask + object + to-infinitive is the standard pattern: asked the students to keep quiet.
+---
+ID 57279 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: I would like _____ a complaint about the service.
+  A. making
+  B. make
+  C. to make
+  D. made
+STORED ANSWER: to make
+EXPLANATION: Would like is followed by a to-infinitive.
+---
+ID 57280 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: The officer prevented him from _____ the restricted area.
+  A. enter
+  B. to enter
+  C. entered
+  D. entering
+STORED ANSWER: entering
+EXPLANATION: Prevent + object + from is followed by a gerund.
+---
+ID 57281 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: She is capable of _____ the problem independently.
+  A. solving
+  B. solve
+  C. to solve
+  D. solved
+STORED ANSWER: solving
+EXPLANATION: A preposition such as of is followed by a noun or gerund, not a bare infinitive.
+---
+ID 57282 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: He denied _____ the confidential document.
+  A. to take
+  B. taking
+  C. take
+  D. taken
+STORED ANSWER: taking
+EXPLANATION: Deny is followed by a gerund when rejecting an allegation of having done something.
+---
+ID 57283 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: The suspect admitted _____ the money.
+  A. to steal
+  B. steal
+  C. stealing
+  D. stolen
+STORED ANSWER: stealing
+EXPLANATION: Admit is followed by a gerund when acknowledging an action.
+---
+ID 57284 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: They postponed _____ the final decision.
+  A. to make
+  B. make
+  C. made
+  D. making
+STORED ANSWER: making
+EXPLANATION: Postpone takes a gerund. The correct expression is postponed making the decision.
+---
+ID 57285 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: The officer insisted on _____ the original documents.
+  A. seeing
+  B. see
+  C. to see
+  D. saw
+STORED ANSWER: seeing
+EXPLANATION: The preposition on in insist on must be followed by a noun or gerund.
+---
+ID 57286 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: He failed _____ the required documents in time.
+  A. submitting
+  B. to submit
+  C. submit
+  D. submitted
+STORED ANSWER: to submit
+EXPLANATION: Fail meaning not to succeed in doing something is followed by a to-infinitive.
+---
+ID 57287 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: She appears _____ the instructions.
+  A. understand
+  B. understanding
+  C. to understand
+  D. understood
+STORED ANSWER: to understand
+EXPLANATION: Verbs such as appear, seem, and tend are commonly followed by a to-infinitive.
+---
+ID 57288 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: I cannot help _____ when I hear that joke.
+  A. to laugh
+  B. laughed
+  C. laugh
+  D. laughing
+STORED ANSWER: laughing
+EXPLANATION: Cannot help + gerund means that one cannot avoid doing something.
+---
+ID 57289 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: It is no use _____ over spilt milk.
+  A. crying
+  B. to cry
+  C. cry
+  D. cried
+STORED ANSWER: crying
+EXPLANATION: The expression it is no use is followed by a gerund.
+---
+ID 57290 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: He would sooner _____ than apologise.
+  A. resigning
+  B. resign
+  C. to resign
+  D. resigned
+STORED ANSWER: resign
+EXPLANATION: Would sooner + bare infinitive expresses a preference. The same pattern applies to would rather.
+---
+ID 57291 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: She persuaded him _____ the job offer.
+  A. accepting
+  B. accept
+  C. to accept
+  D. accepted
+STORED ANSWER: to accept
+EXPLANATION: Persuade + object + to-infinitive is the correct verb pattern.
+---
+ID 57292 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: The manager allowed the employees _____ early.
+  A. leaving
+  B. leave
+  C. left
+  D. to leave
+STORED ANSWER: to leave
+EXPLANATION: Allow + object takes a to-infinitive: allowed the employees to leave.
+---
+ID 57293 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: Choose the correct sentence.
+  A. He has gone to the bank.
+  B. He has went to the bank.
+  C. He have gone to the bank.
+  D. He has go to the bank.
+STORED ANSWER: He has gone to the bank.
+EXPLANATION: The present perfect requires has/have + past participle. The past participle of go is gone, not went.
+---
+ID 57294 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: Choose the correct sentence.
+  A. She did not went there.
+  B. She did not go there.
+  C. She did not gone there.
+  D. She does not went there.
+STORED ANSWER: She did not go there.
+EXPLANATION: After did not, use the base form of the verb. The past tense is already expressed by did.
+---
+ID 57295 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: Choose the correct sentence.
+  A. He is knowing the answer.
+  B. He has knowing the answer.
+  C. He knows the answer.
+  D. He know the answer.
+STORED ANSWER: He knows the answer.
+EXPLANATION: Know is normally a stative verb and is not ordinarily used in the continuous form when referring to possession of knowledge.
+---
+ID 57296 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: Choose the correct sentence.
+  A. I am living here since 2021.
+  B. I live here since 2021.
+  C. I lived here since 2021.
+  D. I have been living here since 2021.
+STORED ANSWER: I have been living here since 2021.
+EXPLANATION: The present perfect continuous is suitable for an activity that began in the past and continues into the present. Since identifies the starting point.
+---
+ID 57297 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: Choose the correct sentence.
+  A. The train had already left when we arrived.
+  B. The train has already left when we arrived.
+  C. The train already leaves when we arrived.
+  D. The train had already leave when we arrived.
+STORED ANSWER: The train had already left when we arrived.
+EXPLANATION: The past perfect marks the earlier past event. Its structure is had + past participle.
+---
+ID 57298 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: Choose the correct sentence.
+  A. If I will see him, I will tell him.
+  B. If I see him, I will tell him.
+  C. If I saw him, I will tell him.
+  D. If I had seen him, I will tell him.
+STORED ANSWER: If I see him, I will tell him.
+EXPLANATION: The first conditional normally uses the simple present in the if-clause and will + base verb in the main clause.
+---
+ID 57299 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: Choose the correct sentence.
+  A. He suggested me to apply.
+  B. He suggested me applying.
+  C. He suggested that I apply.
+  D. He suggested that I applied tomorrow.
+STORED ANSWER: He suggested that I apply.
+EXPLANATION: Suggest can be followed by a that-clause with the base-form subjunctive. It is not normally followed by object + to-infinitive in this meaning.
+---
+ID 57300 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: Choose the correct sentence.
+  A. I look forward to meet you.
+  B. I look forward to have met you.
+  C. I look forward to met you.
+  D. I look forward to meeting you.
+STORED ANSWER: I look forward to meeting you.
+EXPLANATION: In this expression, to is a preposition, so it takes the gerund meeting.
+---
+ID 57301 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: Choose the correct sentence.
+  A. He used to play football when he was young.
+  B. He use to played football when he was young.
+  C. He used playing football when he was young.
+  D. He was use to play football when he was young.
+STORED ANSWER: He used to play football when he was young.
+EXPLANATION: Used to + base verb describes a past habit or state that no longer holds. Do not confuse it with be used to + gerund.
+---
+ID 57302 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: Choose the correct sentence.
+  A. She is used to wake up early.
+  B. She is used to waking up early.
+  C. She used to waking up early.
+  D. She is use to waking up early.
+STORED ANSWER: She is used to waking up early.
+EXPLANATION: Be used to means be accustomed to. Since to is a preposition here, it is followed by the gerund waking.
+---
+ID 57303 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: The meeting was _____ because the chairman was ill.
+  A. put off
+  B. put out
+  C. put up
+  D. put away
+STORED ANSWER: put off
+EXPLANATION: Put off means postpone. The meeting was rescheduled for a later time.
+---
+ID 57304 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: The police are trying to _____ the cause of the accident.
+  A. find over
+  B. find out
+  C. find away
+  D. find through
+STORED ANSWER: find out
+EXPLANATION: Find out means discover or obtain information about something.
+---
+ID 57305 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: You must _____ your promise.
+  A. carry out of
+  B. carry over
+  C. carry out
+  D. carry away
+STORED ANSWER: carry out
+EXPLANATION: Carry out means perform or fulfil a task, instruction, or plan. It can also mean execute a promise or order.
+---
+ID 57306 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: The new policy will _____ next month.
+  A. come over
+  B. come across
+  C. come out
+  D. come into effect
+STORED ANSWER: come into effect
+EXPLANATION: Come into effect means become operational or legally effective.
+---
+ID 57307 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: The company had to _____ several employees because of financial difficulties.
+  A. lay off
+  B. lay out
+  C. lay down
+  D. lay in
+STORED ANSWER: lay off
+EXPLANATION: Lay off means dismiss workers, usually because of economic or business conditions.
+---
+ID 57308 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: We must _____ the problem before it becomes worse.
+  A. deal up
+  B. deal with
+  C. deal over
+  D. deal away
+STORED ANSWER: deal with
+EXPLANATION: Deal with means handle, manage, or address a problem.
+---
+ID 57309 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: The manager asked me to _____ the figures carefully.
+  A. look after
+  B. look into
+  C. look over
+  D. look down
+STORED ANSWER: look over
+EXPLANATION: Look over means examine or review something. Look into usually means investigate.
+---
+ID 57310 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: The bank will _____ the application after verifying the documents.
+  A. turn up
+  B. turn over
+  C. turn into
+  D. turn down
+STORED ANSWER: turn down
+EXPLANATION: Turn down means reject or refuse an offer, request, or application.
+---
+ID 57311 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: The project was _____ owing to a lack of funds.
+  A. called off
+  B. called on
+  C. called up
+  D. called for
+STORED ANSWER: called off
+EXPLANATION: Call off means cancel an event, activity, or planned undertaking.
+---
+ID 57312 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: The officer asked the applicant to _____ the form in capital letters.
+  A. fill over
+  B. fill in
+  C. fill away
+  D. fill off
+STORED ANSWER: fill in
+EXPLANATION: Fill in means complete a form by supplying the required information. Fill out is also correct in many varieties of English.
+---
+ID 57313 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: The book, along with its appendices, _____ published last year.
+  A. were
+  B. have been
+  C. was
+  D. are
+STORED ANSWER: was
+EXPLANATION: The head subject is book, which is singular. Along with its appendices does not make the subject plural.
+---
+ID 57314 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: Each of the reports _____ carefully before publication.
+  A. were checked
+  B. have checked
+  C. are checking
+  D. was checked
+STORED ANSWER: was checked
+EXPLANATION: Each is singular, so the passive verb must be was checked.
+---
+ID 57315 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: The candidates, having _____ their answers, left the examination hall.
+  A. completed
+  B. complete
+  C. completing
+  D. completes
+STORED ANSWER: completed
+EXPLANATION: The perfect participle construction is having + past participle. The past participle of complete is completed.
+---
+ID 57316 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: Had she _____ the instructions, she would not have made the mistake.
+  A. follows
+  B. followed
+  C. follow
+  D. following
+STORED ANSWER: followed
+EXPLANATION: In an inverted third conditional, Had she means If she had. It must be followed by the past participle.
+---
+ID 57317 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: The sooner you start, the sooner you _____ the task.
+  A. finished
+  B. have finished
+  C. will finish
+  D. finishing
+STORED ANSWER: will finish
+EXPLANATION: In a future-oriented the sooner…the sooner construction, the comparative clause can use the simple present, while the result clause uses will.
+---
+ID 57318 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: I would rather you _____ the matter confidential.
+  A. keep
+  B. will keep
+  C. have kept
+  D. kept
+STORED ANSWER: kept
+EXPLANATION: Would rather + subject is followed by a past-tense form to express a present or future preference. The meaning is not necessarily past.
+---
+ID 57319 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: It is time the authorities _____ effective measures.
+  A. took
+  B. take
+  C. will take
+  D. have taken
+STORED ANSWER: took
+EXPLANATION: It is time + subject is traditionally followed by the past simple when the speaker means that an action should happen now.
+---
+ID 57320 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: The teacher, along with the students, _____ going to the museum tomorrow.
+  A. are
+  B. is
+  C. have
+  D. were
+STORED ANSWER: is
+EXPLANATION: The singular subject teacher controls the verb. The phrase along with the students is supplementary.
+---
+ID 57321 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: By the time the new branch opens, the bank _____ all the necessary staff.
+  A. recruits
+  B. recruited
+  C. will have recruited
+  D. has recruited
+STORED ANSWER: will have recruited
+EXPLANATION: The future perfect describes an action that will be completed before a specified future event.
+---
+ID 57322 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sva-right-forms
+Q: Choose the grammatically correct sentence.
+  A. Neither the manager nor the officers was present.
+  B. Each of the applicants have submitted their forms.
+  C. If he would have studied, he would have passed.
+  D. No sooner had the bell rung than the students rushed out.
+STORED ANSWER: No sooner had the bell rung than the students rushed out.
+EXPLANATION: No sooner is followed by inversion using had + subject + past participle, and the next clause begins with than. In standard exam grammar, A requires were, B requires has, and C should use if he had studied.
+---
+ID 57323 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Abate.”
+  A. Intensify
+  B. Diminish
+  C. Accelerate
+  D. Accumulate
+STORED ANSWER: Diminish
+EXPLANATION: Abate means to become less intense or severe. Diminish means to reduce in size, strength, or importance.
+---
+ID 57324 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Abhor.”
+  A. Admire
+  B. Tolerate
+  C. Detest
+  D. Appreciate
+STORED ANSWER: Detest
+EXPLANATION: Abhor means to hate or loathe intensely. Detest expresses strong dislike or hatred.
+---
+ID 57325 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Abundant.”
+  A. Plentiful
+  B. Scarce
+  C. Insufficient
+  D. Limited
+STORED ANSWER: Plentiful
+EXPLANATION: Abundant means available in large quantities. Plentiful is a close synonym, particularly when describing resources or supplies.
+---
+ID 57326 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Acquiesce.”
+  A. Protest
+  B. Refuse
+  C. Challenge
+  D. Consent
+STORED ANSWER: Consent
+EXPLANATION: Acquiesce means to accept or comply with something reluctantly or without protest. Consent means to agree or give permission.
+---
+ID 57327 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Acrimony.”
+  A. Affection
+  B. Bitterness
+  C. Harmony
+  D. Courtesy
+STORED ANSWER: Bitterness
+EXPLANATION: Acrimony refers to bitterness or hostility in speech, behaviour, or relationships. It commonly describes heated disputes.
+---
+ID 57328 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Adversity.”
+  A. Prosperity
+  B. Advantage
+  C. Hardship
+  D. Comfort
+STORED ANSWER: Hardship
+EXPLANATION: Adversity means a difficult or unfavourable situation. Hardship refers to suffering or severe difficulty.
+---
+ID 57329 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Alleviate.”
+  A. Relieve
+  B. Aggravate
+  C. Intensify
+  D. Prolong
+STORED ANSWER: Relieve
+EXPLANATION: Alleviate means to make pain, distress, or a problem less severe. For example, effective policies may alleviate poverty.
+---
+ID 57330 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Ambiguous.”
+  A. Precise
+  B. Obvious
+  C. Definite
+  D. Equivocal
+STORED ANSWER: Equivocal
+EXPLANATION: Ambiguous means open to more than one interpretation. Equivocal describes something unclear or deliberately open to multiple meanings.
+---
+ID 57331 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Amiable.”
+  A. Hostile
+  B. Cordial
+  C. Arrogant
+  D. Irritable
+STORED ANSWER: Cordial
+EXPLANATION: Amiable means friendly and pleasant. Cordial conveys warmth, friendliness, and goodwill.
+---
+ID 57332 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Anomaly.”
+  A. Regularity
+  B. Similarity
+  C. Irregularity
+  D. Uniformity
+STORED ANSWER: Irregularity
+EXPLANATION: An anomaly is something that deviates from what is normal or expected. An irregularity is a departure from the usual pattern.
+---
+ID 57333 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Apathy.”
+  A. Indifference
+  B. Enthusiasm
+  C. Compassion
+  D. Anxiety
+STORED ANSWER: Indifference
+EXPLANATION: Apathy means a lack of interest, enthusiasm, or concern. Indifference similarly indicates little or no emotional engagement.
+---
+ID 57334 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Arduous.”
+  A. Effortless
+  B. Pleasant
+  C. Convenient
+  D. Laborious
+STORED ANSWER: Laborious
+EXPLANATION: Arduous means requiring great effort or endurance. Laborious describes work that demands considerable time and effort.
+---
+ID 57335 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Astute.”
+  A. Naive
+  B. Shrewd
+  C. Careless
+  D. Gullible
+STORED ANSWER: Shrewd
+EXPLANATION: Astute means perceptive and capable of making sound judgments. Shrewd describes someone who understands situations quickly and judges them intelligently.
+---
+ID 57336 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Austere.”
+  A. Luxurious
+  B. Decorative
+  C. Stern
+  D. Extravagant
+STORED ANSWER: Stern
+EXPLANATION: Austere can mean severe, strict, or lacking luxury. Stern is appropriate when the word refers to a strict manner or attitude.
+---
+ID 57337 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Benevolent.”
+  A. Charitable
+  B. Malevolent
+  C. Selfish
+  D. Vindictive
+STORED ANSWER: Charitable
+EXPLANATION: Benevolent means kind, generous, and concerned about others' welfare. Charitable emphasises generosity and willingness to help those in need.
+---
+ID 57338 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Bolster.”
+  A. Weaken
+  B. Undermine
+  C. Oppose
+  D. Strengthen
+STORED ANSWER: Strengthen
+EXPLANATION: Bolster means to support or strengthen something. For example, investment can bolster economic growth.
+---
+ID 57339 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Candid.”
+  A. Evasive
+  B. Frank
+  C. Deceptive
+  D. Reserved
+STORED ANSWER: Frank
+EXPLANATION: Candid means honest, direct, and open. Frank describes speech that expresses one's views without concealment.
+---
+ID 57340 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Capricious.”
+  A. Consistent
+  B. Predictable
+  C. Fickle
+  D. Dependable
+STORED ANSWER: Fickle
+EXPLANATION: Capricious means changing suddenly and unpredictably. Fickle describes someone whose opinions or preferences change frequently.
+---
+ID 57341 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Censure.”
+  A. Condemn
+  B. Commend
+  C. Endorse
+  D. Applaud
+STORED ANSWER: Condemn
+EXPLANATION: Censure means to express strong disapproval of someone or something. It is often used in formal or institutional contexts.
+---
+ID 57342 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Coerce.”
+  A. Persuade
+  B. Encourage
+  C. Entreat
+  D. Compel
+STORED ANSWER: Compel
+EXPLANATION: Coerce means to force someone to act through threats, pressure, or intimidation. Compel means to force or oblige someone to do something.
+---
+ID 57343 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Concise.”
+  A. Lengthy
+  B. Succinct
+  C. Repetitive
+  D. Elaborate
+STORED ANSWER: Succinct
+EXPLANATION: Concise means expressing an idea clearly in few words. Succinct similarly emphasises brevity without unnecessary detail.
+---
+ID 57344 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Concur.”
+  A. Disagree
+  B. Object
+  C. Agree
+  D. Contradict
+STORED ANSWER: Agree
+EXPLANATION: Concur means to agree with an opinion, decision, or conclusion. In formal writing, one may concur with another person's assessment.
+---
+ID 57345 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Conspicuous.”
+  A. Noticeable
+  B. Hidden
+  C. Obscure
+  D. Unremarkable
+STORED ANSWER: Noticeable
+EXPLANATION: Conspicuous means easily seen or noticed. A conspicuous error is one that attracts immediate attention.
+---
+ID 57346 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Cordial.”
+  A. Antagonistic
+  B. Indifferent
+  C. Resentful
+  D. Warm
+STORED ANSWER: Warm
+EXPLANATION: Cordial means friendly, sincere, and pleasant. It often describes greetings, relations, or conversations.
+---
+ID 57347 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Credible.”
+  A. Implausible
+  B. Believable
+  C. Dubious
+  D. Absurd
+STORED ANSWER: Believable
+EXPLANATION: Credible means capable of being believed or trusted. A credible explanation is one that appears reasonable and convincing.
+---
+ID 57348 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Cursory.”
+  A. Thorough
+  B. Exhaustive
+  C. Superficial
+  D. Meticulous
+STORED ANSWER: Superficial
+EXPLANATION: Cursory means quick and not thorough. A cursory examination may overlook important details.
+---
+ID 57349 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Debilitate.”
+  A. Weaken
+  B. Reinforce
+  C. Fortify
+  D. Revitalise
+STORED ANSWER: Weaken
+EXPLANATION: Debilitate means to make someone or something weak. A prolonged illness may debilitate a person.
+---
+ID 57350 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Deference.”
+  A. Defiance
+  B. Contempt
+  C. Disregard
+  D. Respect
+STORED ANSWER: Respect
+EXPLANATION: Deference means respectful submission to another person's judgment, authority, or wishes. It often implies acknowledging someone's seniority or status.
+---
+ID 57351 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Delineate.”
+  A. Conceal
+  B. Describe
+  C. Distort
+  D. Omit
+STORED ANSWER: Describe
+EXPLANATION: Delineate means to describe, outline, or portray something precisely. Reports often delineate responsibilities or procedures.
+---
+ID 57352 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Diligent.”
+  A. Negligent
+  B. Indolent
+  C. Industrious
+  D. Careless
+STORED ANSWER: Industrious
+EXPLANATION: Diligent means careful and persistent in one's work. Industrious emphasises being hardworking and productive.
+---
+ID 57353 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Disparage.”
+  A. Belittle
+  B. Applaud
+  C. Celebrate
+  D. Exalt
+STORED ANSWER: Belittle
+EXPLANATION: Disparage means to speak about someone or something in a way that shows disrespect. Belittle means to make someone or something seem less important.
+---
+ID 57354 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Disseminate.”
+  A. Suppress
+  B. Withhold
+  C. Conceal
+  D. Circulate
+STORED ANSWER: Circulate
+EXPLANATION: Disseminate means to spread information, knowledge, or ideas widely. Governments disseminate public information through official channels.
+---
+ID 57355 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Eclectic.”
+  A. Narrow
+  B. Diverse
+  C. Uniform
+  D. Restricted
+STORED ANSWER: Diverse
+EXPLANATION: Eclectic describes a style or approach drawing ideas from a wide range of sources. Diverse captures the variety involved, although it is not identical in every context.
+---
+ID 57356 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Eloquent.”
+  A. Inarticulate
+  B. Hesitant
+  C. Articulate
+  D. Taciturn
+STORED ANSWER: Articulate
+EXPLANATION: Eloquent means fluent, persuasive, and effective in expressing ideas. An eloquent speaker communicates thoughts with clarity and force.
+---
+ID 57357 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Ephemeral.”
+  A. Fleeting
+  B. Enduring
+  C. Permanent
+  D. Eternal
+STORED ANSWER: Fleeting
+EXPLANATION: Ephemeral refers to something that lasts for a very short time. Fleeting is a close synonym, especially for experiences, feelings, or opportunities.
+---
+ID 57358 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Equanimity.”
+  A. Agitation
+  B. Panic
+  C. Irritation
+  D. Composure
+STORED ANSWER: Composure
+EXPLANATION: Equanimity means mental calmness and emotional stability, particularly under pressure. A composed person remains calm in difficult circumstances.
+---
+ID 57359 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Eradicate.”
+  A. Cultivate
+  B. Eliminate
+  C. Preserve
+  D. Generate
+STORED ANSWER: Eliminate
+EXPLANATION: Eradicate means to destroy or remove something completely. Public health programmes may aim to eradicate a disease.
+---
+ID 57360 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Exacerbate.”
+  A. Mitigate
+  B. Relieve
+  C. Aggravate
+  D. Alleviate
+STORED ANSWER: Aggravate
+EXPLANATION: Exacerbate means to make a problem or negative situation worse. Poor planning can exacerbate an existing crisis.
+---
+ID 57361 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Exonerate.”
+  A. Acquit
+  B. Convict
+  C. Accuse
+  D. Incriminate
+STORED ANSWER: Acquit
+EXPLANATION: Exonerate means to clear someone of blame or responsibility. Acquit means to find a defendant not guilty in a legal proceeding; their meanings overlap when discussing legal blame.
+---
+ID 57362 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Fastidious.”
+  A. Sloppy
+  B. Indifferent
+  C. Careless
+  D. Meticulous
+STORED ANSWER: Meticulous
+EXPLANATION: Fastidious means very attentive to detail and demanding about standards. Meticulous describes work done with extreme care and precision.
+---
+ID 57363 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Frugal.”
+  A. Extravagant
+  B. Thrifty
+  C. Wasteful
+  D. Lavish
+STORED ANSWER: Thrifty
+EXPLANATION: Frugal means economical in the use of money or resources. A thrifty person avoids unnecessary expenditure.
+---
+ID 57364 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Gregarious.”
+  A. Solitary
+  B. Reserved
+  C. Sociable
+  D. Reclusive
+STORED ANSWER: Sociable
+EXPLANATION: Gregarious describes someone who enjoys the company of others. Sociable is a close synonym in describing personality.
+---
+ID 57365 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Impeccable.”
+  A. Flawless
+  B. Defective
+  C. Faulty
+  D. Imperfect
+STORED ANSWER: Flawless
+EXPLANATION: Impeccable means free from faults or mistakes. Impeccable conduct or service meets an exceptionally high standard.
+---
+ID 57366 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Impetuous.”
+  A. Cautious
+  B. Deliberate
+  C. Prudent
+  D. Impulsive
+STORED ANSWER: Impulsive
+EXPLANATION: Impetuous means acting suddenly without sufficient thought. Impulsive similarly describes actions undertaken without careful consideration.
+---
+ID 57367 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Ineffable.”
+  A. Ordinary
+  B. Indescribable
+  C. Expressible
+  D. Mundane
+STORED ANSWER: Indescribable
+EXPLANATION: Ineffable describes something too great, extraordinary, or intense to be adequately expressed in words. Indescribable is its closest common synonym.
+---
+ID 57368 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Inexorable.”
+  A. Flexible
+  B. Lenient
+  C. Relentless
+  D. Merciful
+STORED ANSWER: Relentless
+EXPLANATION: Inexorable means impossible to stop, prevent, or persuade to change. It often describes forces, demands, or processes that cannot be resisted.
+---
+ID 57369 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Laconic.”
+  A. Terse
+  B. Verbose
+  C. Lengthy
+  D. Rambling
+STORED ANSWER: Terse
+EXPLANATION: Laconic means using very few words. Terse also means brief, though it can suggest abruptness or a lack of warmth.
+---
+ID 57370 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Lucid.”
+  A. Confusing
+  B. Obscure
+  C. Vague
+  D. Clear
+STORED ANSWER: Clear
+EXPLANATION: Lucid means clear and easy to understand. A lucid explanation presents complex information in an understandable way.
+---
+ID 57371 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Magnanimous.”
+  A. Petty
+  B. Generous
+  C. Vindictive
+  D. Resentful
+STORED ANSWER: Generous
+EXPLANATION: Magnanimous means generous and forgiving, especially toward a rival or someone who has wronged you. It suggests nobility of character rather than generosity alone.
+---
+ID 57372 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Mitigate.”
+  A. Intensify
+  B. Aggravate
+  C. Alleviate
+  D. Exacerbate
+STORED ANSWER: Alleviate
+EXPLANATION: Mitigate means to make something less severe, harmful, or painful. For example, safeguards can mitigate financial risks.
+---
+ID 57373 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Obdurate.”
+  A. Yielding
+  B. Compassionate
+  C. Flexible
+  D. Stubborn
+STORED ANSWER: Stubborn
+EXPLANATION: Obdurate means refusing to change one's opinion or course of action despite persuasion. It often implies unreasonable resistance.
+---
+ID 57374 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Obfuscate.”
+  A. Clarify
+  B. Confuse
+  C. Simplify
+  D. Illuminate
+STORED ANSWER: Confuse
+EXPLANATION: Obfuscate means to make something unclear or difficult to understand. It is often used when someone deliberately obscures facts.
+---
+ID 57375 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Obsolete.”
+  A. Modern
+  B. Current
+  C. Outdated
+  D. Innovative
+STORED ANSWER: Outdated
+EXPLANATION: Obsolete means no longer used or useful, usually because something newer has replaced it. An obsolete system may no longer meet current requirements.
+---
+ID 57376 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Ominous.”
+  A. Menacing
+  B. Reassuring
+  C. Promising
+  D. Cheerful
+STORED ANSWER: Menacing
+EXPLANATION: Ominous suggests that something bad or threatening is likely to happen. Menacing emphasises the sense of danger or threat.
+---
+ID 57377 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Ostensible.”
+  A. Genuine
+  B. Hidden
+  C. Undisputed
+  D. Apparent
+STORED ANSWER: Apparent
+EXPLANATION: Ostensible means stated or appearing to be true, although it may not reflect the actual situation. For example, the ostensible reason for a decision may differ from the real motive.
+---
+ID 57378 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Perfunctory.”
+  A. Thorough
+  B. Superficial
+  C. Enthusiastic
+  D. Meticulous
+STORED ANSWER: Superficial
+EXPLANATION: Perfunctory describes an action performed routinely with little care or interest. A perfunctory inspection may fail to identify serious defects.
+---
+ID 57379 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Perilous.”
+  A. Secure
+  B. Harmless
+  C. Hazardous
+  D. Comfortable
+STORED ANSWER: Hazardous
+EXPLANATION: Perilous means full of danger or risk. Hazardous is commonly used for dangerous conditions, substances, or activities.
+---
+ID 57380 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Pernicious.”
+  A. Harmful
+  B. Beneficial
+  C. Harmless
+  D. Constructive
+STORED ANSWER: Harmful
+EXPLANATION: Pernicious means causing serious harm, often gradually or subtly. Corruption can have pernicious effects on public institutions.
+---
+ID 57381 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Placate.”
+  A. Provoke
+  B. Irritate
+  C. Antagonise
+  D. Appease
+STORED ANSWER: Appease
+EXPLANATION: Placate means to calm an angry or dissatisfied person. Appease means to satisfy or pacify someone, often by making concessions.
+---
+ID 57382 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Pragmatic.”
+  A. Idealistic
+  B. Practical
+  C. Impractical
+  D. Theoretical
+STORED ANSWER: Practical
+EXPLANATION: Pragmatic means dealing with problems in a realistic and practical way. A pragmatic policy prioritises workable solutions over abstract ideals.
+---
+ID 57383 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Precarious.”
+  A. Stable
+  B. Secure
+  C. Uncertain
+  D. Dependable
+STORED ANSWER: Uncertain
+EXPLANATION: Precarious means unstable, insecure, or dependent on uncertain conditions. A precarious financial position may deteriorate quickly.
+---
+ID 57384 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Preclude.”
+  A. Prevent
+  B. Permit
+  C. Encourage
+  D. Facilitate
+STORED ANSWER: Prevent
+EXPLANATION: Preclude means to prevent something from happening or make it impossible. Proper planning can preclude avoidable errors.
+---
+ID 57385 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Proclivity.”
+  A. Aversion
+  B. Objection
+  C. Resistance
+  D. Inclination
+STORED ANSWER: Inclination
+EXPLANATION: Proclivity means a natural tendency or preference. A proclivity for reading indicates a habitual inclination towards reading.
+---
+ID 57386 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Prolific.”
+  A. Unproductive
+  B. Productive
+  C. Sterile
+  D. Inactive
+STORED ANSWER: Productive
+EXPLANATION: Prolific means producing many works, results, or offspring. A prolific writer publishes a large number of works.
+---
+ID 57387 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Prudent.”
+  A. Reckless
+  B. Impulsive
+  C. Cautious
+  D. Rash
+STORED ANSWER: Cautious
+EXPLANATION: Prudent means showing good judgment and careful consideration of risks. A prudent investor evaluates potential losses before investing.
+---
+ID 57388 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Quell.”
+  A. Suppress
+  B. Incite
+  C. Aggravate
+  D. Intensify
+STORED ANSWER: Suppress
+EXPLANATION: Quell means to put an end to a disturbance, rebellion, or strong emotion. Authorities may attempt to quell unrest.
+---
+ID 57389 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Reticent.”
+  A. Talkative
+  B. Outspoken
+  C. Loquacious
+  D. Reserved
+STORED ANSWER: Reserved
+EXPLANATION: Reticent means reluctant to speak freely about one's thoughts or feelings. It describes a reserved or restrained manner of communication.
+---
+ID 57390 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Resilient.”
+  A. Fragile
+  B. Adaptable
+  C. Vulnerable
+  D. Brittle
+STORED ANSWER: Adaptable
+EXPLANATION: Resilient means able to recover quickly from difficulty or withstand adversity. Adaptable overlaps with this meaning when the emphasis is on adjusting successfully to changing conditions.
+---
+ID 57391 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Scrutinise.”
+  A. Ignore
+  B. Overlook
+  C. Examine
+  D. Neglect
+STORED ANSWER: Examine
+EXPLANATION: Scrutinise means to inspect something carefully and critically. Auditors scrutinise financial records to identify discrepancies.
+---
+ID 57392 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Sporadic.”
+  A. Occasional
+  B. Continuous
+  C. Regular
+  D. Constant
+STORED ANSWER: Occasional
+EXPLANATION: Sporadic means occurring irregularly or at scattered intervals. Sporadic rainfall does not occur consistently.
+---
+ID 57393 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Stringent.”
+  A. Lenient
+  B. Flexible
+  C. Permissive
+  D. Rigorous
+STORED ANSWER: Rigorous
+EXPLANATION: Stringent means strict, demanding, or tightly controlled. Stringent regulations impose firm requirements.
+---
+ID 57394 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Substantiate.”
+  A. Refute
+  B. Corroborate
+  C. Contradict
+  D. Disprove
+STORED ANSWER: Corroborate
+EXPLANATION: Substantiate means to support a claim with evidence. Corroborate means to confirm or strengthen a statement using additional evidence.
+---
+ID 57395 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Superfluous.”
+  A. Essential
+  B. Necessary
+  C. Redundant
+  D. Indispensable
+STORED ANSWER: Redundant
+EXPLANATION: Superfluous means unnecessary or more than what is needed. Redundant information repeats what is already available or adds no useful value.
+---
+ID 57396 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Taciturn.”
+  A. Uncommunicative
+  B. Talkative
+  C. Expressive
+  D. Garrulous
+STORED ANSWER: Uncommunicative
+EXPLANATION: Taciturn describes a person who speaks very little. It refers to a tendency towards silence rather than simply being quiet on one occasion.
+---
+ID 57397 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Tenacious.”
+  A. Weak
+  B. Indifferent
+  C. Inconsistent
+  D. Persistent
+STORED ANSWER: Persistent
+EXPLANATION: Tenacious means holding firmly to something or refusing to give up easily. A tenacious candidate continues working towards a difficult goal.
+---
+ID 57398 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Transient.”
+  A. Permanent
+  B. Temporary
+  C. Lasting
+  D. Enduring
+STORED ANSWER: Temporary
+EXPLANATION: Transient means lasting only for a short period. Temporary economic fluctuations are not necessarily permanent changes.
+---
+ID 57399 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Ubiquitous.”
+  A. Rare
+  B. Isolated
+  C. Pervasive
+  D. Uncommon
+STORED ANSWER: Pervasive
+EXPLANATION: Ubiquitous means present or found almost everywhere. Pervasive describes something that spreads throughout an area, system, or society.
+---
+ID 57400 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Vacillate.”
+  A. Waver
+  B. Persist
+  C. Decide
+  D. Commit
+STORED ANSWER: Waver
+EXPLANATION: Vacillate means to keep changing one's mind or opinions. A person who vacillates struggles to reach a firm decision.
+---
+ID 57401 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Venerate.”
+  A. Despise
+  B. Ridicule
+  C. Disrespect
+  D. Revere
+STORED ANSWER: Revere
+EXPLANATION: Venerate means to regard someone with deep respect or reverence. People may venerate leaders for their exceptional service.
+---
+ID 57402 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Verbose.”
+  A. Concise
+  B. Wordy
+  C. Terse
+  D. Succinct
+STORED ANSWER: Wordy
+EXPLANATION: Verbose means using more words than necessary. A verbose report may obscure its main message through excessive detail.
+---
+ID 57403 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Viable.”
+  A. Impracticable
+  B. Unworkable
+  C. Feasible
+  D. Impossible
+STORED ANSWER: Feasible
+EXPLANATION: Viable means capable of working successfully or being sustained. A viable business plan is practical enough to have a reasonable chance of success.
+---
+ID 57404 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Vindicate.”
+  A. Justify
+  B. Condemn
+  C. Accuse
+  D. Discredit
+STORED ANSWER: Justify
+EXPLANATION: Vindicate means to clear someone of blame or show that a person, decision, or claim was justified. New evidence may vindicate an accused individual.
+---
+ID 57405 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Voracious.”
+  A. Satisfied
+  B. Moderate
+  C. Restrained
+  D. Insatiable
+STORED ANSWER: Insatiable
+EXPLANATION: Voracious means having an exceptionally great appetite or desire. A voracious reader has an intense appetite for reading.
+---
+ID 57406 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Wary.”
+  A. Carefree
+  B. Cautious
+  C. Trusting
+  D. Reckless
+STORED ANSWER: Cautious
+EXPLANATION: Wary means alert to possible danger or problems. A wary investor carefully considers the risks of an opportunity.
+---
+ID 57407 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Zealous.”
+  A. Apathetic
+  B. Indifferent
+  C. Enthusiastic
+  D. Reluctant
+STORED ANSWER: Enthusiastic
+EXPLANATION: Zealous means showing great energy, commitment, or enthusiasm for a cause. A zealous employee works with strong dedication.
+---
+ID 57408 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Alacrity.”
+  A. Eagerness
+  B. Reluctance
+  C. Hesitation
+  D. Apathy
+STORED ANSWER: Eagerness
+EXPLANATION: Alacrity means cheerful readiness or prompt willingness to act. Accepting an assignment with alacrity suggests enthusiasm and speed.
+---
+ID 57409 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Assiduous.”
+  A. Idle
+  B. Negligent
+  C. Inattentive
+  D. Industrious
+STORED ANSWER: Industrious
+EXPLANATION: Assiduous means showing great care, attention, and persistent effort. Assiduous preparation improves performance in competitive examinations.
+---
+ID 57410 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Brevity.”
+  A. Lengthiness
+  B. Conciseness
+  C. Verbosity
+  D. Repetition
+STORED ANSWER: Conciseness
+EXPLANATION: Brevity means the quality of being brief. Conciseness similarly describes expressing information in few words without unnecessary material.
+---
+ID 57411 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Clandestine.”
+  A. Public
+  B. Open
+  C. Secret
+  D. Transparent
+STORED ANSWER: Secret
+EXPLANATION: Clandestine means kept secret, particularly because an activity is unauthorised or intended to avoid notice. A clandestine meeting is conducted secretly.
+---
+ID 57412 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Dogmatic.”
+  A. Opinionated
+  B. Open-minded
+  C. Uncertain
+  D. Flexible
+STORED ANSWER: Opinionated
+EXPLANATION: Dogmatic describes someone who asserts opinions as unquestionably correct and is unwilling to consider alternatives. Opinionated overlaps with this meaning, although it does not always imply the same rigidity.
+---
+ID 57413 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Enervate.”
+  A. Invigorate
+  B. Strengthen
+  C. Energise
+  D. Weaken
+STORED ANSWER: Weaken
+EXPLANATION: Enervate means to deprive someone or something of energy or vitality. Despite its sound, it means the opposite of energise.
+---
+ID 57414 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Futile.”
+  A. Effective
+  B. Fruitless
+  C. Productive
+  D. Successful
+STORED ANSWER: Fruitless
+EXPLANATION: Futile means incapable of producing a useful result. A futile attempt is unlikely to achieve its intended purpose.
+---
+ID 57415 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Garrulous.”
+  A. Silent
+  B. Reticent
+  C. Talkative
+  D. Taciturn
+STORED ANSWER: Talkative
+EXPLANATION: Garrulous means excessively talkative, especially about trivial matters. It generally carries a negative connotation.
+---
+ID 57416 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Insipid.”
+  A. Dull
+  B. Fascinating
+  C. Stimulating
+  D. Exciting
+STORED ANSWER: Dull
+EXPLANATION: Insipid means lacking flavour, interest, or distinctive character. An insipid speech fails to engage its audience.
+---
+ID 57417 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Loquacious.”
+  A. Reserved
+  B. Quiet
+  C. Taciturn
+  D. Talkative
+STORED ANSWER: Talkative
+EXPLANATION: Loquacious means tending to talk a great deal. It is a useful formal synonym for talkative.
+---
+ID 57418 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Munificent.”
+  A. Miserly
+  B. Generous
+  C. Stingy
+  D. Frugal
+STORED ANSWER: Generous
+EXPLANATION: Munificent means extremely generous, especially in giving money or gifts. A munificent donation is exceptionally large or generous.
+---
+ID 57419 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Nascent.”
+  A. Mature
+  B. Established
+  C. Emerging
+  D. Declining
+STORED ANSWER: Emerging
+EXPLANATION: Nascent means beginning to exist or develop. A nascent industry is one that is still in its early stages.
+---
+ID 57420 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Palliate.”
+  A. Relieve
+  B. Aggravate
+  C. Intensify
+  D. Worsen
+STORED ANSWER: Relieve
+EXPLANATION: Palliate means to lessen the severity of pain, symptoms, or a problem without necessarily removing its underlying cause. It is often used in medical and formal contexts.
+---
+ID 57421 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Recalcitrant.”
+  A. Obedient
+  B. Compliant
+  C. Cooperative
+  D. Defiant
+STORED ANSWER: Defiant
+EXPLANATION: Recalcitrant describes someone who resists authority or refuses to obey instructions. Defiant emphasises open resistance.
+---
+ID 57422 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Sagacious.”
+  A. Foolish
+  B. Wise
+  C. Naive
+  D. Impulsive
+STORED ANSWER: Wise
+EXPLANATION: Sagacious means having keen judgment and practical wisdom. A sagacious decision reflects sound understanding and foresight.
+---
+ID 57423 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Abundant.”
+  A. Plentiful
+  B. Ample
+  C. Scarce
+  D. Copious
+STORED ANSWER: Scarce
+EXPLANATION: Abundant means available in large quantities, whereas scarce means insufficient or difficult to find. These words express opposite levels of availability.
+---
+ID 57424 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Benevolent.”
+  A. Malevolent
+  B. Charitable
+  C. Kind
+  D. Generous
+STORED ANSWER: Malevolent
+EXPLANATION: Benevolent means well-intentioned and kind, while malevolent means wishing to cause harm. The prefixes bene- and male- are useful clues to their contrasting meanings.
+---
+ID 57425 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Candid.”
+  A. Frank
+  B. Honest
+  C. Sincere
+  D. Evasive
+STORED ANSWER: Evasive
+EXPLANATION: Candid means open and honest. Evasive describes someone who avoids giving a direct or straightforward answer.
+---
+ID 57426 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Diligent.”
+  A. Industrious
+  B. Indolent
+  C. Assiduous
+  D. Hardworking
+STORED ANSWER: Indolent
+EXPLANATION: Diligent means careful and hardworking, whereas indolent means habitually lazy. The two words contrast effort with idleness.
+---
+ID 57427 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Ephemeral.”
+  A. Fleeting
+  B. Transient
+  C. Enduring
+  D. Temporary
+STORED ANSWER: Enduring
+EXPLANATION: Ephemeral refers to something short-lived. Enduring means continuing over a long period or lasting despite difficulties.
+---
+ID 57428 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Frugal.”
+  A. Extravagant
+  B. Thrifty
+  C. Economical
+  D. Sparing
+STORED ANSWER: Extravagant
+EXPLANATION: Frugal means economical and careful with resources. Extravagant describes excessive spending or the use of more resources than necessary.
+---
+ID 57429 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Gregarious.”
+  A. Sociable
+  B. Friendly
+  C. Outgoing
+  D. Reclusive
+STORED ANSWER: Reclusive
+EXPLANATION: Gregarious describes someone who enjoys social interaction. Reclusive describes someone who avoids the company of others.
+---
+ID 57430 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Hostile.”
+  A. Antagonistic
+  B. Amicable
+  C. Aggressive
+  D. Unfriendly
+STORED ANSWER: Amicable
+EXPLANATION: Hostile means unfriendly or antagonistic, whereas amicable means friendly and peaceful. Amicable negotiations aim to reach an agreement without hostility.
+---
+ID 57431 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Impeccable.”
+  A. Flawless
+  B. Perfect
+  C. Defective
+  D. Faultless
+STORED ANSWER: Defective
+EXPLANATION: Impeccable means free from faults, while defective means having a fault or imperfection. The contrast concerns the presence or absence of flaws.
+---
+ID 57432 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Laconic.”
+  A. Verbose
+  B. Terse
+  C. Brief
+  D. Concise
+STORED ANSWER: Verbose
+EXPLANATION: Laconic means using few words, whereas verbose means using more words than necessary. These are common opposites in vocabulary examinations.
+---
+ID 57433 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Mitigate.”
+  A. Relieve
+  B. Reduce
+  C. Moderate
+  D. Exacerbate
+STORED ANSWER: Exacerbate
+EXPLANATION: Mitigate means to make something less severe. Exacerbate means to make it worse or more intense.
+---
+ID 57434 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Obdurate.”
+  A. Stubborn
+  B. Compliant
+  C. Inflexible
+  D. Obstinate
+STORED ANSWER: Compliant
+EXPLANATION: Obdurate means stubbornly refusing to change or yield. Compliant means willing to follow instructions or conform to requirements.
+---
+ID 57435 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Optimistic.”
+  A. Hopeful
+  B. Confident
+  C. Pessimistic
+  D. Positive
+STORED ANSWER: Pessimistic
+EXPLANATION: Optimistic means expecting favourable outcomes. Pessimistic means expecting unfavourable outcomes or focusing on negative possibilities.
+---
+ID 57436 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Prudent.”
+  A. Reckless
+  B. Cautious
+  C. Sensible
+  D. Judicious
+STORED ANSWER: Reckless
+EXPLANATION: Prudent means careful and wise in making decisions. Reckless describes acting without sufficient regard for danger or consequences.
+---
+ID 57437 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Resilient.”
+  A. Adaptable
+  B. Tough
+  C. Hardy
+  D. Fragile
+STORED ANSWER: Fragile
+EXPLANATION: Resilient describes the ability to recover from difficulty or withstand pressure. Fragile means easily damaged or broken.
+---
+ID 57438 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Stringent.”
+  A. Rigorous
+  B. Lenient
+  C. Severe
+  D. Strict
+STORED ANSWER: Lenient
+EXPLANATION: Stringent means strict and demanding. Lenient means permissive or not harsh in applying rules or penalties.
+---
+ID 57439 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Taciturn.”
+  A. Silent
+  B. Reserved
+  C. Loquacious
+  D. Reticent
+STORED ANSWER: Loquacious
+EXPLANATION: Taciturn means habitually quiet, while loquacious means very talkative. This pair is particularly useful for formal vocabulary tests.
+---
+ID 57440 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Ubiquitous.”
+  A. Rare
+  B. Pervasive
+  C. Widespread
+  D. Universal
+STORED ANSWER: Rare
+EXPLANATION: Ubiquitous means found almost everywhere. Rare means uncommon or occurring infrequently.
+---
+ID 57441 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Venerate.”
+  A. Honour
+  B. Respect
+  C. Revere
+  D. Despise
+STORED ANSWER: Despise
+EXPLANATION: Venerate means to regard with deep respect. Despise means to regard with contempt or intense dislike.
+---
+ID 57442 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Zealous.”
+  A. Passionate
+  B. Apathetic
+  C. Dedicated
+  D. Enthusiastic
+STORED ANSWER: Apathetic
+EXPLANATION: Zealous means intensely enthusiastic or committed. Apathetic means showing little interest, feeling, or enthusiasm.
+---
+ID 57443 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Acute.”
+  A. Severe
+  B. Intense
+  C. Dull
+  D. Sharp
+STORED ANSWER: Dull
+EXPLANATION: Acute can mean sharp or intense, particularly when describing pain or perception. Dull is its opposite in that sense, although acute has other meanings in different contexts.
+---
+ID 57444 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Adversity.”
+  A. Prosperity
+  B. Hardship
+  C. Misfortune
+  D. Distress
+STORED ANSWER: Prosperity
+EXPLANATION: Adversity refers to hardship or unfavourable circumstances. Prosperity means success, well-being, or favourable economic conditions.
+---
+ID 57445 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Ameliorate.”
+  A. Improve
+  B. Enhance
+  C. Better
+  D. Deteriorate
+STORED ANSWER: Deteriorate
+EXPLANATION: Ameliorate means to improve or make something better. Deteriorate means to become worse in quality, condition, or value.
+---
+ID 57446 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Arduous.”
+  A. Laborious
+  B. Effortless
+  C. Demanding
+  D. Strenuous
+STORED ANSWER: Effortless
+EXPLANATION: Arduous means requiring great effort. Effortless describes something accomplished with little or no apparent effort.
+---
+ID 57447 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Ascend.”
+  A. Climb
+  B. Rise
+  C. Descend
+  D. Mount
+STORED ANSWER: Descend
+EXPLANATION: Ascend means to move upward, whereas descend means to move downward. They are direct opposites when describing movement or position.
+---
+ID 57448 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Austere.”
+  A. Luxurious
+  B. Severe
+  C. Stern
+  D. Strict
+STORED ANSWER: Luxurious
+EXPLANATION: Austere can describe something plain and lacking comfort or luxury. Luxurious describes something rich, comfortable, or lavish.
+---
+ID 57449 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Belligerent.”
+  A. Aggressive
+  B. Combative
+  C. Hostile
+  D. Peaceable
+STORED ANSWER: Peaceable
+EXPLANATION: Belligerent means hostile or eager to fight. Peaceable means inclined towards peace and avoiding conflict.
+---
+ID 57450 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Coherent.”
+  A. Logical
+  B. Incoherent
+  C. Consistent
+  D. Intelligible
+STORED ANSWER: Incoherent
+EXPLANATION: Coherent means logical, connected, and understandable. Incoherent means lacking logical connection or clarity.
+---
+ID 57451 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Conceal.”
+  A. Hide
+  B. Cover
+  C. Reveal
+  D. Disguise
+STORED ANSWER: Reveal
+EXPLANATION: Conceal means to hide something from view or knowledge. Reveal means to make something known or visible.
+---
+ID 57452 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Conspicuous.”
+  A. Inconspicuous
+  B. Noticeable
+  C. Prominent
+  D. Obvious
+STORED ANSWER: Inconspicuous
+EXPLANATION: Conspicuous means easily noticed, while inconspicuous means not attracting attention. The prefix in- reverses the meaning here.
+---
+ID 57453 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Credulous.”
+  A. Gullible
+  B. Trusting
+  C. Naive
+  D. Sceptical
+STORED ANSWER: Sceptical
+EXPLANATION: Credulous means too ready to believe something. Sceptical means inclined to question claims or demand evidence before accepting them.
+---
+ID 57454 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Deplete.”
+  A. Exhaust
+  B. Replenish
+  C. Drain
+  D. Diminish
+STORED ANSWER: Replenish
+EXPLANATION: Deplete means to use up or reduce a supply. Replenish means to restore something to its previous level or fill it again.
+---
+ID 57455 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Explicit.”
+  A. Definite
+  B. Clear
+  C. Implicit
+  D. Unambiguous
+STORED ANSWER: Implicit
+EXPLANATION: Explicit means directly stated or clearly expressed. Implicit means suggested or understood without being directly stated.
+---
+ID 57456 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Fervent.”
+  A. Indifferent
+  B. Passionate
+  C. Ardent
+  D. Zealous
+STORED ANSWER: Indifferent
+EXPLANATION: Fervent means showing intense feeling or enthusiasm. Indifferent means lacking interest or concern.
+---
+ID 57457 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Genuine.”
+  A. Authentic
+  B. Real
+  C. Sincere
+  D. Spurious
+STORED ANSWER: Spurious
+EXPLANATION: Genuine means authentic or real. Spurious means false, illegitimate, or not what it claims to be.
+---
+ID 57458 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Hinder.”
+  A. Obstruct
+  B. Facilitate
+  C. Impede
+  D. Hamper
+STORED ANSWER: Facilitate
+EXPLANATION: Hinder means to obstruct or make progress difficult. Facilitate means to make an action or process easier.
+---
+ID 57459 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Impartial.”
+  A. Fair
+  B. Unbiased
+  C. Biased
+  D. Objective
+STORED ANSWER: Biased
+EXPLANATION: Impartial means treating all sides fairly without favouritism. Biased means showing an unfair preference for one side.
+---
+ID 57460 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Incessant.”
+  A. Intermittent
+  B. Continuous
+  C. Unceasing
+  D. Perpetual
+STORED ANSWER: Intermittent
+EXPLANATION: Incessant means continuing without interruption. Intermittent means stopping and starting at intervals.
+---
+ID 57461 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Indigenous.”
+  A. Native
+  B. Local
+  C. Aboriginal
+  D. Foreign
+STORED ANSWER: Foreign
+EXPLANATION: Indigenous means originating naturally in a particular place. Foreign means originating from or belonging to another place or country.
+---
+ID 57462 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Infallible.”
+  A. Reliable
+  B. Fallible
+  C. Unerring
+  D. Faultless
+STORED ANSWER: Fallible
+EXPLANATION: Infallible means incapable of making mistakes. Fallible means capable of being wrong or making errors.
+---
+ID 57463 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Intrinsic.”
+  A. Essential
+  B. Inherent
+  C. Extrinsic
+  D. Innate
+STORED ANSWER: Extrinsic
+EXPLANATION: Intrinsic means belonging naturally to something. Extrinsic means originating from outside rather than being inherent.
+---
+ID 57464 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Mandatory.”
+  A. Optional
+  B. Compulsory
+  C. Obligatory
+  D. Required
+STORED ANSWER: Optional
+EXPLANATION: Mandatory means required by a rule or law. Optional means left to one's choice rather than required.
+---
+ID 57465 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Meagre.”
+  A. Scanty
+  B. Sparse
+  C. Insufficient
+  D. Ample
+STORED ANSWER: Ample
+EXPLANATION: Meagre means inadequate or very small in quantity. Ample means sufficient or more than enough.
+---
+ID 57466 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Opaque.”
+  A. Cloudy
+  B. Transparent
+  C. Obscure
+  D. Impenetrable
+STORED ANSWER: Transparent
+EXPLANATION: Opaque means not allowing light to pass through or difficult to understand. Transparent means allowing light through clearly; in figurative use, it may mean open and understandable.
+---
+ID 57467 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Plausible.”
+  A. Credible
+  B. Believable
+  C. Implausible
+  D. Convincing
+STORED ANSWER: Implausible
+EXPLANATION: Plausible means appearing reasonable or believable. Implausible means unlikely to be true or difficult to believe.
+---
+ID 57468 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Proliferate.”
+  A. Dwindle
+  B. Multiply
+  C. Expand
+  D. Increase
+STORED ANSWER: Dwindle
+EXPLANATION: Proliferate means to increase rapidly in number. Dwindle means to gradually become smaller or fewer.
+---
+ID 57469 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Retrench.”
+  A. Reduce
+  B. Curtail
+  C. Economise
+  D. Expand
+STORED ANSWER: Expand
+EXPLANATION: Retrench means to reduce spending, activities, or costs. Expand means to increase in size, scope, or extent.
+---
+ID 57470 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Sporadic.”
+  A. Occasional
+  B. Continuous
+  C. Irregular
+  D. Intermittent
+STORED ANSWER: Continuous
+EXPLANATION: Sporadic describes events occurring irregularly or occasionally. Continuous means proceeding without interruption.
+---
+ID 57471 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Submissive.”
+  A. Obedient
+  B. Docile
+  C. Assertive
+  D. Compliant
+STORED ANSWER: Assertive
+EXPLANATION: Submissive means yielding to another's authority or wishes. Assertive means confidently expressing one's views or needs rather than passively yielding.
+---
+ID 57472 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the antonym of “Transient.”
+  A. Permanent
+  B. Temporary
+  C. Fleeting
+  D. Momentary
+STORED ANSWER: Permanent
+EXPLANATION: Transient means temporary or short-lived. Permanent means lasting indefinitely or intended to continue without ending.
+---
+ID 57473 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Abstruse.”
+  A. Obvious
+  B. Simple
+  C. Familiar
+  D. Esoteric
+STORED ANSWER: Esoteric
+EXPLANATION: Abstruse means difficult to understand, especially because something is complex or highly technical. Esoteric refers to knowledge understood by only a small, specialised group, making it the closest option here.
+---
+ID 57474 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Acrimonious.”
+  A. Cordial
+  B. Bitter
+  C. Affectionate
+  D. Harmonious
+STORED ANSWER: Bitter
+EXPLANATION: Acrimonious means angry and bitter in tone or manner. Acrimonious negotiations are characterised by hostility and resentment.
+---
+ID 57475 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Avarice.”
+  A. Generosity
+  B. Contentment
+  C. Greed
+  D. Charity
+STORED ANSWER: Greed
+EXPLANATION: Avarice means an excessive desire for wealth or material possessions. It generally carries a negative connotation, unlike ordinary ambition or thrift.
+---
+ID 57476 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Cajole.”
+  A. Coax
+  B. Threaten
+  C. Rebuke
+  D. Repel
+STORED ANSWER: Coax
+EXPLANATION: Cajole means to persuade someone through flattery or gentle urging. Coax similarly means to encourage someone gradually and patiently.
+---
+ID 57477 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Conundrum.”
+  A. Solution
+  B. Certainty
+  C. Explanation
+  D. Puzzle
+STORED ANSWER: Puzzle
+EXPLANATION: A conundrum is a difficult problem or a confusing question. The word often refers to a situation that presents a dilemma.
+---
+ID 57478 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Deleterious.”
+  A. Beneficial
+  B. Detrimental
+  C. Harmless
+  D. Constructive
+STORED ANSWER: Detrimental
+EXPLANATION: Deleterious means causing harm or damage. Detrimental is a close synonym, especially when discussing the effects of policies, habits, or substances.
+---
+ID 57479 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Enigmatic.”
+  A. Transparent
+  B. Straightforward
+  C. Mysterious
+  D. Predictable
+STORED ANSWER: Mysterious
+EXPLANATION: Enigmatic means difficult to interpret or understand. An enigmatic statement may leave its audience uncertain about the speaker's intention.
+---
+ID 57480 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Exigent.”
+  A. Urgent
+  B. Trivial
+  C. Optional
+  D. Leisurely
+STORED ANSWER: Urgent
+EXPLANATION: Exigent means demanding immediate attention or action. Exigent circumstances may require an urgent response.
+---
+ID 57481 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Harangue.”
+  A. Compliment
+  B. Whisper
+  C. Brief remark
+  D. Tirade
+STORED ANSWER: Tirade
+EXPLANATION: A harangue is a lengthy, forceful speech, often expressing criticism or anger. A tirade is a prolonged and vehement verbal attack.
+---
+ID 57482 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Intransigent.”
+  A. Accommodating
+  B. Uncompromising
+  C. Flexible
+  D. Conciliatory
+STORED ANSWER: Uncompromising
+EXPLANATION: Intransigent means unwilling to change one's views or agree to a compromise. It commonly describes rigid positions in political or labour negotiations.
+---
+ID 57483 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Lethargic.”
+  A. Energetic
+  B. Vigorous
+  C. Sluggish
+  D. Alert
+STORED ANSWER: Sluggish
+EXPLANATION: Lethargic means lacking energy or enthusiasm. A lethargic economy, for example, shows little activity or growth.
+---
+ID 57484 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Mendacious.”
+  A. Dishonest
+  B. Truthful
+  C. Sincere
+  D. Frank
+STORED ANSWER: Dishonest
+EXPLANATION: Mendacious means lying or habitually untruthful. It is a formal adjective often used to describe false statements or deceptive individuals.
+---
+ID 57485 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Nefarious.”
+  A. Virtuous
+  B. Benevolent
+  C. Honourable
+  D. Wicked
+STORED ANSWER: Wicked
+EXPLANATION: Nefarious means extremely wicked or criminal. A nefarious scheme is one intended to achieve a harmful or dishonest purpose.
+---
+ID 57486 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Obviate.”
+  A. Complicate
+  B. Prevent
+  C. Encourage
+  D. Necessitate
+STORED ANSWER: Prevent
+EXPLANATION: Obviate means to remove a need or difficulty by taking appropriate action. Effective preparation can obviate the need for last-minute cramming.
+---
+ID 57487 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Parsimonious.”
+  A. Lavish
+  B. Generous
+  C. Stingy
+  D. Munificent
+STORED ANSWER: Stingy
+EXPLANATION: Parsimonious means excessively unwilling to spend money or use resources. Unlike frugal, it usually implies unreasonable or excessive economy.
+---
+ID 57488 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Penchant.”
+  A. Predilection
+  B. Aversion
+  C. Dislike
+  D. Reluctance
+STORED ANSWER: Predilection
+EXPLANATION: Penchant means a strong liking or tendency towards something. Predilection refers to a preference for a particular activity or thing.
+---
+ID 57489 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Recondite.”
+  A. Elementary
+  B. Familiar
+  C. Accessible
+  D. Obscure
+STORED ANSWER: Obscure
+EXPLANATION: Recondite means little known or difficult to understand. It often describes specialised subjects that require considerable knowledge.
+---
+ID 57490 | subject 4959 | topic Synonyms_and_Antonyms | source Bank English · synonyms-antonyms
+Q: Choose the synonym of “Sanguine.”
+  A. Despondent
+  B. Optimistic
+  C. Anxious
+  D. Cynical
+STORED ANSWER: Optimistic
+EXPLANATION: Sanguine means hopeful and confident about the future. A sanguine forecast anticipates favourable developments.
+---

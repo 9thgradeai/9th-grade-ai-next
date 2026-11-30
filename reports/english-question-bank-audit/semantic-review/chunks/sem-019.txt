@@ -1,0 +1,2700 @@
+ID 84276 | subject 602 | topic Preposition | source (none)
+Q: The path extends ___ the forest to the village.
+  A. through
+  B. above
+  C. under
+  D. beside
+STORED ANSWER: A
+EXPLANATION: Through the forest describes a route that passes within the forest. The destination is the village beyond it.
+---
+ID 84277 | subject 602 | topic Preposition | source (none)
+Q: She leaned ___ the wall while waiting.
+  A. against
+  B. across
+  C. into
+  D. between
+STORED ANSWER: A
+EXPLANATION: Against indicates contact with a surface, often for support. Example: He rested his bicycle against the wall.
+---
+ID 84278 | subject 602 | topic Preposition | source (none)
+Q: The ball rolled ___ the stairs.
+  A. down
+  B. between
+  C. among
+  D. beside
+STORED ANSWER: A
+EXPLANATION: Down the stairs describes movement from a higher level to a lower one. The expression is common with objects and people moving downward.
+---
+ID 84279 | subject 602 | topic Preposition | source (none)
+Q: She is interested ___ learning English.
+  A. on
+  B. at
+  C. in
+  D. for
+STORED ANSWER: C
+EXPLANATION: The adjective interested takes in. Example: He is interested in banking and finance.
+---
+ID 84280 | subject 602 | topic Preposition | source (none)
+Q: He insisted ___ paying the bill.
+  A. at
+  B. on
+  C. for
+  D. with
+STORED ANSWER: B
+EXPLANATION: Insist on is followed by a noun or gerund. Example: She insisted on attending the meeting.
+---
+ID 84281 | subject 602 | topic Preposition | source (none)
+Q: The committee consists ___ ten members.
+  A. in
+  B. from
+  C. of
+  D. with
+STORED ANSWER: C
+EXPLANATION: Consist of identifies the components or members of something. Example: The team consists of five players.
+---
+ID 84282 | subject 602 | topic Preposition | source (none)
+Q: Success depends ___ hard work and perseverance.
+  A. at
+  B. on
+  C. for
+  D. by
+STORED ANSWER: B
+EXPLANATION: The verb depend takes on or, in some contexts, upon. Example: The result depends on your preparation.
+---
+ID 84283 | subject 602 | topic Preposition | source (none)
+Q: You should apologize ___ your mistake.
+  A. for
+  B. with
+  C. at
+  D. from
+STORED ANSWER: A
+EXPLANATION: Apologize for introduces the offence or mistake. Use apologize to to identify the person receiving the apology.
+---
+ID 84284 | subject 602 | topic Preposition | source (none)
+Q: He apologized ___ his teacher for being late.
+  A. with
+  B. at
+  C. to
+  D. on
+STORED ANSWER: C
+EXPLANATION: Apologize to someone for something is the standard construction. Here, to his teacher identifies the person receiving the apology.
+---
+ID 84285 | subject 602 | topic Preposition | source (none)
+Q: She suffers ___ a serious illness.
+  A. of
+  B. from
+  C. with
+  D. by
+STORED ANSWER: B
+EXPLANATION: Suffer from is commonly used with illnesses and conditions. Example: He suffers from asthma.
+---
+ID 84286 | subject 602 | topic Preposition | source (none)
+Q: The officer accused him ___ corruption.
+  A. for
+  B. with
+  C. of
+  D. about
+STORED ANSWER: C
+EXPLANATION: The correct construction is accuse someone of something. Example: The employee was accused of fraud.
+---
+ID 84287 | subject 602 | topic Preposition | source (none)
+Q: I agree ___ your proposal.
+  A. to
+  B. with
+  C. on
+  D. at
+STORED ANSWER: A
+EXPLANATION: Agree to a proposal, plan or suggestion means accept it. Use agree with a person or an opinion.
+---
+ID 84288 | subject 602 | topic Preposition | source (none)
+Q: I completely agree ___ you on this matter.
+  A. to
+  B. with
+  C. for
+  D. at
+STORED ANSWER: B
+EXPLANATION: Agree with someone expresses agreement with that person. The expression can also refer to agreeing with an opinion.
+---
+ID 84289 | subject 602 | topic Preposition | source (none)
+Q: The manager congratulated her ___ her promotion.
+  A. at
+  B. for
+  C. on
+  D. with
+STORED ANSWER: C
+EXPLANATION: The standard construction is congratulate someone on something. Example: They congratulated him on his success.
+---
+ID 84290 | subject 602 | topic Preposition | source (none)
+Q: The police are looking ___ the matter.
+  A. after
+  B. into
+  C. for
+  D. at
+STORED ANSWER: B
+EXPLANATION: Look into means investigate or examine. Example: The authorities are looking into the complaint.
+---
+ID 84291 | subject 602 | topic Preposition | source (none)
+Q: She looks ___ her younger brother after school.
+  A. into
+  B. for
+  C. after
+  D. at
+STORED ANSWER: C
+EXPLANATION: Look after means take care of. It differs from look into, which means investigate.
+---
+ID 84292 | subject 602 | topic Preposition | source (none)
+Q: I am looking ___ my missing passport.
+  A. after
+  B. for
+  C. into
+  D. at
+STORED ANSWER: B
+EXPLANATION: Look for means search for something or someone. It does not necessarily mean the object will be found.
+---
+ID 84293 | subject 602 | topic Preposition | source (none)
+Q: The child takes ___ his father in appearance.
+  A. after
+  B. over
+  C. off
+  D. up
+STORED ANSWER: A
+EXPLANATION: Take after means resemble a family member, especially in appearance or character. Example: She takes after her mother.
+---
+ID 84294 | subject 602 | topic Preposition | source (none)
+Q: He succeeded ___ solving the problem.
+  A. at
+  B. in
+  C. on
+  D. with
+STORED ANSWER: B
+EXPLANATION: Succeed in is followed by a noun or gerund. Example: She succeeded in passing the examination.
+---
+ID 84295 | subject 602 | topic Preposition | source (none)
+Q: We should abstain ___ unhealthy habits.
+  A. of
+  B. with
+  C. from
+  D. for
+STORED ANSWER: C
+EXPLANATION: Abstain from means deliberately refrain from something. Example: Candidates should abstain from unfair practices.
+---
+ID 84296 | subject 602 | topic Preposition | source (none)
+Q: He prevented me ___ entering the room.
+  A. to
+  B. from
+  C. for
+  D. at
+STORED ANSWER: B
+EXPLANATION: The structure is prevent someone from doing something. The verb after from takes the gerund form.
+---
+ID 84297 | subject 602 | topic Preposition | source (none)
+Q: The child is afraid ___ the dark.
+  A. from
+  B. with
+  C. of
+  D. at
+STORED ANSWER: C
+EXPLANATION: Afraid of is the standard adjective–preposition combination. Example: She is afraid of snakes.
+---
+ID 84298 | subject 602 | topic Preposition | source (none)
+Q: We must comply ___ the rules.
+  A. to
+  B. by
+  C. with
+  D. at
+STORED ANSWER: C
+EXPLANATION: Comply with means act in accordance with a rule, order or requirement. Example: All employees must comply with the regulations.
+---
+ID 84299 | subject 602 | topic Preposition | source (none)
+Q: He objected ___ the proposed changes.
+  A. against
+  B. to
+  C. for
+  D. with
+STORED ANSWER: B
+EXPLANATION: Object to means oppose something. When followed by a verb, to takes a gerund: object to paying extra fees.
+---
+ID 84300 | subject 602 | topic Preposition | source (none)
+Q: The student is capable ___ solving difficult problems.
+  A. to
+  B. for
+  C. of
+  D. with
+STORED ANSWER: C
+EXPLANATION: Capable of is followed by a noun or gerund. Example: She is capable of managing the project.
+---
+ID 84301 | subject 602 | topic Preposition | source (none)
+Q: He deprived the children ___ their basic rights.
+  A. from
+  B. of
+  C. with
+  D. by
+STORED ANSWER: B
+EXPLANATION: The construction is deprive someone of something. Example: The policy deprived them of equal opportunities.
+---
+ID 84302 | subject 602 | topic Preposition | source (none)
+Q: She relies ___ her colleagues for support.
+  A. in
+  B. at
+  C. on
+  D. for
+STORED ANSWER: C
+EXPLANATION: Rely on means depend on or trust someone or something. Rely upon is also correct.
+---
+ID 84303 | subject 602 | topic Preposition | source (none)
+Q: The teacher warned the students ___ the dangers of cheating.
+  A. about
+  B. for
+  C. with
+  D. at
+STORED ANSWER: A
+EXPLANATION: Warn someone about something alerts them to a danger or problem. Warn someone against doing something advises them not to do it.
+---
+ID 84304 | subject 602 | topic Preposition | source (none)
+Q: She complained ___ the manager about the poor service.
+  A. to
+  B. with
+  C. at
+  D. from
+STORED ANSWER: A
+EXPLANATION: Complain to someone about something identifies both the recipient and the subject of the complaint.
+---
+ID 84305 | subject 602 | topic Preposition | source (none)
+Q: The patient recovered ___ the illness gradually.
+  A. of
+  B. from
+  C. with
+  D. by
+STORED ANSWER: B
+EXPLANATION: Recover from is used with illnesses, injuries and setbacks. Example: He recovered from the accident.
+---
+ID 84306 | subject 602 | topic Preposition | source (none)
+Q: He borrowed a pen ___ his colleague.
+  A. to
+  B. from
+  C. with
+  D. of
+STORED ANSWER: B
+EXPLANATION: Borrow something from someone means receive something temporarily. The opposite action is lend something to someone.
+---
+ID 84307 | subject 602 | topic Preposition | source (none)
+Q: She applied ___ the post of Senior Officer.
+  A. to
+  B. with
+  C. for
+  D. at
+STORED ANSWER: C
+EXPLANATION: Apply for a job, position or scholarship. Use apply to an institution or organization: apply to the bank for a position.
+---
+ID 84308 | subject 602 | topic Preposition | source (none)
+Q: The director agreed ___ the terms of the contract.
+  A. with
+  B. on
+  C. to
+  D. at
+STORED ANSWER: C
+EXPLANATION: Agree to the terms means accept them. Agree on is used when parties reach a shared decision about a matter.
+---
+ID 84309 | subject 602 | topic Preposition | source (none)
+Q: He is very good ___ mathematics.
+  A. in
+  B. at
+  C. on
+  D. with
+STORED ANSWER: B
+EXPLANATION: Use good at to describe skill or ability. Example: She is good at solving numerical problems.
+---
+ID 84310 | subject 602 | topic Preposition | source (none)
+Q: She is married ___ a doctor.
+  A. with
+  B. by
+  C. to
+  D. at
+STORED ANSWER: C
+EXPLANATION: The standard expression is married to someone, not married with someone.
+---
+ID 84311 | subject 602 | topic Preposition | source (none)
+Q: The manager is responsible ___ maintaining discipline.
+  A. of
+  B. for
+  C. with
+  D. to
+STORED ANSWER: B
+EXPLANATION: Responsible for identifies a duty or obligation. Example: He is responsible for preparing the report.
+---
+ID 84312 | subject 602 | topic Preposition | source (none)
+Q: This product is superior ___ the one we used before.
+  A. than
+  B. from
+  C. to
+  D. over
+STORED ANSWER: C
+EXPLANATION: Superior to is the correct construction; superior than is non-standard. Similarly, inferior, senior and junior generally take to in comparisons.
+---
+ID 84313 | subject 602 | topic Preposition | source (none)
+Q: He is junior ___ me in service.
+  A. than
+  B. from
+  C. to
+  D. with
+STORED ANSWER: C
+EXPLANATION: Use junior to, not junior than. The same pattern applies to senior to.
+---
+ID 84314 | subject 602 | topic Preposition | source (none)
+Q: The employees were pleased ___ the results.
+  A. at
+  B. for
+  C. from
+  D. with
+STORED ANSWER: D
+EXPLANATION: Pleased with is commonly used when expressing satisfaction with a result, person or thing.
+---
+ID 84315 | subject 602 | topic Preposition | source (none)
+Q: She is keen ___ learning new skills.
+  A. at
+  B. on
+  C. in
+  D. for
+STORED ANSWER: B
+EXPLANATION: Keen on is followed by a noun or gerund. Example: He is keen on improving his English.
+---
+ID 84316 | subject 602 | topic Preposition | source (none)
+Q: The chairman was displeased ___ the officer's conduct.
+  A. at
+  B. to
+  C. from
+  D. by
+STORED ANSWER: A
+EXPLANATION: Displeased at is a valid construction when referring to an action or situation that causes dissatisfaction. Displeased with is also possible in many contexts.
+---
+ID 84317 | subject 602 | topic Preposition | source (none)
+Q: She is familiar ___ the banking regulations.
+  A. to
+  B. with
+  C. from
+  D. at
+STORED ANSWER: B
+EXPLANATION: Familiar with means having knowledge of something. Familiar to means known or recognizable to someone.
+---
+ID 84318 | subject 602 | topic Preposition | source (none)
+Q: The village is famous ___ its handicrafts.
+  A. with
+  B. by
+  C. for
+  D. from
+STORED ANSWER: C
+EXPLANATION: Famous for identifies the reason for a person's or place's fame. Example: The town is famous for its pottery.
+---
+ID 84319 | subject 602 | topic Preposition | source (none)
+Q: He is different ___ his elder brother in temperament.
+  A. than
+  B. from
+  C. with
+  D. to
+STORED ANSWER: B
+EXPLANATION: Different from is the safest standard construction for competitive exams. Different to is also used, particularly in British English.
+---
+ID 84320 | subject 602 | topic Preposition | source (none)
+Q: She is accustomed ___ getting up early.
+  A. with
+  B. for
+  C. to
+  D. by
+STORED ANSWER: C
+EXPLANATION: Accustomed to means familiar with a habit or situation. Here, to is a preposition, so it is followed by the gerund getting.
+---
+ID 84321 | subject 602 | topic Preposition | source (none)
+Q: The officer is eligible ___ promotion.
+  A. to
+  B. for
+  C. with
+  D. of
+STORED ANSWER: B
+EXPLANATION: Eligible for means qualified to receive or obtain something. Example: She is eligible for the scholarship.
+---
+ID 84322 | subject 602 | topic Preposition | source (none)
+Q: He is addicted ___ online gaming.
+  A. with
+  B. on
+  C. to
+  D. for
+STORED ANSWER: C
+EXPLANATION: The correct expression is addicted to. When followed by a verb, the preposition takes a gerund: addicted to playing games.
+---
+ID 84323 | subject 602 | topic Preposition | source (none)
+Q: I am grateful ___ you for your assistance.
+  A. to
+  B. with
+  C. at
+  D. for
+STORED ANSWER: A
+EXPLANATION: Use grateful to someone for something. Here, to you identifies the person and for your assistance identifies the reason.
+---
+ID 84324 | subject 602 | topic Preposition | source (none)
+Q: We are grateful ___ your valuable advice.
+  A. to
+  B. for
+  C. with
+  D. at
+STORED ANSWER: B
+EXPLANATION: Grateful for introduces the thing for which gratitude is felt. Compare grateful to the teacher for the advice.
+---
+ID 84325 | subject 602 | topic Preposition | source (none)
+Q: The child is fond ___ chocolate.
+  A. with
+  B. at
+  C. of
+  D. for
+STORED ANSWER: C
+EXPLANATION: Fond of means liking someone or something. Example: She is fond of classical music.
+---
+ID 84326 | subject 602 | topic Preposition | source (none)
+Q: He was absent ___ the meeting yesterday.
+  A. from
+  B. at
+  C. in
+  D. with
+STORED ANSWER: A
+EXPLANATION: The usual expression is absent from a meeting, class or workplace.
+---
+ID 84327 | subject 602 | topic Preposition | source (none)
+Q: The officer was conscious ___ his responsibilities.
+  A. for
+  B. about
+  C. of
+  D. with
+STORED ANSWER: C
+EXPLANATION: Conscious of means aware of something. Example: A responsible employee is conscious of his duties.
+---
+ID 84328 | subject 602 | topic Preposition | source (none)
+Q: She is anxious ___ her son's health.
+  A. at
+  B. about
+  C. for
+  D. with
+STORED ANSWER: B
+EXPLANATION: Anxious about expresses worry concerning something. Anxious for can express concern for someone or eagerness to obtain something.
+---
+ID 84329 | subject 602 | topic Preposition | source (none)
+Q: The witness was certain ___ the identity of the suspect.
+  A. about
+  B. for
+  C. with
+  D. from
+STORED ANSWER: A
+EXPLANATION: Certain about is used when expressing confidence concerning a matter. Certain of is also correct when emphasizing conviction or knowledge.
+---
+ID 84330 | subject 602 | topic Preposition | source (none)
+Q: The new employee is proficient ___ computer applications.
+  A. at
+  B. in
+  C. on
+  D. for
+STORED ANSWER: B
+EXPLANATION: Proficient in is used for skills, subjects and fields of knowledge. Example: She is proficient in English and accounting.
+---
+ID 84331 | subject 602 | topic Preposition | source (none)
+Q: He is ashamed ___ his dishonest behaviour.
+  A. at
+  B. from
+  C. of
+  D. with
+STORED ANSWER: C
+EXPLANATION: Ashamed of expresses embarrassment or guilt about something. Example: He was ashamed of his actions.
+---
+ID 84332 | subject 602 | topic Preposition | source (none)
+Q: The result is consistent ___ our expectations.
+  A. to
+  B. for
+  C. with
+  D. at
+STORED ANSWER: C
+EXPLANATION: Consistent with means in agreement with or not contradicting something. Example: The findings are consistent with earlier research.
+---
+ID 84333 | subject 602 | topic Preposition | source (none)
+Q: She is capable ___ handling the situation independently.
+  A. to
+  B. of
+  C. for
+  D. with
+STORED ANSWER: B
+EXPLANATION: The adjective capable takes of, followed here by the gerund handling. Avoid the incorrect construction capable to handle.
+---
+ID 84334 | subject 602 | topic Preposition | source (none)
+Q: The committee is opposed ___ the proposed amendment.
+  A. against
+  B. for
+  C. to
+  D. with
+STORED ANSWER: C
+EXPLANATION: Opposed to means against or disapproving of something. Here, to is a preposition, not an infinitive marker.
+---
+ID 84335 | subject 602 | topic Preposition | source (none)
+Q: He is indifferent ___ criticism.
+  A. with
+  B. to
+  C. for
+  D. at
+STORED ANSWER: B
+EXPLANATION: Indifferent to means not particularly interested in or affected by something. Example: He remained indifferent to public criticism.
+---
+ID 84336 | subject 602 | topic Preposition | source (none)
+Q: This machine is suitable ___ small offices.
+  A. to
+  B. with
+  C. for
+  D. at
+STORED ANSWER: C
+EXPLANATION: Suitable for identifies the person, purpose or situation for which something is appropriate.
+---
+ID 84337 | subject 602 | topic Preposition | source (none)
+Q: The country is rich ___ natural resources.
+  A. with
+  B. in
+  C. of
+  D. for
+STORED ANSWER: B
+EXPLANATION: The standard expression is rich in a resource, mineral or quality. Example: The region is rich in biodiversity.
+---
+ID 84338 | subject 602 | topic Preposition | source (none)
+Q: He is deeply involved ___ the investigation.
+  A. at
+  B. on
+  C. in
+  D. for
+STORED ANSWER: C
+EXPLANATION: Involved in means participating in or connected with an activity. Example: Several officials were involved in the project.
+---
+ID 84339 | subject 602 | topic Preposition | source (none)
+Q: There is a great demand ___ skilled workers.
+  A. of
+  B. for
+  C. with
+  D. at
+STORED ANSWER: B
+EXPLANATION: The correct expression is demand for something. Example: There is high demand for qualified accountants.
+---
+ID 84340 | subject 602 | topic Preposition | source (none)
+Q: What is the reason ___ your absence?
+  A. of
+  B. with
+  C. for
+  D. to
+STORED ANSWER: C
+EXPLANATION: Reason for introduces the cause of something. Example: What is the reason for the delay?
+---
+ID 84341 | subject 602 | topic Preposition | source (none)
+Q: The solution ___ this problem is quite simple.
+  A. of
+  B. for
+  C. to
+  D. with
+STORED ANSWER: C
+EXPLANATION: The noun solution takes to. Remember the common combination a solution to a problem.
+---
+ID 84342 | subject 602 | topic Preposition | source (none)
+Q: There is no alternative ___ hard work.
+  A. than
+  B. to
+  C. for
+  D. of
+STORED ANSWER: B
+EXPLANATION: The standard expression is an alternative to something. When followed by a verb, to takes a gerund: an alternative to borrowing money.
+---
+ID 84343 | subject 602 | topic Preposition | source (none)
+Q: The success ___ the project surprised everyone.
+  A. of
+  B. for
+  C. to
+  D. with
+STORED ANSWER: A
+EXPLANATION: Success of the project identifies the project's successful outcome. The noun success can also take in, as in success in business.
+---
+ID 84344 | subject 602 | topic Preposition | source (none)
+Q: His knowledge ___ English is impressive.
+  A. at
+  B. on
+  C. of
+  D. with
+STORED ANSWER: C
+EXPLANATION: Knowledge of a subject means familiarity with or understanding of it. Example: Knowledge of English is essential for many competitive exams.
+---
+ID 84345 | subject 602 | topic Preposition | source (none)
+Q: The demand ___ higher wages increased.
+  A. of
+  B. for
+  C. to
+  D. with
+STORED ANSWER: B
+EXPLANATION: Demand for identifies what people want or request. The phrase demand for higher wages is a standard noun–preposition combination.
+---
+ID 84346 | subject 602 | topic Preposition | source (none)
+Q: There is a close relationship ___ education and economic development.
+  A. among
+  B. from
+  C. between
+  D. with
+STORED ANSWER: C
+EXPLANATION: Relationship between A and B describes a connection between two things. Relationship among can be used for a group of three or more.
+---
+ID 84347 | subject 602 | topic Preposition | source (none)
+Q: The police conducted an investigation ___ the incident.
+  A. into
+  B. for
+  C. of
+  D. with
+STORED ANSWER: A
+EXPLANATION: Investigation into means a systematic examination of an event or issue. Example: An investigation into the fraud is underway.
+---
+ID 84348 | subject 602 | topic Preposition | source (none)
+Q: His attitude ___ work is highly professional.
+  A. at
+  B. towards
+  C. from
+  D. with
+STORED ANSWER: B
+EXPLANATION: Attitude towards identifies how someone thinks or feels about something. Attitude to is also acceptable in standard English.
+---
+ID 84349 | subject 602 | topic Preposition | source (none)
+Q: The government has taken measures ___ pollution.
+  A. against
+  B. for
+  C. with
+  D. of
+STORED ANSWER: A
+EXPLANATION: Measures against something are actions intended to prevent or combat it. Measures to reduce pollution is another correct construction.
+---
+ID 84350 | subject 602 | topic Preposition | source (none)
+Q: He has a talent ___ solving mathematical problems.
+  A. for
+  B. at
+  C. of
+  D. with
+STORED ANSWER: A
+EXPLANATION: Talent for is followed by a noun or gerund. Example: She has a talent for writing.
+---
+ID 84351 | subject 602 | topic Preposition | source (none)
+Q: The bank has a shortage ___ qualified staff.
+  A. for
+  B. with
+  C. of
+  D. to
+STORED ANSWER: C
+EXPLANATION: Shortage of means an insufficient supply of something. Example: The hospital faces a shortage of nurses.
+---
+ID 84352 | subject 602 | topic Preposition | source (none)
+Q: His objection ___ the proposal was reasonable.
+  A. against
+  B. to
+  C. for
+  D. with
+STORED ANSWER: B
+EXPLANATION: The noun objection takes to. Example: The committee raised an objection to the plan.
+---
+ID 84353 | subject 602 | topic Preposition | source (none)
+Q: The company made a significant investment ___ renewable energy.
+  A. at
+  B. on
+  C. in
+  D. for
+STORED ANSWER: C
+EXPLANATION: Investment in identifies the asset, sector or activity receiving investment. Example: Investment in education supports long-term development.
+---
+ID 84354 | subject 602 | topic Preposition | source (none)
+Q: The cause ___ the accident remains unknown.
+  A. of
+  B. for
+  C. to
+  D. with
+STORED ANSWER: A
+EXPLANATION: Cause of identifies what produced an event or result. Compare reason for, which is also common but follows a different noun.
+---
+ID 84355 | subject 602 | topic Preposition | source (none)
+Q: She has considerable experience ___ financial management.
+  A. at
+  B. on
+  C. in
+  D. for
+STORED ANSWER: C
+EXPLANATION: Experience in identifies a field or activity in which someone has practical knowledge. Example: He has experience in auditing.
+---
+ID 84356 | subject 602 | topic Preposition | source (none)
+Q: The candidate showed a lack ___ confidence during the interview.
+  A. for
+  B. of
+  C. with
+  D. at
+STORED ANSWER: B
+EXPLANATION: Lack of means an absence or insufficient amount of something. Example: A lack of preparation can affect performance.
+---
+ID 84357 | subject 602 | topic Preposition | source (none)
+Q: There is a possibility ___ rain this evening.
+  A. of
+  B. for
+  C. to
+  D. with
+STORED ANSWER: A
+EXPLANATION: Possibility of is followed by a noun or gerund. Example: There is a possibility of delaying the meeting.
+---
+ID 84358 | subject 602 | topic Preposition | source (none)
+Q: He has great respect ___ his teachers.
+  A. to
+  B. for
+  C. with
+  D. on
+STORED ANSWER: B
+EXPLANATION: Respect for someone expresses admiration or esteem. The expression show respect for others is common in formal English.
+---
+ID 84359 | subject 602 | topic Preposition | source (none)
+Q: The committee reached an agreement ___ the terms of payment.
+  A. at
+  B. to
+  C. on
+  D. with
+STORED ANSWER: C
+EXPLANATION: Agreement on identifies the issue on which people reach consensus. Agreement with someone identifies a person or expresses concurrence.
+---
+ID 84360 | subject 602 | topic Preposition | source (none)
+Q: His preference ___ tea rather than coffee is well known.
+  A. for
+  B. to
+  C. with
+  D. over
+STORED ANSWER: A
+EXPLANATION: Preference for is the usual noun construction. The comparative structure preference for tea over coffee is also standard.
+---
+ID 84361 | subject 602 | topic Preposition | source (none)
+Q: The manager has confidence ___ his team.
+  A. on
+  B. at
+  C. in
+  D. for
+STORED ANSWER: C
+EXPLANATION: Confidence in expresses trust in a person or belief in an ability. Example: The director has confidence in her employees.
+---
+ID 84362 | subject 602 | topic Preposition | source (none)
+Q: The police are searching for evidence ___ the crime.
+  A. of
+  B. for
+  C. to
+  D. with
+STORED ANSWER: A
+EXPLANATION: Evidence of indicates signs or proof of an event or fact. Evidence for a theory is also correct when discussing support for an argument.
+---
+ID 84363 | subject 602 | topic Preposition | source (none)
+Q: There is a strong connection ___ regular practice and improvement.
+  A. among
+  B. between
+  C. from
+  D. with
+STORED ANSWER: B
+EXPLANATION: Connection between A and B identifies a relationship between two things. The sentence links practice with improvement.
+---
+ID 84364 | subject 602 | topic Preposition | source (none)
+Q: The teacher drew the students' attention ___ the mistake.
+  A. at
+  B. on
+  C. to
+  D. for
+STORED ANSWER: C
+EXPLANATION: The standard expression is draw attention to something. Example: The report draws attention to several financial risks.
+---
+ID 84365 | subject 602 | topic Preposition | source (none)
+Q: He has no objection ___ working overtime.
+  A. for
+  B. against
+  C. to
+  D. with
+STORED ANSWER: C
+EXPLANATION: Objection to is followed by a noun or gerund. Thus, to working is correct, not to work, in this construction.
+---
+ID 84366 | subject 602 | topic Preposition | source (none)
+Q: The bank provides access ___ financial services.
+  A. for
+  B. with
+  C. to
+  D. at
+STORED ANSWER: C
+EXPLANATION: Access to identifies something that can be reached or used. Example: Customers have access to online banking.
+---
+ID 84367 | subject 602 | topic Preposition | source (none)
+Q: The minister expressed concern ___ the rising cost of living.
+  A. about
+  B. at
+  C. with
+  D. from
+STORED ANSWER: A
+EXPLANATION: Concern about identifies the subject of worry. Concern for often emphasizes care for a person or their welfare.
+---
+ID 84368 | subject 602 | topic Preposition | source (none)
+Q: There is a clear distinction ___ fact and opinion.
+  A. among
+  B. from
+  C. between
+  D. with
+STORED ANSWER: C
+EXPLANATION: Distinction between A and B identifies the difference separating two concepts. Example: Candidates should distinguish between facts and assumptions.
+---
+ID 84369 | subject 602 | topic Preposition | source (none)
+Q: He completed the assignment ___ his own.
+  A. on
+  B. by
+  C. with
+  D. at
+STORED ANSWER: A
+EXPLANATION: On his own means independently or without help. Do not confuse it with by himself, which can have a similar meaning.
+---
+ID 84370 | subject 602 | topic Preposition | source (none)
+Q: The information was provided ___ confidence.
+  A. in
+  B. with
+  C. under
+  D. at
+STORED ANSWER: C
+EXPLANATION: Under confidence is used to indicate that information is shared privately, although in confidence is more idiomatic in many modern contexts. For exam-standard phrasing, in confidence is generally preferable.
+---
+ID 84371 | subject 602 | topic Preposition | source (none)
+Q: The employees worked ___ pressure to meet the deadline.
+  A. in
+  B. under
+  C. by
+  D. at
+STORED ANSWER: B
+EXPLANATION: Under pressure means experiencing demands or stress. Example: She performs well under pressure.
+---
+ID 84372 | subject 602 | topic Preposition | source (none)
+Q: The officer acted ___ accordance with the regulations.
+  A. in
+  B. at
+  C. on
+  D. by
+STORED ANSWER: A
+EXPLANATION: In accordance with means in agreement with or following a rule. It is common in formal and legal English.
+---
+ID 84373 | subject 602 | topic Preposition | source (none)
+Q: He completed the work ___ mistake.
+  A. in
+  B. on
+  C. by
+  D. with
+STORED ANSWER: C
+EXPLANATION: By mistake means accidentally or unintentionally. The opposite idea is expressed by deliberately or on purpose.
+---
+ID 84374 | subject 602 | topic Preposition | source (none)
+Q: She solved the problem ___ chance.
+  A. by
+  B. on
+  C. in
+  D. at
+STORED ANSWER: A
+EXPLANATION: By chance means accidentally or without planning. Example: I met my former teacher by chance.
+---
+ID 84375 | subject 602 | topic Preposition | source (none)
+Q: The two parties settled the dispute ___ mutual agreement.
+  A. with
+  B. by
+  C. at
+  D. on
+STORED ANSWER: B
+EXPLANATION: By mutual agreement means through an agreement accepted by both parties. The expression describes the method by which a decision is reached.
+---
+ID 84376 | subject 602 | topic Preposition | source (none)
+Q: The document was signed ___ behalf of the chairman.
+  A. in
+  B. on
+  C. at
+  D. by
+STORED ANSWER: B
+EXPLANATION: On behalf of means as a representative of someone. Example: She accepted the award on behalf of her team.
+---
+ID 84377 | subject 602 | topic Preposition | source (none)
+Q: He arrived late ___ account of heavy traffic.
+  A. on
+  B. at
+  C. in
+  D. by
+STORED ANSWER: A
+EXPLANATION: On account of means because of. Example: The match was cancelled on account of rain.
+---
+ID 84378 | subject 602 | topic Preposition | source (none)
+Q: The employee was dismissed ___ the grounds of misconduct.
+  A. at
+  B. on
+  C. by
+  D. in
+STORED ANSWER: B
+EXPLANATION: On the grounds of means for the stated reason or justification. It is common in formal and legal contexts.
+---
+ID 84379 | subject 602 | topic Preposition | source (none)
+Q: She completed the task ___ ease.
+  A. at
+  B. with
+  C. in
+  D. by
+STORED ANSWER: B
+EXPLANATION: With ease means easily or without difficulty. Example: The candidate answered the questions with ease.
+---
+ID 84380 | subject 602 | topic Preposition | source (none)
+Q: The project was completed ___ schedule.
+  A. in
+  B. at
+  C. on
+  D. by
+STORED ANSWER: C
+EXPLANATION: On schedule means according to the planned timetable. Ahead of schedule means earlier than planned.
+---
+ID 84381 | subject 602 | topic Preposition | source (none)
+Q: The train is running ___ schedule because of technical problems.
+  A. behind
+  B. on
+  C. at
+  D. in
+STORED ANSWER: A
+EXPLANATION: Behind schedule means later than planned. It contrasts with on schedule and ahead of schedule.
+---
+ID 84382 | subject 602 | topic Preposition | source (none)
+Q: He paid for the meal ___ cash.
+  A. by
+  B. with
+  C. in
+  D. on
+STORED ANSWER: C
+EXPLANATION: In cash is the standard expression for paying with physical money rather than by card or another method.
+---
+ID 84383 | subject 602 | topic Preposition | source (none)
+Q: The goods were sold ___ a profit.
+  A. with
+  B. at
+  C. for
+  D. in
+STORED ANSWER: B
+EXPLANATION: At a profit means at a price that produces financial gain. The contrasting expression is at a loss.
+---
+ID 84384 | subject 602 | topic Preposition | source (none)
+Q: The meeting was cancelled ___ short notice.
+  A. in
+  B. at
+  C. on
+  D. by
+STORED ANSWER: C
+EXPLANATION: On short notice means with little advance warning. It is a common expression in professional communication.
+---
+ID 84385 | subject 602 | topic Preposition | source (none)
+Q: He knows the rules ___ heart.
+  A. by
+  B. with
+  C. from
+  D. in
+STORED ANSWER: A
+EXPLANATION: By heart means from memory. Example: She knows the poem by heart.
+---
+ID 84386 | subject 602 | topic Preposition | source (none)
+Q: The decision was taken ___ haste.
+  A. at
+  B. in
+  C. on
+  D. by
+STORED ANSWER: B
+EXPLANATION: In haste means hurriedly or too quickly. Example: Never make an important decision in haste.
+---
+ID 84387 | subject 602 | topic Preposition | source (none)
+Q: The two accounts are identical ___ every respect.
+  A. at
+  B. by
+  C. in
+  D. on
+STORED ANSWER: C
+EXPLANATION: In every respect means in every relevant aspect. The phrase is often used to emphasize complete similarity or agreement.
+---
+ID 84388 | subject 602 | topic Preposition | source (none)
+Q: He spoke ___ behalf of all the employees.
+  A. at
+  B. on
+  C. in
+  D. by
+STORED ANSWER: B
+EXPLANATION: On behalf of means representing or speaking for others. It is a fixed expression and should be memorized as a unit.
+---
+ID 84389 | subject 602 | topic Preposition | source (none)
+Q: The officer completed the work ___ time.
+  A. at
+  B. in
+  C. on
+  D. by
+STORED ANSWER: C
+EXPLANATION: On time means punctually, at the expected time. In contrast, in time means early enough for something.
+---
+ID 84390 | subject 602 | topic Preposition | source (none)
+Q: He is ___ debt because of poor financial management.
+  A. on
+  B. at
+  C. in
+  D. by
+STORED ANSWER: C
+EXPLANATION: The standard expression is in debt, meaning that one owes money. Example: The company is deeply in debt.
+---
+ID 84391 | subject 602 | topic Preposition | source (none)
+Q: The witness gave the statement ___ oath.
+  A. under
+  B. in
+  C. at
+  D. by
+STORED ANSWER: A
+EXPLANATION: Under oath means having formally sworn to tell the truth. The expression is common in legal contexts.
+---
+ID 84392 | subject 602 | topic Preposition | source (none)
+Q: The plan failed ___ lack of funding.
+  A. for
+  B. because
+  C. through
+  D. by
+STORED ANSWER: D
+EXPLANATION: By lack of funding is possible in certain constructions, but for lack of funding is the more idiomatic expression. The best option here is D only if the intended sense is cause by means of a deficiency; for exam-standard usage, the sentence should preferably read The plan failed for lack of funding.
+---
+ID 84393 | subject 602 | topic Preposition | source (none)
+Q: The suspect was caught ___ the act.
+  A. in
+  B. on
+  C. at
+  D. by
+STORED ANSWER: A
+EXPLANATION: Caught in the act means discovered while doing something wrong. Example: The employee was caught in the act of stealing.
+---
+ID 84394 | subject 602 | topic Preposition | source (none)
+Q: He remained calm ___ spite of the criticism.
+  A. at
+  B. in
+  C. on
+  D. by
+STORED ANSWER: B
+EXPLANATION: In spite of means despite. It is followed by a noun, pronoun or gerund rather than a finite clause directly.
+---
+ID 84395 | subject 602 | topic Preposition | source (none)
+Q: ___ contrast to his brother, he is very reserved.
+  A. In
+  B. At
+  C. On
+  D. By
+STORED ANSWER: A
+EXPLANATION: In contrast to introduces a difference between two people or things. Example: In contrast to the old model, the new one is more efficient.
+---
+ID 84396 | subject 602 | topic Preposition | source (none)
+Q: The employee was dismissed ___ reason.
+  A. without
+  B. under
+  C. across
+  D. beside
+STORED ANSWER: A
+EXPLANATION: Without reason means with no valid explanation or justification. A related expression is for no apparent reason.
+---
+ID 84397 | subject 602 | topic Preposition | source (none)
+Q: The company acted ___ good faith throughout the negotiations.
+  A. on
+  B. in
+  C. at
+  D. by
+STORED ANSWER: B
+EXPLANATION: In good faith means honestly and with sincere intentions. Its opposite is in bad faith.
+---
+ID 84398 | subject 602 | topic Preposition | source (none)
+Q: The two candidates arrived ___ the same time.
+  A. on
+  B. in
+  C. at
+  D. by
+STORED ANSWER: C
+EXPLANATION: The fixed expression is at the same time. Use at for a specific point in time.
+---
+ID 84399 | subject 602 | topic Preposition | source (none)
+Q: He has been working here ___ last January.
+  A. for
+  B. since
+  C. during
+  D. by
+STORED ANSWER: B
+EXPLANATION: Use since with a starting point in time. Use for with a duration, such as for six months.
+---
+ID 84400 | subject 602 | topic Preposition | source (none)
+Q: The committee consists ___ representatives from five departments.
+  A. from
+  B. with
+  C. of
+  D. in
+STORED ANSWER: C
+EXPLANATION: The standard expression is consist of. Avoid consist with when identifying the components of a group.
+---
+ID 84401 | subject 602 | topic Preposition | source (none)
+Q: He prefers tea ___ coffee.
+  A. than
+  B. over
+  C. to
+  D. from
+STORED ANSWER: C
+EXPLANATION: The conventional construction is prefer A to B. Example: She prefers reading to watching television.
+---
+ID 84402 | subject 602 | topic Preposition | source (none)
+Q: The principal prohibited students ___ using mobile phones during the examination.
+  A. against
+  B. from
+  C. to
+  D. with
+STORED ANSWER: B
+EXPLANATION: The construction is prohibit someone from doing something. The gerund using follows the preposition.
+---
+ID 84403 | subject 602 | topic Preposition | source (none)
+Q: The new policy will benefit ___ all employees.
+  A. to
+  B. for
+  C. — (no preposition)
+  D. with
+STORED ANSWER: C
+EXPLANATION: Benefit is normally transitive when it means to help someone: The policy will benefit all employees. Do not add to before the direct object.
+---
+ID 84404 | subject 602 | topic Preposition | source (none)
+Q: He entered ___ the room quietly.
+  A. into
+  B. in
+  C. at
+  D. — (no preposition)
+STORED ANSWER: D
+EXPLANATION: Enter normally takes a direct object without a preposition: enter the room. However, go into the room is correct because go uses a different construction.
+---
+ID 84405 | subject 602 | topic Preposition | source (none)
+Q: We discussed ___ the issue in detail.
+  A. about
+  B. on
+  C. over
+  D. — (no preposition)
+STORED ANSWER: D
+EXPLANATION: Discuss takes a direct object: discuss the issue. Avoid discuss about the issue in standard formal English.
+---
+ID 84406 | subject 602 | topic Preposition | source (none)
+Q: She resembles ___ her mother in appearance.
+  A. with
+  B. to
+  C. — (no preposition)
+  D. from
+STORED ANSWER: C
+EXPLANATION: Resemble is a transitive verb and does not require a preposition before its object. Say She resembles her mother, not resembles with her mother.
+---
+ID 84407 | subject 602 | topic Preposition | source (none)
+Q: The employee requested ___ a transfer to another branch.
+  A. for
+  B. to
+  C. — (no preposition)
+  D. at
+STORED ANSWER: C
+EXPLANATION: When request takes a direct object, no preposition is needed: request a transfer. The construction request something from someone is also correct.
+---
+ID 84408 | subject 602 | topic Preposition | source (none)
+Q: He emphasized ___ the importance of punctuality.
+  A. on
+  B. at
+  C. — (no preposition)
+  D. for
+STORED ANSWER: C
+EXPLANATION: Emphasize takes a direct object: emphasize the importance. The noun emphasis, however, can take on, as in place emphasis on punctuality.
+---
+ID 84409 | subject 602 | topic Preposition | source (none)
+Q: She is suffering ___ a lack of sleep.
+  A. of
+  B. from
+  C. with
+  D. by
+STORED ANSWER: B
+EXPLANATION: Use suffer from with an illness, condition or problem. Here, the lack of sleep is the condition causing difficulty.
+---
+ID 84410 | subject 602 | topic Preposition | source (none)
+Q: He is angry ___ me for breaking the promise.
+  A. with
+  B. at
+  C. for
+  D. about
+STORED ANSWER: A
+EXPLANATION: Angry with someone identifies the person who causes the anger. Angry about something identifies the issue causing it.
+---
+ID 84411 | subject 602 | topic Preposition | source (none)
+Q: She was angry ___ the delay in payment.
+  A. with
+  B. about
+  C. to
+  D. for
+STORED ANSWER: B
+EXPLANATION: Angry about is used for a situation, event or issue. Compare angry with the manager about the delay.
+---
+ID 84412 | subject 602 | topic Preposition | source (none)
+Q: He congratulated me ___ my success in the examination.
+  A. for
+  B. at
+  C. on
+  D. with
+STORED ANSWER: C
+EXPLANATION: Use congratulate someone on something. This construction applies to achievements, promotions, awards and successful examinations.
+---
+ID 84413 | subject 602 | topic Preposition | source (none)
+Q: The accused was charged ___ theft.
+  A. for
+  B. of
+  C. with
+  D. about
+STORED ANSWER: C
+EXPLANATION: The usual legal construction is charge someone with an offence. Contrast accuse someone of an offence.
+---
+ID 84414 | subject 602 | topic Preposition | source (none)
+Q: The judge acquitted him ___ all charges.
+  A. from
+  B. of
+  C. with
+  D. for
+STORED ANSWER: B
+EXPLANATION: Acquit someone of a charge means officially declare that person not guilty of it. It is a common legal preposition pattern.
+---
+ID 84415 | subject 602 | topic Preposition | source (none)
+Q: She is married ___ a bank officer.
+  A. with
+  B. by
+  C. to
+  D. from
+STORED ANSWER: C
+EXPLANATION: The correct expression is married to. Avoid married with when identifying someone's spouse.
+---
+ID 84416 | subject 602 | topic Preposition | source (none)
+Q: The patient died ___ cancer.
+  A. from
+  B. of
+  C. by
+  D. with
+STORED ANSWER: B
+EXPLANATION: Die of cancer is the traditional and widely accepted expression for death caused by a disease. Die from is also used for causes such as injuries and external effects, although usage overlaps.
+---
+ID 84417 | subject 602 | topic Preposition | source (none)
+Q: The village was destroyed ___ a severe flood.
+  A. by
+  B. from
+  C. with
+  D. of
+STORED ANSWER: A
+EXPLANATION: By introduces the agent or cause of an event in passive constructions. Here, the flood caused the destruction.
+---
+ID 84418 | subject 602 | topic Preposition | source (none)
+Q: He was prevented ___ attending the meeting.
+  A. to
+  B. against
+  C. from
+  D. for
+STORED ANSWER: C
+EXPLANATION: Use prevented from + gerund. Example: The heavy rain prevented us from travelling.
+---
+ID 84419 | subject 602 | topic Preposition | source (none)
+Q: The candidate was disqualified ___ providing false information.
+  A. for
+  B. with
+  C. at
+  D. from
+STORED ANSWER: A
+EXPLANATION: Disqualified for identifies the reason for disqualification. Disqualified from participating identifies the activity from which someone is excluded.
+---
+ID 84420 | subject 602 | topic Preposition | source (none)
+Q: She is entitled ___ a pension after retirement.
+  A. for
+  B. to
+  C. with
+  D. at
+STORED ANSWER: B
+EXPLANATION: Entitled to means having a legal or recognized right to something. Example: Eligible employees are entitled to leave benefits.
+---
+ID 84421 | subject 602 | topic Preposition | source (none)
+Q: The accused was found guilty ___ fraud.
+  A. for
+  B. with
+  C. of
+  D. from
+STORED ANSWER: C
+EXPLANATION: The established expression is guilty of an offence. Its opposite is innocent of the charge.
+---
+ID 84422 | subject 602 | topic Preposition | source (none)
+Q: The officer was charged ___ negligence in performing his duties.
+  A. of
+  B. with
+  C. for
+  D. from
+STORED ANSWER: B
+EXPLANATION: Charged with negligence follows the legal construction charge someone with something. Remember the contrast: accused of, but charged with.
+---
+ID 84423 | subject 602 | topic Preposition | source (none)
+Q: He is dependent ___ his parents for financial support.
+  A. at
+  B. in
+  C. on
+  D. with
+STORED ANSWER: C
+EXPLANATION: Dependent on means relying on someone or something. Dependent upon is also correct.
+---
+ID 84424 | subject 602 | topic Preposition | source (none)
+Q: The result is independent ___ personal preferences.
+  A. from
+  B. of
+  C. with
+  D. by
+STORED ANSWER: B
+EXPLANATION: Independent of means not influenced or controlled by something. Example: The assessment must be independent of personal bias.
+---
+ID 84425 | subject 602 | topic Preposition | source (none)
+Q: She was delighted ___ the news of her promotion.
+  A. at
+  B. to
+  C. for
+  D. with
+STORED ANSWER: A
+EXPLANATION: Delighted at is appropriate when referring to a piece of news or an event that causes pleasure. Delighted with is also common when emphasizing satisfaction with a result.
+---
+ID 84426 | subject 602 | topic Preposition | source (none)
+Q: The new system is beneficial ___ small businesses.
+  A. for
+  B. with
+  C. at
+  D. to
+STORED ANSWER: D
+EXPLANATION: Beneficial to means advantageous or helpful to someone or something. Example: Regular exercise is beneficial to health.
+---
+ID 84427 | subject 602 | topic Preposition | source (none)
+Q: The manager was annoyed ___ the repeated interruptions.
+  A. at
+  B. from
+  C. to
+  D. for
+STORED ANSWER: A
+EXPLANATION: Annoyed at is commonly used for an action or situation. Annoyed with often identifies the person causing the irritation.
+---
+ID 84428 | subject 602 | topic Preposition | source (none)
+Q: He is confident ___ his ability to pass the examination.
+  A. for
+  B. at
+  C. of
+  D. with
+STORED ANSWER: C
+EXPLANATION: Confident of is used when expressing certainty about an ability or outcome. Confident in his ability is also grammatical, but of is the intended answer here.
+---
+ID 84429 | subject 602 | topic Preposition | source (none)
+Q: Choose the grammatically correct sentence.
+  A. He is senior than me.
+  B. He is senior to me.
+  C. He is senior from me.
+  D. He is senior over me.
+STORED ANSWER: B
+EXPLANATION: Senior to is the standard construction in formal English. The adjective senior does not normally take than.
+---
+ID 84430 | subject 602 | topic Preposition | source (none)
+Q: Choose the correct sentence.
+  A. She is capable to do the job.
+  B. She is capable for doing the job.
+  C. She is capable of doing the job.
+  D. She is capable in do the job.
+STORED ANSWER: C
+EXPLANATION: Capable of takes a noun or gerund. The construction capable to do is incorrect in standard usage.
+---
+ID 84431 | subject 602 | topic Preposition | source (none)
+Q: Choose the correct sentence.
+  A. We entered into the room.
+  B. We entered at the room.
+  C. We entered the room.
+  D. We entered in the room.
+STORED ANSWER: C
+EXPLANATION: Enter normally takes a direct object without a preposition. Say enter the room, but go into the room.
+---
+ID 84432 | subject 602 | topic Preposition | source (none)
+Q: Choose the correct sentence.
+  A. He discussed about the proposal.
+  B. He discussed on the proposal.
+  C. He discussed the proposal.
+  D. He discussed over the proposal.
+STORED ANSWER: C
+EXPLANATION: Discuss is normally transitive and does not require about, on or over before its object.
+---
+ID 84433 | subject 602 | topic Preposition | source (none)
+Q: Choose the correct sentence.
+  A. She is good in mathematics.
+  B. She is good at mathematics.
+  C. She is good on mathematics.
+  D. She is good for mathematics.
+STORED ANSWER: B
+EXPLANATION: Good at expresses skill in an activity or subject. Good for generally means beneficial or suitable.
+---
+ID 84434 | subject 602 | topic Preposition | source (none)
+Q: Choose the correct sentence.
+  A. He has been absent since three days.
+  B. He has been absent for three days.
+  C. He has been absent during three days.
+  D. He has been absent from three days.
+STORED ANSWER: B
+EXPLANATION: Use for with a duration and since with a starting point. Thus, for three days contrasts with since Monday.
+---
+ID 84435 | subject 602 | topic Preposition | source (none)
+Q: Choose the correct sentence.
+  A. The book comprises of ten chapters.
+  B. The book comprises ten chapters.
+  C. The book comprises in ten chapters.
+  D. The book comprises with ten chapters.
+STORED ANSWER: B
+EXPLANATION: Comprise normally takes a direct object without of. Although is comprised of is widely used, the direct construction is preferred in formal exam questions.
+---
+ID 84436 | subject 602 | topic Preposition | source (none)
+Q: Choose the correct sentence.
+  A. He is married with a teacher.
+  B. He is married by a teacher.
+  C. He is married to a teacher.
+  D. He is married from a teacher.
+STORED ANSWER: C
+EXPLANATION: The established expression is married to someone. This is a frequently tested adjective–preposition combination.
+---
+ID 84437 | subject 602 | topic Preposition | source (none)
+Q: Choose the correct sentence.
+  A. I prefer coffee than tea.
+  B. I prefer coffee over than tea.
+  C. I prefer coffee to tea.
+  D. I prefer coffee from tea.
+STORED ANSWER: C
+EXPLANATION: The standard comparative construction is prefer A to B. Do not confuse it with would rather A than B.
+---
+ID 84438 | subject 602 | topic Preposition | source (none)
+Q: Choose the correct sentence.
+  A. He insisted to pay the bill.
+  B. He insisted on paying the bill.
+  C. He insisted for paying the bill.
+  D. He insisted at paying the bill.
+STORED ANSWER: B
+EXPLANATION: Insist on + gerund is the correct construction when insisting on doing something. Example: She insisted on checking the figures herself.
+---
+ID 84439 | subject 602 | topic Preposition | source (none)
+Q: The teacher divided the class ___ four groups.
+  A. in
+  B. into
+  C. among
+  D. between
+STORED ANSWER: B
+EXPLANATION: Divide something into groups describes the process of separating a whole into parts. Among is used when distributing something within a group.
+---
+ID 84440 | subject 602 | topic Preposition | source (none)
+Q: The money was divided ___ the four brothers.
+  A. between
+  B. among
+  C. across
+  D. through
+STORED ANSWER: B
+EXPLANATION: Among is the conventional choice for distributing something within a group of four. Between can also be used for more than two clearly distinct individuals, but among is the intended general-group construction here.
+---
+ID 84441 | subject 602 | topic Preposition | source (none)
+Q: He was accused ___ having leaked the confidential information.
+  A. for
+  B. with
+  C. of
+  D. about
+STORED ANSWER: C
+EXPLANATION: Accuse someone of doing something takes of followed by a gerund. Example: She was accused of falsifying records.
+---
+ID 84442 | subject 602 | topic Preposition | source (none)
+Q: The new regulations came ___ effect last month.
+  A. to
+  B. into
+  C. in
+  D. at
+STORED ANSWER: B
+EXPLANATION: Come into effect means begin to operate or be enforced. It is a fixed expression frequently used in administrative and legal writing.
+---
+ID 84443 | subject 602 | topic Preposition | source (none)
+Q: He is blind ___ one eye.
+  A. on
+  B. at
+  C. in
+  D. of
+STORED ANSWER: C
+EXPLANATION: The conventional expression is blind in one eye. The preposition of appears in other expressions, such as deaf of one ear in older or less common usage.
+---
+ID 84444 | subject 602 | topic Preposition | source (none)
+Q: The accused was acquitted ___ the charge of theft.
+  A. from
+  B. with
+  C. of
+  D. by
+STORED ANSWER: C
+EXPLANATION: Acquitted of a charge is the standard legal construction. Example: The court acquitted him of all charges.
+---
+ID 84445 | subject 602 | topic Preposition | source (none)
+Q: The committee arrived ___ a unanimous decision.
+  A. at
+  B. to
+  C. on
+  D. for
+STORED ANSWER: A
+EXPLANATION: Arrive at a decision means reach a conclusion. Use arrive at for a decision or conclusion, but arrive in or arrive at for geographical locations depending on their size.
+---
+ID 84446 | subject 602 | topic Preposition | source (none)
+Q: The company has embarked ___ an ambitious expansion programme.
+  A. at
+  B. in
+  C. on
+  D. to
+STORED ANSWER: C
+EXPLANATION: Embark on means begin a significant project or course of action. Example: The government embarked on an economic reform programme.
+---
+ID 84447 | subject 602 | topic Preposition | source (none)
+Q: The employee was entrusted ___ the responsibility of managing the accounts.
+  A. by
+  B. to
+  C. with
+  D. for
+STORED ANSWER: C
+EXPLANATION: Entrust someone with something means assign them responsibility for it. The alternative structure is entrust something to someone.
+---
+ID 84448 | subject 602 | topic Preposition | source (none)
+Q: The officer was entrusted ___ the confidential documents.
+  A. with
+  B. by
+  C. for
+  D. at
+STORED ANSWER: A
+EXPLANATION: Entrusted with introduces the responsibility or object placed in someone's care. Example: She was entrusted with sensitive financial records.
+---
+ID 84449 | subject 602 | topic Preposition | source (none)
+Q: The manager presided ___ the meeting.
+  A. on
+  B. at
+  C. over
+  D. for
+STORED ANSWER: C
+EXPLANATION: Preside over means chair or lead a meeting or formal gathering. Example: The chairman presided over the annual meeting.
+---
+ID 84450 | subject 602 | topic Preposition | source (none)
+Q: The witness testified ___ the accused.
+  A. for
+  B. to
+  C. with
+  D. by
+STORED ANSWER: A
+EXPLANATION: Testify for someone means give testimony supporting that person. Testify against someone means provide testimony adverse to that person.
+---
+ID 84451 | subject 602 | topic Preposition | source (none)
+Q: The witness testified ___ the truth of the statement.
+  A. for
+  B. to
+  C. against
+  D. with
+STORED ANSWER: B
+EXPLANATION: Testify to something means provide evidence or state that it is true. Example: Several witnesses testified to the accuracy of the report.
+---
+ID 84452 | subject 602 | topic Preposition | source (none)
+Q: His actions are contrary ___ the rules.
+  A. with
+  B. from
+  C. to
+  D. against
+STORED ANSWER: C
+EXPLANATION: Contrary to means in conflict with or opposite to something. Example: The decision was contrary to the established policy.
+---
+ID 84453 | subject 602 | topic Preposition | source (none)
+Q: The accused was released ___ bail.
+  A. in
+  B. on
+  C. at
+  D. by
+STORED ANSWER: B
+EXPLANATION: The standard legal expression is released on bail. Similarly, someone may be granted bail or released without bail, depending on the circumstances.
+---
+ID 84454 | subject 602 | topic Preposition | source (none)
+Q: The two companies entered ___ a partnership agreement.
+  A. into
+  B. in
+  C. at
+  D. on
+STORED ANSWER: A
+EXPLANATION: Enter into an agreement means formally make or undertake an agreement. Contrast this with enter an office, which normally takes no preposition.
+---
+ID 84455 | subject 602 | topic Preposition | source (none)
+Q: The committee is composed ___ experts from different fields.
+  A. from
+  B. with
+  C. of
+  D. by
+STORED ANSWER: C
+EXPLANATION: Be composed of identifies the members or elements that make up a group. Example: The panel is composed of five specialists.
+---
+ID 84456 | subject 602 | topic Preposition | source (none)
+Q: The new law is applicable ___ all financial institutions.
+  A. for
+  B. with
+  C. to
+  D. at
+STORED ANSWER: C
+EXPLANATION: Applicable to means relevant to or capable of being applied to something. Example: The rule is applicable to all applicants.
+---
+ID 84457 | subject 602 | topic Preposition | source (none)
+Q: He was preoccupied ___ thoughts of the upcoming examination.
+  A. by
+  B. with
+  C. at
+  D. from
+STORED ANSWER: B
+EXPLANATION: Preoccupied with means absorbed in or dominated by particular thoughts or concerns. Example: She was preoccupied with the results.
+---
+ID 84458 | subject 602 | topic Preposition | source (none)
+Q: The decision rests ___ the discretion of the authority.
+  A. at
+  B. on
+  C. in
+  D. with
+STORED ANSWER: D
+EXPLANATION: Rest with someone means be the responsibility or authority of that person. The phrase rest on more commonly means depend on a particular factor.
+---
+ID 84459 | subject 602 | topic Preposition | source (none)
+Q: The success of a negotiation often hinges ___ the ability of both parties to compromise.
+  A. at
+  B. on
+  C. for
+  D. with
+STORED ANSWER: B
+EXPLANATION: Hinge on means depend critically on something. Example: The outcome hinges on the final decision.
+---
+ID 84460 | subject 602 | topic Preposition | source (none)
+Q: The committee decided to dispense ___ the usual formalities.
+  A. out
+  B. from
+  C. with
+  D. off
+STORED ANSWER: C
+EXPLANATION: Dispense with means do without something or decide that it is unnecessary. Example: The chairperson dispensed with the introductions.
+---
+ID 84461 | subject 602 | topic Preposition | source (none)
+Q: The manager's decision was justified ___ the circumstances.
+  A. under
+  B. at
+  C. with
+  D. by
+STORED ANSWER: A
+EXPLANATION: Under the circumstances means considering the situation that exists. The expression is common in formal explanations and arguments.
+---
+ID 84462 | subject 602 | topic Preposition | source (none)
+Q: The new evidence bears directly ___ the case.
+  A. at
+  B. on
+  C. for
+  D. with
+STORED ANSWER: B
+EXPLANATION: Bear on means be relevant to or influence something. Example: The evidence bears on the central question of responsibility.
+---
+ID 84463 | subject 602 | topic Preposition | source (none)
+Q: The government intends to crack down ___ illegal financial activities.
+  A. at
+  B. on
+  C. with
+  D. for
+STORED ANSWER: B
+EXPLANATION: Crack down on means take strong action to prevent or punish undesirable activities. It is frequently used in news and formal writing.
+---
+ID 84464 | subject 602 | topic Preposition | source (none)
+Q: The proposal is fraught ___ difficulties.
+  A. by
+  B. from
+  C. with
+  D. of
+STORED ANSWER: C
+EXPLANATION: Fraught with means full of or accompanied by something undesirable. Example: The negotiations were fraught with uncertainty.
+---
+ID 84465 | subject 602 | topic Preposition | source (none)
+Q: The chairman's statement was tantamount ___ an admission of failure.
+  A. with
+  B. for
+  C. to
+  D. of
+STORED ANSWER: C
+EXPLANATION: Tantamount to means equivalent in effect to something. Example: Refusing to cooperate was tantamount to admitting defeat.
+---
+ID 84466 | subject 602 | topic Preposition | source (none)
+Q: The employee was held accountable ___ the financial loss.
+  A. to
+  B. with
+  C. for
+  D. at
+STORED ANSWER: C
+EXPLANATION: Accountable for identifies the responsibility for an action or result. Accountable to identifies the person or authority to whom one must answer.
+---
+ID 84467 | subject 602 | topic Preposition | source (none)
+Q: The new policy is designed to bring ___ substantial improvements in service delivery.
+  A. about
+  B. out
+  C. over
+  D. up
+STORED ANSWER: A
+EXPLANATION: Bring about means cause something to happen. Example: The reform brought about significant changes in the banking sector.
+---
+ID 84468 | subject 602 | topic Preposition | source (none)
+Q: The company has embarked ___ a comprehensive restructuring programme.
+  A. at
+  B. on
+  C. into
+  D. for
+STORED ANSWER: B
+EXPLANATION: Embark on means begin an important undertaking. It is followed by a noun or noun phrase, such as a restructuring programme.
+---
+ID 84469 | subject 602 | topic Preposition | source (none)
+Q: The new findings are at variance ___ the earlier report.
+  A. to
+  B. against
+  C. with
+  D. from
+STORED ANSWER: C
+EXPLANATION: At variance with means inconsistent with or different from something. Example: His explanation was at variance with the available evidence.
+---
+ID 84470 | subject 602 | topic Preposition | source (none)
+Q: The manager was instrumental ___ introducing the new accounting system.
+  A. at
+  B. in
+  C. for
+  D. on
+STORED ANSWER: B
+EXPLANATION: Instrumental in means playing an important role in achieving something. It is commonly followed by a noun or gerund.
+---
+ID 84471 | subject 602 | topic Preposition | source (none)
+Q: The officer was commended ___ his outstanding performance.
+  A. for
+  B. at
+  C. with
+  D. on
+STORED ANSWER: A
+EXPLANATION: Commend someone for something means praise them for a particular achievement or quality. Example: She was commended for her honesty.
+---
+ID 84472 | subject 602 | topic Preposition | source (none)
+Q: The decision was made in keeping ___ the organisation's established policy.
+  A. to
+  B. for
+  C. with
+  D. on
+STORED ANSWER: C
+EXPLANATION: In keeping with means consistent with or in accordance with something. Example: The decision was in keeping with the company's values.
+---
+ID 84473 | subject 602 | topic Preposition | source (none)
+Q: The committee is vested ___ the authority to approve the budget.
+  A. by
+  B. with
+  C. in
+  D. for
+STORED ANSWER: B
+EXPLANATION: Be vested with authority means be formally given power or responsibility. Example: The board is vested with the authority to make appointments.
+---
+ID 84474 | subject 602 | topic Preposition | source (none)
+Q: The final decision lies ___ the hands of the board.
+  A. at
+  B. on
+  C. in
+  D. by
+STORED ANSWER: C
+EXPLANATION: The idiomatic expression is in the hands of someone, meaning under that person's control or responsibility. Example: The future of the project is in the hands of the board.
+---
+ID 84475 | subject 602 | topic Preposition | source (none)
+Q: The report is replete ___ statistical evidence.
+  A. of
+  B. in
+  C. with
+  D. from
+STORED ANSWER: C
+EXPLANATION: Replete with means abundantly supplied or filled with something. Example: The report is replete with useful information.
+---
+ID 84476 | subject 602 | topic Preposition | source (none)
+Q: The proposal falls short ___ the required standards.
+  A. from
+  B. of
+  C. to
+  D. against
+STORED ANSWER: B
+EXPLANATION: Fall short of means fail to reach a required level or expectation. Example: His performance fell short of expectations.
+---
+ID 84477 | subject 602 | topic Preposition | source (none)
+Q: The new system is conducive ___ greater efficiency.
+  A. for
+  B. with
+  C. to
+  D. at
+STORED ANSWER: C
+EXPLANATION: Conducive to means helping to bring about a particular result. Example: A quiet environment is conducive to concentration.
+---
+ID 84478 | subject 602 | topic Preposition | source (none)
+Q: The success of the programme is contingent ___ adequate funding.
+  A. at
+  B. with
+  C. on
+  D. for
+STORED ANSWER: C
+EXPLANATION: Contingent on means dependent on a particular condition. Example: Approval is contingent on the availability of funds.
+---
+ID 84479 | subject 602 | topic Preposition | source (none)
+Q: The new regulations are binding ___ all employees.
+  A. for
+  B. on
+  C. to
+  D. with
+STORED ANSWER: B
+EXPLANATION: Binding on means legally or formally obligatory for someone. Example: The agreement is binding on both parties.
+---
+ID 84480 | subject 602 | topic Preposition | source (none)
+Q: The witness's account is compatible ___ the available evidence.
+  A. to
+  B. with
+  C. for
+  D. by
+STORED ANSWER: B
+EXPLANATION: Compatible with means able to exist or work together without contradiction. Example: His explanation is compatible with the facts.
+---
+ID 84481 | subject 602 | topic Preposition | source (none)
+Q: The company must adhere ___ the relevant financial regulations.
+  A. with
+  B. on
+  C. to
+  D. for
+STORED ANSWER: C
+EXPLANATION: Adhere to means follow or remain faithful to a rule, principle or agreement. Example: All employees must adhere to the code of conduct.
+---
+ID 84482 | subject 602 | topic Preposition | source (none)
+Q: The manager's explanation does not accord ___ the facts.
+  A. to
+  B. with
+  C. for
+  D. at
+STORED ANSWER: B
+EXPLANATION: Accord with means agree with or be consistent with something. Example: The statement does not accord with the evidence.
+---
+ID 84483 | subject 602 | topic Preposition | source (none)
+Q: The chairman took exception ___ the remarks made during the meeting.
+  A. against
+  B. for
+  C. to
+  D. with
+STORED ANSWER: C
+EXPLANATION: Take exception to means object to or be offended by something. Example: She took exception to the unfair criticism.
+---
+ID 84484 | subject 602 | topic Preposition | source (none)
+Q: The new proposal has met ___ considerable opposition.
+  A. by
+  B. with
+  C. to
+  D. against
+STORED ANSWER: B
+EXPLANATION: Meet with opposition means encounter resistance or disapproval. Similar expressions include meet with approval and meet with success.
+---
+ID 84485 | subject 602 | topic Preposition | source (none)
+Q: The findings are germane ___ the central issue under discussion.
+  A. with
+  B. for
+  C. to
+  D. at
+STORED ANSWER: C
+EXPLANATION: Germane to means relevant to or closely connected with a subject. Example: The evidence is germane to the investigation.
+---
+ID 84486 | subject 602 | topic Preposition | source (none)
+Q: The officer was remiss ___ carrying out his duties.
+  A. at
+  B. in
+  C. for
+  D. with
+STORED ANSWER: B
+EXPLANATION: Remiss in means careless or negligent in performing a duty. Example: The employee was remiss in checking the accounts.
+---
+ID 84487 | subject 602 | topic Preposition | source (none)
+Q: The proposed measures are designed to guard ___ financial fraud.
+  A. from
+  B. with
+  C. against
+  D. of
+STORED ANSWER: C
+EXPLANATION: Guard against means take precautions to prevent something undesirable. Example: Banks use verification procedures to guard against fraud.
+---
+ID 84488 | subject 602 | topic Preposition | source (none)
+Q: The final outcome is largely dependent ___ the cooperation of all stakeholders.
+  A. at
+  B. with
+  C. for
+  D. on
+STORED ANSWER: D
+EXPLANATION: Dependent on means relying on something or being determined by it. Example: The success of a reform depends on effective implementation and cooperation.
+---
+ID 84489 | subject 4959 | topic Preposition | source (none)
+Q: The meeting will begin ___ 10 a.m.
+  A. in
+  B. on
+  C. at
+  D. by
+STORED ANSWER: C
+EXPLANATION: Use at for a specific clock time: at 10 a.m., at noon, at midnight.
+---
+ID 84490 | subject 4959 | topic Preposition | source (none)
+Q: Bangladesh became independent ___ 1971.
+  A. at
+  B. in
+  C. on
+  D. by
+STORED ANSWER: B
+EXPLANATION: Use in with years, months, centuries and long periods. Example: in 2020, in December, in the twenty-first century.
+---
+ID 84491 | subject 4959 | topic Preposition | source (none)
+Q: The examination will be held ___ Monday.
+  A. at
+  B. in
+  C. on
+  D. by
+STORED ANSWER: C
+EXPLANATION: Use on with days and dates: on Friday, on 21 February, on 16 December.
+---
+ID 84492 | subject 4959 | topic Preposition | source (none)
+Q: He has been working here ___ 2018.
+  A. for
+  B. since
+  C. from
+  D. during
+STORED ANSWER: B
+EXPLANATION: Since identifies the starting point of an action continuing to the present. Use for to indicate its duration.
+---
+ID 84493 | subject 4959 | topic Preposition | source (none)
+Q: She has been studying ___ three hours.
+  A. since
+  B. from
+  C. during
+  D. for
+STORED ANSWER: D
+EXPLANATION: Use for with a period of time: for three hours, for two days, for several years.
+---
+ID 84494 | subject 4959 | topic Preposition | source (none)
+Q: You must submit the application ___ Friday.
+  A. until
+  B. by
+  C. since
+  D. during
+STORED ANSWER: B
+EXPLANATION: By Friday means no later than Friday. It sets a deadline rather than describing an action continuing until that day.
+---
+ID 84495 | subject 4959 | topic Preposition | source (none)
+Q: I waited for him ___ noon.
+  A. until
+  B. by
+  C. since
+  D. within
+STORED ANSWER: A
+EXPLANATION: Until indicates that an action continues up to a particular time. Example: We worked until midnight.
+---
+ID 84496 | subject 4959 | topic Preposition | source (none)
+Q: The office remains closed ___ the lunch break.
+  A. while
+  B. during
+  C. since
+  D. for
+STORED ANSWER: B
+EXPLANATION: Use during before a noun referring to a period or event. Example: during the meeting, during the holidays.
+---
+ID 84497 | subject 4959 | topic Preposition | source (none)
+Q: Please finish the assignment ___ two hours.
+  A. at
+  B. on
+  C. within
+  D. since
+STORED ANSWER: C
+EXPLANATION: Within two hours means before the two-hour period expires. It expresses a time limit.
+---
+ID 84498 | subject 4959 | topic Preposition | source (none)
+Q: He arrived ___ the appointed time.
+  A. in
+  B. on
+  C. at
+  D. by
+STORED ANSWER: C
+EXPLANATION: Use at for a particular point in time: at the appointed time, at the right moment, at dawn.
+---
+ID 84499 | subject 4959 | topic Preposition | source (none)
+Q: The train arrived ___ time, so we did not miss it.
+  A. at
+  B. on
+  C. in
+  D. by
+STORED ANSWER: B
+EXPLANATION: On time means punctual or at the scheduled time. In time means early enough for a purpose.
+---
+ID 84500 | subject 4959 | topic Preposition | source (none)
+Q: We reached the station just ___ time to catch the train.
+  A. on
+  B. at
+  C. in
+  D. by
+STORED ANSWER: C
+EXPLANATION: In time means early enough to do something before it is too late. This contrasts with on time, which means punctual.
+---
+ID 84501 | subject 4959 | topic Preposition | source (none)
+Q: The bank operates ___ Sunday to Thursday.
+  A. since
+  B. from
+  C. for
+  D. during
+STORED ANSWER: B
+EXPLANATION: Use from ... to to express the beginning and end of a period. Example: from January to March.
+---
+ID 84502 | subject 4959 | topic Preposition | source (none)
+Q: He usually reads the newspaper ___ the morning.
+  A. at
+  B. on
+  C. in
+  D. by
+STORED ANSWER: C
+EXPLANATION: Use in with parts of the day: in the morning, in the afternoon, in the evening. The usual exception is at night.
+---
+ID 84503 | subject 4959 | topic Preposition | source (none)
+Q: We often go for a walk ___ night.
+  A. on
+  B. at
+  C. in
+  D. by
+STORED ANSWER: B
+EXPLANATION: The standard expression is at night. Compare: in the morning, in the afternoon, at noon.
+---
+ID 84504 | subject 4959 | topic Preposition | source (none)
+Q: The contract will remain valid ___ the end of December.
+  A. by
+  B. since
+  C. until
+  D. for
+STORED ANSWER: C
+EXPLANATION: Until the end of December indicates that the contract remains valid up to that point. By the end of December sets a deadline.
+---
+ID 84505 | subject 4959 | topic Preposition | source (none)
+Q: He completed the work ___ the deadline.
+  A. before
+  B. during
+  C. since
+  D. until
+STORED ANSWER: A
+EXPLANATION: Before means earlier than a specified time or event. It is commonly used to indicate completion ahead of a deadline.
+---
+ID 84506 | subject 4959 | topic Preposition | source (none)
+Q: The new policy will come into effect ___ 1 January.
+  A. at
+  B. in
+  C. on
+  D. by
+STORED ANSWER: C
+EXPLANATION: Use on before a specific calendar date. Example: on 26 March, on 1 January.
+---
+ID 84507 | subject 4959 | topic Preposition | source (none)
+Q: The company was established ___ the nineteenth century.
+  A. at
+  B. on
+  C. in
+  D. by
+STORED ANSWER: C
+EXPLANATION: Use in with centuries and historical periods: in the nineteenth century, in the Middle Ages.
+---
+ID 84508 | subject 4959 | topic Preposition | source (none)
+Q: He has not visited his village ___ last Eid.
+  A. for
+  B. since
+  C. during
+  D. by
+STORED ANSWER: B
+EXPLANATION: Since last Eid identifies the point from which the absence of visits began. The present perfect is appropriate for a situation continuing up to the present.
+---
+ID 84509 | subject 4959 | topic Preposition | source (none)
+Q: I will return ___ an hour.
+  A. at
+  B. since
+  C. in
+  D. for
+STORED ANSWER: C
+EXPLANATION: In an hour can mean one hour from now. It is also used for future time intervals, as in The results will be published in two days.
+---
+ID 84510 | subject 4959 | topic Preposition | source (none)
+Q: The manager was absent ___ the entire week.
+  A. since
+  B. during
+  C. for
+  D. by
+STORED ANSWER: C
+EXPLANATION: For the entire week emphasizes duration. During the week refers to something happening within that period.
+---
+ID 84511 | subject 4959 | topic Preposition | source (none)
+Q: We have to complete the project ___ the next six months.
+  A. within
+  B. since
+  C. until
+  D. at
+STORED ANSWER: A
+EXPLANATION: Within the next six months means before that six-month period ends. It is frequently used for deadlines.
+---
+ID 84512 | subject 4959 | topic Preposition | source (none)
+Q: The shop opens ___ sunrise.
+  A. on
+  B. in
+  C. at
+  D. by
+STORED ANSWER: C
+EXPLANATION: Use at for specific points of time, including at sunrise, at sunset and at dawn.
+---
+ID 84513 | subject 4959 | topic Preposition | source (none)
+Q: She worked continuously ___ the night.
+  A. throughout
+  B. since
+  C. by
+  D. from
+STORED ANSWER: A
+EXPLANATION: Throughout the night means during the whole night. It emphasizes the entire duration of a period.
+---
+ID 84514 | subject 4959 | topic Preposition | source (none)
+Q: He left the room ___ the lecture began.
+  A. until
+  B. before
+  C. since
+  D. during
+STORED ANSWER: B
+EXPLANATION: Before indicates that one event happened earlier than another. The sentence places his departure earlier than the beginning of the lecture.
+---
+ID 84515 | subject 4959 | topic Preposition | source (none)
+Q: The report must be submitted ___ 5 p.m. tomorrow.
+  A. until
+  B. since
+  C. by
+  D. during
+STORED ANSWER: C
+EXPLANATION: By 5 p.m. establishes the latest acceptable submission time. The work may be submitted earlier.
+---
+ID 84516 | subject 4959 | topic Preposition | source (none)
+Q: She has lived in Dhaka ___ 2015.
+  A. during
+  B. for
+  C. since
+  D. from
+STORED ANSWER: C
+EXPLANATION: Use since with a starting point such as 2015. For eleven years would express the corresponding duration.
+---
+ID 84518 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct negative form of “Everybody loves freedom.”
+  A. Nobody loves freedom.
+  B. There is nobody who does not love freedom.
+  C. Everybody does not love freedom.
+  D. Nobody does not love freedom.
+STORED ANSWER: B
+EXPLANATION: A universal affirmative can be transformed into a negative construction without changing its meaning. “There is nobody who does not…” preserves the original assertion that all people love freedom.
+---
+ID 84519 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the affirmative form of “He is not dishonest.”
+  A. He is honest.
+  B. He is never honest.
+  C. He is dishonest.
+  D. He is not honest.
+STORED ANSWER: A
+EXPLANATION: “Not dishonest” generally conveys the affirmative meaning “honest” in standard transformation exercises. The transformation removes the negative prefix and the negation.
+---
+ID 84520 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the negative form of “Only the brave deserve the fair.”
+  A. Nobody deserves the fair.
+  B. The brave do not deserve the fair.
+  C. None but the brave deserve the fair.
+  D. None but the brave do not deserve the fair.
+STORED ANSWER: C
+EXPLANATION: “Only” can often be replaced by “none but” when referring to people. The expression means that no one except the brave deserves the fair.
+---
+ID 84521 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the affirmative form of “He never tells a lie.”
+  A. He always tells a lie.
+  B. He always speaks the truth.
+  C. He does not speak the truth.
+  D. He seldom tells the truth.
+STORED ANSWER: B
+EXPLANATION: “Never tells a lie” means that he consistently speaks the truth. The transformation preserves the original meaning.
+---
+ID 84522 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the negative form of “As soon as he saw the police, he ran away.”
+  A. No sooner did he see the police than he ran away.
+  B. No sooner had he seen the police than he ran away.
+  C. He did not see the police before running away.
+  D. He ran away because he never saw the police.
+STORED ANSWER: B
+EXPLANATION: “No sooner…than” expresses that one event followed another immediately. When the first event precedes a past simple event, the conventional pattern is “No sooner had + subject + past participle + than + past simple.”
+---
+ID 84523 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the negative form of “He is always punctual.”
+  A. He is never late.
+  B. He is not always punctual.
+  C. He is sometimes late.
+  D. He is rarely punctual.
+STORED ANSWER: A
+EXPLANATION: “Always punctual” means that he is never late. Option B is weaker because “not always punctual” allows him to be late sometimes.
+---
+ID 84524 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the affirmative form of “Nobody can deny his honesty.”
+  A. Everyone must deny his honesty.
+  B. His honesty is undeniable.
+  C. His honesty cannot be denied by nobody.
+  D. Nobody believes in his honesty.
+STORED ANSWER: B
+EXPLANATION: “Undeniable” means impossible to deny. Replacing the negative construction with this adjective preserves the meaning.
+---
+ID 84525 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the negative form of “He is too weak to walk.”
+  A. He is so weak that he can walk.
+  B. He is so weak that he cannot walk.
+  C. He is not weak enough to walk.
+  D. He is strong enough to walk.
+STORED ANSWER: B
+EXPLANATION: The pattern “too + adjective + to-infinitive” can be transformed into “so + adjective + that + subject + cannot” when it expresses inability.
+---
+ID 84526 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the affirmative form of “He did not fail to keep his promise.”
+  A. He broke his promise.
+  B. He kept his promise.
+  C. He forgot his promise.
+  D. He refused to keep his promise.
+STORED ANSWER: B
+EXPLANATION: “Did not fail to” means “succeeded in” or simply “did.” Therefore, “did not fail to keep his promise” means “kept his promise.”
+---
+ID 84527 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the negative form of “Everyone admires a truthful person.”
+  A. No one admires a truthful person.
+  B. There is no one who does not admire a truthful person.
+  C. Everyone dislikes a truthful person.
+  D. There is someone who admires no truthful person.
+STORED ANSWER: B
+EXPLANATION: The original sentence makes a general statement about everyone. The “no one who does not” construction expresses the same universal idea.
+---
+ID 84528 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the affirmative form of “He is not incapable of doing the work.”
+  A. He is incapable of doing the work.
+  B. He is capable of doing the work.
+  C. He cannot do the work.
+  D. He refuses to do the work.
+STORED ANSWER: B
+EXPLANATION: “Incapable” means unable. Removing the negative prefix and the external negation produces “capable,” which retains the intended meaning.
+---
+ID 84529 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the negative form of “Every mother loves her child.”
+  A. No mother loves her child.
+  B. There is no mother who does not love her child.
+  C. Every mother does not love her child.
+  D. Some mothers never love their children.
+STORED ANSWER: B
+EXPLANATION: This is the conventional meaning-preserving negative transformation of a universal affirmative. “Every mother does not…” may imply that not every mother loves her child, so it is unsuitable here.
+---
+ID 84530 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the affirmative form of “He never disobeys his parents.”
+  A. He always obeys his parents.
+  B. He sometimes disobeys his parents.
+  C. He rarely obeys his parents.
+  D. He does not always obey his parents.
+STORED ANSWER: A
+EXPLANATION: “Never disobeys” means that he obeys on every relevant occasion. The affirmative sentence expresses the same habitual action.
+---
+ID 84531 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the negative form of “Only a fool would believe this story.”
+  A. A fool would never believe this story.
+  B. None but a fool would believe this story.
+  C. Nobody would believe this story.
+  D. Everyone except a fool would believe this story.
+STORED ANSWER: B
+EXPLANATION: “None but” means “no one except.” It is a standard substitute for “only” when referring to people.
+---
+ID 84532 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the affirmative form of “There is no rule without an exception.”
+  A. Every rule has an exception.
+  B. No rule has an exception.
+  C. Every exception is a rule.
+  D. Rules never have exceptions.
+STORED ANSWER: A
+EXPLANATION: The negative construction means that each rule has at least one exception. The affirmative sentence states this directly.
+---
+ID 84533 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the negative form of “He always remembers his duties.”
+  A. He never remembers his duties.
+  B. He never forgets his duties.
+  C. He does not remember his duties.
+  D. He sometimes forgets all his duties.
+STORED ANSWER: B
+EXPLANATION: “Always remembers” is equivalent in meaning to “never forgets.” This transformation changes the expression without reversing the intended meaning.
+---
+ID 84534 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the affirmative form of “He cannot but accept the offer.”
+  A. He can refuse the offer.
+  B. He must accept the offer.
+  C. He may reject the offer.
+  D. He does not accept the offer.
+STORED ANSWER: B
+EXPLANATION: “Cannot but” means “cannot help but” or “must.” It indicates that accepting the offer is unavoidable.
+---
+ID 84535 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the negative form of “All men are mortal.”
+  A. No man is mortal.
+  B. There is no man who is not mortal.
+  C. Some men are immortal.
+  D. All men are not mortal.
+STORED ANSWER: B
+EXPLANATION: The original sentence states that every man is mortal. “There is no man who is not mortal” expresses the same universal claim.
+---
+ID 84536 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the affirmative form of “It is not impossible to solve the problem.”
+  A. The problem is impossible to solve.
+  B. The problem is solvable.
+  C. Nobody can solve the problem.
+  D. The problem cannot be solved.
+STORED ANSWER: B
+EXPLANATION: “Not impossible” means “possible.” The adjective “solvable” concisely expresses that the problem can be solved.
+---
+ID 84537 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the negative form of “He is the best player in the team.”
+  A. No other player in the team is as good as he is.
+  B. Every player is better than he is.
+  C. No player can play the game.
+  D. He is not a good player.
+STORED ANSWER: A
+EXPLANATION: A superlative can be transformed into a negative comparison using “no other…as…as.” The comparison retains the claim that he is the best.
+---
+ID 84538 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the affirmative form of “Nobody was absent from the meeting.”
+  A. Everyone was present at the meeting.
+  B. Everyone was absent from the meeting.
+  C. Someone was absent from the meeting.
+  D. No one attended the meeting.
+STORED ANSWER: A
+EXPLANATION: “Nobody was absent” means that not a single person was missing. The equivalent affirmative statement is that everyone was present.
+---
+ID 84539 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the negative form of “He is always willing to help others.”
+  A. He is never willing to help others.
+  B. He is never unwilling to help others.
+  C. He is unwilling to help everyone.
+  D. He does not help others.
+STORED ANSWER: B
+EXPLANATION: “Always willing” means “never unwilling.” This transformation uses a negative adjective while retaining the original positive meaning.
+---
+ID 84540 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the affirmative form of “He did not hesitate to speak the truth.”
+  A. He spoke the truth without hesitation.
+  B. He refused to speak the truth.
+  C. He was afraid to speak the truth.
+  D. He did not speak the truth.
+STORED ANSWER: A
+EXPLANATION: “Did not hesitate to” means “acted without hesitation.” The sentence therefore asserts that he spoke the truth readily.
+---
+ID 84541 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the negative form of “As soon as the bell rang, the students left.”
+  A. No sooner did the bell ring than the students left.
+  B. No sooner had the bell rung than the students left.
+  C. The students did not leave when the bell rang.
+  D. The bell rang after the students had left.
+STORED ANSWER: B
+EXPLANATION: “No sooner had…than” is the standard pattern for expressing two closely successive past events. The first clause takes the past perfect, and the second takes the past simple.
+---
+ID 84542 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the affirmative form of “He is not unwilling to cooperate.”
+  A. He refuses to cooperate.
+  B. He is willing to cooperate.
+  C. He is unable to cooperate.
+  D. He never cooperates.
+STORED ANSWER: B
+EXPLANATION: “Unwilling” means reluctant. The double-negative construction “not unwilling” indicates willingness, though sometimes with less enthusiasm than a direct affirmative.
+---
+ID 84543 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the negative form of “Every cloud has a silver lining.”
+  A. No cloud has a silver lining.
+  B. There is no cloud that does not have a silver lining.
+  C. Every cloud is completely dark.
+  D. Some clouds have no silver lining.
+STORED ANSWER: B
+EXPLANATION: The sentence is a proverb expressing that every difficult situation has some positive aspect. The negative transformation preserves the universal meaning.
+---
+ID 84544 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the affirmative form of “He never fails to attend class.”
+  A. He sometimes attends class.
+  B. He always attends class.
+  C. He rarely attends class.
+  D. He avoids attending class.
+STORED ANSWER: B
+EXPLANATION: “Never fails to attend” means “always attends.” The negative verb “fails” does not make the overall statement negative.
+---
+ID 84545 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the negative form of “He is the wisest man in the village.”
+  A. No other man in the village is as wise as he is.
+  B. Every man in the village is wiser than he is.
+  C. No man in the village is wise.
+  D. He is not wiser than any man in the village.
+STORED ANSWER: A
+EXPLANATION: The superlative “wisest” is equivalent to saying that no other person reaches the same degree of wisdom. The negative comparison preserves the original ranking.
+---
+ID 84546 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the affirmative form of “He cannot avoid making mistakes.”
+  A. He is unable to make mistakes.
+  B. He must make mistakes.
+  C. He never makes mistakes.
+  D. He should avoid all mistakes.
+STORED ANSWER: B
+EXPLANATION: “Cannot avoid” means that something is unavoidable. In this context, “must make mistakes” conveys that mistakes cannot be prevented.
+---
+ID 84547 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the negative form of “Only an honest person can earn his trust.”
+  A. An honest person cannot earn his trust.
+  B. None but an honest person can earn his trust.
+  C. Every dishonest person can earn his trust.
+  D. Nobody can earn his trust.
+STORED ANSWER: B
+EXPLANATION: “None but” means “no one except.” It preserves the restriction expressed by “only,” without suggesting that an honest person is unable to earn his trust.
+---
+ID 84548 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the interrogative form of “Nobody can deny the importance of education.”
+  A. Can anybody deny the importance of education?
+  B. Who can deny the importance of education?
+  C. Why can anybody deny the importance of education?
+  D. Does nobody understand the importance of education?
+STORED ANSWER: B
+EXPLANATION: A rhetorical question can express the same meaning as an assertive statement. “Who can deny…?” implies that nobody can deny it.
+---
+ID 84549 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the assertive form of “Is there anyone who does not love their mother?”
+  A. Everyone hates their mother.
+  B. Nobody loves their mother.
+  C. Everyone loves their mother.
+  D. Some people dislike their mothers.
+STORED ANSWER: C
+EXPLANATION: This rhetorical question expects the answer “No.” Its intended meaning is that everyone loves their mother.
+---
+ID 84550 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the exclamatory form of “The scenery is very beautiful.”
+  A. How beautiful the scenery is!
+  B. What scenery is beautiful?
+  C. How the scenery is beautiful?
+  D. The scenery is not beautiful!
+STORED ANSWER: A
+EXPLANATION: An adjective can be emphasized using “How + adjective + subject + verb!” The sentence expresses admiration for the scenery.
+---
+ID 84551 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the assertive form of “What a wonderful idea it is!”
+  A. It is not a wonderful idea.
+  B. It is a very wonderful idea.
+  C. Is it a wonderful idea?
+  D. What is a wonderful idea?
+STORED ANSWER: B
+EXPLANATION: An exclamatory sentence beginning with “What a…” can be converted into an assertive sentence using “very.” The emotional emphasis is reduced, but the core meaning remains.
+---
+ID 84552 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the interrogative form of “Everyone wishes to be happy.”
+  A. Who does not wish to be happy?
+  B. Does everyone wish to be unhappy?
+  C. Who wishes to be unhappy?
+  D. Why does everyone wish to be happy?
+STORED ANSWER: A
+EXPLANATION: A rhetorical negative question can express a universal affirmative. “Who does not…?” implies that everyone does.
+---
+ID 84553 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the assertive form of “How foolish I have been!”
+  A. I have not been foolish.
+  B. I have been very foolish.
+  C. Have I been foolish?
+  D. I will be foolish.
+STORED ANSWER: B
+EXPLANATION: “How + adjective” introduces an exclamatory sentence. In the assertive form, “how foolish” becomes “very foolish.”
+---
+ID 84554 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the exclamatory form of “It is a very pleasant surprise.”
+  A. What a pleasant surprise it is!
+  B. Is it a pleasant surprise?
+  C. How it is a pleasant surprise!
+  D. It is not a pleasant surprise!
+STORED ANSWER: A
+EXPLANATION: For an exclamatory sentence with a singular countable noun, use “What a/an + adjective + noun + subject + verb!” The noun “surprise” takes the article “a.”
+---
+ID 84555 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the interrogative form of “Nothing is more precious than time.”
+  A. Is anything as precious as time?
+  B. Is time less precious than anything?
+  C. Why is time precious?
+  D. Is nothing more precious than time?
+STORED ANSWER: A
+EXPLANATION: The statement means that nothing equals time in preciousness. A rhetorical question using “Is anything as precious as time?” expresses the same idea.
+---
+ID 84556 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the assertive form of “Who does not know him?”
+  A. Nobody knows him.
+  B. Everybody knows him.
+  C. Somebody does not know him.
+  D. Does everybody know him?
+STORED ANSWER: B
+EXPLANATION: This is a rhetorical question implying universal familiarity. The corresponding assertive form is “Everybody knows him.”
+---
+ID 84557 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the exclamatory form of “The night is very beautiful.”
+  A. What beautiful is the night!
+  B. How beautiful the night is!
+  C. How the night is beautiful!
+  D. Is the night beautiful?
+STORED ANSWER: B
+EXPLANATION: Use “How” to emphasize an adjective or adverb in an exclamation. The usual structure is “How + adjective + subject + verb!”
+---
+ID 84558 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the assertive form of “Alas! The old man is dead.”
+  A. The old man may be dead.
+  B. It is regrettable that the old man is dead.
+  C. The old man is not dead.
+  D. Is the old man dead?
+STORED ANSWER: B
+EXPLANATION: “Alas!” expresses sorrow or regret. An assertive transformation can convey the same feeling through “It is regrettable that…”
+---
+ID 84559 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the exclamatory form of “It is a very exciting match.”
+  A. What an exciting match it is!
+  B. How an exciting match it is!
+  C. Is it an exciting match?
+  D. What exciting is the match!
+STORED ANSWER: A
+EXPLANATION: “Match” is a singular countable noun, and “exciting” begins with a vowel sound. Therefore, the correct exclamatory structure uses “What an…”
+---
+ID 84560 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the interrogative form of “There is no use crying over spilt milk.”
+  A. Is there any use crying over spilt milk?
+  B. Is crying always useful?
+  C. Why should milk be spilt?
+  D. Is there no milk to cry over?
+STORED ANSWER: A
+EXPLANATION: The original proverb means that regretting an irreversible event is pointless. The rhetorical question “Is there any use…?” conveys the same meaning.
+---
+ID 84561 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the assertive form of “Would that I were a king!”
+  A. I am a king.
+  B. I wish that I were a king.
+  C. I do not want to be a king.
+  D. Will I become a king?
+STORED ANSWER: B
+EXPLANATION: “Would that…” expresses a wish, often one that is unreal or unlikely. It can be transformed into “I wish that…”
+---
+ID 84562 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the exclamatory form of “The flower is extremely beautiful.”
+  A. What beautiful the flower is!
+  B. How beautiful the flower is!
+  C. How the flower is beautiful!
+  D. What is the flower beautiful?
+STORED ANSWER: B
+EXPLANATION: The adjective “beautiful” is emphasized with “How.” The correct order is “How + adjective + subject + verb!”
+---
+ID 84563 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the assertive form of “Bravo! You have done an excellent job.”
+  A. You have not done a good job.
+  B. It is praiseworthy that you have done an excellent job.
+  C. Have you done an excellent job?
+  D. You should do a job.
+STORED ANSWER: B
+EXPLANATION: “Bravo!” expresses approval or admiration. “It is praiseworthy that…” converts this emotional expression into an assertive construction.
+---
+ID 84564 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the interrogative form of “It is impossible to escape death.”
+  A. Is it possible to escape death?
+  B. Why is death impossible?
+  C. Is death unable to escape?
+  D. Can death escape everyone?
+STORED ANSWER: A
+EXPLANATION: The rhetorical question asks whether escaping death is possible, expecting a negative answer. It therefore conveys the same meaning as the original assertion.
+---
+ID 84565 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the assertive form of “What a terrible storm it was!”
+  A. It was a very terrible storm.
+  B. Was it a terrible storm?
+  C. It was not a terrible storm.
+  D. What was the terrible storm?
+STORED ANSWER: A
+EXPLANATION: “What a…!” expresses strong feeling about a noun. The assertive form uses “very” before the adjective to retain the emphasis.
+---
+ID 84566 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the exclamatory form of “The child is very innocent.”
+  A. How innocent the child is!
+  B. How the child is innocent!
+  C. What innocent the child is!
+  D. Is the child innocent?
+STORED ANSWER: A
+EXPLANATION: The adjective “innocent” follows “How” in the exclamatory pattern. No article is needed because the construction emphasizes an adjective rather than a noun.
+---
+ID 84567 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the assertive form of “Who can deny that honesty is the best policy?”
+  A. Nobody can deny that honesty is the best policy.
+  B. Everybody denies that honesty is the best policy.
+  C. Honesty is not a good policy.
+  D. Can honesty be a policy?
+STORED ANSWER: A
+EXPLANATION: The rhetorical question expects the answer “Nobody.” The assertive equivalent explicitly states that no one can deny the proposition.
+---
+ID 84568 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the exclamatory form of “It was a very difficult examination.”
+  A. What a difficult examination it was!
+  B. How a difficult examination it was!
+  C. What difficult was the examination!
+  D. Was the examination difficult?
+STORED ANSWER: A
+EXPLANATION: The exclamatory pattern “What a/an + adjective + singular countable noun + subject + verb!” is appropriate here. “Examination” is singular and begins with a vowel sound, but the article depends on the noun's sound: “a difficult examination.”
+---
+ID 84569 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the assertive form of “Fie! You have behaved shamefully.”
+  A. You have behaved admirably.
+  B. It is shameful that you have behaved in this way.
+  C. Have you behaved shamefully?
+  D. You have never behaved badly.
+STORED ANSWER: B
+EXPLANATION: “Fie!” expresses strong disapproval or contempt. The assertive transformation conveys that disapproval through the phrase “It is shameful that…”
+---
+ID 84570 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the interrogative form of “Nobody likes a dishonest person.”
+  A. Who likes a dishonest person?
+  B. Who does not like a dishonest person?
+  C. Does everyone like a dishonest person?
+  D. Why does nobody like an honest person?
+STORED ANSWER: A
+EXPLANATION: The original sentence is negative, so the corresponding rhetorical question can be framed positively: “Who likes…?” The expected answer is “Nobody.”
+---
+ID 84571 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the assertive form of “How sweetly the birds sing!”
+  A. The birds do not sing sweetly.
+  B. The birds sing very sweetly.
+  C. Do the birds sing sweetly?
+  D. The birds sing sweetly sometimes.
+STORED ANSWER: B
+EXPLANATION: “How” emphasizes the adverb “sweetly.” The assertive transformation uses “very” to express the same degree.
+---
+ID 84572 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the exclamatory form of “It is a very noble deed.”
+  A. What a noble deed it is!
+  B. How a noble deed it is!
+  C. What noble is the deed!
+  D. Is it a noble deed?
+STORED ANSWER: A
+EXPLANATION: “Deed” is a singular countable noun, so the correct construction is “What a + adjective + noun + subject + verb!”
+---
+ID 84573 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the assertive form of “Would that I could fly!”
+  A. I can fly.
+  B. I wish that I could fly.
+  C. I will fly tomorrow.
+  D. I cannot wish to fly.
+STORED ANSWER: B
+EXPLANATION: “Would that…” expresses a wish. The modal “could” is retained because the wish concerns an ability the speaker does not currently possess.
+---
+ID 84574 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the interrogative form of “No one can escape the consequences of their actions.”
+  A. Who can escape the consequences of their actions?
+  B. Can everyone escape the consequences of their actions?
+  C. Why can consequences escape actions?
+  D. Who cannot face their actions?
+STORED ANSWER: A
+EXPLANATION: The rhetorical question implies that nobody can escape such consequences. This preserves the negative assertion.
+---
+ID 84575 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the exclamatory form of “The performance was extremely impressive.”
+  A. How impressive the performance was!
+  B. How the performance was impressive!
+  C. What impressive the performance was!
+  D. Was the performance impressive?
+STORED ANSWER: A
+EXPLANATION: The adjective “impressive” is emphasized using “How.” The subject and verb follow the adjective in the exclamatory construction.
+---
+ID 84576 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the assertive form of “Is not virtue its own reward?”
+  A. Virtue is never rewarded.
+  B. Virtue is its own reward.
+  C. Virtue is not a reward.
+  D. Is virtue always rewarded by others?
+STORED ANSWER: B
+EXPLANATION: The question is rhetorical and expects agreement. The assertive version states directly that virtue itself provides its reward.
+---

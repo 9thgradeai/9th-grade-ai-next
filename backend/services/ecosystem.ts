@@ -44,7 +44,7 @@ export async function getAllEcosystems() {
 export async function getEcosystemSummary(ecosystemId: number) {
   const [subjectCount, questionCount] = await Promise.all([
     prisma.subject.count({ where: { ecosystemId } }),
-    prisma.question.count({ where: { ecosystemId } }),
+    prisma.question.count({ where: { ecosystemId, active: true } }),
   ]);
   return { subjectCount, questionCount };
 }
@@ -67,7 +67,7 @@ export async function getAllEcosystemSummaries() {
     }),
     prisma.question.groupBy({
       by: ["ecosystemId"],
-      where: { ecosystem: { isActive: true } },
+      where: { ecosystem: { isActive: true }, active: true },
       _count: { _all: true },
     }),
   ]);

@@ -1,0 +1,2700 @@
+ID 89203 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If she had not moved abroad, she _____ with us today.
+  A. would stay
+  B. will stay
+  C. would have stayed
+  D. stayed
+STORED ANSWER: A
+EXPLANATION: The past move has a hypothetical consequence for the present. The result clause uses would + base verb.
+---
+ID 89204 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If I were more organised, I _____ my documents before the deadline yesterday.
+  A. would submit
+  B. would have submitted
+  C. will submit
+  D. submitted
+STORED ANSWER: B
+EXPLANATION: A present hypothetical characteristic is connected to a past failure. The mixed conditional uses would have submitted for the past result.
+---
+ID 89205 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If he had not injured his leg, he _____ football now.
+  A. would play
+  B. will play
+  C. would have played
+  D. played
+STORED ANSWER: A
+EXPLANATION: The unreal past injury affects his present ability to play. The result clause takes would play.
+---
+ID 89206 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If she knew how to drive, she _____ us to the airport last night.
+  A. would take
+  B. would have taken
+  C. will take
+  D. took
+STORED ANSWER: B
+EXPLANATION: This mixed conditional links a present lack of driving ability to an unreal past action. The result clause uses would have taken.
+---
+ID 89207 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If they had followed the safety rules, they _____ injured now.
+  A. would not be
+  B. will not be
+  C. would not have been
+  D. are not
+STORED ANSWER: A
+EXPLANATION: The sentence describes a hypothetical present consequence of past behaviour. The result clause uses would not be.
+---
+ID 89208 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If I were more confident, I _____ for the position last month.
+  A. would apply
+  B. would have applied
+  C. will apply
+  D. applied
+STORED ANSWER: B
+EXPLANATION: A hypothetical present characteristic is linked to a missed past opportunity. The result clause takes would have applied.
+---
+ID 89209 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If he had saved more money, he _____ a house now.
+  A. would own
+  B. will own
+  C. would have owned
+  D. owns
+STORED ANSWER: A
+EXPLANATION: The unreal past saving behaviour affects present ownership. This is a mixed conditional with a past condition and a present result.
+---
+ID 89210 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If she were more careful, she _____ the confidential file yesterday.
+  A. would not lose
+  B. would not have lost
+  C. will not lose
+  D. did not lose
+STORED ANSWER: B
+EXPLANATION: The sentence connects a hypothetical present characteristic with an unreal past outcome. The result clause requires would not have lost.
+---
+ID 89211 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If we had left earlier, we _____ here by now.
+  A. would be
+  B. will be
+  C. would have been
+  D. are
+STORED ANSWER: A
+EXPLANATION: The unreal past departure time affects the present location. By now supports the present-result interpretation.
+---
+ID 89212 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If he were not so careless, he _____ the report correctly yesterday.
+  A. would prepare
+  B. would have prepared
+  C. will prepare
+  D. prepared
+STORED ANSWER: B
+EXPLANATION: The condition describes a hypothetical present trait, while the result concerns yesterday. The correct result form is would have prepared.
+---
+ID 89213 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If I had learned English earlier, I _____ it fluently now.
+  A. would speak
+  B. will speak
+  C. would have spoken
+  D. spoke
+STORED ANSWER: A
+EXPLANATION: Learning English earlier is an unreal past condition; fluency is the imagined present result. Thus, would speak is correct.
+---
+ID 89214 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If she were a trained accountant, she _____ the accounts last year.
+  A. would audit
+  B. would have audited
+  C. will audit
+  D. audits
+STORED ANSWER: B
+EXPLANATION: A hypothetical present qualification is linked to an unreal past action. The result clause takes would have audited.
+---
+ID 89215 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If he had accepted the scholarship, he _____ his degree by now.
+  A. would complete
+  B. would have completed
+  C. will complete
+  D. completed
+STORED ANSWER: B
+EXPLANATION: The past scholarship decision affects a result expected by the present. Would have completed is appropriate because the imagined completion is viewed as achieved by now.
+---
+ID 89216 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If I were not so busy, I _____ you yesterday.
+  A. would visit
+  B. would have visited
+  C. will visit
+  D. visited
+STORED ANSWER: B
+EXPLANATION: The hypothetical present condition of being less busy is linked to an unreal past visit. This mixed conditional uses would have visited.
+---
+ID 89217 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If they had repaired the road, traffic _____ smoother now.
+  A. would be
+  B. will be
+  C. would have been
+  D. is
+STORED ANSWER: A
+EXPLANATION: The unreal past repair would have a present effect on traffic. The result clause uses would be.
+---
+ID 89218 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If she were more fluent in English, she _____ the interview successfully yesterday.
+  A. would pass
+  B. would have passed
+  C. will pass
+  D. passes
+STORED ANSWER: B
+EXPLANATION: The sentence links a hypothetical present language ability to an unreal past interview result. The mixed conditional requires would have passed.
+---
+ID 89219 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Unless you work hard, you _____ the examination.
+  A. will not pass
+  B. would not pass
+  C. would not have passed
+  D. did not pass
+STORED ANSWER: A
+EXPLANATION: Unless means “if not.” The sentence predicts a future consequence, so will not pass is correct.
+---
+ID 89220 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: You can use my car provided that you _____ it before midnight.
+  A. return
+  B. returned
+  C. will return
+  D. would return
+STORED ANSWER: A
+EXPLANATION: Provided that introduces a condition. The present simple is used for the future return requirement.
+---
+ID 89221 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: As long as you _____ the truth, I will support you.
+  A. tell
+  B. told
+  C. will tell
+  D. would tell
+STORED ANSWER: A
+EXPLANATION: As long as means “on the condition that.” It normally takes the present simple in a future-oriented conditional clause.
+---
+ID 89222 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Even if it _____ tomorrow, we will continue the programme indoors.
+  A. rains
+  B. rained
+  C. will rain
+  D. would rain
+STORED ANSWER: A
+EXPLANATION: Even if introduces a condition that will not change the main decision. In a first conditional, the present simple is used in the subordinate clause.
+---
+ID 89223 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: You will not succeed unless you _____ your mistakes.
+  A. correct
+  B. corrected
+  C. will correct
+  D. would correct
+STORED ANSWER: A
+EXPLANATION: The present simple follows unless in a future-oriented condition. The sentence means that success depends on correcting mistakes.
+---
+ID 89224 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: I will lend you the money on condition that you _____ it next month.
+  A. repay
+  B. repaid
+  C. will repay
+  D. would repay
+STORED ANSWER: A
+EXPLANATION: On condition that introduces a requirement. The present simple repay is standard for a future condition.
+---
+ID 89225 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Suppose you _____ the lottery, what would you do?
+  A. win
+  B. won
+  C. had won
+  D. will win
+STORED ANSWER: B
+EXPLANATION: Suppose can introduce a hypothetical situation. The second conditional uses the past simple won and the result would do.
+---
+ID 89226 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: In case you _____ any difficulty, contact the help desk.
+  A. encounter
+  B. encountered
+  C. will encounter
+  D. would encounter
+STORED ANSWER: A
+EXPLANATION: In case introduces a precaution for a possible situation. The present simple is used even though the difficulty may occur in the future.
+---
+ID 89227 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Take an umbrella in case it _____ later.
+  A. rains
+  B. rained
+  C. will rain
+  D. would rain
+STORED ANSWER: A
+EXPLANATION: The present simple follows in case when referring to a possible future event. The umbrella is taken as a precaution.
+---
+ID 89228 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Whether you agree or not, I _____ the decision.
+  A. would implement
+  B. will implement
+  C. would have implemented
+  D. implemented
+STORED ANSWER: B
+EXPLANATION: Whether ... or not presents alternatives, not necessarily an if-clause. The main clause uses will implement to express the speaker's future intention.
+---
+ID 89229 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If need _____, we can postpone the meeting.
+  A. arise
+  B. arises
+  C. arose
+  D. will arise
+STORED ANSWER: B
+EXPLANATION: The idiomatic expression is if need arises. The present simple is used for a possible future circumstance.
+---
+ID 89230 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If necessary, the documents _____ translated into English.
+  A. can be
+  B. were
+  C. would have
+  D. had been
+STORED ANSWER: A
+EXPLANATION: If necessary is a shortened conditional expression meaning “if it is necessary.” Can be translated expresses possibility in the passive voice.
+---
+ID 89231 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: You may enter the room as long as you _____ permission.
+  A. have
+  B. had
+  C. will have
+  D. would have
+STORED ANSWER: A
+EXPLANATION: As long as establishes a condition for entry. The present simple have is appropriate for this general requirement.
+---
+ID 89232 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Unless the weather improves, the match _____.
+  A. would resume
+  B. will not resume
+  C. would have resumed
+  D. resumed
+STORED ANSWER: B
+EXPLANATION: The sentence predicts a future result unless conditions change. Unless has a negative meaning, so the main clause naturally expresses non-resumption.
+---
+ID 89233 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Provided that all members agree, the proposal _____ adopted.
+  A. will be
+  B. would have been
+  C. had been
+  D. would be
+STORED ANSWER: A
+EXPLANATION: This first conditional predicts a future decision subject to agreement. The passive construction is will be adopted.
+---
+ID 89234 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Even if he _____ hard, he may not win the race.
+  A. trains
+  B. trained
+  C. will train
+  D. would train
+STORED ANSWER: A
+EXPLANATION: Even if introduces a possible future condition that may not change the result. The present simple trains is correct.
+---
+ID 89235 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: I will stay here until you _____.
+  A. will return
+  B. returned
+  C. return
+  D. would return
+STORED ANSWER: C
+EXPLANATION: Future time clauses beginning with until normally use the present simple. Thus, until you return is correct.
+---
+ID 89236 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Once the results _____ published, candidates will be notified.
+  A. are
+  B. were
+  C. will be
+  D. would be
+STORED ANSWER: A
+EXPLANATION: Once introduces a future time clause, where the present simple is standard. The passive form are published is correct.
+---
+ID 89237 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: You can borrow the book provided that you _____ it on time.
+  A. returned
+  B. return
+  C. will return
+  D. would return
+STORED ANSWER: B
+EXPLANATION: The present simple is used after provided that for a future condition. The sentence establishes a requirement for borrowing the book.
+---
+ID 89238 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If only I _____ more time, I could finish this work.
+  A. have
+  B. had
+  C. will have
+  D. had had
+STORED ANSWER: B
+EXPLANATION: If only can express a wish or regret. Here, the past simple had expresses an unreal present lack of time.
+---
+ID 89239 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If it were not for your help, I _____ the task.
+  A. cannot complete
+  B. could not complete
+  C. could not have completed
+  D. will not complete
+STORED ANSWER: B
+EXPLANATION: If it were not for expresses an unreal present condition. The second conditional result uses could not + base verb.
+---
+ID 89240 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If it had not been for her assistance, we _____ the deadline.
+  A. would miss
+  B. would have missed
+  C. will miss
+  D. missed
+STORED ANSWER: B
+EXPLANATION: If it had not been for introduces an unreal past condition. The result clause uses would have missed.
+---
+ID 89241 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Should you _____ any assistance, please contact our office.
+  A. needed
+  B. need
+  C. will need
+  D. would need
+STORED ANSWER: B
+EXPLANATION: Should you need is an inverted conditional equivalent to if you should need. After should, use the base form of the verb.
+---
+ID 89242 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Were I in your position, I _____ the offer.
+  A. accept
+  B. will accept
+  C. would accept
+  D. would have accepted
+STORED ANSWER: C
+EXPLANATION: This is an inverted second conditional: Were I in your position means If I were in your position. The result clause uses would accept.
+---
+ID 89243 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Had they informed us earlier, we _____ the arrangements.
+  A. would make
+  B. would have made
+  C. will make
+  D. made
+STORED ANSWER: B
+EXPLANATION: Had they informed us is an inverted third conditional equivalent to If they had informed us. The result clause takes would have made.
+---
+ID 89244 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: _____ you require further clarification, please contact the examiner.
+  A. Should
+  B. Would
+  C. Had
+  D. Were
+STORED ANSWER: A
+EXPLANATION: Should you require is a formal inversion of if you should require. It is commonly used in formal correspondence and instructions.
+---
+ID 89245 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: _____ I known about the cancellation, I would have stayed at home.
+  A. Were
+  B. Should
+  C. Had
+  D. Would
+STORED ANSWER: C
+EXPLANATION: The correct inversion is Had I known, equivalent to If I had known. It expresses an unreal past condition.
+---
+ID 89246 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: _____ he more careful, he would not make such mistakes.
+  A. Had
+  B. Were
+  C. Should
+  D. Has
+STORED ANSWER: B
+EXPLANATION: Were he more careful is an inverted second conditional equivalent to If he were more careful. The auxiliary were precedes the subject.
+---
+ID 89247 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Had I been informed earlier, I _____ the necessary steps.
+  A. would take
+  B. will take
+  C. would have taken
+  D. took
+STORED ANSWER: C
+EXPLANATION: The if-clause is already inverted and uses the past perfect meaning if I had been informed. The result clause requires would have taken.
+---
+ID 89248 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Should the situation worsen, the authorities _____ emergency measures.
+  A. would have taken
+  B. will take
+  C. had taken
+  D. took
+STORED ANSWER: B
+EXPLANATION: Should the situation worsen is a formal first-conditional inversion. The future result is expressed with will take.
+---
+ID 89249 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Were the proposal accepted, the project _____ immediately.
+  A. would begin
+  B. will have begun
+  C. began
+  D. would have begun
+STORED ANSWER: A
+EXPLANATION: Were the proposal accepted is an inverted hypothetical condition. The result clause uses would + base verb.
+---
+ID 89250 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Had she worked harder, she _____ the scholarship.
+  A. would win
+  B. will win
+  C. would have won
+  D. won
+STORED ANSWER: C
+EXPLANATION: The inversion Had she worked harder replaces If she had worked harder. The unreal past result requires would have won.
+---
+ID 89251 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Should you need a receipt, one _____ provided on request.
+  A. would be
+  B. can be
+  C. had been
+  D. were
+STORED ANSWER: B
+EXPLANATION: Should you need expresses a possible future condition. The modal passive can be provided expresses availability.
+---
+ID 89252 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Were it not for his support, the team _____ unable to continue.
+  A. will be
+  B. would be
+  C. would have been
+  D. had been
+STORED ANSWER: B
+EXPLANATION: Were it not for expresses an unreal present condition. The result clause uses would be.
+---
+ID 89253 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Had it not been for the timely intervention, the situation _____ worse.
+  A. would become
+  B. will become
+  C. would have become
+  D. became
+STORED ANSWER: C
+EXPLANATION: Had it not been for is an inverted third-conditional expression. It describes a past situation that was prevented from becoming worse.
+---
+ID 89254 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If he should arrive before noon, _____ him to wait.
+  A. ask
+  B. asked
+  C. would ask
+  D. had asked
+STORED ANSWER: A
+EXPLANATION: The main clause may take the imperative to give an instruction conditional on a future event. If he should arrive expresses a possible future condition.
+---
+ID 89255 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If I were to resign, what _____ you do?
+  A. will
+  B. would
+  C. did
+  D. had
+STORED ANSWER: B
+EXPLANATION: Were to + base verb can express a hypothetical future possibility. The result clause uses would.
+---
+ID 89256 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If the chairman _____ to reject the proposal, we would need another plan.
+  A. were
+  B. was
+  C. had
+  D. would
+STORED ANSWER: A
+EXPLANATION: The structure if + subject + were to + base verb expresses a hypothetical future situation. The correct phrase is were to reject.
+---
+ID 89257 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If I _____ you, I would reconsider the decision.
+  A. have been
+  B. were
+  C. had been
+  D. will be
+STORED ANSWER: B
+EXPLANATION: The conventional expression for hypothetical advice is If I were you. The result clause uses would reconsider.
+---
+ID 89258 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If he had been more attentive, he _____ the warning.
+  A. would notice
+  B. would have noticed
+  C. will notice
+  D. noticed
+STORED ANSWER: B
+EXPLANATION: The third conditional describes an unreal past failure to notice a warning. Its result clause takes would have noticed.
+---
+ID 89259 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: _____ you had followed the instructions, you would not have failed.
+  A. If
+  B. Unless
+  C. Were
+  D. Should
+STORED ANSWER: A
+EXPLANATION: If you had followed is the ordinary third-conditional form. The other options do not fit the clause structure and meaning.
+---
+ID 89260 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If he _____ to win the election, he would introduce reforms.
+  A. were
+  B. had
+  C. would
+  D. is
+STORED ANSWER: A
+EXPLANATION: The phrase were to win describes a hypothetical future possibility. It is followed by would introduce in the result clause.
+---
+ID 89261 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If the payment _____ made by Friday, the order will be cancelled.
+  A. is not
+  B. were not
+  C. had not been
+  D. would not be
+STORED ANSWER: A
+EXPLANATION: The first conditional uses the present simple passive in the if-clause. Is not made is the correct form for a future payment condition.
+---
+ID 89262 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If the proposal were approved, the funds _____ released.
+  A. will be
+  B. would be
+  C. would have been
+  D. are
+STORED ANSWER: B
+EXPLANATION: This is a second conditional with a passive result. The structure is if + past simple passive, would + be + past participle.
+---
+ID 89263 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If the proposal had been approved, the funds _____ released last week.
+  A. would be
+  B. will be
+  C. would have been
+  D. are
+STORED ANSWER: C
+EXPLANATION: This is a third conditional in the passive voice. The result structure is would have been + past participle.
+---
+ID 89264 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If the rules _____ strictly enforced, violations would decrease.
+  A. are
+  B. were
+  C. had been
+  D. will be
+STORED ANSWER: B
+EXPLANATION: The second conditional uses were enforced to describe a hypothetical present situation. The result is would decrease.
+---
+ID 89265 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If the rules had been enforced strictly, violations _____ reduced.
+  A. would be
+  B. will be
+  C. would have been
+  D. are
+STORED ANSWER: C
+EXPLANATION: The sentence describes an unreal past condition and result. The third-conditional passive construction is would have been reduced.
+---
+ID 89266 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If he _____ not been promoted, he would still be working in the old department.
+  A. has
+  B. had
+  C. was
+  D. would
+STORED ANSWER: B
+EXPLANATION: The sentence combines a past condition with a present consequence. The correct past-perfect clause is if he had not been promoted.
+---
+ID 89267 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If the manager were available, the issue _____ resolved now.
+  A. will be
+  B. would be
+  C. would have been
+  D. had been
+STORED ANSWER: B
+EXPLANATION: The second conditional uses were available for a hypothetical present condition. The passive result is would be resolved.
+---
+ID 89268 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Had the warning been taken seriously, the accident _____.
+  A. would prevent
+  B. will be prevented
+  C. would have been prevented
+  D. was prevented
+STORED ANSWER: C
+EXPLANATION: This is an inverted third conditional in the passive voice. The correct result is would have been prevented.
+---
+ID 89269 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Choose the grammatically correct sentence.
+  A. If he will come, I will meet him.
+  B. If he comes, I will meet him.
+  C. If he came, I will meet him.
+  D. If he had come, I will meet him.
+STORED ANSWER: B
+EXPLANATION: The first conditional normally uses the present simple in the if-clause and will + base verb in the main clause. Option A incorrectly uses will in the ordinary if-clause.
+---
+ID 89270 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Identify the incorrect part: “If I was you, I would accept the offer.”
+  A. If
+  B. was
+  C. would accept
+  D. the offer
+STORED ANSWER: B
+EXPLANATION: In formal hypothetical advice, were is preferred: If I were you, I would accept the offer. Although was occurs in informal speech, were is the standard examination answer.
+---
+ID 89271 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Choose the correct sentence.
+  A. If she had studied, she would pass the examination yesterday.
+  B. If she studied, she would have passed yesterday.
+  C. If she had studied, she would have passed the examination.
+  D. If she would have studied, she passed the examination.
+STORED ANSWER: C
+EXPLANATION: The third conditional describes an unreal past condition and result. It uses had + past participle in the if-clause and would have + past participle in the main clause.
+---
+ID 89272 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Which sentence contains a grammatical error?
+  A. If it rains, we will stay home.
+  B. If I were rich, I would travel widely.
+  C. If he had called, I would have answered.
+  D. If she will arrive early, she can help us.
+STORED ANSWER: D
+EXPLANATION: In a standard future conditional, the if-clause takes the present simple: If she arrives early, she can help us. Will may occur in an if-clause in special cases expressing willingness, but that meaning is not intended here.
+---
+ID 89273 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Choose the correct completion: If he had not overslept, he _____ on time.
+  A. would arrive
+  B. would have arrived
+  C. will arrive
+  D. arrived
+STORED ANSWER: B
+EXPLANATION: The sentence refers to an unreal past situation. The third conditional requires would have arrived.
+---
+ID 89274 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Choose the grammatically correct sentence.
+  A. Unless you do not hurry, you will miss the train.
+  B. Unless you hurry, you will miss the train.
+  C. Unless you will hurry, you miss the train.
+  D. Unless you hurried, you will miss the train.
+STORED ANSWER: B
+EXPLANATION: Unless already means “if not,” so adding not after it usually creates an unintended double negative. The present simple hurry is correct for a future condition.
+---
+ID 89275 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Identify the error: “If he had worked hard, he will have succeeded.”
+  A. If
+  B. had worked
+  C. will have succeeded
+  D. hard
+STORED ANSWER: C
+EXPLANATION: The sentence intends a third conditional, so the result should be would have succeeded. The correct sentence is: If he had worked hard, he would have succeeded.
+---
+ID 89276 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Choose the correct sentence.
+  A. If I had money, I would have bought a car yesterday.
+  B. If I had had money, I would have bought a car yesterday.
+  C. If I have had money, I would buy a car yesterday.
+  D. If I would have money, I bought a car yesterday.
+STORED ANSWER: B
+EXPLANATION: A past unreal condition requires the past perfect. Had had is correct: the first had is the auxiliary, and the second is the past participle of have.
+---
+ID 89277 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Which sentence is correct?
+  A. If he were here, he would help us.
+  B. If he was here yesterday, he would help us now.
+  C. If he is here, he would help us.
+  D. If he had been here, he would help us yesterday.
+STORED ANSWER: A
+EXPLANATION: Option A is a standard second conditional describing a hypothetical present situation. Option D would require would have helped if the intended result were in the past.
+---
+ID 89278 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Choose the correct form: If you _____ earlier, you would not have missed the bus.
+  A. leave
+  B. left
+  C. had left
+  D. would leave
+STORED ANSWER: C
+EXPLANATION: The result would not have missed signals a third conditional. Therefore, the if-clause requires the past perfect had left.
+---
+ID 89279 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Which sentence is grammatically correct?
+  A. If he studied harder, he will pass.
+  B. If he studies harder, he would pass.
+  C. If he studied harder, he would pass.
+  D. If he had studied harder, he would pass yesterday.
+STORED ANSWER: C
+EXPLANATION: Option C follows the standard second-conditional structure. Option A mixes the second-conditional condition with a first-conditional result.
+---
+ID 89280 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Identify the incorrect part: “If she would have known, she would have helped us.”
+  A. If
+  B. would have known
+  C. would have helped
+  D. us
+STORED ANSWER: B
+EXPLANATION: In a standard third conditional, the if-clause takes the past perfect: If she had known, she would have helped us. The auxiliary would normally belongs in the result clause.
+---
+ID 89281 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Choose the correct sentence.
+  A. If he comes yesterday, I would meet him.
+  B. If he had come yesterday, I would have met him.
+  C. If he came yesterday, I will meet him.
+  D. If he will come yesterday, I meet him.
+STORED ANSWER: B
+EXPLANATION: The word yesterday indicates a past situation that did not occur. The third conditional is appropriate for expressing its imagined result.
+---
+ID 89282 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Choose the correct completion: If I _____ the answer now, I would tell you.
+  A. know
+  B. knew
+  C. had known
+  D. will know
+STORED ANSWER: B
+EXPLANATION: The word now indicates a present situation. The second conditional uses the past simple knew to express a hypothetical present condition.
+---
+ID 89283 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Which sentence correctly expresses a general truth?
+  A. If you heat metal, it expands.
+  B. If you heated metal, it will expand.
+  C. If you will heat metal, it expands.
+  D. If you had heated metal, it expands.
+STORED ANSWER: A
+EXPLANATION: The zero conditional expresses general truths using the present simple in both clauses. This sentence describes a predictable physical process.
+---
+ID 89284 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Choose the correct sentence.
+  A. If he had arrived earlier, he would see the manager yesterday.
+  B. If he arrives earlier, he would have seen the manager.
+  C. If he had arrived earlier, he would have seen the manager.
+  D. If he would arrive earlier, he had seen the manager.
+STORED ANSWER: C
+EXPLANATION: This is a third conditional, describing an unreal past meeting. Both clauses use the correct perfect forms.
+---
+ID 89285 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Identify the error: “If I knew his address, I would have visited him yesterday.”
+  A. If
+  B. knew
+  C. would have visited
+  D. his address
+STORED ANSWER: B
+EXPLANATION: The sentence intends to connect a present lack of knowledge with an unreal past visit. The mixed conditional requires If I had known his address, I would have visited him yesterday if the knowledge itself was absent at the relevant past time; the original wording does not express that past condition appropriately.
+---
+ID 89286 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Choose the correct sentence.
+  A. Unless you study, you will fail.
+  B. Unless you do not study, you will fail.
+  C. Unless you studied, you will fail.
+  D. Unless you will study, you fail.
+STORED ANSWER: A
+EXPLANATION: Unless you study means if you do not study. The present simple is used in this future-oriented conditional clause.
+---
+ID 89287 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Which sentence is correct?
+  A. If he were rich, he will buy a mansion.
+  B. If he had been rich, he would buy a mansion yesterday.
+  C. If he were rich, he would buy a mansion.
+  D. If he is rich, he would have bought a mansion.
+STORED ANSWER: C
+EXPLANATION: This is a standard second conditional about an unreal present situation. The past simple were pairs with would buy.
+---
+ID 89288 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Choose the correct completion: If the train had not been delayed, we _____ by now.
+  A. arrive
+  B. would arrive
+  C. would have arrived
+  D. will arrive
+STORED ANSWER: C
+EXPLANATION: The delay occurred in the past, and the expected arrival is considered completed by now. Would have arrived is the suitable result form.
+---
+ID 89289 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Identify the incorrect part: “If he studies hard, he would pass the examination.”
+  A. If
+  B. studies hard
+  C. would pass
+  D. the examination
+STORED ANSWER: C
+EXPLANATION: For a realistic future condition, the result should be will pass: If he studies hard, he will pass the examination. The original mixes first- and second-conditional forms.
+---
+ID 89290 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Choose the correct sentence.
+  A. Had I knew, I would have helped.
+  B. Had I known, I would have helped.
+  C. Had I know, I would help.
+  D. Had I been know, I would have helped.
+STORED ANSWER: B
+EXPLANATION: Inverted third conditionals use had + past participle before the subject. The past participle of know is known.
+---
+ID 89291 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Which sentence correctly uses “provided that”?
+  A. Provided that you will agree, we will proceed.
+  B. Provided that you agreed, we will proceed.
+  C. Provided that you agree, we will proceed.
+  D. Provided that you would agree, we proceed.
+STORED ANSWER: C
+EXPLANATION: Provided that introduces a condition and normally takes the present simple for a future possibility. The result clause uses will proceed.
+---
+ID 89292 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Choose the correct sentence.
+  A. If she had studied, she would have been successful.
+  B. If she would study, she would have been successful.
+  C. If she studied, she would have been successful yesterday.
+  D. If she has studied, she would have been successful.
+STORED ANSWER: A
+EXPLANATION: The sentence describes an unreal past condition and outcome. The past perfect and would have + past participle form the third conditional.
+---
+ID 89293 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Choose the correct completion: If he _____ more careful now, he would not have made that mistake yesterday.
+  A. is
+  B. were
+  C. had been
+  D. will be
+STORED ANSWER: B
+EXPLANATION: This is a mixed conditional connecting a hypothetical present characteristic with a past result. Were more careful is the present hypothetical condition, while would not have made expresses the unreal past consequence.
+---
+ID 89294 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If the central bank raises the policy rate, borrowing costs _____.
+  A. increased
+  B. would increase
+  C. may increase
+  D. had increased
+STORED ANSWER: C
+EXPLANATION: The first conditional can use may to express a possible future consequence. The present simple raises is appropriate in the if-clause.
+---
+ID 89295 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If a bank fails to verify a customer's identity, it _____ regulatory risks.
+  A. faces
+  B. faced
+  C. would have faced
+  D. had faced
+STORED ANSWER: A
+EXPLANATION: This zero conditional expresses a general consequence of failing to verify identity. The present simple is used in both clauses.
+---
+ID 89296 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If the applicant meets all the requirements, the bank _____ the application.
+  A. would approve
+  B. will consider
+  C. had considered
+  D. considered
+STORED ANSWER: B
+EXPLANATION: The sentence predicts a possible future action based on meeting requirements. Will consider is the appropriate first-conditional result.
+---
+ID 89297 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If the auditor had detected the error earlier, the loss _____ avoided.
+  A. will be
+  B. would be
+  C. would have been
+  D. is
+STORED ANSWER: C
+EXPLANATION: This is a third conditional in the passive voice. The correct structure is would have been + past participle.
+---
+ID 89298 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If interest rates were lower, more businesses _____ to expand.
+  A. will be able
+  B. would be able
+  C. would have been able
+  D. are able
+STORED ANSWER: B
+EXPLANATION: The second conditional describes a hypothetical present economic situation. Would be able to expand expresses the imagined result.
+---
+ID 89299 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If the candidate had checked the instructions, the answer sheet _____ correctly.
+  A. would complete
+  B. would have been completed
+  C. will complete
+  D. completed
+STORED ANSWER: B
+EXPLANATION: The unreal past condition is paired with a passive result. The third-conditional passive is would have been completed.
+---
+ID 89300 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If inflation continues to rise, purchasing power _____.
+  A. may decline
+  B. would have declined
+  C. declined yesterday
+  D. had declined
+STORED ANSWER: A
+EXPLANATION: May decline expresses a possible future result of continuing inflation. Modal verbs can replace will in the first conditional.
+---
+ID 89301 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If the company had diversified its investments, it _____ less vulnerable now.
+  A. will be
+  B. would be
+  C. would have been
+  D. is
+STORED ANSWER: B
+EXPLANATION: This mixed conditional connects a past investment decision with a present consequence. Would be is correct for the present result.
+---
+ID 89302 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If the candidate _____ the written test, he will be invited to the viva.
+  A. passes
+  B. passed
+  C. will pass
+  D. would pass
+STORED ANSWER: A
+EXPLANATION: The first conditional uses the present simple in the if-clause. The result clause refers to a future invitation.
+---
+ID 89303 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If the borrower had repaid the loan on time, the bank _____ additional penalties.
+  A. would not impose
+  B. will not impose
+  C. would not have imposed
+  D. does not impose
+STORED ANSWER: C
+EXPLANATION: The sentence imagines a different past repayment history. The result clause takes would not have imposed.
+---
+ID 89304 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If employees receive proper training, they generally _____ more efficiently.
+  A. worked
+  B. work
+  C. would work
+  D. will have worked
+STORED ANSWER: B
+EXPLANATION: The sentence expresses a general relationship between training and performance. The zero conditional uses the present simple.
+---
+ID 89305 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If the data had been accurate, the analysts _____ the correct conclusion.
+  A. would reach
+  B. will reach
+  C. would have reached
+  D. reached
+STORED ANSWER: C
+EXPLANATION: The condition refers to past data quality, and the imagined conclusion belongs to the past. Use the third conditional.
+---
+ID 89306 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If I were responsible for recruitment, I _____ greater emphasis on analytical skills.
+  A. place
+  B. will place
+  C. would place
+  D. would have placed
+STORED ANSWER: C
+EXPLANATION: The second conditional describes an imagined present role and its possible consequence. Would place is the correct result form.
+---
+ID 89307 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If the applicant submits false information, the application _____ rejected.
+  A. would have been
+  B. may be
+  C. had been
+  D. would have
+STORED ANSWER: B
+EXPLANATION: The result clause uses the modal passive may be rejected to express a possible consequence. The condition is expressed in the present simple.
+---
+ID 89308 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If the bank had adopted stronger security measures, the cyberattack _____ less damaging.
+  A. would be
+  B. will be
+  C. would have been
+  D. is
+STORED ANSWER: C
+EXPLANATION: This is a third conditional describing an unreal past security decision and result. Would have been less damaging is the correct form.
+---
+ID 89309 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If the economy grows steadily, employment opportunities _____.
+  A. would have increased
+  B. may increase
+  C. had increased
+  D. would have been increasing
+STORED ANSWER: B
+EXPLANATION: The sentence describes a possible future economic consequence. May increase is a suitable modal result clause.
+---
+ID 89310 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If she had prepared adequately, she _____ so nervous during the interview.
+  A. would not be
+  B. will not be
+  C. would not have been
+  D. is not
+STORED ANSWER: C
+EXPLANATION: The preparation and interview are past events. The third conditional expresses the imagined past emotional state.
+---
+ID 89311 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If I knew the examiner's expectations, I _____ my answers accordingly.
+  A. will tailor
+  B. would tailor
+  C. would have tailored
+  D. tailored
+STORED ANSWER: B
+EXPLANATION: The second conditional expresses a hypothetical present lack of knowledge. The result clause uses would tailor.
+---
+ID 89312 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If the manager had acted promptly, the dispute _____ resolved before it escalated.
+  A. would be
+  B. would have been
+  C. will be
+  D. is
+STORED ANSWER: B
+EXPLANATION: The sentence describes an unreal past action and result. The passive third conditional is would have been resolved.
+---
+ID 89313 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If you do not back up your files, you _____ them permanently if the drive fails.
+  A. might lose
+  B. would have lost
+  C. had lost
+  D. lost
+STORED ANSWER: A
+EXPLANATION: Might lose expresses a possible future consequence. The first conditional allows modals such as might instead of will.
+---
+ID 89314 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If he had accepted the transfer, he _____ in Chattogram now.
+  A. would work
+  B. will work
+  C. would have worked
+  D. works
+STORED ANSWER: A
+EXPLANATION: The past transfer decision affects the hypothetical present location. This mixed conditional uses would work for the present consequence.
+---
+ID 89315 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If the documents are incomplete, the application _____ processed.
+  A. would not be
+  B. will not be
+  C. would not have been
+  D. had not been
+STORED ANSWER: B
+EXPLANATION: The first conditional predicts a future administrative consequence. The result clause uses the future passive will not be processed.
+---
+ID 89316 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If the company were more transparent, investors _____ greater confidence in it.
+  A. have
+  B. will have
+  C. would have
+  D. would have had
+STORED ANSWER: C
+EXPLANATION: The second conditional describes an unreal present company characteristic and its imagined effect. Would have means “would possess” in this context.
+---
+ID 89317 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If the system had not crashed, we _____ the transaction yesterday.
+  A. would complete
+  B. would have completed
+  C. will complete
+  D. completed
+STORED ANSWER: B
+EXPLANATION: The crash and transaction refer to the past. The third conditional uses would have completed.
+---
+ID 89318 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: If a candidate manages time effectively, the candidate _____ more questions.
+  A. can answer
+  B. would have answered
+  C. had answered
+  D. would have been answering yesterday
+STORED ANSWER: A
+EXPLANATION: A conditional result may use can to express ability or a practical consequence. The present simple condition describes a general exam strategy.
+---
+ID 89319 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: “Work hard, or you will fail.” Which conditional sentence has the same meaning?
+  A. If you work hard, you will fail.
+  B. If you do not work hard, you will fail.
+  C. If you worked hard, you would fail.
+  D. If you had worked hard, you would have failed.
+STORED ANSWER: B
+EXPLANATION: The original sentence warns of a consequence unless the person works hard. The equivalent first conditional uses the negative condition if you do not work hard.
+---
+ID 89320 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: “Without your help, I would have failed.” Which conditional sentence is equivalent?
+  A. If you helped me, I would fail.
+  B. If you had not helped me, I would have failed.
+  C. If you do not help me, I would fail.
+  D. If you had helped me, I would have failed.
+STORED ANSWER: B
+EXPLANATION: Without your help implies that the help was actually given and that failure would otherwise have occurred. The equivalent third conditional uses if you had not helped me.
+---
+ID 89321 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Choose the correct conditional transformation of “Study hard to pass the examination.”
+  A. If you studied hard, you pass the examination.
+  B. If you study hard, you will pass the examination.
+  C. If you had studied hard, you pass the examination.
+  D. If you will study hard, you passed the examination.
+STORED ANSWER: B
+EXPLANATION: The imperative expresses advice about a future result. Its natural conditional equivalent is the first conditional.
+---
+ID 89322 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Which sentence correctly expresses regret about a past failure?
+  A. If I study harder, I would pass.
+  B. If I had studied harder, I would have passed.
+  C. If I studied harder, I would have passed yesterday.
+  D. If I would study harder, I had passed.
+STORED ANSWER: B
+EXPLANATION: The third conditional is used to express regret about an unreal past event. It pairs the past perfect with would have + past participle.
+---
+ID 89323 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Choose the correct completion: If he were to resign tomorrow, the board _____ an emergency meeting.
+  A. convened
+  B. will convene
+  C. would convene
+  D. would have convened
+STORED ANSWER: C
+EXPLANATION: Were to resign expresses a hypothetical future event. The result clause takes would + base verb.
+---
+ID 89324 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Which sentence correctly expresses a general truth?
+  A. If people eat too much, they gain weight.
+  B. If people ate too much, they will gain weight.
+  C. If people will eat too much, they gained weight.
+  D. If people had eaten too much, they gain weight.
+STORED ANSWER: A
+EXPLANATION: The zero conditional expresses general tendencies and facts. Both clauses normally use the present simple.
+---
+ID 89325 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Choose the correct completion: If the government _____ more in education, literacy rates could improve.
+  A. invests
+  B. invested
+  C. had invested
+  D. will invest
+STORED ANSWER: B
+EXPLANATION: The second conditional expresses a hypothetical present policy and a possible consequence. Invested is the past simple form, paired with could improve.
+---
+ID 89326 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: “Had I known the truth, I would have acted differently.” Choose its equivalent.
+  A. If I knew the truth, I would act differently.
+  B. If I had known the truth, I would have acted differently.
+  C. If I would have known the truth, I acted differently.
+  D. If I know the truth, I would have acted differently.
+STORED ANSWER: B
+EXPLANATION: Inversion places had before the subject in a third conditional. Restoring if gives the ordinary form if I had known.
+---
+ID 89327 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Choose the correct completion: If he had not been promoted, he _____ in the same position now.
+  A. would remain
+  B. will remain
+  C. would have remained
+  D. remains
+STORED ANSWER: A
+EXPLANATION: This mixed conditional links a past event to a present consequence. The result clause takes would remain.
+---
+ID 89328 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Which sentence correctly uses “even if”?
+  A. Even if he will apologise, I will not forgive him.
+  B. Even if he apologised yesterday, I will not forgive him tomorrow.
+  C. Even if he apologises, I will not forgive him.
+  D. Even if he would apologise, I will not forgive him.
+STORED ANSWER: C
+EXPLANATION: The first conditional normally uses the present simple after even if when referring to the future. The phrase indicates that the apology will not change the speaker's decision.
+---
+ID 89329 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Choose the correct sentence.
+  A. If I had wings, I would fly around the world.
+  B. If I have wings, I would fly around the world.
+  C. If I had had wings, I would fly around the world yesterday.
+  D. If I would have wings, I flew around the world.
+STORED ANSWER: A
+EXPLANATION: The sentence describes an imaginary present situation. The second conditional uses if + past simple and would + base verb.
+---
+ID 89330 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Complete the sentence: If the application had been submitted before the deadline, it _____ considered.
+  A. would be
+  B. will be
+  C. would have been
+  D. is
+STORED ANSWER: C
+EXPLANATION: The third conditional in the passive voice uses would have been + past participle. The condition concerns a missed past deadline.
+---
+ID 89331 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Which conditional sentence is equivalent to “But for his timely advice, I would have made a serious mistake”?
+  A. If he had not advised me in time, I would have made a serious mistake.
+  B. If he advised me in time, I would make a serious mistake.
+  C. If he advises me in time, I will make a serious mistake.
+  D. If he had advised me in time, I would have made a serious mistake.
+STORED ANSWER: A
+EXPLANATION: But for means “if it had not been for” in this past context. The sentence indicates that his timely advice prevented the mistake.
+---
+ID 89332 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Choose the correct completion: If she _____ the necessary qualifications, she would be eligible for the post.
+  A. has
+  B. had
+  C. had had
+  D. will have
+STORED ANSWER: B
+EXPLANATION: The second conditional describes a hypothetical present lack of qualifications. The past simple had pairs with would be.
+---
+ID 89333 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Which sentence correctly uses a conditional with a modal result?
+  A. If you follow the instructions, you can complete the task.
+  B. If you will follow the instructions, you can complete the task.
+  C. If you followed the instructions, you can completed the task.
+  D. If you had followed the instructions, you can complete the task yesterday.
+STORED ANSWER: A
+EXPLANATION: A first conditional may use can to express ability or possibility. The present simple condition follow is correct.
+---
+ID 89334 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Choose the correct completion: If he had exercised regularly, he _____ healthier now.
+  A. would be
+  B. will be
+  C. would have been
+  D. is
+STORED ANSWER: A
+EXPLANATION: The unreal past exercise routine is linked to a present health state. The mixed conditional uses would be for the present result.
+---
+ID 89335 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Which sentence correctly expresses an unreal past condition with an uncertain result?
+  A. If they had left earlier, they might have caught the train.
+  B. If they left earlier, they might have caught the train yesterday.
+  C. If they had left earlier, they might catch the train yesterday.
+  D. If they would leave earlier, they might have caught the train.
+STORED ANSWER: A
+EXPLANATION: Might have caught expresses an uncertain unreal past result. The if-clause correctly uses the past perfect.
+---
+ID 89336 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Choose the correct sentence with “in case.”
+  A. Carry some cash in case the card machine does not work.
+  B. Carry some cash in case the card machine will not work.
+  C. Carry some cash in case the card machine would not work.
+  D. Carry some cash in case the card machine did not work tomorrow.
+STORED ANSWER: A
+EXPLANATION: In case introduces a precaution for a possible future situation. The present simple does not work is used rather than will not work.
+---
+ID 89337 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Choose the correct completion: If the manager _____ present, the meeting would have proceeded as planned.
+  A. were
+  B. is
+  C. had been
+  D. would be
+STORED ANSWER: C
+EXPLANATION: The result refers to an unreal past event. The third conditional requires the past perfect had been in the if-clause.
+---
+ID 89338 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Which sentence expresses a hypothetical future condition most clearly?
+  A. If he were to win the scholarship, he would study abroad.
+  B. If he wins the scholarship yesterday, he would study abroad.
+  C. If he had won the scholarship, he studies abroad.
+  D. If he would win the scholarship, he studied abroad.
+STORED ANSWER: A
+EXPLANATION: Were to + base verb can express a hypothetical future possibility. The result clause takes would + base verb.
+---
+ID 89339 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Choose the correct sentence.
+  A. If I had known you were coming, I would prepare dinner.
+  B. If I knew you were coming, I would have prepared dinner yesterday.
+  C. If I had known you were coming, I would have prepared dinner.
+  D. If I would have known you were coming, I prepared dinner.
+STORED ANSWER: C
+EXPLANATION: The sentence describes an unreal past situation and its imagined result. The correct structure is had known and would have prepared.
+---
+ID 89340 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Complete the sentence: If the evidence _____ sufficient, the court would reach a different verdict.
+  A. is
+  B. were
+  C. had been
+  D. will be
+STORED ANSWER: B
+EXPLANATION: The second conditional describes a hypothetical present situation. Were sufficient is paired with would reach.
+---
+ID 89341 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Which sentence is correct?
+  A. If he had not worked hard, he would not have succeeded.
+  B. If he did not work hard, he would not have succeeded yesterday.
+  C. If he would not work hard, he did not succeed.
+  D. If he had not worked hard, he will not succeed.
+STORED ANSWER: A
+EXPLANATION: This third conditional expresses the relationship between past effort and a past result. Both clauses use the appropriate perfect constructions.
+---
+ID 89342 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Choose the correct completion: _____ the bank fail to meet its obligations, the authorities would intervene.
+  A. Had
+  B. Were
+  C. Should
+  D. Would
+STORED ANSWER: C
+EXPLANATION: Should the bank fail is a formal inverted conditional equivalent to if the bank should fail. The result clause uses would intervene to express a hypothetical outcome.
+---
+ID 89343 | subject 4959 | topic Conditional_Sentences | source (none)
+Q: Choose the sentence that correctly combines a past condition with a present result.
+  A. If she had taken the course, she would understand the topic now.
+  B. If she took the course, she would have understood the topic yesterday.
+  C. If she had taken the course, she will understand the topic now.
+  D. If she would take the course, she understands the topic now.
+STORED ANSWER: A
+EXPLANATION: This is a mixed conditional: an unreal past action has a hypothetical present consequence. The structure is if + past perfect, would + base verb.
+---
+ID 89344 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “The committee approved the proposal.”
+  A. The proposal has approved by the committee.
+  B. The proposal was approved by the committee.
+  C. The proposal is approved by the committee yesterday.
+  D. The proposal had been approve by the committee.
+STORED ANSWER: The proposal was approved by the committee.
+EXPLANATION: The active sentence is in the simple past tense. Its passive structure is object + was/were + past participle (V3).
+---
+ID 89345 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “They are repairing the bridge.”
+  A. The bridge is repaired by them.
+  B. The bridge has been repaired by them.
+  C. The bridge is being repaired by them.
+  D. The bridge was being repaired by them.
+STORED ANSWER: The bridge is being repaired by them.
+EXPLANATION: The present continuous passive uses am/is/are + being + V3. The action is still in progress.
+---
+ID 89346 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “She has completed the assignment.”
+  A. The assignment has been completed by her.
+  B. The assignment had been completed by her.
+  C. The assignment is being completed by her.
+  D. The assignment has completed by her.
+STORED ANSWER: The assignment has been completed by her.
+EXPLANATION: The present perfect passive follows has/have + been + V3. The object “the assignment” becomes the subject.
+---
+ID 89347 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “The police arrested the suspect.”
+  A. The suspect has arrested by the police.
+  B. The suspect was arrested by the police.
+  C. The suspect is arrested by the police yesterday.
+  D. The suspect had arrest by the police.
+STORED ANSWER: The suspect was arrested by the police.
+EXPLANATION: A simple past active verb changes to was/were + V3. “The suspect” is singular, so “was” is appropriate.
+---
+ID 89348 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “They will announce the results tomorrow.”
+  A. The results will have announced tomorrow.
+  B. The results are announced tomorrow.
+  C. The results will be announced tomorrow.
+  D. The results would be announce tomorrow.
+STORED ANSWER: The results will be announced tomorrow.
+EXPLANATION: The future simple passive is will + be + V3. The time expression “tomorrow” does not change this structure.
+---
+ID 89349 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Someone stole my wallet.”
+  A. My wallet has stolen.
+  B. My wallet was stolen.
+  C. My wallet is being stolen.
+  D. My wallet had stole.
+STORED ANSWER: My wallet was stolen.
+EXPLANATION: The simple past passive is was/were + V3. The agent “someone” is usually omitted when unidentified or unimportant.
+---
+ID 89350 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “The manager is examining the documents.”
+  A. The documents were examined by the manager.
+  B. The documents have been examined by the manager.
+  C. The documents are being examined by the manager.
+  D. The documents are examined by the manager.
+STORED ANSWER: The documents are being examined by the manager.
+EXPLANATION: The present continuous passive uses am/is/are + being + V3. The plural subject “documents” requires “are.”
+---
+ID 89351 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “The workers had finished the project before the deadline.”
+  A. The project had been finished by the workers before the deadline.
+  B. The project has been finished by the workers before the deadline.
+  C. The project was being finished by the workers before the deadline.
+  D. The project had finished by the workers before the deadline.
+STORED ANSWER: The project had been finished by the workers before the deadline.
+EXPLANATION: The past perfect passive follows had + been + V3. The past perfect tense is retained during the transformation.
+---
+ID 89352 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “People speak English all over the world.”
+  A. English was spoken all over the world.
+  B. English has spoken all over the world.
+  C. English is spoken all over the world.
+  D. English is being spoken all over the world.
+STORED ANSWER: English is spoken all over the world.
+EXPLANATION: The simple present passive uses am/is/are + V3. It is appropriate for general facts and habitual situations.
+---
+ID 89353 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “They were discussing the issue.”
+  A. The issue was discussed by them.
+  B. The issue was being discussed by them.
+  C. The issue has been discussed by them.
+  D. The issue had discussed by them.
+STORED ANSWER: The issue was being discussed by them.
+EXPLANATION: The past continuous passive uses was/were + being + V3. It preserves the sense of an action in progress in the past.
+---
+ID 89354 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “The company will have completed the construction by June.”
+  A. The construction will have completed by June.
+  B. The construction would have been completed by June.
+  C. The construction will have been completed by June.
+  D. The construction has been completed by June.
+STORED ANSWER: The construction will have been completed by June.
+EXPLANATION: The future perfect passive is will + have + been + V3. It indicates that an action will be completed before a specified future time.
+---
+ID 89355 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “The teacher teaches us grammar.”
+  A. We are taught grammar by the teacher.
+  B. We were taught grammar by the teacher.
+  C. We have taught grammar by the teacher.
+  D. We are teaching grammar by the teacher.
+STORED ANSWER: We are taught grammar by the teacher.
+EXPLANATION: “Us” becomes “we” when it is promoted to subject position. The simple present passive uses “are taught.”
+---
+ID 89356 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “She gave me a useful suggestion.”
+  A. I was given a useful suggestion by her.
+  B. I gave a useful suggestion by her.
+  C. I have been given a useful suggestion by her.
+  D. A useful suggestion gave me by her.
+STORED ANSWER: I was given a useful suggestion by her.
+EXPLANATION: With two objects, either object may become the passive subject. Here, “me” becomes “I,” and the simple past form “gave” becomes “was given.”
+---
+ID 89357 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “They have not informed us of the decision.”
+  A. We have not informed of the decision.
+  B. We had not been informed of the decision.
+  C. We have not been informed of the decision.
+  D. We are not informed of the decision.
+STORED ANSWER: We have not been informed of the decision.
+EXPLANATION: The present perfect passive is have/has + been + V3. The negative “not” comes after “have.”
+---
+ID 89358 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “The storm damaged several houses.”
+  A. Several houses were damaged by the storm.
+  B. Several houses are damaged by the storm.
+  C. Several houses have damaged by the storm.
+  D. Several houses were being damage by the storm.
+STORED ANSWER: Several houses were damaged by the storm.
+EXPLANATION: The plural object “several houses” becomes the subject, requiring “were.” The past participle of “damage” is “damaged.”
+---
+ID 89359 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Who wrote this novel?”
+  A. Who was this novel written?
+  B. By whom was this novel written?
+  C. By whom this novel was written?
+  D. Whom was this novel wrote?
+STORED ANSWER: By whom was this novel written?
+EXPLANATION: In formal passive interrogatives, “who” referring to the agent becomes “by whom.” The past simple passive uses “was + written.”
+---
+ID 89360 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “The government is building a new hospital.”
+  A. A new hospital has been built by the government.
+  B. A new hospital was being built by the government.
+  C. A new hospital is being built by the government.
+  D. A new hospital is built by the government yesterday.
+STORED ANSWER: A new hospital is being built by the government.
+EXPLANATION: The present continuous active becomes is being + V3. The singular subject “a new hospital” takes “is.”
+---
+ID 89361 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Nobody can solve this problem.”
+  A. This problem cannot be solved by anybody.
+  B. This problem cannot solve by anybody.
+  C. This problem could not be solved by anybody.
+  D. This problem is not solved by anybody.
+STORED ANSWER: This problem cannot be solved by anybody.
+EXPLANATION: The modal passive structure is modal + be + V3. “Nobody” can be represented by “not … anybody” without changing the essential meaning.
+---
+ID 89362 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “The officer must verify the documents.”
+  A. The documents must verified by the officer.
+  B. The documents must be verified by the officer.
+  C. The documents had to be verified by the officer.
+  D. The documents must have verified by the officer.
+STORED ANSWER: The documents must be verified by the officer.
+EXPLANATION: After a modal verb, the passive construction uses be + V3. “Must” expresses obligation and remains unchanged.
+---
+ID 89363 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “They may postpone the meeting.”
+  A. The meeting may be postponed.
+  B. The meeting may postponed.
+  C. The meeting might have postponed.
+  D. The meeting is may be postponed.
+STORED ANSWER: The meeting may be postponed.
+EXPLANATION: The modal “may” is followed by the base form “be,” then the past participle “postponed.” The agent can be omitted when it is not important.
+---
+ID 89364 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “The principal has rewarded the students.”
+  A. The students have rewarded by the principal.
+  B. The students were rewarded by the principal.
+  C. The students have been rewarded by the principal.
+  D. The students had been rewarded by the principal.
+STORED ANSWER: The students have been rewarded by the principal.
+EXPLANATION: The present perfect passive uses have/has + been + V3. Because “the students” is plural, use “have.”
+---
+ID 89365 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “The chef was preparing dinner.”
+  A. Dinner was prepared by the chef.
+  B. Dinner was being prepared by the chef.
+  C. Dinner has been prepared by the chef.
+  D. Dinner had prepared by the chef.
+STORED ANSWER: Dinner was being prepared by the chef.
+EXPLANATION: The past continuous passive uses was/were + being + V3. It preserves the ongoing nature of the past action.
+---
+ID 89366 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “They sell these products online.”
+  A. These products are sold online.
+  B. These products were sold online.
+  C. These products have sold online.
+  D. These products are selling online.
+STORED ANSWER: These products are sold online.
+EXPLANATION: The simple present passive is am/is/are + V3. The agent is unnecessary when the focus is on the products rather than the sellers.
+---
+ID 89367 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “The judge will hear the case next week.”
+  A. The case will heard by the judge next week.
+  B. The case will be heard by the judge next week.
+  C. The case would be heard by the judge next week.
+  D. The case is being heard by the judge next week.
+STORED ANSWER: The case will be heard by the judge next week.
+EXPLANATION: The future simple passive uses will + be + V3. “Heard” is the past participle of “hear.”
+---
+ID 89368 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “The mechanic has repaired my car.”
+  A. My car has repaired by the mechanic.
+  B. My car had been repaired by the mechanic.
+  C. My car has been repaired by the mechanic.
+  D. My car is being repaired by the mechanic.
+STORED ANSWER: My car has been repaired by the mechanic.
+EXPLANATION: The present perfect active changes to has been + V3 in the passive. “My car” is singular, so “has” is required.
+---
+ID 89369 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “The audience applauded the performer.”
+  A. The performer was applauded by the audience.
+  B. The performer has been applauded by the audience.
+  C. The performer is applauded by the audience yesterday.
+  D. The performer was applauding by the audience.
+STORED ANSWER: The performer was applauded by the audience.
+EXPLANATION: The simple past passive requires was/were + V3. “Applauded” is the correct past participle.
+---
+ID 89370 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “The authorities are investigating the complaint.”
+  A. The complaint has investigated by the authorities.
+  B. The complaint was investigated by the authorities.
+  C. The complaint is being investigated by the authorities.
+  D. The complaint is investigated yesterday by the authorities.
+STORED ANSWER: The complaint is being investigated by the authorities.
+EXPLANATION: An ongoing present action takes the passive form is being + V3. The singular noun “complaint” requires “is.”
+---
+ID 89371 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Someone had locked the door before we arrived.”
+  A. The door had locked before we arrived.
+  B. The door had been locked before we arrived.
+  C. The door has been locked before we arrived.
+  D. The door was being lock before we arrived.
+STORED ANSWER: The door had been locked before we arrived.
+EXPLANATION: The past perfect passive follows had + been + V3. The phrase “before we arrived” supports the earlier completed action.
+---
+ID 89372 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “The committee is considering your application.”
+  A. Your application was considered by the committee.
+  B. Your application is being considered by the committee.
+  C. Your application has considered by the committee.
+  D. Your application is considered by the committee yesterday.
+STORED ANSWER: Your application is being considered by the committee.
+EXPLANATION: The present continuous passive uses is/are + being + V3. It indicates that the application is currently under consideration.
+---
+ID 89373 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “People believe that he is honest.”
+  A. He is believed to be honest.
+  B. He was believed to be honest.
+  C. He is believed that he is honest.
+  D. He believes to be honest.
+STORED ANSWER: He is believed to be honest.
+EXPLANATION: An impersonal reporting structure can be transformed using subject + passive reporting verb + infinitive. “People believe that he is honest” becomes “He is believed to be honest.”
+---
+ID 89374 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “The company offered her a job.”
+  A. She offered a job by the company.
+  B. She was offered a job by the company.
+  C. She has offered a job by the company.
+  D. A job was offered her by the company only.
+STORED ANSWER: She was offered a job by the company.
+EXPLANATION: The indirect object “her” can become the passive subject. Since “offered” is in the simple past, use “was offered.”
+---
+ID 89375 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “They are going to launch a new product.”
+  A. A new product is going to be launched.
+  B. A new product was going to launch.
+  C. A new product is going to launched.
+  D. A new product has been going to launch.
+STORED ANSWER: A new product is going to be launched.
+EXPLANATION: The passive form of “be going to” is am/is/are going to be + V3. The future intention remains unchanged.
+---
+ID 89376 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “The teacher made the students rewrite the essays.”
+  A. The students were made rewrite the essays by the teacher.
+  B. The students were made to rewrite the essays by the teacher.
+  C. The students made to rewrite the essays by the teacher.
+  D. The students were made rewritten the essays by the teacher.
+STORED ANSWER: The students were made to rewrite the essays by the teacher.
+EXPLANATION: In active voice, “make + object + bare infinitive” is used. In the passive, “make” takes a to-infinitive: “were made to rewrite.”
+---
+ID 89377 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “The news surprised everyone.”
+  A. Everyone was surprised by the news.
+  B. Everyone surprised by the news.
+  C. Everyone has surprised by the news.
+  D. Everyone was surprising by the news.
+STORED ANSWER: Everyone was surprised by the news.
+EXPLANATION: The simple past passive uses “was” because “everyone” is grammatically singular. “Surprised” is the past participle.
+---
+ID 89378 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “They have built three bridges this year.”
+  A. Three bridges were built this year.
+  B. Three bridges have been built this year.
+  C. Three bridges have built this year.
+  D. Three bridges had been built this year.
+STORED ANSWER: Three bridges have been built this year.
+EXPLANATION: The present perfect passive is have/has + been + V3. “This year” can refer to a period continuing up to the present.
+---
+ID 89379 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “The doctor should examine the patient immediately.”
+  A. The patient should examine immediately.
+  B. The patient should be examined immediately.
+  C. The patient should have examined immediately.
+  D. The patient is should be examined immediately.
+STORED ANSWER: The patient should be examined immediately.
+EXPLANATION: The passive construction after “should” is should + be + V3. The modal expresses advice or recommendation.
+---
+ID 89380 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “They were painting the walls when I arrived.”
+  A. The walls were painted when I arrived.
+  B. The walls had been painted when I arrived.
+  C. The walls were being painted when I arrived.
+  D. The walls are being painted when I arrived.
+STORED ANSWER: The walls were being painted when I arrived.
+EXPLANATION: The past continuous passive is was/were + being + V3. It describes an action that was in progress when another past event occurred.
+---
+ID 89381 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “We cannot ignore this warning.”
+  A. This warning cannot be ignored.
+  B. This warning cannot ignored.
+  C. This warning could not ignore.
+  D. This warning is not able to ignore.
+STORED ANSWER: This warning cannot be ignored.
+EXPLANATION: The modal passive requires cannot + be + V3. “Ignore” becomes “ignored,” its past participle.
+---
+ID 89382 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “The firm pays its employees monthly.”
+  A. Its employees were paid monthly by the firm.
+  B. Its employees are paid monthly by the firm.
+  C. Its employees have paid monthly by the firm.
+  D. Its employees are being paid monthly by the firm.
+STORED ANSWER: Its employees are paid monthly by the firm.
+EXPLANATION: The simple present passive describes a regular practice. The plural subject “employees” takes “are paid.”
+---
+ID 89383 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “The authorities have to implement the new policy.”
+  A. The new policy has to implemented by the authorities.
+  B. The new policy had to be implemented by the authorities.
+  C. The new policy has to be implemented by the authorities.
+  D. The new policy has been to implement by the authorities.
+STORED ANSWER: The new policy has to be implemented by the authorities.
+EXPLANATION: The passive construction of “have to” is have/has to be + V3. “The new policy” is singular, so the correct form is “has to be implemented.”
+---
+ID 89384 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Open the door.”
+  A. Let the door be opened.
+  B. Let the door opened.
+  C. The door is opened.
+  D. Let the door have opened.
+STORED ANSWER: Let the door be opened.
+EXPLANATION: The standard passive structure for an imperative is Let + object + be + V3. The object “the door” becomes the focus of the instruction.
+---
+ID 89385 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Do not waste your time.”
+  A. Let your time not wasted.
+  B. Let your time not be wasted.
+  C. Your time does not be wasted.
+  D. Let not your time be waste.
+STORED ANSWER: Let your time not be wasted.
+EXPLANATION: A negative imperative can be transformed using Let + object + not + be + V3. The past participle of “waste” is “wasted.”
+---
+ID 89386 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Please help the poor.”
+  A. The poor are requested to be helped.
+  B. You are requested to help the poor.
+  C. Let the poor helped, please.
+  D. The poor have been helped by you.
+STORED ANSWER: You are requested to help the poor.
+EXPLANATION: A polite request can be expressed in passive form as You are requested to + verb. This construction preserves the request rather than merely reporting an action.
+---
+ID 89387 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Never tell a lie.”
+  A. Never let a lie be told.
+  B. Never a lie is told.
+  C. Let never a lie told.
+  D. A lie should never told.
+STORED ANSWER: Never let a lie be told.
+EXPLANATION: The imperative can be transformed using Let + object + be + V3, retaining the negative adverb “never.” An alternative natural expression is “A lie should never be told.”
+---
+ID 89388 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Do the work immediately.”
+  A. Let the work do immediately.
+  B. Let the work be done immediately.
+  C. The work has done immediately.
+  D. Let the work being done immediately.
+STORED ANSWER: Let the work be done immediately.
+EXPLANATION: Use Let + object + be + past participle for a standard passive imperative. “Done” is the past participle of “do.”
+---
+ID 89389 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Kindly submit the application today.”
+  A. You are kindly requested to submit the application today.
+  B. The application kindly submits today.
+  C. Let the application submitted today.
+  D. You are requested that submit the application today.
+STORED ANSWER: You are kindly requested to submit the application today.
+EXPLANATION: A polite imperative is commonly converted using “You are requested to + base verb.” The original request and its time expression remain unchanged.
+---
+ID 89390 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Do not touch the wire.”
+  A. Let not the wire touched.
+  B. Let the wire not be touched.
+  C. The wire does not touch.
+  D. The wire has not been touched.
+STORED ANSWER: Let the wire not be touched.
+EXPLANATION: The negative passive imperative uses Let + object + not + be + V3. This expresses a prohibition.
+---
+ID 89391 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Respect your elders.”
+  A. Your elders should be respected.
+  B. Your elders should respect.
+  C. Let your elders respected.
+  D. Your elders are respecting.
+STORED ANSWER: Your elders should be respected.
+EXPLANATION: Imperatives expressing general advice or moral duties can often be converted using should + be + V3. The sentence retains its advisory meaning.
+---
+ID 89392 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Keep the room clean.”
+  A. Let the room be kept clean.
+  B. Let the room kept clean.
+  C. The room is keeping clean.
+  D. Let clean be kept the room.
+STORED ANSWER: Let the room be kept clean.
+EXPLANATION: The object “the room” becomes the subject of the passive instruction. “Kept” is the past participle of “keep.”
+---
+ID 89393 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Do not park your car here.”
+  A. Let your car not parked here.
+  B. Your car should not be parked here.
+  C. Your car does not park here.
+  D. Let your car not be parking here.
+STORED ANSWER: Your car should not be parked here.
+EXPLANATION: A prohibition can be expressed naturally with should not + be + V3. The formal alternative is “Let your car not be parked here.”
+---
+ID 89394 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Give him a chance.”
+  A. Let him be given a chance.
+  B. Let a chance be given him by.
+  C. He is given a chance yesterday.
+  D. Let him give a chance.
+STORED ANSWER: Let him be given a chance.
+EXPLANATION: With two objects, either the direct or indirect object may become the passive subject. Here, “him” becomes “he” in the corresponding finite passive construction, while the imperative pattern permits “Let him be given a chance.”
+---
+ID 89395 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Never insult the weak.”
+  A. Never the weak should insult.
+  B. Let the weak never be insulted.
+  C. Let never the weak be insulting.
+  D. The weak never insulted.
+STORED ANSWER: Let the weak never be insulted.
+EXPLANATION: The prohibition is retained by placing “never” before the passive participle phrase. The passive structure is Let + object + be + V3.
+---
+ID 89396 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Switch off the lights.”
+  A. Let the lights be switched off.
+  B. Let the lights switched off.
+  C. The lights have switched off.
+  D. Let off the lights be switched by.
+STORED ANSWER: Let the lights be switched off.
+EXPLANATION: The phrasal verb “switch off” remains intact in the passive. Its object “the lights” becomes the object of the imperative passive construction.
+---
+ID 89397 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Please do not disturb me.”
+  A. You are requested not to disturb me.
+  B. I am requested not disturb you.
+  C. Let me not disturbed.
+  D. Please I should not be disturbed by you.
+STORED ANSWER: You are requested not to disturb me.
+EXPLANATION: A polite negative request is commonly rendered as You are requested not to + verb. The person receiving the request remains the subject of “are requested.”
+---
+ID 89398 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Follow the instructions carefully.”
+  A. Let the instructions be followed carefully.
+  B. Let the instructions followed carefully.
+  C. The instructions have followed carefully.
+  D. The instructions are following carefully.
+STORED ANSWER: Let the instructions be followed carefully.
+EXPLANATION: The passive imperative follows Let + object + be + V3. The adverb “carefully” remains with the verb phrase.
+---
+ID 89399 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Do not cross the road here.”
+  A. Let the road not crossed here.
+  B. The road should not be crossed here.
+  C. The road does not cross here.
+  D. Let the road not be crossing here.
+STORED ANSWER: The road should not be crossed here.
+EXPLANATION: “Should not be crossed” expresses the prohibition naturally. A formal imperative alternative is “Let the road not be crossed here,” though the modal form is more idiomatic in many contexts.
+---
+ID 89400 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Bring me a glass of water.”
+  A. Let a glass of water be brought to me.
+  B. Let me be brought a glass of water by.
+  C. A glass of water brought me.
+  D. Let a glass of water bring to me.
+STORED ANSWER: Let a glass of water be brought to me.
+EXPLANATION: The direct object “a glass of water” becomes the passive focus. The preposition “to” is used to express the recipient naturally.
+---
+ID 89401 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Consult a doctor immediately.”
+  A. A doctor is consulted immediately.
+  B. Let a doctor be consulted immediately.
+  C. Let a doctor consult immediately.
+  D. A doctor should consult immediately.
+STORED ANSWER: Let a doctor be consulted immediately.
+EXPLANATION: The formal passive imperative uses Let + object + be + V3. “Consulted” is the past participle of “consult.”
+---
+ID 89402 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Do not disclose the password.”
+  A. Let the password not be disclosed.
+  B. Let the password not disclosed.
+  C. The password does not disclose.
+  D. The password has not disclose.
+STORED ANSWER: Let the password not be disclosed.
+EXPLANATION: Negative imperatives use Let + object + not + be + past participle. “Disclosed” is the correct V3 form.
+---
+ID 89403 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Let him finish the task.”
+  A. Let the task be finished by him.
+  B. Let the task finished by him.
+  C. Let him be finished the task.
+  D. The task lets him finish.
+STORED ANSWER: Let the task be finished by him.
+EXPLANATION: When “let” introduces an instruction, the object of the following verb can become the passive focus. The resulting construction is “Let the task be finished by him.”
+---
+ID 89404 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Please grant me leave for two days.”
+  A. I am requested to grant leave for two days.
+  B. You are requested to grant me leave for two days.
+  C. Let me grant leave for two days.
+  D. Leave has granted me for two days.
+STORED ANSWER: You are requested to grant me leave for two days.
+EXPLANATION: The original sentence is a polite request directed at the listener. The construction “You are requested to grant” preserves the intended meaning.
+---
+ID 89405 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Obey your parents.”
+  A. Your parents should be obeyed.
+  B. Your parents should obey.
+  C. Your parents are obeying.
+  D. Let your parents obeyed.
+STORED ANSWER: Your parents should be obeyed.
+EXPLANATION: Advice or moral instruction can be expressed using should + be + V3. “Obeyed” is the past participle.
+---
+ID 89406 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Do not laugh at the poor.”
+  A. Let the poor not be laughed at.
+  B. Let the poor not be laughed.
+  C. The poor should not laugh at.
+  D. Let the poor not laughing at.
+STORED ANSWER: Let the poor not be laughed at.
+EXPLANATION: The phrasal/prepositional verb “laugh at” must retain the preposition “at” in the passive. Omitting it makes the construction incorrect.
+---
+ID 89407 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Complete the form in capital letters.”
+  A. Let the form be completed in capital letters.
+  B. Let the form completed in capital letters.
+  C. The form has completed in capital letters.
+  D. Let the form be completing in capital letters.
+STORED ANSWER: Let the form be completed in capital letters.
+EXPLANATION: Use Let + object + be + V3 for a direct imperative. “Completed” is the past participle of “complete.”
+---
+ID 89408 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Do not blame others for your mistakes.”
+  A. Let others not blamed for your mistakes.
+  B. Others should not be blamed for your mistakes.
+  C. Others should not blame for your mistakes.
+  D. Let your mistakes not blame others.
+STORED ANSWER: Others should not be blamed for your mistakes.
+EXPLANATION: The sentence expresses advice, so “should not be blamed” is a natural passive equivalent. The original agent “you” is understood rather than explicitly stated.
+---
+ID 89409 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Let nobody enter the room.”
+  A. Let the room be entered by nobody.
+  B. Let nobody be entered the room.
+  C. Nobody lets the room enter.
+  D. Let the room not enter by nobody.
+STORED ANSWER: Let the room be entered by nobody.
+EXPLANATION: In the formal transformation, “the room” becomes the passive focus, and “nobody” remains the agent. “Let nobody enter the room” can also be expressed naturally as “Nobody should be allowed to enter the room.”
+---
+ID 89410 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Read the passage aloud.”
+  A. Let the passage be read aloud.
+  B. Let the passage read aloud.
+  C. The passage has read aloud.
+  D. Let aloud be read the passage.
+STORED ANSWER: Let the passage be read aloud.
+EXPLANATION: The imperative object becomes the passive subject after “Let.” The past participle of “read” is spelled the same as its base form but pronounced differently.
+---
+ID 89411 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Do not reveal the secret to anyone.”
+  A. Let the secret not be revealed to anyone.
+  B. Let the secret not reveal to anyone.
+  C. The secret should not reveal anyone.
+  D. Let anyone not reveal the secret.
+STORED ANSWER: Let the secret not be revealed to anyone.
+EXPLANATION: The object “the secret” becomes the passive focus, while “to anyone” remains unchanged. The negative marker “not” precedes “be revealed.”
+---
+ID 89412 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Help the injured man.”
+  A. Let the injured man be helped.
+  B. Let the injured man helped.
+  C. The injured man has helped.
+  D. Let the injured man be helping.
+STORED ANSWER: Let the injured man be helped.
+EXPLANATION: The standard imperative passive is Let + object + be + V3. “Helped” is the past participle.
+---
+ID 89413 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Please lend me your dictionary.”
+  A. You are requested to lend me your dictionary.
+  B. I am requested to lend your dictionary.
+  C. Let your dictionary lend me.
+  D. Your dictionary is requested to lend.
+STORED ANSWER: You are requested to lend me your dictionary.
+EXPLANATION: A polite request directed at the listener is transformed using “You are requested to.” The recipient and the item being lent remain correctly identified.
+---
+ID 89414 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Keep your promises.”
+  A. Let your promises be kept.
+  B. Let your promises kept.
+  C. Your promises are keeping.
+  D. Let your promises have kept.
+STORED ANSWER: Let your promises be kept.
+EXPLANATION: The imperative passive requires be + past participle. The verb “keep” has the irregular past participle “kept.”
+---
+ID 89415 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Do not use mobile phones during the examination.”
+  A. Let mobile phones not be used during the examination.
+  B. Let mobile phones not used during the examination.
+  C. Mobile phones do not use during the examination.
+  D. Let mobile phones not be using during the examination.
+STORED ANSWER: Let mobile phones not be used during the examination.
+EXPLANATION: The prohibition can be transformed with Let + object + not + be + V3. The time phrase “during the examination” remains unchanged.
+---
+ID 89416 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Show me your identity card.”
+  A. Let your identity card be shown to me.
+  B. Let me be shown your identity card by.
+  C. Your identity card showed me.
+  D. Let your identity card show to me.
+STORED ANSWER: Let your identity card be shown to me.
+EXPLANATION: The direct object “your identity card” becomes the passive focus. The recipient is expressed with “to me.”
+---
+ID 89417 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Do not look down upon the poor.”
+  A. Let the poor not be looked down upon.
+  B. Let the poor not be looked down.
+  C. The poor should not look down upon.
+  D. Let the poor not looked upon.
+STORED ANSWER: Let the poor not be looked down upon.
+EXPLANATION: The complete phrasal verb “look down upon” must be retained. In passive voice, the preposition “upon” remains after the past participle.
+---
+ID 89418 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Please give the applicant another opportunity.”
+  A. The applicant is requested to give another opportunity.
+  B. You are requested to give the applicant another opportunity.
+  C. Let the applicant give another opportunity.
+  D. Another opportunity has given the applicant.
+STORED ANSWER: You are requested to give the applicant another opportunity.
+EXPLANATION: The imperative is a request to the listener. The passive reporting construction “You are requested to” preserves that direction.
+---
+ID 89419 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Do not allow the children to play here.”
+  A. Let the children not be allowed to play here.
+  B. Let the children not allowed to play here.
+  C. The children do not allow to play here.
+  D. Let the children not be allowing to play here.
+STORED ANSWER: Let the children not be allowed to play here.
+EXPLANATION: The verb “allow” takes an object followed by a to-infinitive. In the passive, “be allowed to play” preserves the original structure.
+---
+ID 89420 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Arrange the chairs in a circle.”
+  A. Let the chairs be arranged in a circle.
+  B. Let the chairs arranged in a circle.
+  C. The chairs have arranged in a circle.
+  D. Let the chairs be arranging in a circle.
+STORED ANSWER: Let the chairs be arranged in a circle.
+EXPLANATION: The imperative passive follows Let + object + be + V3. The phrase “in a circle” describes the required arrangement and remains unchanged.
+---
+ID 89421 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Do not take advantage of his kindness.”
+  A. Let his kindness not be taken advantage of.
+  B. Let his kindness not be taken advantage.
+  C. His kindness should not take advantage of.
+  D. Let advantage not be taken his kindness.
+STORED ANSWER: Let his kindness not be taken advantage of.
+EXPLANATION: “Take advantage of” is a fixed expression, so the preposition “of” must remain. The correct passive places the object “his kindness” at the beginning.
+---
+ID 89422 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Please inform me of any changes.”
+  A. I am requested to inform you of any changes.
+  B. You are requested to inform me of any changes.
+  C. Let me inform of any changes.
+  D. Any changes are requested to inform me.
+STORED ANSWER: You are requested to inform me of any changes.
+EXPLANATION: The request is directed at “you,” the implied subject of the imperative. The passive construction “You are requested to inform me” retains the intended direction.
+---
+ID 89423 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Do not put off the meeting.” Voice & Narration Transformation — Remaining 220 MCQs The continuation focuses on imperative exceptions, interrogative active/passive conversions, modal verbs, reported speech, commands and requests in narration, exclamations, and mixed transformations. Each question has four options, one correct answer, and a concise explanation.
+  A. Let the meeting not be put off.
+  B. Let the meeting not put off.
+  C. The meeting does not put off.
+  D. Let the meeting not be putting off.
+STORED ANSWER: Let the meeting not be put off.
+EXPLANATION: The phrasal verb “put off” means “postpone” and must remain intact in the passive. The negative imperative uses Let + object + not + be + V3.
+---
+ID 89424 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Let the students complete the assignment.”
+  A. Let the assignment be completed by the students.
+  B. Let the assignment completed by the students.
+  C. Let the students be completed the assignment.
+  D. The assignment lets the students complete.
+STORED ANSWER: Let the assignment be completed by the students.
+EXPLANATION: When “let” introduces an instruction, the object of the following verb can become the passive focus. The structure is Let + object + be + V3.
+---
+ID 89425 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Do not make fun of the disabled.”
+  A. Let the disabled not be made fun of.
+  B. Let the disabled not be made fun.
+  C. The disabled should not make fun of.
+  D. Let fun not be made of the disabled.
+STORED ANSWER: Let the disabled not be made fun of.
+EXPLANATION: The fixed expression is “make fun of.” Its preposition “of” must remain in the passive construction.
+---
+ID 89426 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Take care of the documents.”
+  A. Let the documents be taken care of.
+  B. Let the documents be taken care.
+  C. The documents should take care of.
+  D. Let care be taken the documents.
+STORED ANSWER: Let the documents be taken care of.
+EXPLANATION: “Take care of” is a fixed expression. The correct passive retains the preposition “of” after the past participle.
+---
+ID 89427 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Please grant the employee permission to leave early.”
+  A. The employee is requested to grant permission to leave early.
+  B. You are requested to grant the employee permission to leave early.
+  C. Let the employee grant permission to leave early.
+  D. Permission has granted the employee to leave early.
+STORED ANSWER: You are requested to grant the employee permission to leave early.
+EXPLANATION: The request is directed at the listener, who is the implied subject of the imperative. “You are requested to” is the appropriate passive reporting structure.
+---
+ID 89428 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Do not leave the door unlocked.”
+  A. Let the door not be left unlocked.
+  B. Let the door not left unlocked.
+  C. The door should not leave unlocked.
+  D. Let the door not be leaving unlocked.
+STORED ANSWER: Let the door not be left unlocked.
+EXPLANATION: The passive form is Let + object + not + be + V3. The complement “unlocked” remains because it describes the resulting state of the door.
+---
+ID 89429 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Tell him to wait outside.”
+  A. Let him be told to wait outside.
+  B. Let him tell to wait outside.
+  C. He is told wait outside.
+  D. Let him be telling to wait outside.
+STORED ANSWER: Let him be told to wait outside.
+EXPLANATION: “Tell” takes an object followed by a to-infinitive. In the passive, “him” becomes the subject of “be told,” followed by “to wait.”
+---
+ID 89430 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Do not interfere with my work.”
+  A. Let my work not be interfered with.
+  B. Let my work not be interfered.
+  C. My work should not interfere with.
+  D. Let my work not interfere.
+STORED ANSWER: Let my work not be interfered with.
+EXPLANATION: The verb “interfere” requires the preposition “with.” The preposition remains in the passive construction.
+---
+ID 89431 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Please send the report by email.”
+  A. You are requested to send the report by email.
+  B. The report is requested to send by email.
+  C. Let the report sent by email.
+  D. You are requested that send the report by email.
+STORED ANSWER: You are requested to send the report by email.
+EXPLANATION: A polite imperative is commonly converted using “You are requested to + verb.” The instruction about the method of sending remains unchanged.
+---
+ID 89432 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Let nobody waste this opportunity.”
+  A. Let this opportunity be wasted by nobody.
+  B. Let nobody be wasted this opportunity.
+  C. This opportunity lets nobody waste.
+  D. Let this opportunity not be wasted by nobody.
+STORED ANSWER: Let this opportunity be wasted by nobody.
+EXPLANATION: The passive version retains the prohibition against wasting the opportunity. A more natural equivalent is “Nobody should waste this opportunity,” which can be passivized as “This opportunity should not be wasted.”
+---
+ID 89433 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Do not forget to lock the gate.”
+  A. Let the gate not be forgotten to lock.
+  B. Do not let the gate be forgotten to lock.
+  C. Let it not be forgotten to lock the gate.
+  D. The gate should not forget to be locked.
+STORED ANSWER: Let it not be forgotten to lock the gate.
+EXPLANATION: The passive construction preserves the meaning of the original instruction by using the impersonal “it.” “The gate should not forget” is incorrect because a gate cannot perform the act of forgetting.
+---
+ID 89434 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Did the clerk prepare the report?”
+  A. Did the report prepare by the clerk?
+  B. Was the report prepared by the clerk?
+  C. Has the report been prepared by the clerk?
+  D. Was the report prepare by the clerk?
+STORED ANSWER: Was the report prepared by the clerk?
+EXPLANATION: A simple past interrogative becomes Was/Were + subject + V3 + agent? The auxiliary “did” disappears, and “prepare” changes to “prepared.”
+---
+ID 89435 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Does she teach English?”
+  A. Is English taught by her?
+  B. Was English taught by her?
+  C. Does English taught by her?
+  D. Has English taught by her?
+STORED ANSWER: Is English taught by her?
+EXPLANATION: The simple present passive uses am/is/are + V3. “English” is singular as a subject here, so “is” is used.
+---
+ID 89436 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Who broke the window?”
+  A. Who was broken by the window?
+  B. By whom was the window broken?
+  C. By whom the window was broken?
+  D. Whom did the window break?
+STORED ANSWER: By whom was the window broken?
+EXPLANATION: When “who” asks about the agent, formal passive voice uses “by whom.” The interrogative order is By whom + was/were + subject + V3?
+---
+ID 89437 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Are they building a new road?”
+  A. Is a new road built by them?
+  B. Was a new road being built by them?
+  C. Is a new road being built by them?
+  D. Has a new road been built by them?
+STORED ANSWER: Is a new road being built by them?
+EXPLANATION: The present continuous passive uses am/is/are + being + V3. Since “a new road” is singular, the correct auxiliary is “is.”
+---
+ID 89438 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Has the manager signed the agreement?”
+  A. Has the agreement been signed by the manager?
+  B. Was the agreement signed by the manager?
+  C. Has the agreement signed by the manager?
+  D. Had the agreement been signed by the manager?
+STORED ANSWER: Has the agreement been signed by the manager?
+EXPLANATION: The present perfect interrogative passive follows Has/Have + subject + been + V3? The auxiliary “has” is retained.
+---
+ID 89439 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Will they publish the results tomorrow?”
+  A. Will the results published tomorrow?
+  B. Will the results be published tomorrow?
+  C. Would the results be published tomorrow?
+  D. Are the results be published tomorrow?
+STORED ANSWER: Will the results be published tomorrow?
+EXPLANATION: The future simple passive interrogative uses Will + subject + be + V3? The time expression “tomorrow” remains unchanged.
+---
+ID 89440 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Why did the authorities cancel the meeting?”
+  A. Why the meeting was cancelled by the authorities?
+  B. Why did the meeting cancel by the authorities?
+  C. Why was the meeting cancelled by the authorities?
+  D. Why has the meeting been cancelled by the authorities?
+STORED ANSWER: Why was the meeting cancelled by the authorities?
+EXPLANATION: In a WH-question, the WH-word comes first, followed by the passive auxiliary and subject. “Did cancel” becomes “was cancelled.”
+---
+ID 89441 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Can you solve this problem?”
+  A. Can this problem solve by you?
+  B. Can this problem be solved by you?
+  C. Could this problem be solved by you?
+  D. Is this problem can be solved by you?
+STORED ANSWER: Can this problem be solved by you?
+EXPLANATION: Modal interrogatives use modal + subject + be + V3? The modal “can” remains unchanged.
+---
+ID 89442 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Who will complete the assignment?”
+  A. Who will be completed the assignment?
+  B. By whom will the assignment be completed?
+  C. By whom the assignment will be completed?
+  D. Whom will the assignment complete?
+STORED ANSWER: By whom will the assignment be completed?
+EXPLANATION: When the question asks who performs the action, “who” becomes “by whom.” The future passive uses “will be completed.”
+---
+ID 89443 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Were the police questioning the suspect?”
+  A. Was the suspect questioned by the police?
+  B. Was the suspect being questioned by the police?
+  C. Has the suspect been questioned by the police?
+  D. Is the suspect being questioned by the police?
+STORED ANSWER: Was the suspect being questioned by the police?
+EXPLANATION: The past continuous passive is was/were + being + V3. The singular subject “the suspect” requires “was.”
+---
+ID 89444 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “How did you solve the puzzle?”
+  A. How was the puzzle solved by you?
+  B. How did the puzzle solve by you?
+  C. How the puzzle was solved by you?
+  D. How has the puzzle been solved by you?
+STORED ANSWER: How was the puzzle solved by you?
+EXPLANATION: The WH-word “how” remains at the beginning. The simple past active changes to the passive form “was solved.”
+---
+ID 89445 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Have they completed the survey?”
+  A. Has the survey completed by them?
+  B. Has the survey been completed by them?
+  C. Was the survey been completed by them?
+  D. Has the survey being completed by them?
+STORED ANSWER: Has the survey been completed by them?
+EXPLANATION: The present perfect passive interrogative follows Has/Have + subject + been + V3? “Survey” is singular, so “has” is required.
+---
+ID 89446 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Which candidate did the board select?”
+  A. Which candidate was selected by the board?
+  B. Which candidate did selected by the board?
+  C. Which candidate had selected by the board?
+  D. Which candidate is selected by the board yesterday?
+STORED ANSWER: Which candidate was selected by the board?
+EXPLANATION: The object “which candidate” remains at the beginning because it is the WH-phrase. The simple past passive uses “was selected.”
+---
+ID 89447 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Should we follow these instructions?”
+  A. Should these instructions follow by us?
+  B. Should these instructions be followed by us?
+  C. Are these instructions should be followed by us?
+  D. Should these instructions have followed by us?
+STORED ANSWER: Should these instructions be followed by us?
+EXPLANATION: The passive form of a modal question is Should + subject + be + V3? The modal is placed before the new subject.
+---
+ID 89448 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “When will the committee announce the decision?”
+  A. When will the decision be announced by the committee?
+  B. When the decision will be announced by the committee?
+  C. When will the decision announced by the committee?
+  D. When would the decision announced by the committee?
+STORED ANSWER: When will the decision be announced by the committee?
+EXPLANATION: The WH-word remains first, followed by “will + subject + be + V3.” The original future meaning is preserved.
+---
+ID 89449 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Is someone following us?”
+  A. Are we followed by someone?
+  B. Were we being followed by someone?
+  C. Are we being followed by someone?
+  D. Have we been followed by someone?
+STORED ANSWER: Are we being followed by someone?
+EXPLANATION: The active sentence is in the present continuous tense. Its passive form is am/is/are + being + V3, with “we” taking “are.”
+---
+ID 89450 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Why has the company dismissed him?”
+  A. Why was he dismissed by the company?
+  B. Why has he been dismissed by the company?
+  C. Why he has been dismissed by the company?
+  D. Why has he dismissed by the company?
+STORED ANSWER: Why has he been dismissed by the company?
+EXPLANATION: The present perfect passive uses “has been dismissed.” The WH-word “why” stays at the beginning, followed by the auxiliary and subject.
+---
+ID 89451 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Must the applicants submit the documents today?”
+  A. Must the documents be submitted by the applicants today?
+  B. Must the documents submitted by the applicants today?
+  C. Are the documents must be submitted today?
+  D. Must the documents have submitted today?
+STORED ANSWER: Must the documents be submitted by the applicants today?
+EXPLANATION: The passive of a modal interrogative follows Modal + subject + be + V3? “Must” expresses obligation and is retained.
+---
+ID 89452 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Who has invited you to the ceremony?”
+  A. Who has been invited you to the ceremony?
+  B. By whom have you been invited to the ceremony?
+  C. By whom you have been invited to the ceremony?
+  D. Whom have you invited to the ceremony?
+STORED ANSWER: By whom have you been invited to the ceremony?
+EXPLANATION: The question asks for the agent, so “who” becomes “by whom.” The present perfect passive is “have been invited.”
+---
+ID 89453 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Did anyone inform you of the change?”
+  A. Were you informed of the change by anyone?
+  B. Did you informed of the change by anyone?
+  C. Have you informed of the change by anyone?
+  D. Were you inform of the change by anyone?
+STORED ANSWER: Were you informed of the change by anyone?
+EXPLANATION: The simple past interrogative passive uses Was/Were + subject + V3? The agent “by anyone” may be retained.
+---
+ID 89454 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “What are they discussing?”
+  A. What is discussed by them?
+  B. What is being discussed by them?
+  C. What was being discussed by them?
+  D. What has been discussed by them?
+STORED ANSWER: What is being discussed by them?
+EXPLANATION: The active sentence is present continuous. The passive uses “is being discussed,” with “what” remaining at the beginning.
+---
+ID 89455 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Could the officer verify your identity?”
+  A. Could your identity verified by the officer?
+  B. Could your identity be verified by the officer?
+  C. Can your identity be verified by the officer?
+  D. Could your identity have verify by the officer?
+STORED ANSWER: Could your identity be verified by the officer?
+EXPLANATION: The modal “could” is followed by the subject, then “be + V3.” Changing “could” to “can” would alter the original modal meaning.
+---
+ID 89456 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “How many applicants did the bank shortlist?”
+  A. How many applicants were shortlisted by the bank?
+  B. How many applicants did shortlisted by the bank?
+  C. How many applicants have been shortlisted by the bank?
+  D. How many applicants was shortlisted by the bank?
+STORED ANSWER: How many applicants were shortlisted by the bank?
+EXPLANATION: “How many applicants” remains at the beginning as the object phrase. Since it is plural, the simple past passive requires “were shortlisted.”
+---
+ID 89457 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Will the authorities have completed the work by Friday?”
+  A. Will the work have completed by Friday?
+  B. Will the work be completed by Friday?
+  C. Will the work have been completed by Friday?
+  D. Would the work have been completed by Friday?
+STORED ANSWER: Will the work have been completed by Friday?
+EXPLANATION: The future perfect passive is will + have + been + V3. It emphasizes completion before a future deadline.
+---
+ID 89458 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Why are the workers repairing the road at night?”
+  A. Why is the road repaired at night by the workers?
+  B. Why is the road being repaired at night by the workers?
+  C. Why was the road being repaired at night by the workers?
+  D. Why has the road been repaired at night by the workers?
+STORED ANSWER: Why is the road being repaired at night by the workers?
+EXPLANATION: The present continuous passive is “is being repaired.” The WH-word “why” remains at the beginning of the interrogative sentence.
+---
+ID 89459 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Has anyone answered your question?”
+  A. Has your question answered by anyone?
+  B. Has your question been answered by anyone?
+  C. Was your question been answered by anyone?
+  D. Has your question being answered by anyone?
+STORED ANSWER: Has your question been answered by anyone?
+EXPLANATION: The present perfect passive is has/have + been + V3. “Question” is singular, so the auxiliary is “has.”
+---
+ID 89460 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Whom did the manager appoint?”
+  A. Who did appoint by the manager?
+  B. Whom was appointed by the manager?
+  C. Who was appointed by the manager?
+  D. By whom was the manager appointed?
+STORED ANSWER: Who was appointed by the manager?
+EXPLANATION: “Whom” is the object of “appoint” in the active sentence. In the passive, it becomes the subject form “who.”
+---
+ID 89461 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Can anyone explain this rule?”
+  A. Can this rule be explained by anyone?
+  B. Can this rule explained by anyone?
+  C. Could this rule be explained by anyone?
+  D. Is this rule can be explained by anyone?
+STORED ANSWER: Can this rule be explained by anyone?
+EXPLANATION: The modal passive uses can + be + V3. “Anyone” can remain as the agent, although it may be omitted if unnecessary.
+---
+ID 89462 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “When did they establish the institution?”
+  A. When did the institution established?
+  B. When was the institution established?
+  C. When has the institution been established?
+  D. When the institution was established?
+STORED ANSWER: When was the institution established?
+EXPLANATION: The simple past passive question uses “was established.” The auxiliary “did” is not retained in the passive structure.
+---
+ID 89463 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Are the authorities going to revise the policy?”
+  A. Is the policy going to be revised by the authorities?
+  B. Is the policy going to revised by the authorities?
+  C. Was the policy going to be revised by the authorities?
+  D. Has the policy been going to revise by the authorities?
+STORED ANSWER: Is the policy going to be revised by the authorities?
+EXPLANATION: The passive construction for “going to” is am/is/are going to be + V3. “Policy” is singular, so “is” is correct.
+---
+ID 89464 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “What did the witness see?”
+  A. What was seen by the witness?
+  B. What did the witness seen?
+  C. What had been seen by the witness?
+  D. What was the witness seen?
+STORED ANSWER: What was seen by the witness?
+EXPLANATION: “What” is the object of “see” and remains at the beginning. The simple past passive uses “was seen.”
+---
+ID 89465 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Should the bank approve the loan?”
+  A. Should the loan approved by the bank?
+  B. Should the loan be approved by the bank?
+  C. Is the loan should be approved by the bank?
+  D. Should the loan have approve by the bank?
+STORED ANSWER: Should the loan be approved by the bank?
+EXPLANATION: Modal interrogatives use modal + subject + be + V3? The modal “should” is retained without adding another auxiliary.
+---
+ID 89466 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Who is operating the machine?”
+  A. By whom is the machine being operated?
+  B. Who is being operated by the machine?
+  C. By whom was the machine operated?
+  D. By whom the machine is being operated?
+STORED ANSWER: By whom is the machine being operated?
+EXPLANATION: “Who” asks for the agent and becomes “by whom.” The present continuous passive is “is being operated.”
+---
+ID 89467 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Did the committee reject your application?”
+  A. Was your application rejected by the committee?
+  B. Did your application rejected by the committee?
+  C. Has your application rejected by the committee?
+  D. Was your application reject by the committee?
+STORED ANSWER: Was your application rejected by the committee?
+EXPLANATION: The simple past passive interrogative uses was/were + subject + V3. “Rejected” is the past participle of “reject.”
+---
+ID 89468 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “How can we prevent this error?”
+  A. How can this error prevent?
+  B. How can this error be prevented?
+  C. How could this error be prevented?
+  D. How is this error can be prevented?
+STORED ANSWER: How can this error be prevented?
+EXPLANATION: The modal “can” is retained, followed by “this error + be + prevented.” The WH-word “how” stays in its original position.
+---
+ID 89469 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Had the staff completed the audit before noon?”
+  A. Had the audit completed before noon?
+  B. Had the audit been completed by the staff before noon?
+  C. Was the audit been completed before noon?
+  D. Has the audit been completed before noon?
+STORED ANSWER: Had the audit been completed by the staff before noon?
+EXPLANATION: The past perfect passive interrogative follows Had + subject + been + V3? It retains the original reference to completion before noon.
+---
+ID 89470 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Which book did she recommend?”
+  A. Which book was recommended by her?
+  B. Which book did recommended by her?
+  C. Which book has been recommended by her?
+  D. By which book was she recommended?
+STORED ANSWER: Which book was recommended by her?
+EXPLANATION: The object phrase “which book” remains at the beginning. The simple past active changes to “was recommended.”
+---
+ID 89471 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “May I use your laptop?”
+  A. May your laptop be used by me?
+  B. May your laptop used by me?
+  C. Can your laptop be used by me?
+  D. Is your laptop may be used by me?
+STORED ANSWER: May your laptop be used by me?
+EXPLANATION: The modal “may” expresses permission and remains unchanged in the passive. The correct structure is May + subject + be + V3?
+---
+ID 89472 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Why have they postponed the examination?”
+  A. Why was the examination postponed?
+  B. Why has the examination been postponed?
+  C. Why the examination has been postponed?
+  D. Why has the examination postponed?
+STORED ANSWER: Why has the examination been postponed?
+EXPLANATION: The present perfect passive uses “has been postponed.” The WH-word “why” comes before the auxiliary.
+---
+ID 89473 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Were they repairing the computers?”
+  A. Were the computers repaired by them?
+  B. Were the computers being repaired by them?
+  C. Are the computers being repaired by them?
+  D. Have the computers been repaired by them?
+STORED ANSWER: Were the computers being repaired by them?
+EXPLANATION: The past continuous passive uses were + being + V3 for a plural subject. This preserves the sense of an ongoing past action.
+---
+ID 89474 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Who can solve this difficult equation?”
+  A. Who can be solved by this difficult equation?
+  B. By whom can this difficult equation be solved?
+  C. By whom this difficult equation can be solved?
+  D. Whom can this difficult equation solve?
+STORED ANSWER: By whom can this difficult equation be solved?
+EXPLANATION: The agent question changes “who” to “by whom.” The modal passive structure is “can + subject + be + V3.”
+---
+ID 89475 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Will anyone invite the new employee?”
+  A. Will the new employee be invited by anyone?
+  B. Will the new employee invited by anyone?
+  C. Is the new employee invited by anyone?
+  D. Will anyone be invited by the new employee?
+STORED ANSWER: Will the new employee be invited by anyone?
+EXPLANATION: The future passive interrogative is will + subject + be + V3? The original object becomes the subject.
+---
+ID 89476 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “What has the researcher discovered?”
+  A. What has been discovered by the researcher?
+  B. What was discovered by the researcher?
+  C. What has the researcher been discovered?
+  D. What has discovered by the researcher?
+STORED ANSWER: What has been discovered by the researcher?
+EXPLANATION: The present perfect passive uses “has been discovered.” The object question word “what” remains at the beginning.
+---
+ID 89477 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Must everyone obey the law?”
+  A. Must the law be obeyed by everyone?
+  B. Must the law obeyed by everyone?
+  C. Is the law must be obeyed by everyone?
+  D. Must everyone be obeyed by the law?
+STORED ANSWER: Must the law be obeyed by everyone?
+EXPLANATION: The modal “must” is followed by the passive structure “be obeyed.” The object “the law” becomes the subject.
+---
+ID 89478 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “How many letters did you write?”
+  A. How many letters were written by you?
+  B. How many letters did written by you?
+  C. How many letters have been written by you?
+  D. How many letters was written by you?
+STORED ANSWER: How many letters were written by you?
+EXPLANATION: The object phrase “how many letters” remains at the beginning. Since “letters” is plural, the simple past passive uses “were written.”
+---
+ID 89479 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “You must obey the rules.”
+  A. The rules must obey.
+  B. The rules must be obeyed.
+  C. The rules had to obey.
+  D. The rules must have obeyed.
+STORED ANSWER: The rules must be obeyed.
+EXPLANATION: The modal passive structure is modal + be + V3. “Must” expresses obligation, and “obeyed” is the past participle.
+---
+ID 89480 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “They can solve the problem.”
+  A. The problem can be solved by them.
+  B. The problem can solved by them.
+  C. The problem could be solved by them.
+  D. The problem is able to solve by them.
+STORED ANSWER: The problem can be solved by them.
+EXPLANATION: The modal “can” is retained, followed by “be + solved.” Changing “can” to “could” may alter the original meaning.
+---
+ID 89481 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “We should respect the law.”
+  A. The law should respected by us.
+  B. The law should be respected by us.
+  C. The law should have respected by us.
+  D. The law is should be respected by us.
+STORED ANSWER: The law should be respected by us.
+EXPLANATION: The passive construction after “should” is should + be + V3. This expresses advice or duty.
+---
+ID 89482 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “The authorities may extend the deadline.”
+  A. The deadline may extended by the authorities.
+  B. The deadline may be extended by the authorities.
+  C. The deadline might have extended by the authorities.
+  D. The deadline is may be extended by the authorities.
+STORED ANSWER: The deadline may be extended by the authorities.
+EXPLANATION: “May” is followed by “be” and the past participle “extended.” The modal retains the possibility expressed in the active sentence.
+---
+ID 89483 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “They ought to follow the instructions.”
+  A. The instructions ought to be followed.
+  B. The instructions ought be followed.
+  C. The instructions ought to followed.
+  D. The instructions ought to have follow.
+STORED ANSWER: The instructions ought to be followed.
+EXPLANATION: The passive of “ought to” is ought to be + V3. It expresses duty or strong advice.
+---
+ID 89484 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “The bank will have to verify the documents.”
+  A. The documents will have to verify by the bank.
+  B. The documents will have to be verified by the bank.
+  C. The documents would have to be verified by the bank.
+  D. The documents will be have to verified by the bank.
+STORED ANSWER: The documents will have to be verified by the bank.
+EXPLANATION: The passive structure of “will have to” is will have to be + V3. The future obligation remains unchanged.
+---
+ID 89485 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “You must not disclose confidential information.”
+  A. Confidential information must not disclose.
+  B. Confidential information must not be disclosed.
+  C. Confidential information should not disclosed.
+  D. Confidential information must not have disclose.
+STORED ANSWER: Confidential information must not be disclosed.
+EXPLANATION: The negative modal passive uses must not + be + V3. The prohibition is preserved.
+---
+ID 89486 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “They could have prevented the accident.”
+  A. The accident could have prevented.
+  B. The accident could have been prevented.
+  C. The accident could be prevented.
+  D. The accident could have been prevent.
+STORED ANSWER: The accident could have been prevented.
+EXPLANATION: The modal perfect passive is modal + have + been + V3. It refers to a possible past action that could have occurred.
+---
+ID 89487 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “The manager might approve your proposal.”
+  A. Your proposal might be approved by the manager.
+  B. Your proposal might approved by the manager.
+  C. Your proposal might have approve by the manager.
+  D. Your proposal may have approved by the manager.
+STORED ANSWER: Your proposal might be approved by the manager.
+EXPLANATION: The passive of “might approve” is “might be approved.” The modal “might” expresses possibility.
+---
+ID 89488 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “We ought to help the needy.”
+  A. The needy ought to help.
+  B. The needy ought to be helped.
+  C. The needy ought be helped.
+  D. The needy ought to have helped.
+STORED ANSWER: The needy ought to be helped.
+EXPLANATION: The modal expression “ought to” takes “be + V3” in the passive. The sentence retains its sense of moral duty.
+---
+ID 89489 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “They need not submit the documents again.”
+  A. The documents need not be submitted again.
+  B. The documents need not submitted again.
+  C. The documents do not need submitted again.
+  D. The documents need not have submit again.
+STORED ANSWER: The documents need not be submitted again.
+EXPLANATION: “Need not” can function as a modal auxiliary and is followed by be + V3 in the passive. The sentence expresses the absence of an obligation.
+---
+ID 89490 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “The committee would consider your application.”
+  A. Your application would be considered by the committee.
+  B. Your application would considered by the committee.
+  C. Your application will have considered by the committee.
+  D. Your application would have been considered by the committee.
+STORED ANSWER: Your application would be considered by the committee.
+EXPLANATION: The passive structure for “would consider” is would + be + V3. “Would have been considered” would indicate a different, perfect modal construction.
+---
+ID 89491 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “The authorities should have repaired the road.”
+  A. The road should be repaired by the authorities.
+  B. The road should have been repaired by the authorities.
+  C. The road should have repaired by the authorities.
+  D. The road should had been repaired by the authorities.
+STORED ANSWER: The road should have been repaired by the authorities.
+EXPLANATION: The modal perfect passive follows should + have + been + V3. It often expresses an action that was advisable but was not completed.
+---
+ID 89492 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “You are to complete the form today.”
+  A. The form is to be completed today.
+  B. The form is to completed today.
+  C. The form has to completed today.
+  D. The form was to be completed yesterday.
+STORED ANSWER: The form is to be completed today.
+EXPLANATION: The passive of “be to + verb” is be to be + V3. The obligation or arrangement remains in the sentence.
+---
+ID 89493 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “They have to maintain the equipment.”
+  A. The equipment has to be maintained.
+  B. The equipment has to maintained.
+  C. The equipment had to be maintained.
+  D. The equipment is having to maintain.
+STORED ANSWER: The equipment has to be maintained.
+EXPLANATION: The passive construction is has/have to be + V3. “Equipment” is an uncountable noun treated as singular, so “has” is used.
+---
+ID 89494 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “The government is going to introduce a new law.”
+  A. A new law is going to be introduced by the government.
+  B. A new law is going to introduced by the government.
+  C. A new law was going to introduce by the government.
+  D. A new law has been going to introduce by the government.
+STORED ANSWER: A new law is going to be introduced by the government.
+EXPLANATION: The passive form of “is going to introduce” is is going to be introduced. The future intention is retained.
+---
+ID 89495 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “The police had to arrest the suspect.”
+  A. The suspect had to arrested by the police.
+  B. The suspect had to be arrested by the police.
+  C. The suspect has to be arrested by the police.
+  D. The suspect was had to be arrested by the police.
+STORED ANSWER: The suspect had to be arrested by the police.
+EXPLANATION: The past obligation “had to” takes “be + V3” in the passive. “Had to be arrested” preserves the past reference.
+---
+ID 89496 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “They may have overlooked an important detail.”
+  A. An important detail may have overlooked.
+  B. An important detail may have been overlooked.
+  C. An important detail may be overlooked.
+  D. An important detail might have overlook.
+STORED ANSWER: An important detail may have been overlooked.
+EXPLANATION: The modal perfect passive is may + have + been + V3. It expresses the possibility that an event occurred in the past.
+---
+ID 89497 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Someone should inform the applicants immediately.”
+  A. The applicants should be informed immediately.
+  B. The applicants should informed immediately.
+  C. The applicants should have inform immediately.
+  D. The applicants are should be informed immediately.
+STORED ANSWER: The applicants should be informed immediately.
+EXPLANATION: The modal “should” is followed by “be informed” in the passive. The agent can be omitted when it is unimportant.
+---
+ID 89498 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “You cannot rely on his promises.”
+  A. His promises cannot be relied on.
+  B. His promises cannot be relied.
+  C. His promises cannot rely on.
+  D. His promises could not have relied on.
+STORED ANSWER: His promises cannot be relied on.
+EXPLANATION: The preposition “on” must remain because “rely on” is a prepositional verb. The passive uses cannot + be + V3.
+---
+ID 89499 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “They must have completed the investigation.”
+  A. The investigation must be completed.
+  B. The investigation must have been completed.
+  C. The investigation must have completed.
+  D. The investigation must had been completed.
+STORED ANSWER: The investigation must have been completed.
+EXPLANATION: The modal perfect passive uses must + have + been + V3. It can express a strong inference about a completed past action.
+---
+ID 89500 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “The board may reject the proposal.”
+  A. The proposal may rejected by the board.
+  B. The proposal may be rejected by the board.
+  C. The proposal might have rejected by the board.
+  D. The proposal is may be rejected by the board.
+STORED ANSWER: The proposal may be rejected by the board.
+EXPLANATION: The modal passive is may + be + V3. It expresses a possibility without changing the original modal.
+---
+ID 89501 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “The authorities should not have ignored the complaint.”
+  A. The complaint should not be ignored.
+  B. The complaint should not have been ignored.
+  C. The complaint should not have ignored.
+  D. The complaint should not had been ignored.
+STORED ANSWER: The complaint should not have been ignored.
+EXPLANATION: The modal perfect passive is should not have been + V3. It expresses criticism of a past failure.
+---
+ID 89502 | subject 602 | topic Active_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “You can make use of this opportunity.”
+  A. This opportunity can be made use of.
+  B. This opportunity can be made use.
+  C. This opportunity can make use of.
+  D. This opportunity could have made use of.
+STORED ANSWER: This opportunity can be made use of.
+EXPLANATION: “Make use of” is a fixed expression whose preposition “of” must remain in the passive. The structure is can + be + made use of.
+---

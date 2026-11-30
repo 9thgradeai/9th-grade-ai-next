@@ -73,6 +73,11 @@ paths = [
     '''(?:^|/)scripts/qb-audit/backups/''',
     '''(?:^|/)database/backups/''',
     '''(?:^|/)backups/''',
+    # 9th-grade-ai project allowlist ---- English question-bank audit evidence:
+    # generated JSONL/SQL snapshots contain high-entropy sourceKey values
+    # (md5 hashes of question source text), not credentials. These artifacts
+    # are checksum-manifested evidence and are never deployed or used for auth.
+    '''(?:^|/)reports/english-question-bank-audit/''',
 ]
 regexes = [
     '''(?i)^true|false|null$''',

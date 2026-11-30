@@ -1,0 +1,4 @@
+{"id": 38901, "verdict": "SUSPECT", "codes": ["BROKEN_TEXT"], "verifiedAnswer": "Ruddy", "evidence": "Option D is misspelled as 'Ashhen' instead of 'Ashen', making the question malformed.", "confidence": "HIGH"}
+{"id": 38914, "verdict": "INVALID", "codes": ["MALFORMED"], "verifiedAnswer": "Acclaim", "evidence": "Question text contains editing artifacts ('KENNEDY-ESQUE... -> Let's use KENNEL -> Let's use KUDOS') instead of a clean prompt.", "confidence": "HIGH"}
+{"id": 38940, "verdict": "INVALID", "codes": ["MALFORMED", "DUPLICATE_OPTION"], "verifiedAnswer": "Shirk", "evidence": "Option B repeats the target word 'Malinger', creating a defective option set.", "confidence": "HIGH"}
+{"id": 38946, "verdict": "INVALID", "codes": ["BROKEN_TEXT"], "verifiedAnswer": "Omnipresent", "evidence": "The stem word is misspelled as 'UIBIQUITOUS' instead of 'Ubiquitous'.", "confidence": "HIGH"}

@@ -1,0 +1,28 @@
+{"id":42446,"verdict":"INVALID","codes":["MALFORMED"],"verifiedAnswer":"","evidence":"The stem omits the J and K input values ('when and ,'), so toggle mode cannot be determined.","confidence":"HIGH"}
+{"id":42451,"verdict":"INVALID","codes":["MALFORMED"],"verifiedAnswer":"","evidence":"The condition and expression are missing ('If ,' and 'Since , equals 4'), leaving no solvable problem.","confidence":"HIGH"}
+{"id":42474,"verdict":"SUSPECT","codes":["AMBIGUOUS"],"verifiedAnswer":"India","evidence":"India and China are both major Bangladeshi trading partners, so the unqualified question has multiple defensible answers.","confidence":"LOW"}
+{"id":44464,"verdict":"INVALID","codes":["WRONG_KEY"],"verifiedAnswer":"","evidence":"The keyed 'too' gives 'was too businessman'; no option supplies the required 'too shrewd a'.","confidence":"HIGH"}
+{"id":44484,"verdict":"SUSPECT","codes":["AMBIGUOUS"],"verifiedAnswer":"too","evidence":"Both 'not too difficult' and 'not very difficult to understand' are grammatical, so 'too' is not unique.","confidence":"LOW"}
+{"id":44501,"verdict":"SUSPECT","codes":["MALFORMED"],"verifiedAnswer":"too, to","evidence":"Options are comma-separated pairs but the stem has only one blank, with 'to climb' already present.","confidence":"MEDIUM"}
+{"id":44508,"verdict":"INVALID","codes":["AMBIGUOUS"],"verifiedAnswer":"adverb","evidence":"Both adjective and adverb modify, and the explanation concedes adjectives also modify.","confidence":"HIGH"}
+{"id":44519,"verdict":"SUSPECT","codes":["AMBIGUOUS"],"verifiedAnswer":"verb","evidence":"'Please' is commonly classed as an interjection or verb, so the adverb key is not uniquely defensible.","confidence":"LOW"}
+{"id":44522,"verdict":"SUSPECT","codes":["MALFORMED"],"verifiedAnswer":"","evidence":"The keyed 'this' leaves 'at 8:00 o'clock this' incomplete without a time noun.","confidence":"MEDIUM"}
+{"id":44531,"verdict":"SUSPECT","codes":["MALFORMED"],"verifiedAnswer":"often","evidence":"The stem has no blank; 'often' would have to be inserted into an already complete sentence.","confidence":"MEDIUM"}
+{"id":44533,"verdict":"SUSPECT","codes":["MALFORMED"],"verifiedAnswer":"hardly ever","evidence":"The stem contains no gap for the keyed phrase 'hardly ever'.","confidence":"MEDIUM"}
+{"id":44540,"verdict":"INVALID","codes":["WRONG_KEY"],"verifiedAnswer":"Adjective","evidence":"'Speechless' after 'stood' is a predicative adjective, not an adverbial.","confidence":"HIGH"}
+{"id":44543,"verdict":"SUSPECT","codes":["AMBIGUOUS"],"verifiedAnswer":"adjective","evidence":"'Online' after 'am' can be a predicative adjective or an adverb, so the single key is not unique.","confidence":"LOW"}
+{"id":44551,"verdict":"SUSPECT","codes":["AMBIGUOUS"],"verifiedAnswer":"rapidly","evidence":"Both 'rapidly' and 'swiftly' idiomatically describe how changes occur.","confidence":"LOW"}
+{"id":44554,"verdict":"SUSPECT","codes":["AMBIGUOUS"],"verifiedAnswer":"too","evidence":"'Not very difficult to understand' is as grammatical as 'not too difficult to understand'.","confidence":"LOW"}
+{"id":44565,"verdict":"INVALID","codes":["WRONG_KEY","EXPLANATION_CONTRADICTION"],"verifiedAnswer":"Adverb","evidence":"The explanation calls 'neither' adverbial/conjunctive while the key says 'Adjective'.","confidence":"HIGH"}
+{"id":44569,"verdict":"INVALID","codes":["WRONG_KEY","EXPLANATION_CONTRADICTION"],"verifiedAnswer":"adverb","evidence":"The explanation requires the adverb 'beautifully' but the key is 'conjunction'.","confidence":"HIGH"}
+{"id":44617,"verdict":"INVALID","codes":["WRONG_KEY"],"verifiedAnswer":"","evidence":"'Hearten' means encourage; none of the options, including 'deceive', is its antonym.","confidence":"HIGH"}
+{"id":44630,"verdict":"SUSPECT","codes":["AMBIGUOUS"],"verifiedAnswer":"","evidence":"'Indigent' means poor, not ungenerous, and 'cheap' can also mean stingy.","confidence":"LOW"}
+{"id":44646,"verdict":"INVALID","codes":["WRONG_KEY"],"verifiedAnswer":"","evidence":"'Penalize' means punish; none of the options is an antonym such as 'reward'.","confidence":"HIGH"}
+{"id":44651,"verdict":"INVALID","codes":["WRONG_KEY","EXPLANATION_CONTRADICTION"],"verifiedAnswer":"","evidence":"'Abortive' means unsuccessful; the explanation names 'effective' but the key is 'skimpy'.","confidence":"HIGH"}
+{"id":44652,"verdict":"INVALID","codes":["WRONG_KEY"],"verifiedAnswer":"","evidence":"'Hospitality' opposes 'inhospitality', not 'loss of health'.","confidence":"HIGH"}
+{"id":44658,"verdict":"INVALID","codes":["WRONG_KEY"],"verifiedAnswer":"","evidence":"'Veracious' means truthful; 'culpable' means blameworthy and is not an antonym.","confidence":"HIGH"}
+{"id":44690,"verdict":"SUSPECT","codes":["WRONG_KEY"],"verifiedAnswer":"","evidence":"The antonym of 'soothe' is 'irritate', which is not an option, and 'hate' is not equivalent.","confidence":"MEDIUM"}
+{"id":44709,"verdict":"SUSPECT","codes":["AMBIGUOUS"],"verifiedAnswer":"adult","evidence":"'Mature' and 'adult' are at least as defensible as 'old' against 'juvenile'.","confidence":"LOW"}
+{"id":44721,"verdict":"SUSPECT","codes":["AMBIGUOUS"],"verifiedAnswer":"attention","evidence":"'Concern' is as direct an antonym of 'apathy' as 'attention'.","confidence":"LOW"}
+{"id":44729,"verdict":"SUSPECT","codes":["WRONG_KEY"],"verifiedAnswer":"","evidence":"'Hypothetical' opposes 'actual/real', not 'rational', which is not among the options.","confidence":"LOW"}
+{"id":44733,"verdict":"SUSPECT","codes":["AMBIGUOUS"],"verifiedAnswer":"ardour","evidence":"'Concern' and 'compassion' are also defensible antonyms of 'indifference'.","confidence":"LOW"}

@@ -1,0 +1,2700 @@
+ID 90103 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The list of selected candidates / are displayed / on the notice board / outside the office.
+  A. The list of selected candidates
+  B. are displayed
+  C. on the notice board outside the office
+  D. No error
+STORED ANSWER: are displayed
+EXPLANATION: “List” is the singular head noun. Use “is displayed.”
+---
+ID 90104 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: A pair of shoes / were lying / near the entrance / of the building.
+  A. A pair of shoes
+  B. were lying
+  C. near the entrance of the building
+  D. No error
+STORED ANSWER: were lying
+EXPLANATION: The head noun is “pair,” which is singular. Use “was lying.”
+---
+ID 90105 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The scissors / is / on the table / beside the newspaper.
+  A. The scissors
+  B. is
+  C. on the table beside the newspaper
+  D. No error
+STORED ANSWER: is
+EXPLANATION: “Scissors” is a plural-form noun in ordinary use. Use “are.”
+---
+ID 90106 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: These trousers / is / too tight / around the waist.
+  A. These trousers
+  B. is
+  C. too tight around the waist
+  D. No error
+STORED ANSWER: is
+EXPLANATION: “Trousers” is plural in form and takes a plural verb. Use “are.”
+---
+ID 90107 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The proceeds from the sale / was donated / to a local charity / by the organizers.
+  A. The proceeds from the sale
+  B. was donated
+  C. to a local charity by the organizers
+  D. No error
+STORED ANSWER: was donated
+EXPLANATION: “Proceeds” is plural. Use “were donated.”
+---
+ID 90108 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The outskirts of the city / is becoming / increasingly crowded / because of migration.
+  A. The outskirts of the city
+  B. is becoming
+  C. increasingly crowded because of migration
+  D. No error
+STORED ANSWER: is becoming
+EXPLANATION: “Outskirts” is plural. Use “are becoming.”
+---
+ID 90109 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The criteria for selection / is clearly stated / in the recruitment notice / issued yesterday.
+  A. The criteria for selection
+  B. is clearly stated
+  C. in the recruitment notice issued yesterday
+  D. No error
+STORED ANSWER: is clearly stated
+EXPLANATION: “Criteria” is plural; its singular form is “criterion.” Use “are clearly stated.”
+---
+ID 90110 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: This criterion / are / essential for evaluating / the applicants fairly.
+  A. This criterion
+  B. are
+  C. essential for evaluating the applicants fairly
+  D. No error
+STORED ANSWER: are
+EXPLANATION: “Criterion” is singular. Use “is.”
+---
+ID 90111 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The data collected during the survey / indicates / a significant change / in consumer behaviour.
+  A. The data collected during the survey
+  B. indicates
+  C. a significant change in consumer behaviour
+  D. No error
+STORED ANSWER: indicates
+EXPLANATION: In formal traditional usage, “data” is plural and takes “indicate.” Modern English sometimes treats “data” as a mass noun, so follow the convention required by the exam.
+---
+ID 90112 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The media / has reported / the incident extensively / over the past week.
+  A. The media
+  B. has reported
+  C. the incident extensively over the past week
+  D. No error
+STORED ANSWER: has reported
+EXPLANATION: In traditional formal usage, “media” is plural. Use “have reported,” though singular collective use occurs in modern English.
+---
+ID 90113 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: Every one of these books / contain / useful information / for the examination.
+  A. Every one of these books
+  B. contain
+  C. useful information for the examination
+  D. No error
+STORED ANSWER: contain
+EXPLANATION: “Every one” is singular. Use “contains.”
+---
+ID 90114 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: Each student and each teacher / have received / a copy of the new rules / for reference.
+  A. Each student and each teacher
+  B. have received
+  C. a copy of the new rules for reference
+  D. No error
+STORED ANSWER: have received
+EXPLANATION: When “each” precedes both nouns in this pattern, the verb is singular. Use “has received.”
+---
+ID 90115 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: Either of these two routes / lead / to the railway station / in less than an hour.
+  A. Either of these two routes
+  B. lead
+  C. to the railway station in less than an hour
+  D. No error
+STORED ANSWER: lead
+EXPLANATION: “Either” is singular in formal exam grammar. Use “leads.”
+---
+ID 90116 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The manager, rather than the employees, / are responsible / for the delay / in processing the files.
+  A. The manager, rather than the employees
+  B. are responsible
+  C. for the delay in processing the files
+  D. No error
+STORED ANSWER: are responsible
+EXPLANATION: The main subject is “manager.” The phrase “rather than the employees” does not make it plural. Use “is responsible.”
+---
+ID 90117 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The teacher as well as her students / were invited / to attend the seminar / on academic writing.
+  A. The teacher as well as her students
+  B. were invited
+  C. to attend the seminar on academic writing
+  D. No error
+STORED ANSWER: were invited
+EXPLANATION: “As well as” does not create a compound plural subject. The verb agrees with “teacher”; use “was invited.”
+---
+ID 90118 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The students, together with their instructor, / has prepared / a detailed report / on the experiment.
+  A. The students, together with their instructor
+  B. has prepared
+  C. a detailed report on the experiment
+  D. No error
+STORED ANSWER: has prepared
+EXPLANATION: The head subject “students” is plural. “Together with their instructor” does not alter its number. Use “have prepared.”
+---
+ID 90119 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: Not only the director but also the assistants / was present / at the emergency meeting / yesterday.
+  A. Not only the director but also the assistants
+  B. was present
+  C. at the emergency meeting yesterday
+  D. No error
+STORED ANSWER: was present
+EXPLANATION: With “not only…but also,” the verb generally agrees with the nearer subject. “Assistants” is plural, so use “were present.”
+---
+ID 90120 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: Not only the assistants but also the director / were present / at the emergency meeting / yesterday.
+  A. Not only the assistants but also the director
+  B. were present
+  C. at the emergency meeting yesterday
+  D. No error
+STORED ANSWER: were present
+EXPLANATION: The nearer subject is “director,” which is singular. Use “was present.”
+---
+ID 90121 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: One of the employees who / works in the accounts department / has been promoted / this month.
+  A. One of the employees who
+  B. works in the accounts department
+  C. has been promoted this month
+  D. No error
+STORED ANSWER: works in the accounts department
+EXPLANATION: The relative pronoun “who” refers to “employees,” not “one.” Use “work in the accounts department.”
+---
+ID 90122 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: She is the only one of the candidates who / have passed / all three stages / of the selection process.
+  A. She is the only one of the candidates who
+  B. have passed
+  C. all three stages of the selection process
+  D. No error
+STORED ANSWER: have passed
+EXPLANATION: In “the only one … who,” the relative clause refers to “one.” Use “has passed.”
+---
+ID 90123 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: He is one of those officers who / always arrives / at the office / before nine o’clock.
+  A. He is one of those officers who
+  B. always arrives
+  C. at the office before nine o’clock
+  D. No error
+STORED ANSWER: always arrives
+EXPLANATION: “Who” refers to the plural noun “officers.” Use “always arrive.”
+---
+ID 90124 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: What the company needs / are / a more reliable system / and better customer service.
+  A. What the company needs
+  B. are
+  C. a more reliable system and better customer service
+  D. No error
+STORED ANSWER: are
+EXPLANATION: The subject is a noun clause, “What the company needs.” It is singular, so use “is,” even when the complement contains coordinated items.
+---
+ID 90125 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The wages of the workers / has not been paid / for the last two weeks / because of the dispute.
+  A. The wages of the workers
+  B. has not been paid
+  C. for the last two weeks because of the dispute
+  D. No error
+STORED ANSWER: has not been paid
+EXPLANATION: “Wages” is plural in this meaning. Use “have not been paid.”
+---
+ID 90126 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The remains of the ancient building / was discovered / by archaeologists / near the riverbank.
+  A. The remains of the ancient building
+  B. was discovered
+  C. by archaeologists near the riverbank
+  D. No error
+STORED ANSWER: was discovered
+EXPLANATION: “Remains” is plural in this sense. Use “were discovered.”
+---
+ID 90127 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: A great deal of money / have been invested / in the new project / this year.
+  A. A great deal of money
+  B. have been invested
+  C. in the new project this year
+  D. No error
+STORED ANSWER: have been invested
+EXPLANATION: “A great deal of” with an uncountable noun takes a singular verb. Use “has been invested.”
+---
+ID 90128 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: A large number of complaints / has been received / by the customer service department / this week.
+  A. A large number of complaints
+  B. has been received
+  C. by the customer service department this week
+  D. No error
+STORED ANSWER: has been received
+EXPLANATION: “A large number of” takes a plural verb because it refers to many individual complaints. Use “have been received.”
+---
+ID 90129 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The majority of the voters / supports / the proposed reform / according to the survey.
+  A. The majority of the voters
+  B. supports
+  C. the proposed reform according to the survey
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: “Majority” may take a singular verb when the group is viewed as a unit. In this sentence, singular agreement is acceptable, although plural agreement is also common when the individuals are emphasized.
+---
+ID 90130 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The majority of the committee members / has expressed / their disagreement / with the decision.
+  A. The majority of the committee members
+  B. has expressed
+  C. their disagreement with the decision
+  D. No error
+STORED ANSWER: has expressed
+EXPLANATION: When “majority” refers to individual members, plural agreement is natural. Use “have expressed.”
+---
+ID 90131 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: A variety of options / is available / to customers / at the new branch.
+  A. A variety of options
+  B. is available
+  C. to customers at the new branch
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: “A variety” can be treated as a singular unit, so “is available” is correct. Compare “various options are available,” where the plural subject is “options.”
+---
+ID 90132 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The variety of products available here / are / impressive / for such a small shop.
+  A. The variety of products available here
+  B. are
+  C. impressive for such a small shop
+  D. No error
+STORED ANSWER: are
+EXPLANATION: The subject is “variety,” which is singular. Use “is impressive.”
+---
+ID 90133 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: Neither rain nor strong winds / has prevented / the team from completing / its work.
+  A. Neither rain nor strong winds
+  B. has prevented
+  C. the team from completing its work
+  D. No error
+STORED ANSWER: has prevented
+EXPLANATION: The nearer subject, “strong winds,” is plural. Under proximity agreement, use “have prevented.”
+---
+ID 90134 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: There / seems to be / several errors / in the final report.
+  A. There
+  B. seems to be
+  C. several errors in the final report
+  D. No error
+STORED ANSWER: seems to be
+EXPLANATION: The real subject, “several errors,” is plural. Use “seem to be.”
+---
+ID 90135 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: What remains of the old buildings / are / now protected / by the local authority.
+  A. What remains of the old buildings
+  B. are
+  C. now protected by the local authority
+  D. No error
+STORED ANSWER: are
+EXPLANATION: The noun clause beginning with “what” functions as a singular subject. Use “is now protected.”
+---
+ID 90136 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: Not one of the applicants / were able / to provide the required documents / before the deadline.
+  A. Not one of the applicants
+  B. were able
+  C. to provide the required documents before the deadline
+  D. No error
+STORED ANSWER: were able
+EXPLANATION: “Not one” is singular. Use “was able.”
+---
+ID 90137 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The job requires / accuracy, patience, and / to work efficiently / under pressure.
+  A. The job requires
+  B. accuracy, patience, and
+  C. to work efficiently under pressure
+  D. No error
+STORED ANSWER: to work efficiently under pressure
+EXPLANATION: The list should use parallel noun forms. Correct: “accuracy, patience, and efficiency.”
+---
+ID 90138 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: She enjoys / reading novels, watching films, / and to listen to music / in her free time.
+  A. She enjoys
+  B. reading novels, watching films
+  C. and to listen to music in her free time
+  D. No error
+STORED ANSWER: and to listen to music in her free time
+EXPLANATION: Items after “enjoys” should be gerunds. Use “and listening to music.”
+---
+ID 90139 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The manager advised us / to review the report, / checking the figures, / and correct the errors.
+  A. The manager advised us
+  B. to review the report
+  C. checking the figures
+  D. and correct the errors
+STORED ANSWER: checking the figures
+EXPLANATION: The list should contain parallel infinitives: “to review,” “to check,” and “to correct.” A fully parallel version is “to review the report, check the figures, and correct the errors.”
+---
+ID 90140 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: He is not only / intelligent but also / works very hard / to achieve his goals.
+  A. He is not only
+  B. intelligent but also
+  C. works very hard
+  D. to achieve his goals
+STORED ANSWER: intelligent but also
+EXPLANATION: “Not only…but also” should connect grammatically parallel elements. Correct: “He is not only intelligent but also hardworking,” or “He not only thinks intelligently but also works very hard.”
+---
+ID 90141 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The new policy aims / to reduce costs, / improving productivity, / and enhance service quality.
+  A. The new policy aims
+  B. to reduce costs
+  C. improving productivity
+  D. and enhance service quality
+STORED ANSWER: improving productivity
+EXPLANATION: The three purposes should be parallel infinitives: “to reduce,” “to improve,” and “to enhance.”
+---
+ID 90142 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The candidate was praised / for her honesty, / her diligence, / and because she was punctual.
+  A. The candidate was praised
+  B. for her honesty
+  C. her diligence
+  D. and because she was punctual
+STORED ANSWER: and because she was punctual
+EXPLANATION: The list contains two nouns followed by a clause. Use parallel nouns: “her honesty, her diligence, and her punctuality.”
+---
+ID 90143 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The course teaches students / how to write reports, / how to analyze data, / and presenting findings clearly.
+  A. The course teaches students
+  B. how to write reports
+  C. how to analyze data
+  D. and presenting findings clearly
+STORED ANSWER: and presenting findings clearly
+EXPLANATION: The first two items begin with “how to.” Use “how to present findings clearly.”
+---
+ID 90144 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: She prefers / working independently / rather than to depend / on other people.
+  A. She prefers
+  B. working independently
+  C. rather than to depend
+  D. on other people
+STORED ANSWER: rather than to depend
+EXPLANATION: The compared forms should be parallel. Correct: “She prefers working independently rather than depending on other people.”
+---
+ID 90145 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The officer is responsible for / preparing the budget, / supervising staff, / and to monitor expenditure.
+  A. The officer is responsible for
+  B. preparing the budget
+  C. supervising staff
+  D. and to monitor expenditure
+STORED ANSWER: and to monitor expenditure
+EXPLANATION: The preposition “for” requires parallel gerunds here: “preparing,” “supervising,” and “monitoring.”
+---
+ID 90146 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The report was / clear, concise, / and it contained useful information / for the board.
+  A. The report was
+  B. clear, concise
+  C. and it contained useful information
+  D. for the board
+STORED ANSWER: and it contained useful information
+EXPLANATION: The sentence begins a list of adjectives but ends with a clause. Correct: “The report was clear, concise, and informative.”
+---
+ID 90147 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: He likes neither / to travel by bus / nor travelling by train / during the holidays.
+  A. He likes neither
+  B. to travel by bus
+  C. nor travelling by train
+  D. during the holidays
+STORED ANSWER: nor travelling by train
+EXPLANATION: The two alternatives should use the same form. Use “nor to travel by train,” or use gerunds in both parts.
+---
+ID 90148 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The duties of the post include / maintaining records, / responding to customers, / and the preparation of reports.
+  A. The duties of the post include
+  B. maintaining records
+  C. responding to customers
+  D. and the preparation of reports
+STORED ANSWER: and the preparation of reports
+EXPLANATION: The first two items are gerunds. Use “preparing reports” to maintain parallel structure.
+---
+ID 90149 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The speaker was admired / not only for his knowledge / but also because he spoke clearly / and confidently.
+  A. The speaker was admired
+  B. not only for his knowledge
+  C. but also because he spoke clearly
+  D. and confidently
+STORED ANSWER: but also because he spoke clearly
+EXPLANATION: “For his knowledge” should be paired with another “for” phrase. Correct: “but also for speaking clearly and confidently.”
+---
+ID 90150 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The company plans / to open new branches, / increase its workforce, / and improving its technology.
+  A. The company plans
+  B. to open new branches
+  C. increase its workforce
+  D. and improving its technology
+STORED ANSWER: and improving its technology
+EXPLANATION: The actions should be expressed in parallel infinitive or base-verb forms. Correct: “to open, increase, and improve.”
+---
+ID 90151 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: She is / both a capable leader / and manages the team effectively / during difficult periods.
+  A. She is
+  B. both a capable leader
+  C. and manages the team effectively
+  D. during difficult periods
+STORED ANSWER: and manages the team effectively
+EXPLANATION: “Both…and” should connect parallel elements. Correct: “both a capable leader and an effective manager.”
+---
+ID 90152 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The institution values / professionalism, integrity, / and employees who are punctual / and dependable.
+  A. The institution values
+  B. professionalism, integrity
+  C. and employees who are punctual
+  D. and dependable
+STORED ANSWER: and employees who are punctual
+EXPLANATION: The list mixes abstract nouns with a noun phrase referring to people. Use parallel nouns: “professionalism, integrity, and punctuality.”
+---
+ID 90153 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The instructions require applicants / to complete the form, / attaching the certificates, / and pay the fee.
+  A. The instructions require applicants
+  B. to complete the form
+  C. attaching the certificates
+  D. and pay the fee
+STORED ANSWER: attaching the certificates
+EXPLANATION: Use parallel infinitives: “to complete,” “to attach,” and “to pay.”
+---
+ID 90154 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: He succeeded / because he was determined, / worked consistently, / and his planning was careful.
+  A. He succeeded
+  B. because he was determined
+  C. worked consistently
+  D. and his planning was careful
+STORED ANSWER: and his planning was careful
+EXPLANATION: The reasons should have parallel structures. Correct: “because he was determined, worked consistently, and planned carefully.”
+---
+ID 90155 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The new employee is expected / to arrive punctually, / dress professionally, / and communicating politely.
+  A. The new employee is expected
+  B. to arrive punctually
+  C. dress professionally
+  D. and communicating politely
+STORED ANSWER: and communicating politely
+EXPLANATION: The expectations should use parallel base verbs or infinitives. Use “communicate politely.”
+---
+ID 90156 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The bank offers / not only competitive salaries / but also provides training / for its employees.
+  A. The bank offers
+  B. not only competitive salaries
+  C. but also provides training
+  D. for its employees
+STORED ANSWER: but also provides training
+EXPLANATION: The paired elements should be parallel. Correct: “The bank offers not only competitive salaries but also professional training.”
+---
+ID 90157 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The purpose of the meeting was / to discuss the budget, / reviewing the performance, / and to plan future activities.
+  A. The purpose of the meeting was
+  B. to discuss the budget
+  C. reviewing the performance
+  D. and to plan future activities
+STORED ANSWER: reviewing the performance
+EXPLANATION: The infinitive structure should be consistent: “to discuss, to review, and to plan.”
+---
+ID 90158 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: She is interested in / learning new languages, / travelling abroad, / and to meet people from different cultures.
+  A. She is interested in
+  B. learning new languages
+  C. travelling abroad
+  D. and to meet people from different cultures
+STORED ANSWER: and to meet people from different cultures
+EXPLANATION: The preposition “in” is followed by gerunds. Use “meeting people.”
+---
+ID 90159 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The manager asked the staff / to be punctual, / to work honestly, / and that they should cooperate.
+  A. The manager asked the staff
+  B. to be punctual
+  C. to work honestly
+  D. and that they should cooperate
+STORED ANSWER: and that they should cooperate
+EXPLANATION: The requests should be expressed in parallel infinitive form. Use “to cooperate.”
+---
+ID 90160 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: A good analyst must be / observant, / logical, / and able to communicate clearly.
+  A. A good analyst must be
+  B. observant
+  C. logical
+  D. and able to communicate clearly
+STORED ANSWER: and able to communicate clearly
+EXPLANATION: The adjectives “observant” and “logical” are parallel with the adjective phrase “able to communicate clearly.”
+---
+ID 90161 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The policy is designed / to protect consumers, / ensuring fair competition, / and to promote transparency.
+  A. The policy is designed
+  B. to protect consumers
+  C. ensuring fair competition
+  D. and to promote transparency
+STORED ANSWER: ensuring fair competition
+EXPLANATION: The three purposes should be parallel infinitives: “to protect,” “to ensure,” and “to promote.”
+---
+ID 90162 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: He would rather / resign from the position / than accepting / an unfair arrangement.
+  A. He would rather
+  B. resign from the position
+  C. than accepting
+  D. an unfair arrangement
+STORED ANSWER: than accepting
+EXPLANATION: “Would rather” takes the base form, and the alternative after “than” should match it. Use “than accept.”
+---
+ID 90163 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: She would prefer / to remain at home / rather than going out / in the heavy rain.
+  A. She would prefer
+  B. to remain at home
+  C. rather than going out
+  D. in the heavy rain
+STORED ANSWER: rather than going out
+EXPLANATION: Parallel infinitives are preferable in this construction. Correct: “to remain at home rather than to go out.”
+---
+ID 90164 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The institution seeks candidates / who are competent, / who are honest, / and who can work independently.
+  A. The institution seeks candidates
+  B. who are competent
+  C. who are honest
+  D. and who can work independently
+STORED ANSWER: and who can work independently
+EXPLANATION: The three relative clauses begin with “who” and describe the candidates in a consistent structure.
+---
+ID 90165 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The supervisor told us / to check the figures, / that the documents be signed, / and to submit the report.
+  A. The supervisor told us
+  B. to check the figures
+  C. that the documents be signed
+  D. and to submit the report
+STORED ANSWER: that the documents be signed
+EXPLANATION: The instructions should be expressed in parallel infinitive form. Use “to have the documents signed” or “to sign the documents,” depending on the intended meaning.
+---
+ID 90166 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The job involves / both analyzing financial statements / and the preparation of reports / for senior management.
+  A. The job involves
+  B. both analyzing financial statements
+  C. and the preparation of reports
+  D. for senior management
+STORED ANSWER: and the preparation of reports
+EXPLANATION: “Analyzing” should be paired with “preparing.” Correct: “both analyzing financial statements and preparing reports.”
+---
+ID 90167 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The candidate demonstrated / not only technical competence / but also was highly professional / throughout the interview.
+  A. The candidate demonstrated
+  B. not only technical competence
+  C. but also was highly professional
+  D. throughout the interview
+STORED ANSWER: but also was highly professional
+EXPLANATION: The paired structures are not parallel. Correct: “demonstrated not only technical competence but also professionalism.”
+---
+ID 90168 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The new system is intended / to save time, / reduce errors, / and increasing efficiency.
+  A. The new system is intended
+  B. to save time
+  C. reduce errors
+  D. and increasing efficiency
+STORED ANSWER: and increasing efficiency
+EXPLANATION: Use parallel base verbs after “intended to”: “save, reduce, and increase.”
+---
+ID 90169 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The speaker spoke / confidently, / clearly, / and with enthusiasm.
+  A. The speaker spoke
+  B. confidently
+  C. clearly
+  D. and with enthusiasm
+STORED ANSWER: and with enthusiasm
+EXPLANATION: The first two items are adverbs, while the third is a prepositional phrase. A more strictly parallel version is “confidently, clearly, and enthusiastically.”
+---
+ID 90170 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The report was criticized / for being incomplete, / inaccurate, / and it was submitted late.
+  A. The report was criticized
+  B. for being incomplete
+  C. inaccurate
+  D. and it was submitted late
+STORED ANSWER: and it was submitted late
+EXPLANATION: The list after “for being” should contain parallel descriptions. Correct: “for being incomplete, inaccurate, and late.”
+---
+ID 90171 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The officer must decide / whether to approve the loan, / whether to reject it, / or requesting further information.
+  A. The officer must decide
+  B. whether to approve the loan
+  C. whether to reject it
+  D. or requesting further information
+STORED ANSWER: or requesting further information
+EXPLANATION: The three alternatives should use the same structure. Use “whether to request further information.”
+---
+ID 90172 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The organization promotes / equal opportunity, / fair treatment, / and that employees should be respected.
+  A. The organization promotes
+  B. equal opportunity
+  C. fair treatment
+  D. and that employees should be respected
+STORED ANSWER: and that employees should be respected
+EXPLANATION: The list should use noun phrases. Correct: “equal opportunity, fair treatment, and respect for employees.”
+---
+ID 90173 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: He is known / for his honesty, / his ability to solve problems, / and working hard.
+  A. He is known
+  B. for his honesty
+  C. his ability to solve problems
+  D. and working hard
+STORED ANSWER: and working hard
+EXPLANATION: The first two items are noun phrases. Use “his hard work” for parallel structure.
+---
+ID 90174 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The purpose of the exercise is / identifying weaknesses, / to improve accuracy, / and building confidence.
+  A. The purpose of the exercise is
+  B. identifying weaknesses
+  C. to improve accuracy
+  D. and building confidence
+STORED ANSWER: to improve accuracy
+EXPLANATION: The three purposes should have the same grammatical form. Use “to identify weaknesses, to improve accuracy, and to build confidence.”
+---
+ID 90175 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The company is committed to / reducing waste, / conserving energy, / and the protection of natural resources.
+  A. The company is committed to
+  B. reducing waste
+  C. conserving energy
+  D. and the protection of natural resources
+STORED ANSWER: and the protection of natural resources
+EXPLANATION: The preposition “to” is followed by gerunds here. Use “protecting natural resources.”
+---
+ID 90176 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The examination tests / vocabulary, / grammatical accuracy, / and whether candidates can reason logically.
+  A. The examination tests
+  B. vocabulary
+  C. grammatical accuracy
+  D. and whether candidates can reason logically
+STORED ANSWER: and whether candidates can reason logically
+EXPLANATION: The first two items are noun phrases, whereas the last is a clause. Use “logical reasoning” for parallel structure.
+---
+ID 90177 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: She is / more interested in research / than teaching / administrative procedures.
+  A. She is
+  B. more interested in research
+  C. than teaching
+  D. administrative procedures
+STORED ANSWER: administrative procedures
+EXPLANATION: The comparison is between “research” and “teaching administrative procedures,” both activities. The sentence is grammatically acceptable.
+---
+ID 90178 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The team succeeded / by planning carefully, / coordinating effectively, / and they communicated regularly.
+  A. The team succeeded
+  B. by planning carefully
+  C. coordinating effectively
+  D. and they communicated regularly
+STORED ANSWER: and they communicated regularly
+EXPLANATION: The items following “by” should be gerunds. Use “communicating regularly.”
+---
+ID 90179 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The lecturer encouraged students / to ask questions, / to challenge assumptions, / and thinking critically.
+  A. The lecturer encouraged students
+  B. to ask questions
+  C. to challenge assumptions
+  D. and thinking critically
+STORED ANSWER: and thinking critically
+EXPLANATION: The infinitive structure should be maintained. Use “to think critically.”
+---
+ID 90180 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The applicant was rejected / because of his poor qualifications, / his lack of experience, / and he performed badly in the interview.
+  A. The applicant was rejected
+  B. because of his poor qualifications
+  C. his lack of experience
+  D. and he performed badly in the interview
+STORED ANSWER: and he performed badly in the interview
+EXPLANATION: The sentence lists reasons in noun-phrase form before switching to a clause. Use “his poor interview performance.”
+---
+ID 90181 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: She values / not only financial security / but also having a meaningful career / that helps others.
+  A. She values
+  B. not only financial security
+  C. but also having a meaningful career
+  D. that helps others
+STORED ANSWER: but also having a meaningful career
+EXPLANATION: The two objects should be parallel noun phrases or gerund phrases. Correct: “not only financial security but also a meaningful career.”
+---
+ID 90182 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The rules prohibit / smoking in the building, / eating in the laboratory, / and visitors are not allowed to use phones.
+  A. The rules prohibit
+  B. smoking in the building
+  C. eating in the laboratory
+  D. and visitors are not allowed to use phones
+STORED ANSWER: and visitors are not allowed to use phones
+EXPLANATION: The list after “prohibit” should use gerund phrases. Use “using phones by visitors” or “visitors’ use of phones,” depending on the intended construction.
+---
+ID 90183 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The officer is expected / to maintain confidentiality, / to act impartially, / and exercise professional judgment.
+  A. The officer is expected
+  B. to maintain confidentiality
+  C. to act impartially
+  D. and exercise professional judgment
+STORED ANSWER: and exercise professional judgment
+EXPLANATION: The third item can share the infinitive marker “to” understood from the earlier items: “to maintain, to act, and exercise.” For maximum clarity, “to exercise” is also acceptable.
+---
+ID 90184 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The success of the project depends on / adequate funding, / efficient management, / and whether the staff are committed.
+  A. The success of the project depends on
+  B. adequate funding
+  C. efficient management
+  D. and whether the staff are committed
+STORED ANSWER: and whether the staff are committed
+EXPLANATION: The list should contain noun phrases. Use “staff commitment.”
+---
+ID 90185 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: He not only / missed the deadline / but also failing / to inform his supervisor.
+  A. He not only
+  B. missed the deadline
+  C. but also failing
+  D. to inform his supervisor
+STORED ANSWER: but also failing
+EXPLANATION: The paired verbs should be parallel. Correct: “He not only missed the deadline but also failed to inform his supervisor.”
+---
+ID 90186 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The manager prefers / to solve problems immediately / rather than postponing them / until the next meeting.
+  A. The manager prefers
+  B. to solve problems immediately
+  C. rather than postponing them
+  D. until the next meeting
+STORED ANSWER: rather than postponing them
+EXPLANATION: Parallel infinitives improve the structure. Correct: “to solve problems immediately rather than to postpone them.”
+---
+ID 90187 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The institution's goals are / to expand access to credit, / improving customer service, / and to support small businesses.
+  A. The institution's goals are
+  B. to expand access to credit
+  C. improving customer service
+  D. and to support small businesses
+STORED ANSWER: improving customer service
+EXPLANATION: All three goals should use infinitives: “to expand, to improve, and to support.”
+---
+ID 90188 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: He was praised / for his courage, / for his wisdom, / and because he was generous.
+  A. He was praised
+  B. for his courage
+  C. for his wisdom
+  D. and because he was generous
+STORED ANSWER: and because he was generous
+EXPLANATION: The first two elements are prepositional phrases with noun objects. Use “for his generosity.”
+---
+ID 90189 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The training program focuses on / developing leadership skills, / improving communication, / and how to manage conflicts.
+  A. The training program focuses on
+  B. developing leadership skills
+  C. improving communication
+  D. and how to manage conflicts
+STORED ANSWER: and how to manage conflicts
+EXPLANATION: The first two items are gerund phrases. Use “managing conflicts.”
+---
+ID 90190 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The new employee is / efficient in handling data, / accurate in preparing reports, / and communicates politely with customers.
+  A. The new employee is
+  B. efficient in handling data
+  C. accurate in preparing reports
+  D. and communicates politely with customers
+STORED ANSWER: and communicates politely with customers
+EXPLANATION: The first two items are adjective phrases. Use “polite in communicating with customers” to preserve parallelism.
+---
+ID 90191 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The board will consider / the cost of the project, / its expected benefits, / and whether it is feasible.
+  A. The board will consider
+  B. the cost of the project
+  C. its expected benefits
+  D. and whether it is feasible
+STORED ANSWER: and whether it is feasible
+EXPLANATION: The verb “consider” can take noun phrases and a noun clause as its objects. Parallelism is not mandatory across every item when the construction remains clear and grammatical.
+---
+ID 90192 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The student was rewarded / for completing the assignment, / for helping classmates, / and to participate actively in class.
+  A. The student was rewarded
+  B. for completing the assignment
+  C. for helping classmates
+  D. and to participate actively in class
+STORED ANSWER: and to participate actively in class
+EXPLANATION: The preposition “for” should be followed by a gerund. Use “for participating actively in class.”
+---
+ID 90193 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: He likes / not only to read biographies / but also writing historical essays / in his spare time.
+  A. He likes
+  B. not only to read biographies
+  C. but also writing historical essays
+  D. in his spare time
+STORED ANSWER: but also writing historical essays
+EXPLANATION: Use parallel infinitives: “not only to read biographies but also to write historical essays.”
+---
+ID 90194 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The candidate's answer was / logically organized, / factually accurate, / and supported by relevant evidence.
+  A. The candidate's answer was
+  B. logically organized
+  C. factually accurate
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: “Logically organized,” “factually accurate,” and “supported by relevant evidence” are parallel descriptive phrases.
+---
+ID 90195 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The committee discussed / how to reduce expenses, / how to improve efficiency, / and ways that productivity could be increased.
+  A. The committee discussed
+  B. how to reduce expenses
+  C. how to improve efficiency
+  D. and ways that productivity could be increased
+STORED ANSWER: and ways that productivity could be increased
+EXPLANATION: The first two items use “how to” clauses. Use “how to increase productivity.”
+---
+ID 90196 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: A successful applicant should possess / analytical ability, / sound judgment, / and communicate effectively.
+  A. A successful applicant should possess
+  B. analytical ability
+  C. sound judgment
+  D. and communicate effectively
+STORED ANSWER: and communicate effectively
+EXPLANATION: “Possess” takes noun objects, whereas “communicate” is a verb. Use “effective communication skills.”
+---
+ID 90197 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: Rahim is / more taller than / his younger brother / by two inches.
+  A. Rahim is
+  B. more taller than
+  C. his younger brother
+  D. by two inches
+STORED ANSWER: more taller than
+EXPLANATION: “Taller” is already the comparative form of “tall.” Correct: “taller than.”
+---
+ID 90198 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: This book is / more interesting than / any other book / I have ever read.
+  A. This book is
+  B. more interesting than
+  C. any other book
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: “More interesting than” is the correct comparative construction. “Any other book” appropriately excludes the book being compared.
+---
+ID 90199 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: No other city in Bangladesh / is as larger as / Dhaka / in terms of population.
+  A. No other city in Bangladesh
+  B. is as larger as
+  C. Dhaka
+  D. in terms of population
+STORED ANSWER: is as larger as
+EXPLANATION: The positive-degree comparison uses “as + adjective + as.” Correct: “is as large as.”
+---
+ID 90200 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: Of the two proposals, / this one is the best / because it requires / less investment.
+  A. Of the two proposals
+  B. this one is the best
+  C. because it requires
+  D. less investment
+STORED ANSWER: this one is the best
+EXPLANATION: When comparing two items, use the comparative degree: “the better” is not normally required here; the natural correction is “this one is better.” Superlatives are generally used for three or more.
+---
+ID 90201 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: She is / the most intelligent / of the two sisters / in the family.
+  A. She is
+  B. the most intelligent
+  C. of the two sisters
+  D. in the family
+STORED ANSWER: the most intelligent
+EXPLANATION: For a comparison between two people, traditional exam grammar prefers “the more intelligent.” The superlative is generally used when comparing three or more.
+---
+ID 90202 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The climate of Sylhet / is milder than / that of many other regions / of the country.
+  A. The climate of Sylhet
+  B. is milder than
+  C. that of many other regions
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: “That” replaces the singular noun “climate,” avoiding an illogical comparison between climates and regions.
+---
+ID 90203 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: My examination result / is comparatively better / than that of / the previous year.
+  A. My examination result
+  B. is comparatively better
+  C. than that of
+  D. the previous year
+STORED ANSWER: is comparatively better
+EXPLANATION: “Comparatively better” is generally redundant in formal exam usage because “better” already expresses comparison. Prefer “better than” or “comparatively good.”
+---
+ID 90204 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The population of this town / is less than / that of the neighbouring town / by nearly ten thousand.
+  A. The population of this town
+  B. is less than
+  C. that of the neighbouring town
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: “Less than” is acceptable when comparing population as a quantity. “That” correctly stands for “population.”
+---
+ID 90205 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: He is / senior than me / in the department / by three years.
+  A. He is
+  B. senior than me
+  C. in the department
+  D. by three years
+STORED ANSWER: senior than me
+EXPLANATION: “Senior” takes the preposition “to,” not “than.” Correct: “senior to me.”
+---
+ID 90206 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: This road is / more wider than / the old one / near the market.
+  A. This road is
+  B. more wider than
+  C. the old one
+  D. near the market
+STORED ANSWER: more wider than
+EXPLANATION: The comparative suffix “-er” already marks comparison. Use “wider than.”
+---
+ID 90207 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: Of all the candidates, / Mina performed / better than / anyone else in the examination.
+  A. Of all the candidates
+  B. Mina performed
+  C. better than
+  D. anyone else in the examination
+STORED ANSWER: anyone else in the examination
+EXPLANATION: When comparing Mina with the other candidates, “anyone else” is appropriate. The sentence is grammatically correct.
+---
+ID 90208 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The more you practise, / the most confident / you become / in solving problems.
+  A. The more you practise
+  B. the most confident
+  C. you become
+  D. in solving problems
+STORED ANSWER: the most confident
+EXPLANATION: The correlative comparative pattern is “the more…, the more….” Correct: “the more confident.”
+---
+ID 90209 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The sooner you start, / the earliest / you will finish / the assignment.
+  A. The sooner you start
+  B. the earliest
+  C. you will finish
+  D. the assignment
+STORED ANSWER: the earliest
+EXPLANATION: Use a comparative in both clauses of this construction. Correct: “the sooner you will finish.”
+---
+ID 90210 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: This is / one of the most useful / books that I have / ever read.
+  A. This is
+  B. one of the most useful
+  C. books that I have
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: “One of the most useful books” correctly uses a superlative followed by a plural noun.
+---
+ID 90211 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: He is / the tallest / of all the boys / in his class.
+  A. He is
+  B. the tallest
+  C. of all the boys
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: The superlative “tallest” is correctly used to compare one boy with the whole group.
+---
+ID 90212 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The situation is / much more worse / than we had / originally expected.
+  A. The situation is
+  B. much more worse
+  C. than we had
+  D. originally expected
+STORED ANSWER: much more worse
+EXPLANATION: “Worse” is already the irregular comparative of “bad.” Correct: “much worse.”
+---
+ID 90213 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: This problem is / not so difficult / than the one / we solved yesterday.
+  A. This problem is
+  B. not so difficult
+  C. than the one
+  D. we solved yesterday
+STORED ANSWER: than the one
+EXPLANATION: In the traditional “not so…as” construction, use “as,” not “than.” Correct: “not so difficult as the one we solved yesterday.”
+---
+ID 90214 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: No other player / in the team / is as skilful as / Karim.
+  A. No other player
+  B. in the team
+  C. is as skilful as
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: The structure “as + adjective + as” correctly expresses equality or a negative comparison.
+---
+ID 90215 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The Ganges is / one of the longest river / in the world / by total length.
+  A. The Ganges is
+  B. one of the longest river
+  C. in the world
+  D. by total length
+STORED ANSWER: one of the longest river
+EXPLANATION: “One of the” is followed by a plural noun. Correct: “one of the longest rivers.”
+---
+ID 90216 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: He is / more intelligent than / any student / in his class.
+  A. He is
+  B. more intelligent than
+  C. any student
+  D. in his class
+STORED ANSWER: any student
+EXPLANATION: The sentence compares him with the group to which he belongs, so “any other student” is needed. Correct: “more intelligent than any other student in his class.”
+---
+ID 90217 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The weather today / is more pleasant / than yesterday / according to the forecast.
+  A. The weather today
+  B. is more pleasant
+  C. than yesterday
+  D. according to the forecast
+STORED ANSWER: than yesterday
+EXPLANATION: The sentence compares weather with a day, which is illogical. Correct: “than it was yesterday.”
+---
+ID 90218 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: Your handwriting / is better than / that of your brother / in the notebook.
+  A. Your handwriting
+  B. is better than
+  C. that of your brother
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: “That” correctly substitutes for “handwriting,” ensuring a like-for-like comparison.
+---
+ID 90219 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The new model / is superior than / the old model / in several respects.
+  A. The new model
+  B. is superior than
+  C. the old model
+  D. in several respects
+STORED ANSWER: is superior than
+EXPLANATION: “Superior” takes “to,” not “than.” Correct: “is superior to the old model.”
+---
+ID 90220 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: This method is / preferable than / the traditional method / for this purpose.
+  A. This method is
+  B. preferable than
+  C. the traditional method
+  D. for this purpose
+STORED ANSWER: preferable than
+EXPLANATION: “Preferable” takes the preposition “to.” Correct: “preferable to the traditional method.”
+---
+ID 90221 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: He is / junior than / his colleague / by two years.
+  A. He is
+  B. junior than
+  C. his colleague
+  D. by two years
+STORED ANSWER: junior than
+EXPLANATION: “Junior” takes “to.” Correct: “junior to his colleague.”
+---
+ID 90222 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The harder she worked, / the more better / her results became / over time.
+  A. The harder she worked
+  B. the more better
+  C. her results became
+  D. over time
+STORED ANSWER: the more better
+EXPLANATION: “Better” is already comparative. Correct: “the better her results became.”
+---
+ID 90223 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: Of the two routes, / the northern route / is the shortest / and safest.
+  A. Of the two routes
+  B. the northern route
+  C. is the shortest
+  D. and safest
+STORED ANSWER: is the shortest
+EXPLANATION: When comparing two routes, the traditional exam form is “the shorter.” Correct: “is the shorter and safer.”
+---
+ID 90224 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The more carefully you read, / the fewer mistakes / you are likely / to make.
+  A. The more carefully you read
+  B. the fewer mistakes
+  C. you are likely
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: The comparative correlation is correct. “Fewer” is used with the countable plural noun “mistakes.”
+---
+ID 90225 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: This is / the most unique / feature of the new design / according to the report.
+  A. This is
+  B. the most unique
+  C. feature of the new design
+  D. according to the report
+STORED ANSWER: the most unique
+EXPLANATION: “Unique” traditionally means one of a kind and is not gradable. In formal exam grammar, avoid “most unique”; use “unique” or “particularly distinctive.”
+---
+ID 90226 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The test was / easier than / I had expected it / to be.
+  A. The test was
+  B. easier than
+  C. I had expected it
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: “Easier than” is the correct comparative construction, and the clause following it is grammatical.
+---
+ID 90227 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: He has / less books / than his sister / in his collection.
+  A. He has
+  B. less books
+  C. than his sister
+  D. in his collection
+STORED ANSWER: less books
+EXPLANATION: Use “fewer” with countable plural nouns. Correct: “fewer books.”
+---
+ID 90228 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: There is / fewer water / in the tank / than yesterday.
+  A. There is
+  B. fewer water
+  C. in the tank
+  D. than yesterday
+STORED ANSWER: fewer water
+EXPLANATION: “Water” is uncountable, so use “less.” Correct: “less water.”
+---
+ID 90229 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: She earns / more money than / any other employee / in her department.
+  A. She earns
+  B. more money than
+  C. any other employee
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: “More money than any other employee” is a valid comparison because it compares the amount she earns with the earnings of other employees.
+---
+ID 90230 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The climate here / is hotter than / that of the northern region / during summer.
+  A. The climate here
+  B. is hotter than
+  C. that of the northern region
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: The sentence compares one climate with another. “That” correctly replaces the singular noun “climate.”
+---
+ID 90231 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: This is / the most preferable / of the available alternatives / for our organization.
+  A. This is
+  B. the most preferable
+  C. of the available alternatives
+  D. for our organization
+STORED ANSWER: the most preferable
+EXPLANATION: “Preferable” already expresses a preference and is generally not intensified with “most” in formal exam grammar. Use “the preferable option” or “the best option.”
+---
+ID 90232 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: He is / as tall, if not taller, / than his elder brother / in the family.
+  A. He is
+  B. as tall, if not taller,
+  C. than his elder brother
+  D. No error
+STORED ANSWER: than his elder brother
+EXPLANATION: The expression “as tall, if not taller, than” is an acceptable construction. The sentence is grammatically correct; the comparison is between the two brothers.
+---
+ID 90233 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: She is / not less intelligent than / her classmates / in the programme.
+  A. She is
+  B. not less intelligent than
+  C. her classmates
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: “Not less intelligent than” is grammatically correct, although “at least as intelligent as” may sound more natural.
+---
+ID 90234 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: He is / the wiser of / the three brothers / according to their father.
+  A. He is
+  B. the wiser of
+  C. the three brothers
+  D. according to their father
+STORED ANSWER: the wiser of
+EXPLANATION: The superlative is used when comparing three or more people. Correct: “the wisest of the three brothers.”
+---
+ID 90235 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: Between the two candidates, / Rina is / the most experienced / in financial analysis.
+  A. Between the two candidates
+  B. Rina is
+  C. the most experienced
+  D. in financial analysis
+STORED ANSWER: the most experienced
+EXPLANATION: For two candidates, traditional exam grammar prefers the comparative “more experienced.” Correct: “Rina is the more experienced.”
+---
+ID 90236 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: Of all the solutions suggested, / this one seems / more practical / for immediate implementation.
+  A. Of all the solutions suggested
+  B. this one seems
+  C. more practical
+  D. for immediate implementation
+STORED ANSWER: more practical
+EXPLANATION: The sentence compares one solution with all the suggested solutions. The superlative “the most practical” is the conventional form.
+---
+ID 90237 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The population of Dhaka / is greater than / Chattogram / according to the latest estimate.
+  A. The population of Dhaka
+  B. is greater than
+  C. Chattogram
+  D. according to the latest estimate
+STORED ANSWER: Chattogram
+EXPLANATION: This compares a population with a city. Correct: “is greater than that of Chattogram.”
+---
+ID 90238 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: His performance was / far better than / what we had anticipated / before the competition.
+  A. His performance was
+  B. far better than
+  C. what we had anticipated
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: “Far” can intensify a comparative adjective. The phrase “far better than” is standard English.
+---
+ID 90239 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: This exercise is / much more easier / than the previous one / for beginners.
+  A. This exercise is
+  B. much more easier
+  C. than the previous one
+  D. for beginners
+STORED ANSWER: much more easier
+EXPLANATION: “Easier” is already comparative. Correct: “much easier.”
+---
+ID 90240 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The situation became / worse and worse / as the negotiations / continued.
+  A. The situation became
+  B. worse and worse
+  C. as the negotiations
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: Repeating a comparative adjective is a correct way to express gradual change.
+---
+ID 90241 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The sooner we leave, / the better / it will be / for everyone.
+  A. The sooner we leave
+  B. the better
+  C. it will be
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: This is the correct “the + comparative, the + comparative” structure.
+---
+ID 90242 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: He is / more cleverer than / any other participant / in the contest.
+  A. He is
+  B. more cleverer than
+  C. any other participant
+  D. in the contest
+STORED ANSWER: more cleverer than
+EXPLANATION: Do not combine “more” with the comparative suffix “-er.” Correct: “cleverer than” or “more clever than.”
+---
+ID 90243 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: This is / the least expensive / of the three available plans / offered by the company.
+  A. This is
+  B. the least expensive
+  C. of the three available plans
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: “Least expensive” correctly expresses the lowest cost among three alternatives.
+---
+ID 90244 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: No other metal / is as useful than / iron / in many industrial applications.
+  A. No other metal
+  B. is as useful than
+  C. iron
+  D. in many industrial applications
+STORED ANSWER: is as useful than
+EXPLANATION: The positive-degree structure requires “as…as.” Correct: “is as useful as iron.”
+---
+ID 90245 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The more he earns, / the more he spends, / and the less / he saves.
+  A. The more he earns
+  B. the more he spends
+  C. and the less
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: All three clauses use the correct comparative pattern, expressing linked changes in earnings, spending, and savings.
+---
+ID 90246 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: My younger sister / is taller than / I / by a few centimetres.
+  A. My younger sister
+  B. is taller than
+  C. I
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: “Than I” is grammatically correct because “I” represents the understood subject of “am.” “Than me” is also widely accepted in everyday English.
+---
+ID 90247 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: He is / the more talented / of all the musicians / who performed tonight.
+  A. He is
+  B. the more talented
+  C. of all the musicians
+  D. who performed tonight
+STORED ANSWER: the more talented
+EXPLANATION: For a group of more than two, use the superlative “the most talented.”
+---
+ID 90248 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: Of the two sisters, / Nabila is / the younger / and more energetic.
+  A. Of the two sisters
+  B. Nabila is
+  C. the younger
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: “The younger” is appropriate for two people. The coordinated phrase “younger and more energetic” is grammatically sound.
+---
+ID 90249 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The quality of this fabric / is superior to / that of the cheaper material / sold elsewhere.
+  A. The quality of this fabric
+  B. is superior to
+  C. that of the cheaper material
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: “Superior to” is the correct construction, and “that” avoids comparing a fabric's quality with the material itself.
+---
+ID 90250 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The service at this branch / is more better / than at the branch / near my home.
+  A. The service at this branch
+  B. is more better
+  C. than at the branch
+  D. near my home
+STORED ANSWER: is more better
+EXPLANATION: “Better” is the comparative form of “good.” Use “is better.”
+---
+ID 90251 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: He is / the oldest of / the two employees / in the department.
+  A. He is
+  B. the oldest of
+  C. the two employees
+  D. in the department
+STORED ANSWER: the oldest of
+EXPLANATION: Traditional exam grammar prefers “the older of the two employees.” “Oldest” is the superlative form.
+---
+ID 90252 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The more experienced / the officer is, / the more wisely / he makes decisions.
+  A. The more experienced
+  B. the officer is
+  C. the more wisely
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: The paired comparative structure is correct. “More experienced” compares degree, while “more wisely” modifies the verb “makes.”
+---
+ID 90253 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: This year's sales figures / are higher than / last year's / by a considerable margin.
+  A. This year's sales figures
+  B. are higher than
+  C. last year's
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: “Last year's” is a possessive elliptical expression meaning “last year's sales figures.” The comparison is logical.
+---
+ID 90254 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The price of rice / is more expensive than / the price of wheat / in this market.
+  A. The price of rice
+  B. is more expensive than
+  C. the price of wheat
+  D. in this market
+STORED ANSWER: is more expensive than
+EXPLANATION: Strictly, a price is high or low, whereas a product is expensive or inexpensive. Correct: “The price of rice is higher than the price of wheat.”
+---
+ID 90255 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The examination was / not as difficult / as I had expected / it to be.
+  A. The examination was
+  B. not as difficult
+  C. as I had expected
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: “Not as…as” is a correct structure for expressing a lower degree than expected.
+---
+ID 90256 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The higher the demand, / the highest / the price tends to be / under normal market conditions.
+  A. The higher the demand
+  B. the highest
+  C. the price tends to be
+  D. under normal market conditions
+STORED ANSWER: the highest
+EXPLANATION: Both clauses require comparatives in this pattern. Correct: “the higher the price tends to be.”
+---
+ID 90257 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: He is / as capable as, / if not more capable than, / his predecessor.
+  A. He is
+  B. as capable as,
+  C. if not more capable than,
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: “As capable as, if not more capable than” is a correct comparative construction indicating equality or possible superiority.
+---
+ID 90258 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The river is / deeper in the middle / than near / its banks.
+  A. The river is
+  B. deeper in the middle
+  C. than near
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: The sentence compares the depth of the same river at two locations. The construction is grammatically acceptable.
+---
+ID 90259 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: She has / the least mistakes / among all the candidates / in the final test.
+  A. She has
+  B. the least mistakes
+  C. among all the candidates
+  D. in the final test
+STORED ANSWER: the least mistakes
+EXPLANATION: “Mistakes” is countable, so use “fewest,” not “least.” Correct: “the fewest mistakes.”
+---
+ID 90260 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The fewer resources / we waste, / the more efficiently / we can operate.
+  A. The fewer resources
+  B. we waste
+  C. the more efficiently
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: “Fewer” correctly modifies the countable noun “resources,” and “more efficiently” correctly modifies “operate.”
+---
+ID 90261 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: His latest proposal / is not nearly as practical / than the previous one / for small businesses.
+  A. His latest proposal
+  B. is not nearly as practical
+  C. than the previous one
+  D. for small businesses
+STORED ANSWER: than the previous one
+EXPLANATION: The “as…as” comparison requires “as,” not “than.” Correct: “not nearly as practical as the previous one.”
+---
+ID 90262 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The more you practise / your English, / the better / you become at using it.
+  A. The more you practise
+  B. your English
+  C. the better
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: The comparative correlation is correct and expresses improvement through practice.
+---
+ID 90263 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: This machine operates / more efficiently than / any other machine / in the factory.
+  A. This machine operates
+  B. more efficiently than
+  C. any other machine
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: The adverb “efficiently” correctly takes “more” to form its comparative. “Any other machine” makes the comparison logical.
+---
+ID 90264 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: Of the two explanations, / the latter is / the most convincing / to the examiner.
+  A. Of the two explanations
+  B. the latter is
+  C. the most convincing
+  D. to the examiner
+STORED ANSWER: the most convincing
+EXPLANATION: The sentence compares two explanations, so the traditional exam form is “the more convincing.”
+---
+ID 90265 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The results of the second trial / were slightly better / than those / of the first trial.
+  A. The results of the second trial
+  B. were slightly better
+  C. than those
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: “Those” correctly replaces the plural noun “results.” “Slightly better than” is a valid comparative expression.
+---
+ID 90266 | subject 602 | topic Subject-Verb_Agreement | source English Grammar · error detection
+Q: The more carefully the data are examined, / the fewer likely / we are to overlook / important patterns.
+  A. The more carefully the data are examined
+  B. the fewer likely
+  C. we are to overlook
+  D. important patterns
+STORED ANSWER: the fewer likely
+EXPLANATION: “Fewer” modifies countable nouns, not adjectives. Correct: “the less likely we are to overlook important patterns.”
+---
+ID 90267 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “The committee approved the proposal.”
+  A. The proposal has approved by the committee.
+  B. The proposal was approved by the committee.
+  C. The proposal is approved by the committee yesterday.
+  D. The proposal had been approve by the committee.
+STORED ANSWER: The proposal was approved by the committee.
+EXPLANATION: The active sentence is in the simple past tense. Its passive structure is object + was/were + past participle (V3).
+---
+ID 90268 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “They are repairing the bridge.”
+  A. The bridge is repaired by them.
+  B. The bridge has been repaired by them.
+  C. The bridge is being repaired by them.
+  D. The bridge was being repaired by them.
+STORED ANSWER: The bridge is being repaired by them.
+EXPLANATION: The present continuous passive uses am/is/are + being + V3. The action is still in progress.
+---
+ID 90269 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “She has completed the assignment.”
+  A. The assignment has been completed by her.
+  B. The assignment had been completed by her.
+  C. The assignment is being completed by her.
+  D. The assignment has completed by her.
+STORED ANSWER: The assignment has been completed by her.
+EXPLANATION: The present perfect passive follows has/have + been + V3. The object “the assignment” becomes the subject.
+---
+ID 90270 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “The police arrested the suspect.”
+  A. The suspect has arrested by the police.
+  B. The suspect was arrested by the police.
+  C. The suspect is arrested by the police yesterday.
+  D. The suspect had arrest by the police.
+STORED ANSWER: The suspect was arrested by the police.
+EXPLANATION: A simple past active verb changes to was/were + V3. “The suspect” is singular, so “was” is appropriate.
+---
+ID 90271 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “They will announce the results tomorrow.”
+  A. The results will have announced tomorrow.
+  B. The results are announced tomorrow.
+  C. The results will be announced tomorrow.
+  D. The results would be announce tomorrow.
+STORED ANSWER: The results will be announced tomorrow.
+EXPLANATION: The future simple passive is will + be + V3. The time expression “tomorrow” does not change this structure.
+---
+ID 90272 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Someone stole my wallet.”
+  A. My wallet has stolen.
+  B. My wallet was stolen.
+  C. My wallet is being stolen.
+  D. My wallet had stole.
+STORED ANSWER: My wallet was stolen.
+EXPLANATION: The simple past passive is was/were + V3. The agent “someone” is usually omitted when unidentified or unimportant.
+---
+ID 90273 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “The manager is examining the documents.”
+  A. The documents were examined by the manager.
+  B. The documents have been examined by the manager.
+  C. The documents are being examined by the manager.
+  D. The documents are examined by the manager.
+STORED ANSWER: The documents are being examined by the manager.
+EXPLANATION: The present continuous passive uses am/is/are + being + V3. The plural subject “documents” requires “are.”
+---
+ID 90274 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “The workers had finished the project before the deadline.”
+  A. The project had been finished by the workers before the deadline.
+  B. The project has been finished by the workers before the deadline.
+  C. The project was being finished by the workers before the deadline.
+  D. The project had finished by the workers before the deadline.
+STORED ANSWER: The project had been finished by the workers before the deadline.
+EXPLANATION: The past perfect passive follows had + been + V3. The past perfect tense is retained during the transformation.
+---
+ID 90275 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “People speak English all over the world.”
+  A. English was spoken all over the world.
+  B. English has spoken all over the world.
+  C. English is spoken all over the world.
+  D. English is being spoken all over the world.
+STORED ANSWER: English is spoken all over the world.
+EXPLANATION: The simple present passive uses am/is/are + V3. It is appropriate for general facts and habitual situations.
+---
+ID 90276 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “They were discussing the issue.”
+  A. The issue was discussed by them.
+  B. The issue was being discussed by them.
+  C. The issue has been discussed by them.
+  D. The issue had discussed by them.
+STORED ANSWER: The issue was being discussed by them.
+EXPLANATION: The past continuous passive uses was/were + being + V3. It preserves the sense of an action in progress in the past.
+---
+ID 90277 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “The company will have completed the construction by June.”
+  A. The construction will have completed by June.
+  B. The construction would have been completed by June.
+  C. The construction will have been completed by June.
+  D. The construction has been completed by June.
+STORED ANSWER: The construction will have been completed by June.
+EXPLANATION: The future perfect passive is will + have + been + V3. It indicates that an action will be completed before a specified future time.
+---
+ID 90278 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “The teacher teaches us grammar.”
+  A. We are taught grammar by the teacher.
+  B. We were taught grammar by the teacher.
+  C. We have taught grammar by the teacher.
+  D. We are teaching grammar by the teacher.
+STORED ANSWER: We are taught grammar by the teacher.
+EXPLANATION: “Us” becomes “we” when it is promoted to subject position. The simple present passive uses “are taught.”
+---
+ID 90279 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “She gave me a useful suggestion.”
+  A. I was given a useful suggestion by her.
+  B. I gave a useful suggestion by her.
+  C. I have been given a useful suggestion by her.
+  D. A useful suggestion gave me by her.
+STORED ANSWER: I was given a useful suggestion by her.
+EXPLANATION: With two objects, either object may become the passive subject. Here, “me” becomes “I,” and the simple past form “gave” becomes “was given.”
+---
+ID 90280 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “They have not informed us of the decision.”
+  A. We have not informed of the decision.
+  B. We had not been informed of the decision.
+  C. We have not been informed of the decision.
+  D. We are not informed of the decision.
+STORED ANSWER: We have not been informed of the decision.
+EXPLANATION: The present perfect passive is have/has + been + V3. The negative “not” comes after “have.”
+---
+ID 90281 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “The storm damaged several houses.”
+  A. Several houses were damaged by the storm.
+  B. Several houses are damaged by the storm.
+  C. Several houses have damaged by the storm.
+  D. Several houses were being damage by the storm.
+STORED ANSWER: Several houses were damaged by the storm.
+EXPLANATION: The plural object “several houses” becomes the subject, requiring “were.” The past participle of “damage” is “damaged.”
+---
+ID 90282 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Who wrote this novel?”
+  A. Who was this novel written?
+  B. By whom was this novel written?
+  C. By whom this novel was written?
+  D. Whom was this novel wrote?
+STORED ANSWER: By whom was this novel written?
+EXPLANATION: In formal passive interrogatives, “who” referring to the agent becomes “by whom.” The past simple passive uses “was + written.”
+---
+ID 90283 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “The government is building a new hospital.”
+  A. A new hospital has been built by the government.
+  B. A new hospital was being built by the government.
+  C. A new hospital is being built by the government.
+  D. A new hospital is built by the government yesterday.
+STORED ANSWER: A new hospital is being built by the government.
+EXPLANATION: The present continuous active becomes is being + V3. The singular subject “a new hospital” takes “is.”
+---
+ID 90284 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Nobody can solve this problem.”
+  A. This problem cannot be solved by anybody.
+  B. This problem cannot solve by anybody.
+  C. This problem could not be solved by anybody.
+  D. This problem is not solved by anybody.
+STORED ANSWER: This problem cannot be solved by anybody.
+EXPLANATION: The modal passive structure is modal + be + V3. “Nobody” can be represented by “not … anybody” without changing the essential meaning.
+---
+ID 90285 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “The officer must verify the documents.”
+  A. The documents must verified by the officer.
+  B. The documents must be verified by the officer.
+  C. The documents had to be verified by the officer.
+  D. The documents must have verified by the officer.
+STORED ANSWER: The documents must be verified by the officer.
+EXPLANATION: After a modal verb, the passive construction uses be + V3. “Must” expresses obligation and remains unchanged.
+---
+ID 90286 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “They may postpone the meeting.”
+  A. The meeting may be postponed.
+  B. The meeting may postponed.
+  C. The meeting might have postponed.
+  D. The meeting is may be postponed.
+STORED ANSWER: The meeting may be postponed.
+EXPLANATION: The modal “may” is followed by the base form “be,” then the past participle “postponed.” The agent can be omitted when it is not important.
+---
+ID 90287 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “The principal has rewarded the students.”
+  A. The students have rewarded by the principal.
+  B. The students were rewarded by the principal.
+  C. The students have been rewarded by the principal.
+  D. The students had been rewarded by the principal.
+STORED ANSWER: The students have been rewarded by the principal.
+EXPLANATION: The present perfect passive uses have/has + been + V3. Because “the students” is plural, use “have.”
+---
+ID 90288 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “The chef was preparing dinner.”
+  A. Dinner was prepared by the chef.
+  B. Dinner was being prepared by the chef.
+  C. Dinner has been prepared by the chef.
+  D. Dinner had prepared by the chef.
+STORED ANSWER: Dinner was being prepared by the chef.
+EXPLANATION: The past continuous passive uses was/were + being + V3. It preserves the ongoing nature of the past action.
+---
+ID 90289 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “They sell these products online.”
+  A. These products are sold online.
+  B. These products were sold online.
+  C. These products have sold online.
+  D. These products are selling online.
+STORED ANSWER: These products are sold online.
+EXPLANATION: The simple present passive is am/is/are + V3. The agent is unnecessary when the focus is on the products rather than the sellers.
+---
+ID 90290 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “The judge will hear the case next week.”
+  A. The case will heard by the judge next week.
+  B. The case will be heard by the judge next week.
+  C. The case would be heard by the judge next week.
+  D. The case is being heard by the judge next week.
+STORED ANSWER: The case will be heard by the judge next week.
+EXPLANATION: The future simple passive uses will + be + V3. “Heard” is the past participle of “hear.”
+---
+ID 90291 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “The mechanic has repaired my car.”
+  A. My car has repaired by the mechanic.
+  B. My car had been repaired by the mechanic.
+  C. My car has been repaired by the mechanic.
+  D. My car is being repaired by the mechanic.
+STORED ANSWER: My car has been repaired by the mechanic.
+EXPLANATION: The present perfect active changes to has been + V3 in the passive. “My car” is singular, so “has” is required.
+---
+ID 90292 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “The audience applauded the performer.”
+  A. The performer was applauded by the audience.
+  B. The performer has been applauded by the audience.
+  C. The performer is applauded by the audience yesterday.
+  D. The performer was applauding by the audience.
+STORED ANSWER: The performer was applauded by the audience.
+EXPLANATION: The simple past passive requires was/were + V3. “Applauded” is the correct past participle.
+---
+ID 90293 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “The authorities are investigating the complaint.”
+  A. The complaint has investigated by the authorities.
+  B. The complaint was investigated by the authorities.
+  C. The complaint is being investigated by the authorities.
+  D. The complaint is investigated yesterday by the authorities.
+STORED ANSWER: The complaint is being investigated by the authorities.
+EXPLANATION: An ongoing present action takes the passive form is being + V3. The singular noun “complaint” requires “is.”
+---
+ID 90294 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Someone had locked the door before we arrived.”
+  A. The door had locked before we arrived.
+  B. The door had been locked before we arrived.
+  C. The door has been locked before we arrived.
+  D. The door was being lock before we arrived.
+STORED ANSWER: The door had been locked before we arrived.
+EXPLANATION: The past perfect passive follows had + been + V3. The phrase “before we arrived” supports the earlier completed action.
+---
+ID 90295 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “The committee is considering your application.”
+  A. Your application was considered by the committee.
+  B. Your application is being considered by the committee.
+  C. Your application has considered by the committee.
+  D. Your application is considered by the committee yesterday.
+STORED ANSWER: Your application is being considered by the committee.
+EXPLANATION: The present continuous passive uses is/are + being + V3. It indicates that the application is currently under consideration.
+---
+ID 90296 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “People believe that he is honest.”
+  A. He is believed to be honest.
+  B. He was believed to be honest.
+  C. He is believed that he is honest.
+  D. He believes to be honest.
+STORED ANSWER: He is believed to be honest.
+EXPLANATION: An impersonal reporting structure can be transformed using subject + passive reporting verb + infinitive. “People believe that he is honest” becomes “He is believed to be honest.”
+---
+ID 90297 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “The company offered her a job.”
+  A. She offered a job by the company.
+  B. She was offered a job by the company.
+  C. She has offered a job by the company.
+  D. A job was offered her by the company only.
+STORED ANSWER: She was offered a job by the company.
+EXPLANATION: The indirect object “her” can become the passive subject. Since “offered” is in the simple past, use “was offered.”
+---
+ID 90298 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “They are going to launch a new product.”
+  A. A new product is going to be launched.
+  B. A new product was going to launch.
+  C. A new product is going to launched.
+  D. A new product has been going to launch.
+STORED ANSWER: A new product is going to be launched.
+EXPLANATION: The passive form of “be going to” is am/is/are going to be + V3. The future intention remains unchanged.
+---
+ID 90299 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “The teacher made the students rewrite the essays.”
+  A. The students were made rewrite the essays by the teacher.
+  B. The students were made to rewrite the essays by the teacher.
+  C. The students made to rewrite the essays by the teacher.
+  D. The students were made rewritten the essays by the teacher.
+STORED ANSWER: The students were made to rewrite the essays by the teacher.
+EXPLANATION: In active voice, “make + object + bare infinitive” is used. In the passive, “make” takes a to-infinitive: “were made to rewrite.”
+---
+ID 90300 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “The news surprised everyone.”
+  A. Everyone was surprised by the news.
+  B. Everyone surprised by the news.
+  C. Everyone has surprised by the news.
+  D. Everyone was surprising by the news.
+STORED ANSWER: Everyone was surprised by the news.
+EXPLANATION: The simple past passive uses “was” because “everyone” is grammatically singular. “Surprised” is the past participle.
+---
+ID 90301 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “They have built three bridges this year.”
+  A. Three bridges were built this year.
+  B. Three bridges have been built this year.
+  C. Three bridges have built this year.
+  D. Three bridges had been built this year.
+STORED ANSWER: Three bridges have been built this year.
+EXPLANATION: The present perfect passive is have/has + been + V3. “This year” can refer to a period continuing up to the present.
+---
+ID 90302 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “The doctor should examine the patient immediately.”
+  A. The patient should examine immediately.
+  B. The patient should be examined immediately.
+  C. The patient should have examined immediately.
+  D. The patient is should be examined immediately.
+STORED ANSWER: The patient should be examined immediately.
+EXPLANATION: The passive construction after “should” is should + be + V3. The modal expresses advice or recommendation.
+---
+ID 90303 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “They were painting the walls when I arrived.”
+  A. The walls were painted when I arrived.
+  B. The walls had been painted when I arrived.
+  C. The walls were being painted when I arrived.
+  D. The walls are being painted when I arrived.
+STORED ANSWER: The walls were being painted when I arrived.
+EXPLANATION: The past continuous passive is was/were + being + V3. It describes an action that was in progress when another past event occurred.
+---
+ID 90304 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “We cannot ignore this warning.”
+  A. This warning cannot be ignored.
+  B. This warning cannot ignored.
+  C. This warning could not ignore.
+  D. This warning is not able to ignore.
+STORED ANSWER: This warning cannot be ignored.
+EXPLANATION: The modal passive requires cannot + be + V3. “Ignore” becomes “ignored,” its past participle.
+---
+ID 90305 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “The firm pays its employees monthly.”
+  A. Its employees were paid monthly by the firm.
+  B. Its employees are paid monthly by the firm.
+  C. Its employees have paid monthly by the firm.
+  D. Its employees are being paid monthly by the firm.
+STORED ANSWER: Its employees are paid monthly by the firm.
+EXPLANATION: The simple present passive describes a regular practice. The plural subject “employees” takes “are paid.”
+---
+ID 90306 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “The authorities have to implement the new policy.”
+  A. The new policy has to implemented by the authorities.
+  B. The new policy had to be implemented by the authorities.
+  C. The new policy has to be implemented by the authorities.
+  D. The new policy has been to implement by the authorities.
+STORED ANSWER: The new policy has to be implemented by the authorities.
+EXPLANATION: The passive construction of “have to” is have/has to be + V3. “The new policy” is singular, so the correct form is “has to be implemented.”
+---
+ID 90307 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Open the door.”
+  A. Let the door be opened.
+  B. Let the door opened.
+  C. The door is opened.
+  D. Let the door have opened.
+STORED ANSWER: Let the door be opened.
+EXPLANATION: The standard passive structure for an imperative is Let + object + be + V3. The object “the door” becomes the focus of the instruction.
+---
+ID 90308 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Do not waste your time.”
+  A. Let your time not wasted.
+  B. Let your time not be wasted.
+  C. Your time does not be wasted.
+  D. Let not your time be waste.
+STORED ANSWER: Let your time not be wasted.
+EXPLANATION: A negative imperative can be transformed using Let + object + not + be + V3. The past participle of “waste” is “wasted.”
+---
+ID 90309 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Please help the poor.”
+  A. The poor are requested to be helped.
+  B. You are requested to help the poor.
+  C. Let the poor helped, please.
+  D. The poor have been helped by you.
+STORED ANSWER: You are requested to help the poor.
+EXPLANATION: A polite request can be expressed in passive form as You are requested to + verb. This construction preserves the request rather than merely reporting an action.
+---
+ID 90310 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Never tell a lie.”
+  A. Never let a lie be told.
+  B. Never a lie is told.
+  C. Let never a lie told.
+  D. A lie should never told.
+STORED ANSWER: Never let a lie be told.
+EXPLANATION: The imperative can be transformed using Let + object + be + V3, retaining the negative adverb “never.” An alternative natural expression is “A lie should never be told.”
+---
+ID 90311 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Do the work immediately.”
+  A. Let the work do immediately.
+  B. Let the work be done immediately.
+  C. The work has done immediately.
+  D. Let the work being done immediately.
+STORED ANSWER: Let the work be done immediately.
+EXPLANATION: Use Let + object + be + past participle for a standard passive imperative. “Done” is the past participle of “do.”
+---
+ID 90312 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Kindly submit the application today.”
+  A. You are kindly requested to submit the application today.
+  B. The application kindly submits today.
+  C. Let the application submitted today.
+  D. You are requested that submit the application today.
+STORED ANSWER: You are kindly requested to submit the application today.
+EXPLANATION: A polite imperative is commonly converted using “You are requested to + base verb.” The original request and its time expression remain unchanged.
+---
+ID 90313 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Do not touch the wire.”
+  A. Let not the wire touched.
+  B. Let the wire not be touched.
+  C. The wire does not touch.
+  D. The wire has not been touched.
+STORED ANSWER: Let the wire not be touched.
+EXPLANATION: The negative passive imperative uses Let + object + not + be + V3. This expresses a prohibition.
+---
+ID 90314 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Respect your elders.”
+  A. Your elders should be respected.
+  B. Your elders should respect.
+  C. Let your elders respected.
+  D. Your elders are respecting.
+STORED ANSWER: Your elders should be respected.
+EXPLANATION: Imperatives expressing general advice or moral duties can often be converted using should + be + V3. The sentence retains its advisory meaning.
+---
+ID 90315 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Keep the room clean.”
+  A. Let the room be kept clean.
+  B. Let the room kept clean.
+  C. The room is keeping clean.
+  D. Let clean be kept the room.
+STORED ANSWER: Let the room be kept clean.
+EXPLANATION: The object “the room” becomes the subject of the passive instruction. “Kept” is the past participle of “keep.”
+---
+ID 90316 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Do not park your car here.”
+  A. Let your car not parked here.
+  B. Your car should not be parked here.
+  C. Your car does not park here.
+  D. Let your car not be parking here.
+STORED ANSWER: Your car should not be parked here.
+EXPLANATION: A prohibition can be expressed naturally with should not + be + V3. The formal alternative is “Let your car not be parked here.”
+---
+ID 90317 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Give him a chance.”
+  A. Let him be given a chance.
+  B. Let a chance be given him by.
+  C. He is given a chance yesterday.
+  D. Let him give a chance.
+STORED ANSWER: Let him be given a chance.
+EXPLANATION: With two objects, either the direct or indirect object may become the passive subject. Here, “him” becomes “he” in the corresponding finite passive construction, while the imperative pattern permits “Let him be given a chance.”
+---
+ID 90318 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Never insult the weak.”
+  A. Never the weak should insult.
+  B. Let the weak never be insulted.
+  C. Let never the weak be insulting.
+  D. The weak never insulted.
+STORED ANSWER: Let the weak never be insulted.
+EXPLANATION: The prohibition is retained by placing “never” before the passive participle phrase. The passive structure is Let + object + be + V3.
+---
+ID 90319 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Switch off the lights.”
+  A. Let the lights be switched off.
+  B. Let the lights switched off.
+  C. The lights have switched off.
+  D. Let off the lights be switched by.
+STORED ANSWER: Let the lights be switched off.
+EXPLANATION: The phrasal verb “switch off” remains intact in the passive. Its object “the lights” becomes the object of the imperative passive construction.
+---
+ID 90320 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Please do not disturb me.”
+  A. You are requested not to disturb me.
+  B. I am requested not disturb you.
+  C. Let me not disturbed.
+  D. Please I should not be disturbed by you.
+STORED ANSWER: You are requested not to disturb me.
+EXPLANATION: A polite negative request is commonly rendered as You are requested not to + verb. The person receiving the request remains the subject of “are requested.”
+---
+ID 90321 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Follow the instructions carefully.”
+  A. Let the instructions be followed carefully.
+  B. Let the instructions followed carefully.
+  C. The instructions have followed carefully.
+  D. The instructions are following carefully.
+STORED ANSWER: Let the instructions be followed carefully.
+EXPLANATION: The passive imperative follows Let + object + be + V3. The adverb “carefully” remains with the verb phrase.
+---
+ID 90322 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Do not cross the road here.”
+  A. Let the road not crossed here.
+  B. The road should not be crossed here.
+  C. The road does not cross here.
+  D. Let the road not be crossing here.
+STORED ANSWER: The road should not be crossed here.
+EXPLANATION: “Should not be crossed” expresses the prohibition naturally. A formal imperative alternative is “Let the road not be crossed here,” though the modal form is more idiomatic in many contexts.
+---
+ID 90323 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Bring me a glass of water.”
+  A. Let a glass of water be brought to me.
+  B. Let me be brought a glass of water by.
+  C. A glass of water brought me.
+  D. Let a glass of water bring to me.
+STORED ANSWER: Let a glass of water be brought to me.
+EXPLANATION: The direct object “a glass of water” becomes the passive focus. The preposition “to” is used to express the recipient naturally.
+---
+ID 90324 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Consult a doctor immediately.”
+  A. A doctor is consulted immediately.
+  B. Let a doctor be consulted immediately.
+  C. Let a doctor consult immediately.
+  D. A doctor should consult immediately.
+STORED ANSWER: Let a doctor be consulted immediately.
+EXPLANATION: The formal passive imperative uses Let + object + be + V3. “Consulted” is the past participle of “consult.”
+---
+ID 90325 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Do not disclose the password.”
+  A. Let the password not be disclosed.
+  B. Let the password not disclosed.
+  C. The password does not disclose.
+  D. The password has not disclose.
+STORED ANSWER: Let the password not be disclosed.
+EXPLANATION: Negative imperatives use Let + object + not + be + past participle. “Disclosed” is the correct V3 form.
+---
+ID 90326 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Let him finish the task.”
+  A. Let the task be finished by him.
+  B. Let the task finished by him.
+  C. Let him be finished the task.
+  D. The task lets him finish.
+STORED ANSWER: Let the task be finished by him.
+EXPLANATION: When “let” introduces an instruction, the object of the following verb can become the passive focus. The resulting construction is “Let the task be finished by him.”
+---
+ID 90327 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Please grant me leave for two days.”
+  A. I am requested to grant leave for two days.
+  B. You are requested to grant me leave for two days.
+  C. Let me grant leave for two days.
+  D. Leave has granted me for two days.
+STORED ANSWER: You are requested to grant me leave for two days.
+EXPLANATION: The original sentence is a polite request directed at the listener. The construction “You are requested to grant” preserves the intended meaning.
+---
+ID 90328 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Obey your parents.”
+  A. Your parents should be obeyed.
+  B. Your parents should obey.
+  C. Your parents are obeying.
+  D. Let your parents obeyed.
+STORED ANSWER: Your parents should be obeyed.
+EXPLANATION: Advice or moral instruction can be expressed using should + be + V3. “Obeyed” is the past participle.
+---
+ID 90329 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Do not laugh at the poor.”
+  A. Let the poor not be laughed at.
+  B. Let the poor not be laughed.
+  C. The poor should not laugh at.
+  D. Let the poor not laughing at.
+STORED ANSWER: Let the poor not be laughed at.
+EXPLANATION: The phrasal/prepositional verb “laugh at” must retain the preposition “at” in the passive. Omitting it makes the construction incorrect.
+---
+ID 90330 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Complete the form in capital letters.”
+  A. Let the form be completed in capital letters.
+  B. Let the form completed in capital letters.
+  C. The form has completed in capital letters.
+  D. Let the form be completing in capital letters.
+STORED ANSWER: Let the form be completed in capital letters.
+EXPLANATION: Use Let + object + be + V3 for a direct imperative. “Completed” is the past participle of “complete.”
+---
+ID 90331 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Do not blame others for your mistakes.”
+  A. Let others not blamed for your mistakes.
+  B. Others should not be blamed for your mistakes.
+  C. Others should not blame for your mistakes.
+  D. Let your mistakes not blame others.
+STORED ANSWER: Others should not be blamed for your mistakes.
+EXPLANATION: The sentence expresses advice, so “should not be blamed” is a natural passive equivalent. The original agent “you” is understood rather than explicitly stated.
+---
+ID 90332 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Let nobody enter the room.”
+  A. Let the room be entered by nobody.
+  B. Let nobody be entered the room.
+  C. Nobody lets the room enter.
+  D. Let the room not enter by nobody.
+STORED ANSWER: Let the room be entered by nobody.
+EXPLANATION: In the formal transformation, “the room” becomes the passive focus, and “nobody” remains the agent. “Let nobody enter the room” can also be expressed naturally as “Nobody should be allowed to enter the room.”
+---
+ID 90333 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Read the passage aloud.”
+  A. Let the passage be read aloud.
+  B. Let the passage read aloud.
+  C. The passage has read aloud.
+  D. Let aloud be read the passage.
+STORED ANSWER: Let the passage be read aloud.
+EXPLANATION: The imperative object becomes the passive subject after “Let.” The past participle of “read” is spelled the same as its base form but pronounced differently.
+---
+ID 90334 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Do not reveal the secret to anyone.”
+  A. Let the secret not be revealed to anyone.
+  B. Let the secret not reveal to anyone.
+  C. The secret should not reveal anyone.
+  D. Let anyone not reveal the secret.
+STORED ANSWER: Let the secret not be revealed to anyone.
+EXPLANATION: The object “the secret” becomes the passive focus, while “to anyone” remains unchanged. The negative marker “not” precedes “be revealed.”
+---
+ID 90335 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Help the injured man.”
+  A. Let the injured man be helped.
+  B. Let the injured man helped.
+  C. The injured man has helped.
+  D. Let the injured man be helping.
+STORED ANSWER: Let the injured man be helped.
+EXPLANATION: The standard imperative passive is Let + object + be + V3. “Helped” is the past participle.
+---
+ID 90336 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Please lend me your dictionary.”
+  A. You are requested to lend me your dictionary.
+  B. I am requested to lend your dictionary.
+  C. Let your dictionary lend me.
+  D. Your dictionary is requested to lend.
+STORED ANSWER: You are requested to lend me your dictionary.
+EXPLANATION: A polite request directed at the listener is transformed using “You are requested to.” The recipient and the item being lent remain correctly identified.
+---
+ID 90337 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Keep your promises.”
+  A. Let your promises be kept.
+  B. Let your promises kept.
+  C. Your promises are keeping.
+  D. Let your promises have kept.
+STORED ANSWER: Let your promises be kept.
+EXPLANATION: The imperative passive requires be + past participle. The verb “keep” has the irregular past participle “kept.”
+---
+ID 90338 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Do not use mobile phones during the examination.”
+  A. Let mobile phones not be used during the examination.
+  B. Let mobile phones not used during the examination.
+  C. Mobile phones do not use during the examination.
+  D. Let mobile phones not be using during the examination.
+STORED ANSWER: Let mobile phones not be used during the examination.
+EXPLANATION: The prohibition can be transformed with Let + object + not + be + V3. The time phrase “during the examination” remains unchanged.
+---
+ID 90339 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Show me your identity card.”
+  A. Let your identity card be shown to me.
+  B. Let me be shown your identity card by.
+  C. Your identity card showed me.
+  D. Let your identity card show to me.
+STORED ANSWER: Let your identity card be shown to me.
+EXPLANATION: The direct object “your identity card” becomes the passive focus. The recipient is expressed with “to me.”
+---
+ID 90340 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Do not look down upon the poor.”
+  A. Let the poor not be looked down upon.
+  B. Let the poor not be looked down.
+  C. The poor should not look down upon.
+  D. Let the poor not looked upon.
+STORED ANSWER: Let the poor not be looked down upon.
+EXPLANATION: The complete phrasal verb “look down upon” must be retained. In passive voice, the preposition “upon” remains after the past participle.
+---
+ID 90341 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Please give the applicant another opportunity.”
+  A. The applicant is requested to give another opportunity.
+  B. You are requested to give the applicant another opportunity.
+  C. Let the applicant give another opportunity.
+  D. Another opportunity has given the applicant.
+STORED ANSWER: You are requested to give the applicant another opportunity.
+EXPLANATION: The imperative is a request to the listener. The passive reporting construction “You are requested to” preserves that direction.
+---
+ID 90342 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Do not allow the children to play here.”
+  A. Let the children not be allowed to play here.
+  B. Let the children not allowed to play here.
+  C. The children do not allow to play here.
+  D. Let the children not be allowing to play here.
+STORED ANSWER: Let the children not be allowed to play here.
+EXPLANATION: The verb “allow” takes an object followed by a to-infinitive. In the passive, “be allowed to play” preserves the original structure.
+---
+ID 90343 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Arrange the chairs in a circle.”
+  A. Let the chairs be arranged in a circle.
+  B. Let the chairs arranged in a circle.
+  C. The chairs have arranged in a circle.
+  D. Let the chairs be arranging in a circle.
+STORED ANSWER: Let the chairs be arranged in a circle.
+EXPLANATION: The imperative passive follows Let + object + be + V3. The phrase “in a circle” describes the required arrangement and remains unchanged.
+---
+ID 90344 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Do not take advantage of his kindness.”
+  A. Let his kindness not be taken advantage of.
+  B. Let his kindness not be taken advantage.
+  C. His kindness should not take advantage of.
+  D. Let advantage not be taken his kindness.
+STORED ANSWER: Let his kindness not be taken advantage of.
+EXPLANATION: “Take advantage of” is a fixed expression, so the preposition “of” must remain. The correct passive places the object “his kindness” at the beginning.
+---
+ID 90345 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Please inform me of any changes.”
+  A. I am requested to inform you of any changes.
+  B. You are requested to inform me of any changes.
+  C. Let me inform of any changes.
+  D. Any changes are requested to inform me.
+STORED ANSWER: You are requested to inform me of any changes.
+EXPLANATION: The request is directed at “you,” the implied subject of the imperative. The passive construction “You are requested to inform me” retains the intended direction.
+---
+ID 90346 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Do not put off the meeting.” Voice & Narration Transformation — Remaining 220 MCQs The continuation focuses on imperative exceptions, interrogative active/passive conversions, modal verbs, reported speech, commands and requests in narration, exclamations, and mixed transformations. Each question has four options, one correct answer, and a concise explanation.
+  A. Let the meeting not be put off.
+  B. Let the meeting not put off.
+  C. The meeting does not put off.
+  D. Let the meeting not be putting off.
+STORED ANSWER: Let the meeting not be put off.
+EXPLANATION: The phrasal verb “put off” means “postpone” and must remain intact in the passive. The negative imperative uses Let + object + not + be + V3.
+---
+ID 90347 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Let the students complete the assignment.”
+  A. Let the assignment be completed by the students.
+  B. Let the assignment completed by the students.
+  C. Let the students be completed the assignment.
+  D. The assignment lets the students complete.
+STORED ANSWER: Let the assignment be completed by the students.
+EXPLANATION: When “let” introduces an instruction, the object of the following verb can become the passive focus. The structure is Let + object + be + V3.
+---
+ID 90348 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Do not make fun of the disabled.”
+  A. Let the disabled not be made fun of.
+  B. Let the disabled not be made fun.
+  C. The disabled should not make fun of.
+  D. Let fun not be made of the disabled.
+STORED ANSWER: Let the disabled not be made fun of.
+EXPLANATION: The fixed expression is “make fun of.” Its preposition “of” must remain in the passive construction.
+---
+ID 90349 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Take care of the documents.”
+  A. Let the documents be taken care of.
+  B. Let the documents be taken care.
+  C. The documents should take care of.
+  D. Let care be taken the documents.
+STORED ANSWER: Let the documents be taken care of.
+EXPLANATION: “Take care of” is a fixed expression. The correct passive retains the preposition “of” after the past participle.
+---
+ID 90350 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Please grant the employee permission to leave early.”
+  A. The employee is requested to grant permission to leave early.
+  B. You are requested to grant the employee permission to leave early.
+  C. Let the employee grant permission to leave early.
+  D. Permission has granted the employee to leave early.
+STORED ANSWER: You are requested to grant the employee permission to leave early.
+EXPLANATION: The request is directed at the listener, who is the implied subject of the imperative. “You are requested to” is the appropriate passive reporting structure.
+---
+ID 90351 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Do not leave the door unlocked.”
+  A. Let the door not be left unlocked.
+  B. Let the door not left unlocked.
+  C. The door should not leave unlocked.
+  D. Let the door not be leaving unlocked.
+STORED ANSWER: Let the door not be left unlocked.
+EXPLANATION: The passive form is Let + object + not + be + V3. The complement “unlocked” remains because it describes the resulting state of the door.
+---
+ID 90352 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Tell him to wait outside.”
+  A. Let him be told to wait outside.
+  B. Let him tell to wait outside.
+  C. He is told wait outside.
+  D. Let him be telling to wait outside.
+STORED ANSWER: Let him be told to wait outside.
+EXPLANATION: “Tell” takes an object followed by a to-infinitive. In the passive, “him” becomes the subject of “be told,” followed by “to wait.”
+---
+ID 90353 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Do not interfere with my work.”
+  A. Let my work not be interfered with.
+  B. Let my work not be interfered.
+  C. My work should not interfere with.
+  D. Let my work not interfere.
+STORED ANSWER: Let my work not be interfered with.
+EXPLANATION: The verb “interfere” requires the preposition “with.” The preposition remains in the passive construction.
+---
+ID 90354 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Please send the report by email.”
+  A. You are requested to send the report by email.
+  B. The report is requested to send by email.
+  C. Let the report sent by email.
+  D. You are requested that send the report by email.
+STORED ANSWER: You are requested to send the report by email.
+EXPLANATION: A polite imperative is commonly converted using “You are requested to + verb.” The instruction about the method of sending remains unchanged.
+---
+ID 90355 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Let nobody waste this opportunity.”
+  A. Let this opportunity be wasted by nobody.
+  B. Let nobody be wasted this opportunity.
+  C. This opportunity lets nobody waste.
+  D. Let this opportunity not be wasted by nobody.
+STORED ANSWER: Let this opportunity be wasted by nobody.
+EXPLANATION: The passive version retains the prohibition against wasting the opportunity. A more natural equivalent is “Nobody should waste this opportunity,” which can be passivized as “This opportunity should not be wasted.”
+---
+ID 90356 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Do not forget to lock the gate.”
+  A. Let the gate not be forgotten to lock.
+  B. Do not let the gate be forgotten to lock.
+  C. Let it not be forgotten to lock the gate.
+  D. The gate should not forget to be locked.
+STORED ANSWER: Let it not be forgotten to lock the gate.
+EXPLANATION: The passive construction preserves the meaning of the original instruction by using the impersonal “it.” “The gate should not forget” is incorrect because a gate cannot perform the act of forgetting.
+---
+ID 90357 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Did the clerk prepare the report?”
+  A. Did the report prepare by the clerk?
+  B. Was the report prepared by the clerk?
+  C. Has the report been prepared by the clerk?
+  D. Was the report prepare by the clerk?
+STORED ANSWER: Was the report prepared by the clerk?
+EXPLANATION: A simple past interrogative becomes Was/Were + subject + V3 + agent? The auxiliary “did” disappears, and “prepare” changes to “prepared.”
+---
+ID 90358 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Does she teach English?”
+  A. Is English taught by her?
+  B. Was English taught by her?
+  C. Does English taught by her?
+  D. Has English taught by her?
+STORED ANSWER: Is English taught by her?
+EXPLANATION: The simple present passive uses am/is/are + V3. “English” is singular as a subject here, so “is” is used.
+---
+ID 90359 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Who broke the window?”
+  A. Who was broken by the window?
+  B. By whom was the window broken?
+  C. By whom the window was broken?
+  D. Whom did the window break?
+STORED ANSWER: By whom was the window broken?
+EXPLANATION: When “who” asks about the agent, formal passive voice uses “by whom.” The interrogative order is By whom + was/were + subject + V3?
+---
+ID 90360 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Are they building a new road?”
+  A. Is a new road built by them?
+  B. Was a new road being built by them?
+  C. Is a new road being built by them?
+  D. Has a new road been built by them?
+STORED ANSWER: Is a new road being built by them?
+EXPLANATION: The present continuous passive uses am/is/are + being + V3. Since “a new road” is singular, the correct auxiliary is “is.”
+---
+ID 90361 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Has the manager signed the agreement?”
+  A. Has the agreement been signed by the manager?
+  B. Was the agreement signed by the manager?
+  C. Has the agreement signed by the manager?
+  D. Had the agreement been signed by the manager?
+STORED ANSWER: Has the agreement been signed by the manager?
+EXPLANATION: The present perfect interrogative passive follows Has/Have + subject + been + V3? The auxiliary “has” is retained.
+---
+ID 90362 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Will they publish the results tomorrow?”
+  A. Will the results published tomorrow?
+  B. Will the results be published tomorrow?
+  C. Would the results be published tomorrow?
+  D. Are the results be published tomorrow?
+STORED ANSWER: Will the results be published tomorrow?
+EXPLANATION: The future simple passive interrogative uses Will + subject + be + V3? The time expression “tomorrow” remains unchanged.
+---
+ID 90363 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Why did the authorities cancel the meeting?”
+  A. Why the meeting was cancelled by the authorities?
+  B. Why did the meeting cancel by the authorities?
+  C. Why was the meeting cancelled by the authorities?
+  D. Why has the meeting been cancelled by the authorities?
+STORED ANSWER: Why was the meeting cancelled by the authorities?
+EXPLANATION: In a WH-question, the WH-word comes first, followed by the passive auxiliary and subject. “Did cancel” becomes “was cancelled.”
+---
+ID 90364 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Can you solve this problem?”
+  A. Can this problem solve by you?
+  B. Can this problem be solved by you?
+  C. Could this problem be solved by you?
+  D. Is this problem can be solved by you?
+STORED ANSWER: Can this problem be solved by you?
+EXPLANATION: Modal interrogatives use modal + subject + be + V3? The modal “can” remains unchanged.
+---
+ID 90365 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Who will complete the assignment?”
+  A. Who will be completed the assignment?
+  B. By whom will the assignment be completed?
+  C. By whom the assignment will be completed?
+  D. Whom will the assignment complete?
+STORED ANSWER: By whom will the assignment be completed?
+EXPLANATION: When the question asks who performs the action, “who” becomes “by whom.” The future passive uses “will be completed.”
+---
+ID 90366 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Were the police questioning the suspect?”
+  A. Was the suspect questioned by the police?
+  B. Was the suspect being questioned by the police?
+  C. Has the suspect been questioned by the police?
+  D. Is the suspect being questioned by the police?
+STORED ANSWER: Was the suspect being questioned by the police?
+EXPLANATION: The past continuous passive is was/were + being + V3. The singular subject “the suspect” requires “was.”
+---
+ID 90367 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “How did you solve the puzzle?”
+  A. How was the puzzle solved by you?
+  B. How did the puzzle solve by you?
+  C. How the puzzle was solved by you?
+  D. How has the puzzle been solved by you?
+STORED ANSWER: How was the puzzle solved by you?
+EXPLANATION: The WH-word “how” remains at the beginning. The simple past active changes to the passive form “was solved.”
+---
+ID 90368 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Have they completed the survey?”
+  A. Has the survey completed by them?
+  B. Has the survey been completed by them?
+  C. Was the survey been completed by them?
+  D. Has the survey being completed by them?
+STORED ANSWER: Has the survey been completed by them?
+EXPLANATION: The present perfect passive interrogative follows Has/Have + subject + been + V3? “Survey” is singular, so “has” is required.
+---
+ID 90369 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Which candidate did the board select?”
+  A. Which candidate was selected by the board?
+  B. Which candidate did selected by the board?
+  C. Which candidate had selected by the board?
+  D. Which candidate is selected by the board yesterday?
+STORED ANSWER: Which candidate was selected by the board?
+EXPLANATION: The object “which candidate” remains at the beginning because it is the WH-phrase. The simple past passive uses “was selected.”
+---
+ID 90370 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Should we follow these instructions?”
+  A. Should these instructions follow by us?
+  B. Should these instructions be followed by us?
+  C. Are these instructions should be followed by us?
+  D. Should these instructions have followed by us?
+STORED ANSWER: Should these instructions be followed by us?
+EXPLANATION: The passive form of a modal question is Should + subject + be + V3? The modal is placed before the new subject.
+---
+ID 90371 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “When will the committee announce the decision?”
+  A. When will the decision be announced by the committee?
+  B. When the decision will be announced by the committee?
+  C. When will the decision announced by the committee?
+  D. When would the decision announced by the committee?
+STORED ANSWER: When will the decision be announced by the committee?
+EXPLANATION: The WH-word remains first, followed by “will + subject + be + V3.” The original future meaning is preserved.
+---
+ID 90372 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Is someone following us?”
+  A. Are we followed by someone?
+  B. Were we being followed by someone?
+  C. Are we being followed by someone?
+  D. Have we been followed by someone?
+STORED ANSWER: Are we being followed by someone?
+EXPLANATION: The active sentence is in the present continuous tense. Its passive form is am/is/are + being + V3, with “we” taking “are.”
+---
+ID 90373 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Why has the company dismissed him?”
+  A. Why was he dismissed by the company?
+  B. Why has he been dismissed by the company?
+  C. Why he has been dismissed by the company?
+  D. Why has he dismissed by the company?
+STORED ANSWER: Why has he been dismissed by the company?
+EXPLANATION: The present perfect passive uses “has been dismissed.” The WH-word “why” stays at the beginning, followed by the auxiliary and subject.
+---
+ID 90374 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Must the applicants submit the documents today?”
+  A. Must the documents be submitted by the applicants today?
+  B. Must the documents submitted by the applicants today?
+  C. Are the documents must be submitted today?
+  D. Must the documents have submitted today?
+STORED ANSWER: Must the documents be submitted by the applicants today?
+EXPLANATION: The passive of a modal interrogative follows Modal + subject + be + V3? “Must” expresses obligation and is retained.
+---
+ID 90375 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Who has invited you to the ceremony?”
+  A. Who has been invited you to the ceremony?
+  B. By whom have you been invited to the ceremony?
+  C. By whom you have been invited to the ceremony?
+  D. Whom have you invited to the ceremony?
+STORED ANSWER: By whom have you been invited to the ceremony?
+EXPLANATION: The question asks for the agent, so “who” becomes “by whom.” The present perfect passive is “have been invited.”
+---
+ID 90376 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Did anyone inform you of the change?”
+  A. Were you informed of the change by anyone?
+  B. Did you informed of the change by anyone?
+  C. Have you informed of the change by anyone?
+  D. Were you inform of the change by anyone?
+STORED ANSWER: Were you informed of the change by anyone?
+EXPLANATION: The simple past interrogative passive uses Was/Were + subject + V3? The agent “by anyone” may be retained.
+---
+ID 90377 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “What are they discussing?”
+  A. What is discussed by them?
+  B. What is being discussed by them?
+  C. What was being discussed by them?
+  D. What has been discussed by them?
+STORED ANSWER: What is being discussed by them?
+EXPLANATION: The active sentence is present continuous. The passive uses “is being discussed,” with “what” remaining at the beginning.
+---
+ID 90378 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Could the officer verify your identity?”
+  A. Could your identity verified by the officer?
+  B. Could your identity be verified by the officer?
+  C. Can your identity be verified by the officer?
+  D. Could your identity have verify by the officer?
+STORED ANSWER: Could your identity be verified by the officer?
+EXPLANATION: The modal “could” is followed by the subject, then “be + V3.” Changing “could” to “can” would alter the original modal meaning.
+---
+ID 90379 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “How many applicants did the bank shortlist?”
+  A. How many applicants were shortlisted by the bank?
+  B. How many applicants did shortlisted by the bank?
+  C. How many applicants have been shortlisted by the bank?
+  D. How many applicants was shortlisted by the bank?
+STORED ANSWER: How many applicants were shortlisted by the bank?
+EXPLANATION: “How many applicants” remains at the beginning as the object phrase. Since it is plural, the simple past passive requires “were shortlisted.”
+---
+ID 90380 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Will the authorities have completed the work by Friday?”
+  A. Will the work have completed by Friday?
+  B. Will the work be completed by Friday?
+  C. Will the work have been completed by Friday?
+  D. Would the work have been completed by Friday?
+STORED ANSWER: Will the work have been completed by Friday?
+EXPLANATION: The future perfect passive is will + have + been + V3. It emphasizes completion before a future deadline.
+---
+ID 90381 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Why are the workers repairing the road at night?”
+  A. Why is the road repaired at night by the workers?
+  B. Why is the road being repaired at night by the workers?
+  C. Why was the road being repaired at night by the workers?
+  D. Why has the road been repaired at night by the workers?
+STORED ANSWER: Why is the road being repaired at night by the workers?
+EXPLANATION: The present continuous passive is “is being repaired.” The WH-word “why” remains at the beginning of the interrogative sentence.
+---
+ID 90382 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Has anyone answered your question?”
+  A. Has your question answered by anyone?
+  B. Has your question been answered by anyone?
+  C. Was your question been answered by anyone?
+  D. Has your question being answered by anyone?
+STORED ANSWER: Has your question been answered by anyone?
+EXPLANATION: The present perfect passive is has/have + been + V3. “Question” is singular, so the auxiliary is “has.”
+---
+ID 90383 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Whom did the manager appoint?”
+  A. Who did appoint by the manager?
+  B. Whom was appointed by the manager?
+  C. Who was appointed by the manager?
+  D. By whom was the manager appointed?
+STORED ANSWER: Who was appointed by the manager?
+EXPLANATION: “Whom” is the object of “appoint” in the active sentence. In the passive, it becomes the subject form “who.”
+---
+ID 90384 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Can anyone explain this rule?”
+  A. Can this rule be explained by anyone?
+  B. Can this rule explained by anyone?
+  C. Could this rule be explained by anyone?
+  D. Is this rule can be explained by anyone?
+STORED ANSWER: Can this rule be explained by anyone?
+EXPLANATION: The modal passive uses can + be + V3. “Anyone” can remain as the agent, although it may be omitted if unnecessary.
+---
+ID 90385 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “When did they establish the institution?”
+  A. When did the institution established?
+  B. When was the institution established?
+  C. When has the institution been established?
+  D. When the institution was established?
+STORED ANSWER: When was the institution established?
+EXPLANATION: The simple past passive question uses “was established.” The auxiliary “did” is not retained in the passive structure.
+---
+ID 90386 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Are the authorities going to revise the policy?”
+  A. Is the policy going to be revised by the authorities?
+  B. Is the policy going to revised by the authorities?
+  C. Was the policy going to be revised by the authorities?
+  D. Has the policy been going to revise by the authorities?
+STORED ANSWER: Is the policy going to be revised by the authorities?
+EXPLANATION: The passive construction for “going to” is am/is/are going to be + V3. “Policy” is singular, so “is” is correct.
+---
+ID 90387 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “What did the witness see?”
+  A. What was seen by the witness?
+  B. What did the witness seen?
+  C. What had been seen by the witness?
+  D. What was the witness seen?
+STORED ANSWER: What was seen by the witness?
+EXPLANATION: “What” is the object of “see” and remains at the beginning. The simple past passive uses “was seen.”
+---
+ID 90388 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Should the bank approve the loan?”
+  A. Should the loan approved by the bank?
+  B. Should the loan be approved by the bank?
+  C. Is the loan should be approved by the bank?
+  D. Should the loan have approve by the bank?
+STORED ANSWER: Should the loan be approved by the bank?
+EXPLANATION: Modal interrogatives use modal + subject + be + V3? The modal “should” is retained without adding another auxiliary.
+---
+ID 90389 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Who is operating the machine?”
+  A. By whom is the machine being operated?
+  B. Who is being operated by the machine?
+  C. By whom was the machine operated?
+  D. By whom the machine is being operated?
+STORED ANSWER: By whom is the machine being operated?
+EXPLANATION: “Who” asks for the agent and becomes “by whom.” The present continuous passive is “is being operated.”
+---
+ID 90390 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Did the committee reject your application?”
+  A. Was your application rejected by the committee?
+  B. Did your application rejected by the committee?
+  C. Has your application rejected by the committee?
+  D. Was your application reject by the committee?
+STORED ANSWER: Was your application rejected by the committee?
+EXPLANATION: The simple past passive interrogative uses was/were + subject + V3. “Rejected” is the past participle of “reject.”
+---
+ID 90391 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “How can we prevent this error?”
+  A. How can this error prevent?
+  B. How can this error be prevented?
+  C. How could this error be prevented?
+  D. How is this error can be prevented?
+STORED ANSWER: How can this error be prevented?
+EXPLANATION: The modal “can” is retained, followed by “this error + be + prevented.” The WH-word “how” stays in its original position.
+---
+ID 90392 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Had the staff completed the audit before noon?”
+  A. Had the audit completed before noon?
+  B. Had the audit been completed by the staff before noon?
+  C. Was the audit been completed before noon?
+  D. Has the audit been completed before noon?
+STORED ANSWER: Had the audit been completed by the staff before noon?
+EXPLANATION: The past perfect passive interrogative follows Had + subject + been + V3? It retains the original reference to completion before noon.
+---
+ID 90393 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Which book did she recommend?”
+  A. Which book was recommended by her?
+  B. Which book did recommended by her?
+  C. Which book has been recommended by her?
+  D. By which book was she recommended?
+STORED ANSWER: Which book was recommended by her?
+EXPLANATION: The object phrase “which book” remains at the beginning. The simple past active changes to “was recommended.”
+---
+ID 90394 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “May I use your laptop?”
+  A. May your laptop be used by me?
+  B. May your laptop used by me?
+  C. Can your laptop be used by me?
+  D. Is your laptop may be used by me?
+STORED ANSWER: May your laptop be used by me?
+EXPLANATION: The modal “may” expresses permission and remains unchanged in the passive. The correct structure is May + subject + be + V3?
+---
+ID 90395 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Why have they postponed the examination?”
+  A. Why was the examination postponed?
+  B. Why has the examination been postponed?
+  C. Why the examination has been postponed?
+  D. Why has the examination postponed?
+STORED ANSWER: Why has the examination been postponed?
+EXPLANATION: The present perfect passive uses “has been postponed.” The WH-word “why” comes before the auxiliary.
+---
+ID 90396 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Were they repairing the computers?”
+  A. Were the computers repaired by them?
+  B. Were the computers being repaired by them?
+  C. Are the computers being repaired by them?
+  D. Have the computers been repaired by them?
+STORED ANSWER: Were the computers being repaired by them?
+EXPLANATION: The past continuous passive uses were + being + V3 for a plural subject. This preserves the sense of an ongoing past action.
+---
+ID 90397 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Who can solve this difficult equation?”
+  A. Who can be solved by this difficult equation?
+  B. By whom can this difficult equation be solved?
+  C. By whom this difficult equation can be solved?
+  D. Whom can this difficult equation solve?
+STORED ANSWER: By whom can this difficult equation be solved?
+EXPLANATION: The agent question changes “who” to “by whom.” The modal passive structure is “can + subject + be + V3.”
+---
+ID 90398 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Will anyone invite the new employee?”
+  A. Will the new employee be invited by anyone?
+  B. Will the new employee invited by anyone?
+  C. Is the new employee invited by anyone?
+  D. Will anyone be invited by the new employee?
+STORED ANSWER: Will the new employee be invited by anyone?
+EXPLANATION: The future passive interrogative is will + subject + be + V3? The original object becomes the subject.
+---
+ID 90399 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “What has the researcher discovered?”
+  A. What has been discovered by the researcher?
+  B. What was discovered by the researcher?
+  C. What has the researcher been discovered?
+  D. What has discovered by the researcher?
+STORED ANSWER: What has been discovered by the researcher?
+EXPLANATION: The present perfect passive uses “has been discovered.” The object question word “what” remains at the beginning.
+---
+ID 90400 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Must everyone obey the law?”
+  A. Must the law be obeyed by everyone?
+  B. Must the law obeyed by everyone?
+  C. Is the law must be obeyed by everyone?
+  D. Must everyone be obeyed by the law?
+STORED ANSWER: Must the law be obeyed by everyone?
+EXPLANATION: The modal “must” is followed by the passive structure “be obeyed.” The object “the law” becomes the subject.
+---
+ID 90401 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “How many letters did you write?”
+  A. How many letters were written by you?
+  B. How many letters did written by you?
+  C. How many letters have been written by you?
+  D. How many letters was written by you?
+STORED ANSWER: How many letters were written by you?
+EXPLANATION: The object phrase “how many letters” remains at the beginning. Since “letters” is plural, the simple past passive uses “were written.”
+---
+ID 90402 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “You must obey the rules.”
+  A. The rules must obey.
+  B. The rules must be obeyed.
+  C. The rules had to obey.
+  D. The rules must have obeyed.
+STORED ANSWER: The rules must be obeyed.
+EXPLANATION: The modal passive structure is modal + be + V3. “Must” expresses obligation, and “obeyed” is the past participle.
+---

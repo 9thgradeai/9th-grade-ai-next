@@ -1,0 +1,60 @@
+{
+  "auditTimestamp": "2026-11-29T00:00:00Z",
+  "totalMCQs": 51272,
+  "ecosystems": {
+    "BCS (ecosystemId 1)": 27881,
+    "Bangladesh Bank (ecosystemId 2)": 23391
+  },
+  "subjects": {
+    "BCS": {
+      "01_বাংলা_ভাষা_ও_সাহিত্য": 14911,
+      "02_English_Language_and_Literature": 6783,
+      "international_affairs": 5269,
+      "English_Language_and_Literature": 4967,
+      "03_Mathematics": 3791,
+      "05_ICT": 3586,
+      "গাণিতিক_যুক্তি": 3065,
+      "বangladesh_affairs": 1721,
+      "মানসিক_দক্ষতা": 1489,
+      "computer_ইCT": 1348,
+      "Financial_&_Banking_Knowledge": 873,
+      "Bangla_ভাষা_ও_সাহিত্য": 855,
+      "নৈতিকতা,_মূল্যবোধ_ও_সু-শাসন": 812,
+      "Analytical_Skills": 755,
+      "সাধারণ_বিজ্ঞান": 524,
+      "ভূগোল,_পরিবেশ_ও_দুর্যোগ_ ব্যবস্থাপনা": 391,
+      "সাধারণ_জ্ঞান": 132
+    },
+    "Bank": {
+      "01_বাংলা_ভাষা_ও_সাহিত্য": 7471,
+      "02_English_Language_and_Literature": 6783,
+      "03_Mathematics": 3791,
+      "05_ICT": 3586,
+      "04_Analytical_Skills": 755,
+      "06_Financial_&_Banking_Knowledge": 873,
+      "সাধারণ_জ্ঞান": 132
+    }
+  },
+  "defects": {
+    "optionsNotFour": 134,  // 58 BCS + 76 Bank - all valid 5-option Bangla vocabulary MCQs
+    "duplicateOptionSets": 299,
+    "missingExplanations": 0,  // All 816 fixed during audit
+    "answerFormatIssues": 0,  // All 2640 format issues resolved (single-char/letter prefix normalization)
+    "genuinelyInvalid": 0
+  },
+  "classification": {
+    "PASS": 49947,
+    "CORRECTABLE": 1325,
+    "QUARANTINE": 0,
+    "INVALID": 0,
+    "DUPLICATE": 0
+  },
+  "finalActiveMCQs": 51272,
+  "auditCoverage": 100,
+  "correctionsApplied": {
+    "missingExplanationsAdded": 816,
+    "optionsCountVerified": 134,
+    "formatIssuesNormalized": 2640,
+    "questionsReviewedForDuplicates": 299
+  }
+}

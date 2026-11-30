@@ -1,0 +1,2700 @@
+ID 85018 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the positive form of “Health is more important than wealth.”
+  A. Wealth is not as important as health.
+  B. Health is the most important thing in the world.
+  C. Health is as important as wealth.
+  D. Wealth is more important than health.
+STORED ANSWER: A
+EXPLANATION: The comparative relationship can be expressed positively by saying that wealth is “not as important as” health. The comparison remains unchanged.
+---
+ID 85020 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the comparative form of “He is the most careful driver in the company.”
+  A. He drives more carefully than any other driver in the company.
+  B. He drives as carefully as every driver.
+  C. No driver in the company drives carefully.
+  D. He is more careful than some drivers.
+STORED ANSWER: A
+EXPLANATION: The superlative adverbial idea “most carefully” becomes “more carefully than any other.” The adverb “carefully” modifies the verb “drives.”
+---
+ID 85023 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the positive form of “This is the most useful tool in the workshop.”
+  A. No other tool in the workshop is as useful as this one.
+  B. This tool is more useful than every tool, including itself.
+  C. This is a useful tool in the workshop.
+  D. Every tool is less useful than every other tool.
+STORED ANSWER: A
+EXPLANATION: A superlative is transformed into the positive degree by comparing the subject with every other member using “no other…as…as.”
+---
+ID 85025 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the comparative form of “Very few novels are as influential as 1984.”
+  A. 1984 is more influential than most other novels.
+  B. 1984 is the only influential novel.
+  C. No novel is influential.
+  D. 1984 is as influential as every novel.
+STORED ANSWER: A
+EXPLANATION: “Very few…as influential as” indicates that the novel is more influential than most members of the group. It does not establish that it is the sole influential novel.
+---
+ID 85027 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the positive form of “The cheetah is faster than the lion.”
+  A. The lion is not as fast as the cheetah.
+  B. The lion is faster than the cheetah.
+  C. The cheetah is the fastest animal in every context.
+  D. Both animals are equally fast.
+STORED ANSWER: A
+EXPLANATION: The comparative “faster than” can be transformed using “not as fast as.” This preserves the direction of the comparison.
+---
+ID 85029 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the superlative form of “Mina is more talented than any other singer in the group.”
+  A. Mina is the most talented singer in the group.
+  B. Mina is as talented as every singer in the group.
+  C. Mina is a talented singer in the group.
+  D. No singer in the group has any talent.
+STORED ANSWER: A
+EXPLANATION: “More talented than any other” identifies the highest degree of talent within the group. The superlative form uses “the most talented.”
+---
+ID 85031 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the positive form of “The Pacific is the largest ocean on Earth.”
+  A. No other ocean on Earth is as large as the Pacific.
+  B. The Pacific is larger than every ocean, including itself.
+  C. The Pacific is a large ocean.
+  D. All oceans are as large as the Pacific.
+STORED ANSWER: A
+EXPLANATION: This is the standard positive-degree equivalent of a superlative. It compares the Pacific with all other oceans without including the Pacific in the comparison against itself.
+---
+ID 85032 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the comparative form of “Very few players are as skilful as Arif.”
+  A. Arif is more skilful than most other players.
+  B. Arif is the only skilful player.
+  C. Arif is as skilful as all players.
+  D. No player can play skilfully.
+STORED ANSWER: A
+EXPLANATION: The original statement indicates that only a small number of players match Arif's skill. The comparative form conveys that he surpasses most others.
+---
+ID 85034 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the positive form of “Mathematics is easier than physics for me.”
+  A. Physics is not as easy as mathematics for me.
+  B. Mathematics is the easiest subject for everyone.
+  C. Physics is easier than mathematics for me.
+  D. Mathematics and physics are equally difficult for me.
+STORED ANSWER: A
+EXPLANATION: “Easier than” can be expressed as “not as easy as” when the second subject is used as the comparison point. The phrase “for me” must be retained.
+---
+ID 85036 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the superlative form of “No other mountain in Africa is as high as Kilimanjaro.”
+  A. Kilimanjaro is the highest mountain in Africa.
+  B. Kilimanjaro is higher than some mountains in Africa.
+  C. Kilimanjaro is one of the high mountains in Africa.
+  D. Every mountain in Africa is as high as Kilimanjaro.
+STORED ANSWER: A
+EXPLANATION: “No other…as high as” indicates the highest position within the group. The superlative form expresses this directly.
+---
+ID 85038 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the comparative form of “This is the least expensive option available.”
+  A. This option is less expensive than any other available option.
+  B. This option is more expensive than every other option.
+  C. No option is as expensive as this one.
+  D. This option is the most expensive available.
+STORED ANSWER: A
+EXPLANATION: The superlative “least expensive” can be transformed into the comparative “less expensive than any other.” The phrase “available option” defines the comparison group.
+---
+ID 85040 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “The box is too heavy for me to lift.”
+  A. The box is so heavy that I cannot lift it.
+  B. The box is so heavy that I can lift it.
+  C. The box is light enough for me to lift.
+  D. The box is too heavy that I cannot lift it.
+STORED ANSWER: A
+EXPLANATION: “Too + adjective + to-infinitive” expresses inability in this context. The equivalent pattern is “so + adjective + that + subject + cannot.”
+---
+ID 85042 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is so weak that he cannot run.”
+  A. He is too strong to run.
+  B. He is too weak to run.
+  C. He is weak enough to run.
+  D. He is so weak to run.
+STORED ANSWER: B
+EXPLANATION: When “so…that” expresses inability, it can be changed to “too…to.” The word “cannot” disappears because “too weak to run” already implies inability.
+---
+ID 85044 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “The tea is too hot for me to drink.”
+  A. The tea is so hot that I can drink it.
+  B. The tea is so hot that I cannot drink it.
+  C. The tea is hot enough for me to drink.
+  D. The tea is too hot that I cannot drink it.
+STORED ANSWER: B
+EXPLANATION: The infinitive “to drink” expresses what the heat prevents the speaker from doing. “So hot that I cannot drink it” preserves this meaning.
+---
+ID 85046 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is intelligent enough to solve the puzzle.”
+  A. He is so intelligent that he can solve the puzzle.
+  B. He is too intelligent to solve the puzzle.
+  C. He is so intelligent that he cannot solve the puzzle.
+  D. He is not intelligent enough to solve the puzzle.
+STORED ANSWER: A
+EXPLANATION: “Adjective + enough + to-infinitive” expresses sufficient ability. It can be changed to “so + adjective + that + subject + can.”
+---
+ID 85048 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “The child is too young to understand the matter.”
+  A. The child is so young that he can understand the matter.
+  B. The child is so young that he cannot understand the matter.
+  C. The child is old enough to understand the matter.
+  D. The child is too young that he cannot understand the matter.
+STORED ANSWER: B
+EXPLANATION: “Too young to understand” means that the child's age prevents understanding. The “so…that…cannot” structure expresses the same limitation.
+---
+ID 85050 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is too proud to apologize.”
+  A. He is so proud that he cannot apologize.
+  B. He is so proud that he can apologize.
+  C. He is proud enough to apologize.
+  D. He is too proud that he cannot apologize.
+STORED ANSWER: A
+EXPLANATION: In this context, excessive pride prevents him from apologizing. Use “so proud that he cannot…” to transform the “too…to” construction.
+---
+ID 85052 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “The question is too difficult for the students to answer.”
+  A. The question is so difficult that the students can answer it.
+  B. The question is so difficult that the students cannot answer it.
+  C. The question is easy enough for the students to answer.
+  D. The question is too difficult that the students cannot answer it.
+STORED ANSWER: B
+EXPLANATION: The original sentence indicates that the difficulty exceeds the students' ability to answer. The corresponding result clause uses “cannot answer.”
+---
+ID 85054 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “She is clever enough to understand the joke.”
+  A. She is so clever that she can understand the joke.
+  B. She is too clever to understand the joke.
+  C. She is so clever that she cannot understand the joke.
+  D. She is not clever enough to understand the joke.
+STORED ANSWER: A
+EXPLANATION: “Clever enough to understand” indicates sufficient intelligence. The equivalent construction is “so clever that she can understand.”
+---
+ID 85057 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “The old man is too weak to walk unaided.”
+  A. The old man is so weak that he can walk unaided.
+  B. The old man is so weak that he cannot walk unaided.
+  C. The old man is strong enough to walk unaided.
+  D. The old man is too weak that he cannot walk unaided.
+STORED ANSWER: B
+EXPLANATION: The phrase “to walk unaided” indicates the action made impossible by weakness. The transformed sentence explicitly states this inability.
+---
+ID 85058 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “The room is large enough to accommodate fifty people.”
+  A. The room is so large that it can accommodate fifty people.
+  B. The room is so large that it cannot accommodate fifty people.
+  C. The room is too small to accommodate fifty people.
+  D. The room is too large that it accommodates fifty people.
+STORED ANSWER: A
+EXPLANATION: “Large enough to accommodate” expresses sufficient capacity. The “so…that…can” construction conveys the same meaning.
+---
+ID 85060 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is too lazy to complete the task.”
+  A. He is so lazy that he can complete the task.
+  B. He is so lazy that he does not complete the task.
+  C. He is hardworking enough to complete the task.
+  D. He is too lazy that he does not complete the task.
+STORED ANSWER: B
+EXPLANATION: Here, laziness is presented as the reason he does not complete the task. The “so…that” construction makes the result explicit.
+---
+ID 85063 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “The coffee is not cool enough to drink.”
+  A. The coffee is too hot to drink.
+  B. The coffee is so cool that I can drink it.
+  C. The coffee is cool enough for everyone to drink.
+  D. The coffee is too cool to drink.
+STORED ANSWER: A
+EXPLANATION: “Not cool enough” indicates that the coffee has not cooled sufficiently. In the intended context, this means it is still too hot to drink.
+---
+ID 85065 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is so poor that he cannot buy a car.”
+  A. He is too poor to buy a car.
+  B. He is rich enough to buy a car.
+  C. He is too poor that he cannot buy a car.
+  D. He is poor enough to buy a car.
+STORED ANSWER: A
+EXPLANATION: “So poor that he cannot buy” expresses inability due to poverty. The equivalent “too poor to buy” is concise and grammatically correct.
+---
+ID 85067 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “The road is wide enough for two buses to pass.”
+  A. The road is so wide that two buses can pass.
+  B. The road is so narrow that two buses can pass.
+  C. The road is too wide for two buses to pass.
+  D. The road is wide so that two buses can pass.
+STORED ANSWER: A
+EXPLANATION: “Wide enough for two buses to pass” expresses sufficient width. The “so wide that…can” structure preserves the meaning.
+---
+ID 85069 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is too inexperienced to handle the responsibility.”
+  A. He is so inexperienced that he can handle the responsibility.
+  B. He is so inexperienced that he cannot handle the responsibility.
+  C. He is experienced enough to handle the responsibility.
+  D. He is too inexperienced that he cannot handle the responsibility.
+STORED ANSWER: B
+EXPLANATION: “Too inexperienced to handle” expresses insufficient experience. The transformed sentence states the consequence using “cannot.”
+---
+ID 85071 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “The water is too cold for swimming.”
+  A. The water is so cold that swimming is impossible.
+  B. The water is so cold that swimming is comfortable.
+  C. The water is warm enough for swimming.
+  D. The water is too cold that swimming is impossible.
+STORED ANSWER: A
+EXPLANATION: “Too cold for swimming” indicates that the temperature prevents swimming under the circumstances described. The “so…that” construction expresses the result.
+---
+ID 85073 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is strong enough to carry the suitcase.”
+  A. He is so strong that he can carry the suitcase.
+  B. He is too strong to carry the suitcase.
+  C. He is so strong that he cannot carry the suitcase.
+  D. He is not strong enough to carry the suitcase.
+STORED ANSWER: A
+EXPLANATION: “Strong enough to carry” means having sufficient strength. The corresponding result clause uses “can carry.”
+---
+ID 85075 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “The child is too frightened to speak.”
+  A. The child is so frightened that he can speak.
+  B. The child is so frightened that he cannot speak.
+  C. The child is brave enough to speak.
+  D. The child is too frightened that he cannot speak.
+STORED ANSWER: B
+EXPLANATION: The original sentence links fear with an inability to speak. The “so…that…cannot” structure preserves this causal relationship.
+---
+ID 85077 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “The problem is simple enough for a beginner to solve.”
+  A. The problem is so simple that a beginner can solve it.
+  B. The problem is too simple for a beginner to solve.
+  C. The problem is so simple that a beginner cannot solve it.
+  D. The problem is simple enough that a beginner solve it.
+STORED ANSWER: A
+EXPLANATION: “Simple enough for a beginner to solve” indicates sufficient simplicity. In the transformed sentence, use the modal “can” before the base verb.
+---
+ID 85079 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is too careless to notice the error.”
+  A. He is so careless that he notices the error.
+  B. He is so careless that he does not notice the error.
+  C. He is careful enough to notice the error.
+  D. He is too careless that he does not notice the error.
+STORED ANSWER: B
+EXPLANATION: The intended result of his carelessness is that he fails to notice the error. The transformed sentence uses “does not notice” to express that result.
+---
+ID 85081 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “The bag is light enough for the child to carry.”
+  A. The bag is so light that the child can carry it.
+  B. The bag is so heavy that the child can carry it.
+  C. The bag is too light for the child to carry.
+  D. The bag is light so that the child can carry it.
+STORED ANSWER: A
+EXPLANATION: “Light enough” indicates that the bag's weight is within the child's capacity. “So light that…can carry” conveys the same meaning.
+---
+ID 85083 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is so weak that he cannot lift the stone.”
+  A. He is too weak to lift the stone.
+  B. He is too strong to lift the stone.
+  C. He is weak enough to lift the stone.
+  D. He is so weak to lift the stone.
+STORED ANSWER: A
+EXPLANATION: “So weak that he cannot lift” is equivalent to “too weak to lift.” The negative result is already implied by “too weak.”
+---
+ID 85085 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “The lecture was too boring for the audience to enjoy.”
+  A. The lecture was so boring that the audience could not enjoy it.
+  B. The lecture was so boring that the audience enjoyed it greatly.
+  C. The lecture was interesting enough for the audience to enjoy.
+  D. The lecture was too boring that the audience could not enjoy it.
+STORED ANSWER: A
+EXPLANATION: “Too boring for the audience to enjoy” means that the boredom prevented enjoyment. The “so…that…could not” pattern expresses the same past situation.
+---
+ID 85086 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “She is intelligent enough to answer the question.”
+  A. She is so intelligent that she can answer the question.
+  B. She is so intelligent that she cannot answer the question.
+  C. She is too intelligent to answer the question.
+  D. She is not intelligent enough to answer the question.
+STORED ANSWER: A
+EXPLANATION: The phrase “intelligent enough to” expresses sufficient ability. The equivalent construction uses “so intelligent that she can…”
+---
+ID 85088 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “The hill is too steep for the cyclists to climb.”
+  A. The hill is so steep that the cyclists can climb it easily.
+  B. The hill is so steep that the cyclists cannot climb it.
+  C. The hill is gentle enough for the cyclists to climb.
+  D. The hill is too steep that the cyclists cannot climb it.
+STORED ANSWER: B
+EXPLANATION: The original sentence indicates that the steepness exceeds the cyclists' ability to climb. The result clause uses “cannot climb.”
+---
+ID 85090 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “The question is easy enough for everyone to understand.”
+  A. The question is so easy that everyone can understand it.
+  B. The question is too easy that everyone can understand it.
+  C. The question is so difficult that everyone can understand it.
+  D. The question is not easy enough for everyone to understand.
+STORED ANSWER: A
+EXPLANATION: “Easy enough” indicates sufficient simplicity. The transformation uses “so easy that” followed by the modal “can.”
+---
+ID 85091 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is too short to reach the shelf.”
+  A. He is so short that he can reach the shelf.
+  B. He is so short that he cannot reach the shelf.
+  C. He is tall enough to reach the shelf.
+  D. He is too short that he cannot reach the shelf.
+STORED ANSWER: B
+EXPLANATION: The original sentence states that his height prevents him from reaching the shelf. “So short that he cannot reach” expresses the same limitation.
+---
+ID 85094 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “The hall is spacious enough to hold five hundred guests.”
+  A. The hall is so spacious that it can hold five hundred guests.
+  B. The hall is so spacious that it cannot hold five hundred guests.
+  C. The hall is too small to hold five hundred guests.
+  D. The hall is spacious so that it holds five hundred guests.
+STORED ANSWER: A
+EXPLANATION: “Spacious enough to hold” expresses adequate capacity. The “so spacious that it can hold” construction retains this meaning.
+---
+ID 85096 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “The old machine is too complicated for me to operate.”
+  A. The old machine is so complicated that I can operate it.
+  B. The old machine is so complicated that I cannot operate it.
+  C. The old machine is simple enough for me to operate.
+  D. The old machine is too complicated that I cannot operate it.
+STORED ANSWER: B
+EXPLANATION: The original sentence describes a level of complexity that prevents operation by the speaker. The “so…that…cannot” structure makes the consequence explicit.
+---
+ID 85098 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “The evidence is clear enough to convince the jury.”
+  A. The evidence is so clear that it can convince the jury.
+  B. The evidence is so unclear that it can convince the jury.
+  C. The evidence is too clear to convince the jury.
+  D. The evidence is not clear enough to convince the jury.
+STORED ANSWER: A
+EXPLANATION: “Clear enough to convince” indicates sufficient clarity to produce the intended result. The equivalent pattern is “so clear that it can convince.”
+---
+ID 85100 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “Unless you work hard, you will fail.”
+  A. If you work hard, you will fail.
+  B. If you do not work hard, you will fail.
+  C. If you had worked hard, you would fail.
+  D. If you work hard, you would have failed.
+STORED ANSWER: B
+EXPLANATION: “Unless” means “if…not.” Therefore, “Unless you work hard” is equivalent to “If you do not work hard.”
+---
+ID 85102 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “If you do not hurry, you will miss the bus.”
+  A. Unless you hurry, you will miss the bus.
+  B. Unless you do not hurry, you will miss the bus.
+  C. Unless you hurry, you will catch the bus.
+  D. If you hurry, you will miss the bus.
+STORED ANSWER: A
+EXPLANATION: “Unless” already contains a negative meaning, so it replaces “if…not.” Avoid adding another “not” after “unless” when the original condition is negative.
+---
+ID 85104 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “If you study hard, you will pass.”
+  A. Unless you study hard, you will pass.
+  B. You will pass provided that you study hard.
+  C. You would have passed if you studied hard.
+  D. You will pass even if you do not study hard.
+STORED ANSWER: B
+EXPLANATION: “Provided that” introduces a condition and means “if.” The sentence retains the original relationship between studying and passing.
+---
+ID 85107 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “If I were a bird, I would fly across the sea.”
+  A. Were I a bird, I would fly across the sea.
+  B. If I am a bird, I would fly across the sea.
+  C. Had I been a bird, I would fly across the sea.
+  D. Were I a bird, I will fly across the sea.
+STORED ANSWER: A
+EXPLANATION: In an unreal conditional using “were,” the conjunction “if” can be omitted by inverting the subject and verb. The hypothetical meaning remains unchanged.
+---
+ID 85109 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “If he had studied harder, he would have passed.”
+  A. Had he studied harder, he would have passed.
+  B. Were he studying harder, he would have passed.
+  C. If he studied harder, he will pass.
+  D. Had he studied harder, he will pass.
+STORED ANSWER: A
+EXPLANATION: In a third conditional, “if” can be omitted by placing “had” before the subject. The main clause retains “would have + past participle.”
+---
+ID 85111 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “Unless you obey the rules, you will be punished.”
+  A. If you obey the rules, you will be punished.
+  B. If you do not obey the rules, you will be punished.
+  C. If you had obeyed the rules, you would be punished.
+  D. If you do not obey the rules, you would have been punished.
+STORED ANSWER: B
+EXPLANATION: “Unless” expresses a negative condition. Replacing it with “if…not” preserves the warning and the future result.
+---
+ID 85113 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “Work hard, or you will fail.”
+  A. If you work hard, you will fail.
+  B. Unless you work hard, you will fail.
+  C. If you worked hard, you will fail.
+  D. Provided that you fail, work hard.
+STORED ANSWER: B
+EXPLANATION: “Do this, or that will happen” can express a negative condition. Here, failure will occur if the person does not work hard.
+---
+ID 85114 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “But for your help, I would have failed.”
+  A. If you had not helped me, I would have failed.
+  B. If you helped me, I would have failed.
+  C. If you had helped me, I would fail.
+  D. Because you did not help me, I passed.
+STORED ANSWER: A
+EXPLANATION: “But for” means “if it had not been for” in this past hypothetical context. It indicates that the speaker's success depended on the other person's help.
+---
+ID 85117 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “Without your support, I could not have completed the project.”
+  A. If you supported me, I could not complete the project.
+  B. If you had not supported me, I could not have completed the project.
+  C. If you had supported me, I could not have completed the project.
+  D. Unless you support me, I completed the project.
+STORED ANSWER: B
+EXPLANATION: “Without your support” expresses a hypothetical negative condition. The third conditional uses “if + past perfect” and “could not have + past participle.”
+---
+ID 85118 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “Had I known the truth, I would have acted differently.”
+  A. If I knew the truth, I would act differently.
+  B. If I had known the truth, I would have acted differently.
+  C. If I have known the truth, I would act differently.
+  D. If I had known the truth, I will act differently.
+STORED ANSWER: B
+EXPLANATION: “Had I known” is an inverted third conditional. Restoring “if” places the subject after “had.”
+---
+ID 85121 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “If you had invited me, I would have attended the party.”
+  A. Had you invited me, I would have attended the party.
+  B. Were you to invite me, I would have attended the party.
+  C. If you invited me, I would have attended the party.
+  D. Had you invited me, I will attend the party.
+STORED ANSWER: A
+EXPLANATION: The third conditional permits inversion by omitting “if” and moving “had” before the subject. Both clauses refer to an unreal past situation.
+---
+ID 85123 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “If I were rich, I would help the poor.”
+  A. Were I rich, I would help the poor.
+  B. Had I been rich, I would help the poor.
+  C. If I had been rich, I will help the poor.
+  D. Were I rich, I will help the poor.
+STORED ANSWER: A
+EXPLANATION: An unreal present condition using “were” can be inverted without “if.” The result clause retains “would + base verb.”
+---
+ID 85125 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “Take an umbrella, or you may get wet.”
+  A. If you take an umbrella, you may get wet.
+  B. Unless you take an umbrella, you may get wet.
+  C. Unless you take an umbrella, you cannot get wet.
+  D. If you had taken an umbrella, you may get wet.
+STORED ANSWER: B
+EXPLANATION: The imperative followed by “or” expresses a warning about what happens if the action is not taken. “Unless” captures this negative condition.
+---
+ID 85127 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “If you do not practise regularly, you cannot improve.”
+  A. Unless you practise regularly, you cannot improve.
+  B. Unless you do not practise regularly, you cannot improve.
+  C. Unless you practise regularly, you can improve.
+  D. If you practise regularly, you cannot improve.
+STORED ANSWER: A
+EXPLANATION: “If you do not practise” and “unless you practise” express the same condition. The main clause remains unchanged.
+---
+ID 85129 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “I wish I were taller.”
+  A. I am taller.
+  B. I regret that I am not taller.
+  C. I hope I will be taller yesterday.
+  D. I wish I had been taller.
+STORED ANSWER: B
+EXPLANATION: “I wish + past simple” can express dissatisfaction with a present reality. Here, the speaker wishes to be taller than they actually are.
+---
+ID 85131 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “I wish I had studied medicine.”
+  A. I regret that I did not study medicine.
+  B. I hope I study medicine.
+  C. I regret that I study medicine.
+  D. I wish I would study medicine yesterday.
+STORED ANSWER: A
+EXPLANATION: “I wish + past perfect” expresses regret about an unreal past situation. The speaker did not study medicine and now regrets that decision.
+---
+ID 85133 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “Unless you leave now, you will be late.”
+  A. If you leave now, you will be late.
+  B. If you do not leave now, you will be late.
+  C. If you had left now, you would be late.
+  D. If you do not leave now, you would have been late.
+STORED ANSWER: B
+EXPLANATION: “Unless” is equivalent to “if…not.” The first conditional uses the present simple in the condition and the future simple in the result.
+---
+ID 85135 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “Were he more careful, he would not make so many mistakes.”
+  A. If he is more careful, he would not make so many mistakes.
+  B. If he were more careful, he would not make so many mistakes.
+  C. If he had been more careful, he will not make so many mistakes.
+  D. If he were more careful, he will not make so many mistakes.
+STORED ANSWER: B
+EXPLANATION: “Were he…” is an inverted second conditional. Restoring “if” gives “if he were,” while the result clause retains “would not make.”
+---
+ID 85137 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “Had she arrived earlier, she would have met the manager.”
+  A. If she arrived earlier, she would have met the manager.
+  B. If she had arrived earlier, she would have met the manager.
+  C. If she arrives earlier, she would have met the manager.
+  D. If she had arrived earlier, she will meet the manager.
+STORED ANSWER: B
+EXPLANATION: “Had she arrived” is a third-conditional inversion. The ordinary structure is “if + past perfect,” followed by “would have + past participle.”
+---
+ID 85139 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “Provided that you submit the form today, your application will be considered.”
+  A. If you submit the form today, your application will be considered.
+  B. Unless you submit the form today, your application will be considered.
+  C. Although you submit the form today, your application will be considered.
+  D. If you had submitted the form today, your application would have been considered.
+STORED ANSWER: A
+EXPLANATION: “Provided that” means “on the condition that.” It can be replaced with “if” without changing the conditional relationship.
+---
+ID 85141 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “I would help you if I had enough money.”
+  A. I will help you if I have enough money.
+  B. Were I to have enough money, I would help you.
+  C. Had I enough money yesterday, I would have helped you.
+  D. Unless I have enough money, I would help you.
+STORED ANSWER: B
+EXPLANATION: “Were I to have” is a formal inverted conditional construction. It expresses a hypothetical situation and retains the result “I would help you.”
+---
+ID 85143 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “If it were not for your advice, I would make a serious mistake.”
+  A. But for your advice, I would make a serious mistake.
+  B. But for your advice, I would have made a serious mistake.
+  C. If you had not advised me, I made a serious mistake.
+  D. Because of your advice, I would make a serious mistake.
+STORED ANSWER: A
+EXPLANATION: “If it were not for” expresses a hypothetical present condition and can be replaced by “but for.” The result clause uses “would make,” not “would have made,” because the situation is hypothetical in the present.
+---
+ID 85146 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “If he had followed the doctor's advice, he would be healthy now.”
+  A. Had he followed the doctor's advice, he would be healthy now.
+  B. If he followed the doctor's advice, he would have been healthy now.
+  C. Had he followed the doctor's advice, he will be healthy now.
+  D. Unless he followed the doctor's advice, he would be healthy now.
+STORED ANSWER: A
+EXPLANATION: This is a mixed conditional: an unreal past condition has a present result. The past condition can be inverted using “had” before the subject.
+---
+ID 85148 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “You must apologise, otherwise you will lose his friendship.”
+  A. Unless you apologise, you will lose his friendship.
+  B. If you apologise, you will lose his friendship.
+  C. Unless you apologise, you will retain his friendship.
+  D. If you had apologised, you will lose his friendship.
+STORED ANSWER: A
+EXPLANATION: “Otherwise” means “if not” in this context. Replacing it with “unless” produces the same warning.
+---
+ID 85149 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “I wish he would stop making so much noise.”
+  A. I am pleased that he makes so much noise.
+  B. I want him to stop making so much noise.
+  C. I wish he had stopped making noise yesterday.
+  D. I know he will stop making noise.
+STORED ANSWER: B
+EXPLANATION: “Wish + would” often expresses a desire for someone to change their behaviour. The speaker is dissatisfied with the current noise and wants it to stop.
+---
+ID 85152 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “If you had followed the map, you would not have got lost.”
+  A. Had you followed the map, you would not have got lost.
+  B. Were you to follow the map, you would not have got lost.
+  C. If you follow the map, you would not have got lost.
+  D. Had you followed the map, you will not get lost.
+STORED ANSWER: A
+EXPLANATION: The third conditional refers to an unreal past condition and its unreal past result. Inversion removes “if” and places “had” before the subject.
+---
+ID 85154 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “If you do not pay the fee, you will not be admitted.”
+  A. Unless you pay the fee, you will not be admitted.
+  B. Unless you do not pay the fee, you will not be admitted.
+  C. Unless you pay the fee, you will be admitted.
+  D. If you pay the fee, you will not be admitted.
+STORED ANSWER: A
+EXPLANATION: “Unless” replaces “if…not.” The result clause remains negative, stating that admission will not occur unless the fee is paid.
+---
+ID 85156 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “Were it not for his courage, the mission would fail.”
+  A. If it were not for his courage, the mission would fail.
+  B. If it had not been for his courage, the mission would fail yesterday.
+  C. Unless he had courage, the mission would have failed.
+  D. If it were for his courage, the mission would fail.
+STORED ANSWER: A
+EXPLANATION: “Were it not for” is an inverted hypothetical construction expressing a present or general condition. Restoring “if” gives “if it were not for.”
+---
+ID 85158 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “If I had known about the vacancy, I would have applied.”
+  A. Had I known about the vacancy, I would have applied.
+  B. Were I to know about the vacancy, I would have applied.
+  C. If I knew about the vacancy, I would have applied.
+  D. Had I known about the vacancy, I will apply.
+STORED ANSWER: A
+EXPLANATION: The third conditional can be inverted by omitting “if” and moving “had” before the subject. Both clauses describe an unreal past situation.
+---
+ID 85160 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “As long as you remain honest, you will earn people's trust.”
+  A. Unless you remain honest, you will earn people's trust.
+  B. Provided that you remain honest, you will earn people's trust.
+  C. Although you remain honest, you will earn people's trust.
+  D. If you had remained honest, you would earn people's trust.
+STORED ANSWER: B
+EXPLANATION: “As long as” can express a condition meaning “provided that.” The sentence states that honesty is the condition for earning trust.
+---
+ID 85164 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct passive form of “The committee approved the proposal.”
+  A. The proposal approved the committee.
+  B. The proposal was approved by the committee.
+  C. The proposal has approved by the committee.
+  D. The proposal is approved by the committee yesterday.
+STORED ANSWER: B
+EXPLANATION: The active sentence is in the past simple tense. Its passive form uses “was/were + past participle,” with the object becoming the subject.
+---
+ID 85166 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct active form of “The letter was written by Karim.”
+  A. Karim writes the letter.
+  B. Karim wrote the letter.
+  C. Karim had written the letter.
+  D. Karim has written the letter.
+STORED ANSWER: B
+EXPLANATION: “Was written” is the past simple passive. Its active counterpart is “wrote,” with Karim as the subject and “the letter” as the object.
+---
+ID 85168 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct passive form of “They are building a new bridge.”
+  A. A new bridge is built by them.
+  B. A new bridge was being built by them.
+  C. A new bridge is being built by them.
+  D. A new bridge has been built by them.
+STORED ANSWER: C
+EXPLANATION: The present continuous passive follows “am/is/are + being + past participle.” The original action is ongoing, so “is being built” is required.
+---
+ID 85171 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct passive form of “She has completed the assignment.”
+  A. The assignment has completed by her.
+  B. The assignment has been completed by her.
+  C. The assignment was completed by her.
+  D. The assignment is being completed by her.
+STORED ANSWER: B
+EXPLANATION: The present perfect passive uses “has/have + been + past participle.” The singular subject “assignment” requires “has.”
+---
+ID 85172 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct passive form of “The police arrested the suspect.”
+  A. The suspect arrested the police.
+  B. The suspect was arrested by the police.
+  C. The suspect has been arrested by the police.
+  D. The suspect is arrested by the police yesterday.
+STORED ANSWER: B
+EXPLANATION: The verb “arrested” is in the past simple tense. The passive construction is “was arrested,” because “the suspect” is singular.
+---
+ID 85174 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct active form of “The work will be finished by the team.”
+  A. The team will finish the work.
+  B. The team would finish the work.
+  C. The team has finished the work.
+  D. The team is finishing the work.
+STORED ANSWER: A
+EXPLANATION: The future simple passive “will be finished” becomes “will finish” in the active voice. The agent becomes the subject.
+---
+ID 85176 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct passive form of “People speak English all over the world.”
+  A. English speaks all over the world.
+  B. English is spoken all over the world.
+  C. English was spoken all over the world.
+  D. English has spoken all over the world.
+STORED ANSWER: B
+EXPLANATION: The present simple passive uses “am/is/are + past participle.” Since the sentence describes a general fact, “is spoken” is appropriate.
+---
+ID 85178 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct passive form of “The teacher is explaining the rule.”
+  A. The rule is explained by the teacher.
+  B. The rule was being explained by the teacher.
+  C. The rule is being explained by the teacher.
+  D. The rule has been explained by the teacher.
+STORED ANSWER: C
+EXPLANATION: The present continuous tense describes an ongoing action. Its passive structure is “is being + past participle.”
+---
+ID 85180 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct passive form of “Someone has stolen my wallet.”
+  A. My wallet has stolen.
+  B. My wallet has been stolen.
+  C. My wallet was stolen by someone yesterday.
+  D. My wallet is being stolen.
+STORED ANSWER: B
+EXPLANATION: The present perfect passive requires “has been + past participle.” When the agent is unknown or unimportant, it can be omitted.
+---
+ID 85182 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct passive form of “Do not open the door.”
+  A. Let the door not be opened.
+  B. Let not the door opened.
+  C. The door is not opened.
+  D. Do not let the door be open.
+STORED ANSWER: A
+EXPLANATION: An imperative can be transformed into the passive using “Let + object + be + past participle.” For a negative imperative, “not” is placed before “be.”
+---
+ID 85184 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct passive form of “Who wrote this poem?”
+  A. By whom this poem was written?
+  B. By whom was this poem written?
+  C. By whom did this poem write?
+  D. Who was this poem written?
+STORED ANSWER: B
+EXPLANATION: In the passive interrogative, the agent is introduced by “by whom.” The past simple passive uses “was + past participle,” with subject–auxiliary inversion.
+---
+ID 85186 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct passive form of “They will announce the results tomorrow.”
+  A. The results will announce tomorrow.
+  B. The results will be announced tomorrow.
+  C. The results would be announced tomorrow.
+  D. The results have been announced tomorrow.
+STORED ANSWER: B
+EXPLANATION: The future simple passive uses “will be + past participle.” The time expression “tomorrow” supports the future meaning.
+---
+ID 85188 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct active form of “The patient is being examined by the doctor.”
+  A. The doctor examines the patient.
+  B. The doctor is examining the patient.
+  C. The doctor examined the patient.
+  D. The doctor has examined the patient.
+STORED ANSWER: B
+EXPLANATION: “Is being examined” is present continuous passive. Its active equivalent is “is examining.”
+---
+ID 85190 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct passive form of “The manager gave me a reward.”
+  A. I was given a reward by the manager.
+  B. I gave a reward by the manager.
+  C. A reward was gave to me by the manager.
+  D. I have been given a reward by the manager.
+STORED ANSWER: A
+EXPLANATION: With a verb that takes two objects, either object may become the passive subject. Here, “me” becomes “I,” and “was given” is the correct past simple passive.
+---
+ID 85192 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct passive form of “They made him captain.”
+  A. He was made captain by them.
+  B. He made captain by them.
+  C. Captain was made him by them.
+  D. He has made captain by them.
+STORED ANSWER: A
+EXPLANATION: “Make” can take an object and an object complement. In the passive, the object becomes the subject, while the complement “captain” remains.
+---
+ID 85194 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct passive form of “We must obey the law.”
+  A. The law must obey.
+  B. The law must be obeyed.
+  C. The law must have obeyed.
+  D. The law is must be obeyed.
+STORED ANSWER: B
+EXPLANATION: Modal passive constructions follow “modal + be + past participle.” Therefore, “must obey” becomes “must be obeyed.”
+---
+ID 85196 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct passive form of “The workers had repaired the road before noon.”
+  A. The road had repaired before noon.
+  B. The road had been repaired before noon.
+  C. The road was being repaired before noon.
+  D. The road has been repaired before noon.
+STORED ANSWER: B
+EXPLANATION: The past perfect passive uses “had been + past participle.” The agent may be omitted when the emphasis is on the road and the completed repair.
+---
+ID 85198 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct active form of “The match was being watched by thousands of people.”
+  A. Thousands of people watched the match.
+  B. Thousands of people were watching the match.
+  C. Thousands of people have watched the match.
+  D. Thousands of people had watched the match.
+STORED ANSWER: B
+EXPLANATION: “Was being watched” is past continuous passive. The active counterpart is “were watching,” agreeing with the plural subject “thousands of people.”
+---
+ID 85200 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct passive form of “The authorities have cancelled the meeting.”
+  A. The meeting has cancelled by the authorities.
+  B. The meeting has been cancelled by the authorities.
+  C. The meeting was being cancelled by the authorities.
+  D. The meeting is cancelled by the authorities yesterday.
+STORED ANSWER: B
+EXPLANATION: The present perfect passive is formed with “has/have been + past participle.” “Meeting” is singular, so “has been cancelled” is correct.
+---
+ID 85202 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct passive form of “Please help the injured man.”
+  A. The injured man is helped, please.
+  B. Let the injured man be helped.
+  C. Let the injured man helped.
+  D. The injured man should helping.
+STORED ANSWER: B
+EXPLANATION: A request or imperative can be expressed in the passive as “Let + object + be + past participle.” “Be helped” is the required passive infinitive.
+---
+ID 85203 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct passive form of “The news surprised everyone.”
+  A. Everyone surprised the news.
+  B. Everyone was surprised by the news.
+  C. Everyone has surprised by the news.
+  D. Everyone is surprising by the news.
+STORED ANSWER: B
+EXPLANATION: The object “everyone” becomes the subject of the passive sentence. The past simple “surprised” becomes “was surprised.”
+---
+ID 85205 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct passive form of “They laughed at the stranger.”
+  A. The stranger laughed at them.
+  B. The stranger was laughed at.
+  C. The stranger was laughed.
+  D. The stranger had laughed at.
+STORED ANSWER: B
+EXPLANATION: When a phrasal or prepositional verb is made passive, its preposition remains after the past participle. Thus, “laughed at” becomes “was laughed at.”
+---
+ID 85208 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct passive form of “Nobody can solve this puzzle.”
+  A. This puzzle cannot solve.
+  B. This puzzle cannot be solved by anybody.
+  C. This puzzle can be solved by nobody not.
+  D. This puzzle could not have solved.
+STORED ANSWER: B
+EXPLANATION: The modal passive uses “cannot be + past participle.” “Nobody” can be expressed as “not…anybody” without changing the negative meaning.
+---
+ID 85210 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct passive form of “The company is going to launch a new product.”
+  A. A new product is going to launch by the company.
+  B. A new product is going to be launched by the company.
+  C. A new product was going to be launch by the company.
+  D. A new product has been launched by the company.
+STORED ANSWER: B
+EXPLANATION: The passive form of “be going to + base verb” is “be going to be + past participle.” Therefore, “launch” becomes “be launched.”
+---
+ID 85212 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct active form of “The proposal should be reconsidered by the board.”
+  A. The board should reconsider the proposal.
+  B. The board should be reconsidered the proposal.
+  C. The board should have reconsidered the proposal.
+  D. The board reconsidered the proposal yesterday.
+STORED ANSWER: A
+EXPLANATION: The passive “should be reconsidered” becomes the active “should reconsider.” The modal “should” remains unchanged.
+---
+ID 85214 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct passive form of “Has anyone informed you of the change?”
+  A. Have you informed anyone of the change?
+  B. Have you been informed of the change?
+  C. Were you informed of the change?
+  D. Are you informed anyone of the change?
+STORED ANSWER: B
+EXPLANATION: The present perfect interrogative passive uses “has/have + subject + been + past participle.” The original indefinite agent “anyone” can be omitted.
+---
+ID 85216 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct passive form of “The judge acquitted the accused.”
+  A. The accused was acquitted by the judge.
+  B. The accused acquitted the judge.
+  C. The accused has acquitted by the judge.
+  D. The accused was acquitted the judge.
+STORED ANSWER: A
+EXPLANATION: The past simple verb “acquitted” becomes “was acquitted” in the passive. The preposition “by” introduces the agent.
+---
+ID 85218 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct passive form of “People believe that he is honest.”
+  A. He believes that people are honest.
+  B. It is believed that he is honest.
+  C. It was believed that he is honest.
+  D. He is believed that people are honest.
+STORED ANSWER: B
+EXPLANATION: Verbs such as “believe,” “say” and “think” can take an impersonal passive construction: “It is believed that…” This preserves the reported proposition.
+---
+ID 85220 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct passive form of “Someone must have stolen the documents.”
+  A. The documents must have stolen.
+  B. The documents must have been stolen.
+  C. The documents must be stealing.
+  D. The documents must have been steal.
+STORED ANSWER: B
+EXPLANATION: A modal perfect passive follows “modal + have been + past participle.” Thus, “must have stolen” becomes “must have been stolen.”
+---
+ID 85222 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct passive form of “Do they sell fresh vegetables here?”
+  A. Are fresh vegetables sold here?
+  B. Do fresh vegetables sell here?
+  C. Were fresh vegetables sold here?
+  D. Have fresh vegetables sold here?
+STORED ANSWER: A
+EXPLANATION: The present simple interrogative passive uses “am/is/are + subject + past participle.” The plural subject “fresh vegetables” takes “are.”
+---
+ID 85224 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct indirect form of “He said, ‘I am busy.’”
+  A. He said that I am busy.
+  B. He said that he was busy.
+  C. He told that he is busy.
+  D. He says that he was busy.
+STORED ANSWER: B
+EXPLANATION: When a past reporting verb introduces a statement, the present simple form “am” usually changes to the past simple “was.” The pronoun “I” changes to “he” to match the original speaker.
+---
+ID 85226 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct indirect form of “She said to me, ‘Are you ready?’”
+  A. She asked me if I was ready.
+  B. She told me that I am ready.
+  C. She asked me that was I ready.
+  D. She said to me if I am ready.
+STORED ANSWER: A
+EXPLANATION: A yes/no question becomes an indirect question introduced by “if” or “whether.” The question changes to statement word order, and “are” generally backshifts to “was.”
+---
+ID 85228 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct indirect form of “The teacher said to the students, ‘Do not make a noise.’”
+  A. The teacher said the students to not make a noise.
+  B. The teacher ordered the students that they did not make a noise.
+  C. The teacher told the students not to make a noise.
+  D. The teacher asked that the students do not made a noise.
+STORED ANSWER: C
+EXPLANATION: Negative commands are commonly reported using “told/ordered + object + not to + base verb.” The original prohibition is preserved.
+---
+ID 85230 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct indirect form of “He said, ‘I have finished my work.’”
+  A. He said that he has finished his work.
+  B. He said that he had finished his work.
+  C. He told that he finished my work.
+  D. He said that I had finished his work.
+STORED ANSWER: B
+EXPLANATION: The present perfect “have finished” normally changes to the past perfect “had finished” after a past reporting verb. The possessive “my” changes to “his.”
+---
+ID 85232 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He failed because he was careless.”
+  A. He was careless, so he failed.
+  B. He failed although he was careless.
+  C. He was careless, but he did not fail.
+  D. He failed in order to be careless.
+STORED ANSWER: A
+EXPLANATION: “Because” introduces the cause, while “so” introduces the result. Reversing the order of the clauses requires changing the connector accordingly.
+---
+ID 85233 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct indirect form of “Mother said to me, ‘Where are you going?’”
+  A. Mother asked me where was I going.
+  B. Mother asked me where I was going.
+  C. Mother told me where I am going.
+  D. Mother asked me that where I was going.
+STORED ANSWER: B
+EXPLANATION: An indirect wh-question retains the question word but uses statement word order. “Are going” normally backshifts to “was going.”
+---
+ID 85234 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He worked hard so that he could succeed.”
+  A. He worked hard in order to succeed.
+  B. He worked hard because he had succeeded.
+  C. He succeeded despite not working hard.
+  D. He worked hard, but he did not want to succeed.
+STORED ANSWER: A
+EXPLANATION: “So that he could succeed” expresses purpose. It can be reduced to the infinitive phrase “in order to succeed” when the understood subject is the same.
+---
+ID 85235 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct indirect form of “He said, ‘I will return tomorrow.’”
+  A. He said that he will return tomorrow.
+  B. He said that he would return the following day.
+  C. He said that I would return yesterday.
+  D. He told that he would return tomorrow.
+STORED ANSWER: B
+EXPLANATION: “Will” generally changes to “would,” while “tomorrow” changes to “the following day” when the reporting perspective shifts to the past.
+---
+ID 85236 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is rich, yet he is unhappy.”
+  A. Although he is rich, he is unhappy.
+  B. Because he is rich, he is unhappy.
+  C. He is rich, so he is happy.
+  D. Unless he is rich, he is unhappy.
+STORED ANSWER: A
+EXPLANATION: “Yet” is a coordinating conjunction expressing contrast. “Although” introduces a concessive subordinate clause with the same basic meaning.
+---
+ID 85237 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct indirect form of “The officer said to the applicant, ‘Submit the documents.’”
+  A. The officer told the applicant to submit the documents.
+  B. The officer said the applicant submit the documents.
+  C. The officer asked that the applicant submitted the documents.
+  D. The officer told to the applicant that submit the documents.
+STORED ANSWER: A
+EXPLANATION: An affirmative command is reported using “told + object + to-infinitive.” The base verb “submit” remains unchanged after “to.”
+---
+ID 85238 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “As soon as the sun rose, the fog disappeared.”
+  A. No sooner had the sun risen than the fog disappeared.
+  B. No sooner the sun rose when the fog disappeared.
+  C. Hardly the sun rose than the fog disappeared.
+  D. The fog disappeared before the sun rose.
+STORED ANSWER: A
+EXPLANATION: The conventional transformation uses “No sooner had…than.” The first action takes the past perfect, while the second action takes the past simple.
+---
+ID 85239 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct indirect form of “She said, ‘What a beautiful flower it is!’”
+  A. She exclaimed with admiration that it was a very beautiful flower.
+  B. She said what a beautiful flower it is.
+  C. She asked whether it was a beautiful flower.
+  D. She exclaimed that what a beautiful flower it was.
+STORED ANSWER: A
+EXPLANATION: An exclamation expressing admiration can be reported using “exclaimed with admiration that.” The exclamatory structure becomes an assertive clause.
+---
+ID 85240 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is both a poet and a novelist.”
+  A. He is either a poet or a novelist, but not both.
+  B. He is a poet as well as a novelist.
+  C. He is neither a poet nor a novelist.
+  D. He is a poet instead of a novelist.
+STORED ANSWER: B
+EXPLANATION: “Both…and” can be replaced by “as well as” to express two roles held by the same person. Neither role is excluded.
+---
+ID 85241 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “Unless you tell the truth, I will not believe you.”
+  A. If you tell the truth, I will not believe you.
+  B. If you do not tell the truth, I will not believe you.
+  C. If you had told the truth, I would not believe you.
+  D. Provided that you lie, I will believe you.
+STORED ANSWER: B
+EXPLANATION: “Unless” means “if…not.” The negative result clause remains unchanged after the conditional clause is rewritten.
+---
+ID 85242 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct indirect form of “He said to me, ‘Can you help me?’”
+  A. He asked me if I could help him.
+  B. He asked me that I can help him.
+  C. He told me whether can I help him.
+  D. He asked if I can help me.
+STORED ANSWER: A
+EXPLANATION: A yes/no question takes “if” or “whether” in indirect speech. “Can” usually backshifts to “could,” and the pronouns change according to the speakers.
+---
+ID 85243 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is so weak that he cannot stand.”
+  A. He is too weak to stand.
+  B. He is strong enough to stand.
+  C. He is too weak that he cannot stand.
+  D. He is weak enough to stand.
+STORED ANSWER: A
+EXPLANATION: The “so…that…cannot” structure expressing inability can be reduced to “too…to.” The negative meaning is implicit in “too weak to stand.”
+---
+ID 85244 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct indirect form of “The teacher said, ‘The Earth revolves around the Sun.’”
+  A. The teacher said that the Earth revolved around the Sun.
+  B. The teacher said that the Earth revolves around the Sun.
+  C. The teacher told that the Earth had revolved around the Sun.
+  D. The teacher said that the Earth will revolve around the Sun.
+STORED ANSWER: B
+EXPLANATION: The present simple may remain unchanged when reporting a universal scientific truth. The Earth’s revolution around the Sun remains true regardless of when the statement is reported.
+---
+ID 85245 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “In addition to teaching, he writes novels.”
+  A. He teaches, and he also writes novels.
+  B. He teaches instead of writing novels.
+  C. He writes novels because he does not teach.
+  D. He neither teaches nor writes novels.
+STORED ANSWER: A
+EXPLANATION: “In addition to” expresses an additional activity. The coordinating conjunction “and” preserves the additive meaning.
+---
+ID 85246 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct indirect form of “He said to me, ‘Please lend me your pen.’”
+  A. He ordered me that I lent him my pen.
+  B. He requested me to lend him my pen.
+  C. He said me to lend your pen.
+  D. He requested that lend him my pen.
+STORED ANSWER: B
+EXPLANATION: A polite request is commonly reported with “requested + object + to-infinitive.” The pronouns “me” and “your” change to “him” and “my,” respectively.
+---
+ID 85247 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He did not come because he was ill.”
+  A. He was ill, so he did not come.
+  B. He was ill, but he did not come.
+  C. He came because he was ill.
+  D. He did not come although he was healthy.
+STORED ANSWER: A
+EXPLANATION: The original sentence gives illness as the reason for his absence. The result connector “so” allows the clauses to be reordered without changing the causal relationship.
+---
+ID 85248 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct indirect form of “She said, ‘I saw him yesterday.’”
+  A. She said that she saw him yesterday.
+  B. She said that she had seen him the previous day.
+  C. She told that she has seen him tomorrow.
+  D. She said that I had seen him the previous day.
+STORED ANSWER: B
+EXPLANATION: The past simple “saw” normally backshifts to the past perfect “had seen.” “Yesterday” becomes “the previous day” when the reporting time changes.
+---
+ID 85249 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “Although he is old, he is active.”
+  A. In spite of his old age, he is active.
+  B. Because of his old age, he is active.
+  C. He is old, so he is inactive.
+  D. He is active unless he is old.
+STORED ANSWER: A
+EXPLANATION: “Although” introduces a concessive clause, while “in spite of” is followed by a noun phrase. Both express the contrast between age and activity.
+---
+ID 85250 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct indirect form of “He said to me, ‘Why did you leave early?’”
+  A. He asked me why had I left early.
+  B. He asked me why I had left early.
+  C. He told me why I left early?
+  D. He asked me that why I had left early.
+STORED ANSWER: B
+EXPLANATION: An indirect wh-question uses statement word order. The past simple “did leave” normally becomes “had left” after a past reporting verb.
+---
+ID 85251 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He not only lost his job but also his reputation.”
+  A. He lost neither his job nor his reputation.
+  B. He lost his job as well as his reputation.
+  C. He lost his reputation instead of his job.
+  D. He lost his job, but he retained his reputation.
+STORED ANSWER: B
+EXPLANATION: “Not only…but also” adds a second negative consequence to the first. “As well as” expresses the same additive relationship.
+---
+ID 85252 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct indirect form of “The captain said, ‘Let us start the journey.’”
+  A. The captain suggested that they should start the journey.
+  B. The captain ordered that they start the journey yesterday.
+  C. The captain said that let us start the journey.
+  D. The captain requested to start the journey himself.
+STORED ANSWER: A
+EXPLANATION: “Let us…” often expresses a suggestion. In indirect speech, use “suggested that + subject + should + base verb.”
+---
+ID 85253 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He ran quickly so that he might catch the train.”
+  A. He ran quickly in order to catch the train.
+  B. He ran quickly because he had caught the train.
+  C. He ran quickly although he did not want the train.
+  D. He ran quickly, but he wanted to miss the train.
+STORED ANSWER: A
+EXPLANATION: “So that he might catch” expresses purpose. “In order to catch” is an infinitive phrase that expresses the same purpose when the subject is unchanged.
+---
+ID 85254 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct indirect form of “He said, ‘Alas! I have lost my wallet.’”
+  A. He exclaimed with sorrow that he had lost his wallet.
+  B. He said with happiness that he lost his wallet.
+  C. He asked whether he had lost my wallet.
+  D. He exclaimed that alas he has lost his wallet.
+STORED ANSWER: A
+EXPLANATION: “Alas!” expresses grief or sorrow. The present perfect “have lost” normally changes to “had lost” in reported speech.
+---
+ID 85255 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “Scarcely had the match begun when it started raining.”
+  A. As soon as the match began, it started raining.
+  B. Before the match began, it started raining.
+  C. No sooner the match began than it started raining.
+  D. The match began long after the rain stopped.
+STORED ANSWER: A
+EXPLANATION: “Scarcely…when” indicates that the second event occurred almost immediately after the first. “As soon as” is a natural equivalent.
+---
+ID 85256 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct indirect form of “The doctor said to him, ‘Take this medicine twice a day.’”
+  A. The doctor advised him to take that medicine twice a day.
+  B. The doctor said him to take this medicine twice a day.
+  C. The doctor asked that he took that medicine twice a day.
+  D. The doctor told him that take this medicine twice a day.
+STORED ANSWER: A
+EXPLANATION: Advice is commonly reported using “advised + object + to-infinitive.” The demonstrative “this” generally changes to “that” when the context requires a shift in reference.
+---
+ID 85257 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is neither dishonest nor lazy.”
+  A. He is honest and hardworking.
+  B. He is dishonest but hardworking.
+  C. He is honest but lazy.
+  D. He is neither honest nor hardworking.
+STORED ANSWER: A
+EXPLANATION: “Neither…nor” negates both qualities. The affirmative equivalents are “honest” for “not dishonest” and “hardworking” for “not lazy.”
+---
+ID 85258 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct indirect form of “She said, ‘I can solve this problem.’”
+  A. She said that she can solve this problem.
+  B. She said that she could solve that problem.
+  C. She told that I could solve this problem.
+  D. She said that she had solved that problem.
+STORED ANSWER: B
+EXPLANATION: “Can” generally changes to “could” after a past reporting verb. “This” may change to “that” when the speaker’s original reference is no longer immediate.
+---
+ID 85259 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct indirect form of “He said to me, ‘Have you completed the task?’”
+  A. He asked me had I completed the task.
+  B. He asked me whether I had completed the task.
+  C. He told me whether I completed the task.
+  D. He asked that I have completed the task.
+STORED ANSWER: B
+EXPLANATION: A present perfect yes/no question generally becomes a past perfect indirect question. “Whether” introduces the question, and statement word order is used.
+---
+ID 85260 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct indirect form of “The teacher said to the boy, ‘Do your homework regularly.’”
+  A. The teacher advised the boy to do his homework regularly.
+  B. The teacher said the boy do your homework regularly.
+  C. The teacher told that the boy did his homework regularly.
+  D. The teacher asked the boy that he does homework regularly.
+STORED ANSWER: A
+EXPLANATION: Advice or instruction can be reported using “advised + object + to-infinitive.” The possessive “your” changes to “his” because the boy is being referred to in the third person.
+---
+ID 85261 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct indirect form of “He said, ‘I must finish this work today.’”
+  A. He said that he must finish this work today.
+  B. He said that he had to finish that work that day.
+  C. He told that he must finished that work yesterday.
+  D. He said that I had to finish this work today.
+STORED ANSWER: B
+EXPLANATION: “Must” expressing obligation commonly changes to “had to” in reported speech. “This” and “today” may become “that” and “that day” when the reporting context changes.
+---
+ID 85262 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is so tired that he cannot continue.”
+  A. He is too tired to continue.
+  B. He is tired enough to continue.
+  C. He is too tired that he cannot continue.
+  D. He is not tired enough to continue.
+STORED ANSWER: A
+EXPLANATION: The “so…that…cannot” construction can be reduced to “too + adjective + to-infinitive.” This is a common sentence-transformation pattern.
+---
+ID 85263 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct indirect form of “She said to me, ‘What a fool you are!’”
+  A. She exclaimed with contempt that I was a great fool.
+  B. She asked whether I was a fool.
+  C. She said what a fool I am.
+  D. She exclaimed with joy that I was a fool.
+STORED ANSWER: A
+EXPLANATION: This exclamation expresses contempt or criticism. The reported form converts the exclamatory sentence into an assertive clause and adjusts the pronoun.
+---
+ID 85264 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is rich, but he is not happy.”
+  A. In spite of his wealth, he is unhappy.
+  B. Because he is rich, he is unhappy.
+  C. He is rich, so he is happy.
+  D. Unless he is rich, he is unhappy.
+STORED ANSWER: A
+EXPLANATION: The contrast between wealth and unhappiness can be expressed using “in spite of.” The noun “wealth” follows the preposition.
+---
+ID 85265 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct indirect form of “He said, ‘May you succeed!’”
+  A. He said that I may succeed.
+  B. He wished that I might succeed.
+  C. He asked whether I would succeed.
+  D. He ordered me to succeed.
+STORED ANSWER: B
+EXPLANATION: “May you succeed!” expresses a wish or blessing. In reported speech, it can become “wished that…might succeed.”
+---
+ID 85266 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He studied hard and therefore passed the examination.”
+  A. Because he studied hard, he passed the examination.
+  B. Although he studied hard, he failed the examination.
+  C. He passed the examination before studying.
+  D. He studied hard unless he passed the examination.
+STORED ANSWER: A
+EXPLANATION: “Therefore” introduces a result, whereas “because” introduces a cause. Reversing the clause order requires changing the connector to maintain the logical relationship.
+---
+ID 85267 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct indirect form of “The teacher said to the students, ‘Who broke the window?’”
+  A. The teacher asked the students who had broken the window.
+  B. The teacher asked the students who did break the window?
+  C. The teacher told the students who broke the window.
+  D. The teacher asked who had the window broken.
+STORED ANSWER: A
+EXPLANATION: The indirect question retains the wh-word and uses statement word order. The past simple “broke” normally backshifts to the past perfect “had broken.”
+---
+ID 85268 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “As soon as he heard the news, he called his family.”
+  A. No sooner had he heard the news than he called his family.
+  B. No sooner he had heard the news when he called his family.
+  C. Hardly he heard the news than he called his family.
+  D. He called his family before he heard the news.
+STORED ANSWER: A
+EXPLANATION: “No sooner…than” is used for events occurring in immediate succession. In formal transformation exercises, the first clause uses the past perfect with inversion.
+---
+ID 85269 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct indirect form of “He said to her, ‘You should consult a lawyer.’”
+  A. He told her that she should consult a lawyer.
+  B. He said her that she should consulted a lawyer.
+  C. He asked her if she should consult a lawyer.
+  D. He told that you should consult a lawyer.
+STORED ANSWER: A
+EXPLANATION: “Should” often remains unchanged in reported speech because it is already a modal expressing advice or obligation. The pronoun “you” changes to “she.”
+---
+ID 85270 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is not only a good teacher but also a good writer.”
+  A. He is a good teacher and a good writer.
+  B. He is a good teacher but a bad writer.
+  C. He is neither a good teacher nor a good writer.
+  D. He is a good writer instead of a teacher.
+STORED ANSWER: A
+EXPLANATION: “Not only…but also” emphasizes two positive attributes. “And” retains the basic meaning of possessing both qualities.
+---
+ID 85271 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct indirect form of “She said, ‘I was reading a novel.’”
+  A. She said that she is reading a novel.
+  B. She said that she had been reading a novel.
+  C. She said that I had read a novel.
+  D. She told that she was reading a novel yesterday.
+STORED ANSWER: B
+EXPLANATION: The past continuous “was reading” normally backshifts to the past perfect continuous “had been reading.” The pronoun changes to reflect the original speaker.
+---
+ID 85272 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “Despite being warned, he repeated the mistake.”
+  A. Although he had been warned, he repeated the mistake.
+  B. Because he was warned, he avoided the mistake.
+  C. He repeated the mistake so that he could be warned.
+  D. He did not repeat the mistake because he was warned.
+STORED ANSWER: A
+EXPLANATION: “Despite” introduces a concessive phrase, while “although” introduces a subordinate clause. The sentence highlights the contrast between the warning and the repeated mistake.
+---
+ID 85273 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct indirect form of “He said, ‘Let me try once more.’”
+  A. He requested that he might be allowed to try once more.
+  B. He ordered me to try once more.
+  C. He suggested me to try once more.
+  D. He said that let him try once more.
+STORED ANSWER: A
+EXPLANATION: “Let me…” can express a request for permission. A suitable indirect construction is “requested that he might be allowed to…”
+---
+ID 85274 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is so honest that nobody suspects him.”
+  A. He is too honest that nobody suspects him.
+  B. He is honest enough to be suspected by everybody.
+  C. He is so honest that everybody suspects him.
+  D. He is too honest for anybody to suspect him.
+STORED ANSWER: D
+EXPLANATION: The “so…that” construction can be transformed into “too…to” when the intended meaning indicates that a quality prevents an action. His honesty makes suspicion unreasonable in this context.
+---
+ID 85275 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct indirect form of “The teacher said, ‘Honesty is the best policy.’”
+  A. The teacher said that honesty was the best policy.
+  B. The teacher said that honesty is the best policy.
+  C. The teacher told that honesty had been the best policy.
+  D. The teacher asked whether honesty was the best policy.
+STORED ANSWER: B
+EXPLANATION: A general truth or proverb may remain in the present simple in indirect speech. Backshifting is not necessary when the statement continues to be universally accepted as true.
+---
+ID 85276 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “Only a person with patience can solve this puzzle.”
+  A. No person with patience can solve this puzzle.
+  B. None but a person with patience can solve this puzzle.
+  C. Every impatient person can solve this puzzle.
+  D. Nobody can solve this puzzle.
+STORED ANSWER: B
+EXPLANATION: “None but” means “no one except.” It preserves the restriction expressed by “only” without asserting that every patient person necessarily solves the puzzle.
+---
+ID 85277 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct indirect form of “He said to me, ‘Please do not disturb me.’”
+  A. He requested me not to disturb him.
+  B. He requested me to not disturbed him.
+  C. He said me not to disturb me.
+  D. He ordered that I did not disturb him.
+STORED ANSWER: A
+EXPLANATION: A negative request is reported with “requested + object + not to + base verb.” The pronoun “me” in the original speech changes to “him” in the report.
+---
+ID 85278 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is one of the most successful entrepreneurs in the country.”
+  A. No entrepreneur in the country is as successful as he is.
+  B. He is more successful than every entrepreneur in the country.
+  C. Very few entrepreneurs in the country are as successful as he is.
+  D. He is the only successful entrepreneur in the country.
+STORED ANSWER: C
+EXPLANATION: “One of the most successful” places a person among a small group at the highest level. It does not mean that he is the single most successful entrepreneur.
+---
+ID 85279 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct indirect form of “She said, ‘How clever the boy is!’”
+  A. She exclaimed with admiration that the boy was very clever.
+  B. She asked how the boy was clever.
+  C. She said that how clever the boy is.
+  D. She exclaimed that the boy is how clever.
+STORED ANSWER: A
+EXPLANATION: The exclamation expresses admiration. In indirect speech, “How clever…” becomes an assertive clause with “very clever.”
+---
+ID 85280 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “It is a pity that he failed the examination.”
+  A. Alas! He has passed the examination.
+  B. How fortunate he is to have failed!
+  C. What a success he achieved!
+  D. Alas! He failed the examination!
+STORED ANSWER: D
+EXPLANATION: “It is a pity that…” expresses regret or sorrow. The exclamation “Alas!” conveys the same emotion while preserving the fact that he failed.
+---
+ID 85281 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct indirect form of “He said to me, ‘Will you attend the meeting tomorrow?’”
+  A. He asked me whether I would attend the meeting the following day.
+  B. He asked me would I attend the meeting tomorrow.
+  C. He told me whether I will attend the meeting the following day.
+  D. He asked whether I attended the meeting yesterday.
+STORED ANSWER: A
+EXPLANATION: “Will” generally changes to “would,” and “tomorrow” becomes “the following day” when reporting from a later time. Indirect questions use statement word order.
+---
+ID 85282 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is too proud to beg.”
+  A. He is so proud that he cannot beg.
+  B. He is so proud that he can beg.
+  C. He is proud enough to beg.
+  D. He is too proud that he cannot beg.
+STORED ANSWER: A
+EXPLANATION: “Too + adjective + to-infinitive” expresses an excessive degree that prevents an action. The corresponding pattern is “so + adjective + that + subject + cannot.”
+---
+ID 85283 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “Though he is poor, he is honest.”
+  A. Despite his poverty, he is honest.
+  B. Because he is poor, he is honest.
+  C. He is poor, so he is dishonest.
+  D. He is honest because he is poor.
+STORED ANSWER: A
+EXPLANATION: “Though” introduces a concessive clause, while “despite” is a preposition followed by a noun or gerund. Both express contrast between poverty and honesty.
+---
+ID 85284 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “As soon as the meeting ended, the participants left.”
+  A. No sooner the meeting had ended when the participants left.
+  B. No sooner had the meeting ended than the participants left.
+  C. Hardly the meeting ended than the participants left.
+  D. The participants left long before the meeting ended.
+STORED ANSWER: B
+EXPLANATION: “No sooner…than” expresses immediate succession. The first clause uses the past perfect with inversion, while the second uses the past simple.
+---
+ID 85285 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “In spite of his illness, he attended the meeting.”
+  A. Because he was ill, he attended the meeting.
+  B. Although he was ill, he attended the meeting.
+  C. He attended the meeting so that he became ill.
+  D. He was ill, therefore he did not attend the meeting.
+STORED ANSWER: B
+EXPLANATION: “In spite of” can be replaced by “although” when the noun phrase is converted into a clause. The concessive meaning remains unchanged.
+---
+ID 85286 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “Nobody can question his integrity.”
+  A. Everyone must question his integrity.
+  B. Someone can question his integrity.
+  C. Who can question his integrity?
+  D. Why can nobody question his integrity?
+STORED ANSWER: C
+EXPLANATION: A rhetorical question can express the same meaning as a negative assertion. “Who can question…?” implies that nobody can reasonably question his integrity.
+---
+ID 85287 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “As soon as the teacher entered, the students stood up.”
+  A. No sooner the teacher entered than the students stood up.
+  B. No sooner had the teacher entered than the students stood up.
+  C. Hardly the teacher had entered when the students stood up.
+  D. Scarcely the teacher entered when the students stood up.
+STORED ANSWER: B
+EXPLANATION: The standard pattern is “No sooner had + subject + past participle + than + past simple.” The auxiliary “had” comes before the subject because “no sooner” triggers inversion.
+---
+ID 85288 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “The news was so shocking that everyone remained silent.”
+  A. The news was too shocking that everyone remained silent.
+  B. The news was shocking enough for everyone to speak.
+  C. The news was not shocking enough to silence anyone.
+  D. The news was so shocking as to leave everyone silent.
+STORED ANSWER: D
+EXPLANATION: The structure “so + adjective + as to + infinitive” can express a result. Here, the shocking news caused everyone to remain silent.
+---
+ID 85289 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “No sooner had the train arrived than the passengers rushed in.”
+  A. As soon as the train had arrived, the passengers rushed in.
+  B. As soon as the train arrived, the passengers rushed in.
+  C. Before the train arrived, the passengers rushed in.
+  D. The passengers rushed in long before the train arrived.
+STORED ANSWER: B
+EXPLANATION: “No sooner…than” indicates that the second event followed immediately after the first. “As soon as” expresses the same sequence without inversion.
+---
+ID 85290 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is the last person to betray his friends.”
+  A. He is very unlikely to betray his friends.
+  B. He is the first person to betray his friends.
+  C. He always betrays his friends.
+  D. He is unable to make friends.
+STORED ANSWER: A
+EXPLANATION: “The last person to do something” is an idiomatic expression meaning that someone is highly unlikely to do it. It does not refer literally to chronological order.
+---
+ID 85291 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “Hardly had I reached home when it began to rain.”
+  A. As soon as I reached home, it began to rain.
+  B. Before I reached home, it began to rain.
+  C. I reached home long after the rain began.
+  D. No sooner I reached home than it began to rain.
+STORED ANSWER: A
+EXPLANATION: “Hardly…when” expresses immediate succession. The ordinary equivalent is “as soon as,” with the past simple used to describe the sequence.
+---
+ID 85292 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “As he was honest, everyone trusted him.”
+  A. He was honest, but everyone distrusted him.
+  B. He was honest, so everyone trusted him.
+  C. Everyone trusted him although he was dishonest.
+  D. He was honest unless everyone trusted him.
+STORED ANSWER: B
+EXPLANATION: The original complex sentence expresses a cause and its result. The compound form uses “so” to connect the two independent clauses.
+---
+ID 85293 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is not only intelligent but also hardworking.”
+  A. He is intelligent and hardworking.
+  B. He is neither intelligent nor hardworking.
+  C. He is intelligent but not hardworking.
+  D. He is hardworking because he is not intelligent.
+STORED ANSWER: A
+EXPLANATION: “Not only…but also” adds emphasis to two positive qualities. Removing the paired emphasis leaves the meaning that both qualities apply.
+---
+ID 85294 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is too weak to carry the load.”
+  A. He is so weak that he can carry the load.
+  B. He is strong enough to carry the load.
+  C. He is so weak that he cannot carry the load.
+  D. He is too weak that he cannot carry the load.
+STORED ANSWER: C
+EXPLANATION: “Too weak to carry” indicates inability. The standard transformation is “so weak that he cannot carry.”
+---
+ID 85295 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “Both Rahim and Karim attended the seminar.”
+  A. Neither Rahim nor Karim attended the seminar.
+  B. Rahim attended the seminar, and Karim attended it too.
+  C. Either Rahim or Karim attended the seminar, but not both.
+  D. Rahim attended the seminar instead of Karim.
+STORED ANSWER: B
+EXPLANATION: “Both…and” means that the two subjects share the same action. The alternative sentence states that each attended.
+---
+ID 85296 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “The moment he saw the snake, he ran away.”
+  A. No sooner did he see the snake when he ran away.
+  B. Hardly he had seen the snake than he ran away.
+  C. He ran away before seeing the snake.
+  D. No sooner had he seen the snake than he ran away.
+STORED ANSWER: D
+EXPLANATION: “The moment” indicates immediate succession. Its common examination equivalent is “No sooner had…than,” with inversion in the first clause.
+---
+ID 85297 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is too weak to work.”
+  A. He is so weak that he cannot work.
+  B. He is so weak that he can work.
+  C. He is strong enough to work.
+  D. He is weak, yet he works hard.
+STORED ANSWER: A
+EXPLANATION: “Too…to” expresses a degree that prevents an action. The equivalent “so…that…cannot” construction makes the consequence explicit.
+---
+ID 85298 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is the best player in the team.”
+  A. No other player in the team is as good as he is.
+  B. Every player in the team is better than he is.
+  C. He is better than himself.
+  D. No player in the team can play well.
+STORED ANSWER: A
+EXPLANATION: A superlative can be transformed into a positive-degree comparison using “no other…as…as.” The word “other” is essential when comparing one member with the rest of the group.
+---
+ID 85299 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is poor but honest.”
+  A. Though he is poor, he is honest.
+  B. Because he is poor, he is honest.
+  C. He is poor, so he is honest.
+  D. He is honest unless he is poor.
+STORED ANSWER: A
+EXPLANATION: “But” expresses contrast between two facts. The subordinating conjunction “though” conveys the same concessive relationship.
+---
+ID 85300 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He worked hard, yet he failed.”
+  A. Because he worked hard, he failed.
+  B. Although he worked hard, he failed.
+  C. He failed because he did not work hard.
+  D. He worked hard so that he would fail.
+STORED ANSWER: B
+EXPLANATION: “Yet” expresses contrast between effort and outcome. “Although” introduces a concessive subordinate clause and preserves the contrast.
+---
+ID 85301 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “Besides being intelligent, she is hardworking.”
+  A. She is intelligent, and she is also hardworking.
+  B. She is intelligent, but she is not hardworking.
+  C. She is hardworking because she is unintelligent.
+  D. She is neither intelligent nor hardworking.
+STORED ANSWER: A
+EXPLANATION: “Besides” means “in addition to.” The transformation preserves the additive relationship between intelligence and hard work.
+---
+ID 85302 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is so foolish that he cannot understand the instruction.”
+  A. He is too foolish that he cannot understand the instruction.
+  B. He is wise enough to understand the instruction.
+  C. He is too foolish to understand the instruction.
+  D. He is foolish enough to understand the instruction.
+STORED ANSWER: C
+EXPLANATION: “So foolish that he cannot understand” is equivalent to “too foolish to understand.” The inability is implied by the adjective phrase “too foolish.”
+---
+ID 85303 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He failed because he was careless.”
+  A. He was careless, so he failed.
+  B. He failed although he was careless.
+  C. He was careless, but he did not fail.
+  D. He failed in order to be careless.
+STORED ANSWER: A
+EXPLANATION: “Because” introduces the cause, while “so” introduces the result. Reversing the order of the clauses requires changing the connector accordingly.
+---
+ID 85304 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He worked hard so that he could succeed.”
+  A. He worked hard in order to succeed.
+  B. He worked hard because he had succeeded.
+  C. He succeeded despite not working hard.
+  D. He worked hard, but he did not want to succeed.
+STORED ANSWER: A
+EXPLANATION: “So that he could succeed” expresses purpose. It can be reduced to the infinitive phrase “in order to succeed” when the understood subject is the same.
+---
+ID 85305 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is rich, yet he is unhappy.”
+  A. Although he is rich, he is unhappy.
+  B. Because he is rich, he is unhappy.
+  C. He is rich, so he is happy.
+  D. Unless he is rich, he is unhappy.
+STORED ANSWER: A
+EXPLANATION: “Yet” is a coordinating conjunction expressing contrast. “Although” introduces a concessive subordinate clause with the same basic meaning.
+---
+ID 85306 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is the only person who can solve this problem.”
+  A. Nobody can solve this problem.
+  B. Everyone can solve this problem.
+  C. Several people can solve this problem.
+  D. None but he can solve this problem.
+STORED ANSWER: D
+EXPLANATION: “None but” means “no one except.” It preserves the original claim that he alone has the ability to solve the problem.
+---
+ID 85307 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “As soon as the sun rose, the fog disappeared.”
+  A. No sooner had the sun risen than the fog disappeared.
+  B. No sooner the sun rose when the fog disappeared.
+  C. Hardly the sun rose than the fog disappeared.
+  D. The fog disappeared before the sun rose.
+STORED ANSWER: A
+EXPLANATION: The conventional transformation uses “No sooner had…than.” The first action takes the past perfect, while the second action takes the past simple.
+---
+ID 85308 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “If you do not obey the rules, you will be punished.”
+  A. Unless you obey the rules, you will be punished.
+  B. Unless you do not obey the rules, you will be punished.
+  C. If you obey the rules, you will be punished.
+  D. Provided that you obey the rules, you will be punished.
+STORED ANSWER: A
+EXPLANATION: “Unless” means “if…not.” The correct transformation removes “do not” from the condition and replaces “if” with “unless.”
+---
+ID 85309 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is both a poet and a novelist.”
+  A. He is either a poet or a novelist, but not both.
+  B. He is a poet as well as a novelist.
+  C. He is neither a poet nor a novelist.
+  D. He is a poet instead of a novelist.
+STORED ANSWER: B
+EXPLANATION: “Both…and” can be replaced by “as well as” to express two roles held by the same person. Neither role is excluded.
+---
+ID 85310 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is so intelligent that he can solve difficult problems.”
+  A. He is too intelligent to solve difficult problems.
+  B. He is intelligent enough to solve difficult problems.
+  C. He is not intelligent enough to solve difficult problems.
+  D. He is too intelligent that he can solve difficult problems.
+STORED ANSWER: B
+EXPLANATION: “So intelligent that he can solve” expresses sufficient ability. The equivalent structure is “adjective + enough + to-infinitive.”
+---
+ID 85311 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “Unless you tell the truth, I will not believe you.”
+  A. If you tell the truth, I will not believe you.
+  B. If you do not tell the truth, I will not believe you.
+  C. If you had told the truth, I would not believe you.
+  D. Provided that you lie, I will believe you.
+STORED ANSWER: B
+EXPLANATION: “Unless” means “if…not.” The negative result clause remains unchanged after the conditional clause is rewritten.
+---
+ID 85312 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “The moment the principal arrived, the assembly began.”
+  A. Before the principal arrived, the assembly began.
+  B. The assembly began long after the principal arrived.
+  C. As soon as the principal arrived, the assembly began.
+  D. The assembly began because the principal had left.
+STORED ANSWER: C
+EXPLANATION: “The moment” and “as soon as” both indicate that the second event followed immediately after the first. The original sequence is preserved.
+---
+ID 85313 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is so weak that he cannot stand.”
+  A. He is too weak to stand.
+  B. He is strong enough to stand.
+  C. He is too weak that he cannot stand.
+  D. He is weak enough to stand.
+STORED ANSWER: A
+EXPLANATION: The “so…that…cannot” structure expressing inability can be reduced to “too…to.” The negative meaning is implicit in “too weak to stand.”
+---
+ID 85314 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is too old to work.”
+  A. He is so old that he can work.
+  B. He is young enough to work.
+  C. He is too old that he cannot work.
+  D. He is so old that he cannot work.
+STORED ANSWER: D
+EXPLANATION: “Too old to work” expresses inability in the given context. The equivalent “so old that he cannot work” makes that consequence explicit.
+---
+ID 85315 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “In addition to teaching, he writes novels.”
+  A. He teaches, and he also writes novels.
+  B. He teaches instead of writing novels.
+  C. He writes novels because he does not teach.
+  D. He neither teaches nor writes novels.
+STORED ANSWER: A
+EXPLANATION: “In addition to” expresses an additional activity. The coordinating conjunction “and” preserves the additive meaning.
+---
+ID 85316 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “No other metal is as useful as iron for this purpose.”
+  A. Iron is more useful than any other metal for this purpose.
+  B. Iron is less useful than every other metal for this purpose.
+  C. Every metal is as useful as iron for this purpose.
+  D. Iron is one of the least useful metals for this purpose.
+STORED ANSWER: A
+EXPLANATION: The positive-degree construction “no other…as…as” converts to the comparative “more…than any other.” The phrase “for this purpose” must remain because it limits the comparison.
+---
+ID 85317 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He did not come because he was ill.”
+  A. He was ill, so he did not come.
+  B. He was ill, but he did not come.
+  C. He came because he was ill.
+  D. He did not come although he was healthy.
+STORED ANSWER: A
+EXPLANATION: The original sentence gives illness as the reason for his absence. The result connector “so” allows the clauses to be reordered without changing the causal relationship.
+---
+ID 85318 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is not only honest but also courageous.”
+  A. He is neither honest nor courageous.
+  B. He is honest and courageous.
+  C. He is honest but cowardly.
+  D. He is courageous instead of honest.
+STORED ANSWER: B
+EXPLANATION: “Not only…but also” emphasizes two positive characteristics. “And” preserves the central meaning that both characteristics apply.
+---
+ID 85319 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “Although he is old, he is active.”
+  A. In spite of his old age, he is active.
+  B. Because of his old age, he is active.
+  C. He is old, so he is inactive.
+  D. He is active unless he is old.
+STORED ANSWER: A
+EXPLANATION: “Although” introduces a concessive clause, while “in spite of” is followed by a noun phrase. Both express the contrast between age and activity.
+---
+ID 85320 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “Despite his repeated failures, he never gave up.”
+  A. Because he failed repeatedly, he gave up.
+  B. He gave up after his first failure.
+  C. Although he failed repeatedly, he never gave up.
+  D. He never failed because he gave up.
+STORED ANSWER: C
+EXPLANATION: “Despite” introduces a noun phrase, while “although” introduces a subordinate clause. Both convey the contrast between repeated failures and continued determination.
+---
+ID 85321 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He not only lost his job but also his reputation.”
+  A. He lost neither his job nor his reputation.
+  B. He lost his job as well as his reputation.
+  C. He lost his reputation instead of his job.
+  D. He lost his job, but he retained his reputation.
+STORED ANSWER: B
+EXPLANATION: “Not only…but also” adds a second negative consequence to the first. “As well as” expresses the same additive relationship.
+---
+ID 85322 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “It is impossible to avoid making mistakes.”
+  A. Nobody makes mistakes.
+  B. Mistakes are always avoidable.
+  C. It is possible that nobody makes mistakes.
+  D. One cannot help making mistakes.
+STORED ANSWER: D
+EXPLANATION: “Cannot help + gerund” means that an action cannot be avoided. The construction “cannot help making” therefore preserves the meaning of unavoidable mistakes.
+---
+ID 85323 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He ran quickly so that he might catch the train.”
+  A. He ran quickly in order to catch the train.
+  B. He ran quickly because he had caught the train.
+  C. He ran quickly although he did not want the train.
+  D. He ran quickly, but he wanted to miss the train.
+STORED ANSWER: A
+EXPLANATION: “So that he might catch” expresses purpose. “In order to catch” is an infinitive phrase that expresses the same purpose when the subject is unchanged.
+---
+ID 85324 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is the most reliable employee in the office.”
+  A. No other employee in the office is as reliable as he is.
+  B. Every employee in the office is more reliable than he is.
+  C. He is less reliable than most employees in the office.
+  D. No employee in the office is reliable.
+STORED ANSWER: A
+EXPLANATION: A superlative can be transformed into a positive-degree comparison using “no other…as…as.” This expresses the same ranking without a superlative adjective.
+---
+ID 85325 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “Scarcely had the match begun when it started raining.”
+  A. As soon as the match began, it started raining.
+  B. Before the match began, it started raining.
+  C. No sooner the match began than it started raining.
+  D. The match began long after the rain stopped.
+STORED ANSWER: A
+EXPLANATION: “Scarcely…when” indicates that the second event occurred almost immediately after the first. “As soon as” is a natural equivalent.
+---
+ID 85326 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He spoke so softly that nobody could hear him.”
+  A. He spoke too softly that nobody could hear him.
+  B. He spoke too softly for anybody to hear him.
+  C. He spoke loudly enough for everyone to hear him.
+  D. He spoke so softly that everybody heard him.
+STORED ANSWER: B
+EXPLANATION: “So softly that nobody could hear him” expresses a degree that prevented hearing. The equivalent “too softly for anybody to hear him” uses “too…for…to.”
+---
+ID 85327 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is the last person who would betray his country.”
+  A. He is the first person to betray his country.
+  B. He is certain to betray his country.
+  C. He is the least likely person to betray his country.
+  D. He has already betrayed his country.
+STORED ANSWER: C
+EXPLANATION: “The last person who would do something” means that the person is highly unlikely to do it. “The least likely person” conveys the same idiomatic meaning.
+---
+ID 85328 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is neither dishonest nor lazy.”
+  A. He is honest and hardworking.
+  B. He is dishonest but hardworking.
+  C. He is honest but lazy.
+  D. He is neither honest nor hardworking.
+STORED ANSWER: A
+EXPLANATION: “Neither…nor” negates both qualities. The affirmative equivalents are “honest” for “not dishonest” and “hardworking” for “not lazy.”
+---
+ID 85329 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “As he had completed the work, he went home.”
+  A. He completed the work, but he did not go home.
+  B. He went home before completing the work.
+  C. He went home so that he could complete the work.
+  D. Having completed the work, he went home.
+STORED ANSWER: D
+EXPLANATION: The perfect participial phrase “having completed” indicates that the work was finished before he went home. It replaces the subordinate clause of time or reason with a non-finite construction.
+---
+ID 85330 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is so tired that he cannot continue.”
+  A. He is too tired to continue.
+  B. He is tired enough to continue.
+  C. He is too tired that he cannot continue.
+  D. He is not tired enough to continue.
+STORED ANSWER: A
+EXPLANATION: The “so…that…cannot” construction can be reduced to “too + adjective + to-infinitive.” This is a common sentence-transformation pattern.
+---
+ID 85331 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is too dishonest to be trusted.”
+  A. He is so dishonest that he cannot be trusted.
+  B. He is so honest that he cannot be trusted.
+  C. He is honest enough to be trusted.
+  D. He is too dishonest that nobody trusts him.
+STORED ANSWER: A
+EXPLANATION: “Too dishonest to be trusted” indicates that his dishonesty prevents people from trusting him. The passive infinitive “to be trusted” is retained in the equivalent “so…that” construction.
+---
+ID 85332 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is rich, but he is not happy.”
+  A. In spite of his wealth, he is unhappy.
+  B. Because he is rich, he is unhappy.
+  C. He is rich, so he is happy.
+  D. Unless he is rich, he is unhappy.
+STORED ANSWER: A
+EXPLANATION: The contrast between wealth and unhappiness can be expressed using “in spite of.” The noun “wealth” follows the preposition.
+---
+ID 85333 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He studied hard and therefore passed the examination.”
+  A. Because he studied hard, he passed the examination.
+  B. Although he studied hard, he failed the examination.
+  C. He passed the examination before studying.
+  D. He studied hard unless he passed the examination.
+STORED ANSWER: A
+EXPLANATION: “Therefore” introduces a result, whereas “because” introduces a cause. Reversing the clause order requires changing the connector to maintain the logical relationship.
+---
+ID 85334 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “As soon as he heard the news, he called his family.”
+  A. No sooner had he heard the news than he called his family.
+  B. No sooner he had heard the news when he called his family.
+  C. Hardly he heard the news than he called his family.
+  D. He called his family before he heard the news.
+STORED ANSWER: A
+EXPLANATION: “No sooner…than” is used for events occurring in immediate succession. In formal transformation exercises, the first clause uses the past perfect with inversion.
+---
+ID 85335 | subject 602 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “Unless you work hard, you cannot succeed.”
+  A. If you work hard, you cannot succeed.
+  B. If you do not work hard, you cannot succeed.
+  C. If you had worked hard, you could not succeed.
+  D. Provided that you do not work hard, you can succeed.
+STORED ANSWER: B
+EXPLANATION: “Unless” means “if…not,” so “unless you work hard” becomes “if you do not work hard.” The negative result clause remains unchanged.
+---
+ID 85336 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is not only a good teacher but also a good writer.”
+  A. He is a good teacher and a good writer.
+  B. He is a good teacher but a bad writer.
+  C. He is neither a good teacher nor a good writer.
+  D. He is a good writer instead of a teacher.
+STORED ANSWER: A
+EXPLANATION: “Not only…but also” emphasizes two positive attributes. “And” retains the basic meaning of possessing both qualities.
+---
+ID 85338 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “Despite being warned, he repeated the mistake.”
+  A. Although he had been warned, he repeated the mistake.
+  B. Because he was warned, he avoided the mistake.
+  C. He repeated the mistake so that he could be warned.
+  D. He did not repeat the mistake because he was warned.
+STORED ANSWER: A
+EXPLANATION: “Despite” introduces a concessive phrase, while “although” introduces a subordinate clause. The sentence highlights the contrast between the warning and the repeated mistake.
+---
+ID 85340 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is so honest that nobody suspects him.”
+  A. He is too honest that nobody suspects him.
+  B. He is honest enough to be suspected by everybody.
+  C. He is so honest that everybody suspects him.
+  D. He is too honest for anybody to suspect him.
+STORED ANSWER: D
+EXPLANATION: The “so…that” construction can be transformed into “too…to” when the intended meaning indicates that a quality prevents an action. His honesty makes suspicion unreasonable in this context.
+---
+ID 85342 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “Only a person with patience can solve this puzzle.”
+  A. No person with patience can solve this puzzle.
+  B. None but a person with patience can solve this puzzle.
+  C. Every impatient person can solve this puzzle.
+  D. Nobody can solve this puzzle.
+STORED ANSWER: B
+EXPLANATION: “None but” means “no one except.” It preserves the restriction expressed by “only” without asserting that every patient person necessarily solves the puzzle.
+---
+ID 85344 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is one of the most successful entrepreneurs in the country.”
+  A. No entrepreneur in the country is as successful as he is.
+  B. He is more successful than every entrepreneur in the country.
+  C. Very few entrepreneurs in the country are as successful as he is.
+  D. He is the only successful entrepreneur in the country.
+STORED ANSWER: C
+EXPLANATION: “One of the most successful” places a person among a small group at the highest level. It does not mean that he is the single most successful entrepreneur.
+---
+ID 85346 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “It is a pity that he failed the examination.”
+  A. Alas! He has passed the examination.
+  B. How fortunate he is to have failed!
+  C. What a success he achieved!
+  D. Alas! He failed the examination!
+STORED ANSWER: D
+EXPLANATION: “It is a pity that…” expresses regret or sorrow. The exclamation “Alas!” conveys the same emotion while preserving the fact that he failed.
+---
+ID 85348 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is too proud to beg.”
+  A. He is so proud that he cannot beg.
+  B. He is so proud that he can beg.
+  C. He is proud enough to beg.
+  D. He is too proud that he cannot beg.
+STORED ANSWER: A
+EXPLANATION: “Too + adjective + to-infinitive” expresses an excessive degree that prevents an action. The corresponding pattern is “so + adjective + that + subject + cannot.”
+---
+ID 85350 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “As soon as the meeting ended, the participants left.”
+  A. No sooner the meeting had ended when the participants left.
+  B. No sooner had the meeting ended than the participants left.
+  C. Hardly the meeting ended than the participants left.
+  D. The participants left long before the meeting ended.
+STORED ANSWER: B
+EXPLANATION: “No sooner…than” expresses immediate succession. The first clause uses the past perfect with inversion, while the second uses the past simple.
+---
+ID 85352 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “Nobody can question his integrity.”
+  A. Everyone must question his integrity.
+  B. Someone can question his integrity.
+  C. Who can question his integrity?
+  D. Why can nobody question his integrity?
+STORED ANSWER: C
+EXPLANATION: A rhetorical question can express the same meaning as a negative assertion. “Who can question…?” implies that nobody can reasonably question his integrity.
+---
+ID 85354 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “The news was so shocking that everyone remained silent.”
+  A. The news was too shocking that everyone remained silent.
+  B. The news was shocking enough for everyone to speak.
+  C. The news was not shocking enough to silence anyone.
+  D. The news was so shocking as to leave everyone silent.
+STORED ANSWER: D
+EXPLANATION: The structure “so + adjective + as to + infinitive” can express a result. Here, the shocking news caused everyone to remain silent.
+---
+ID 85355 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is the last person to betray his friends.”
+  A. He is very unlikely to betray his friends.
+  B. He is the first person to betray his friends.
+  C. He always betrays his friends.
+  D. He is unable to make friends.
+STORED ANSWER: A
+EXPLANATION: “The last person to do something” is an idiomatic expression meaning that someone is highly unlikely to do it. It does not refer literally to chronological order.
+---
+ID 85357 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “As he was honest, everyone trusted him.”
+  A. He was honest, but everyone distrusted him.
+  B. He was honest, so everyone trusted him.
+  C. Everyone trusted him although he was dishonest.
+  D. He was honest unless everyone trusted him.
+STORED ANSWER: B
+EXPLANATION: The original complex sentence expresses a cause and its result. The compound form uses “so” to connect the two independent clauses.
+---
+ID 85359 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is too weak to carry the load.”
+  A. He is so weak that he can carry the load.
+  B. He is strong enough to carry the load.
+  C. He is so weak that he cannot carry the load.
+  D. He is too weak that he cannot carry the load.
+STORED ANSWER: C
+EXPLANATION: “Too weak to carry” indicates inability. The standard transformation is “so weak that he cannot carry.”
+---
+ID 85361 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “The moment he saw the snake, he ran away.”
+  A. No sooner did he see the snake when he ran away.
+  B. Hardly he had seen the snake than he ran away.
+  C. He ran away before seeing the snake.
+  D. No sooner had he seen the snake than he ran away.
+STORED ANSWER: D
+EXPLANATION: “The moment” indicates immediate succession. Its common examination equivalent is “No sooner had…than,” with inversion in the first clause.
+---
+ID 85363 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is the best player in the team.”
+  A. No other player in the team is as good as he is.
+  B. Every player in the team is better than he is.
+  C. He is better than himself.
+  D. No player in the team can play well.
+STORED ANSWER: A
+EXPLANATION: A superlative can be transformed into a positive-degree comparison using “no other…as…as.” The word “other” is essential when comparing one member with the rest of the group.
+---
+ID 85364 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He worked hard, yet he failed.”
+  A. Because he worked hard, he failed.
+  B. Although he worked hard, he failed.
+  C. He failed because he did not work hard.
+  D. He worked hard so that he would fail.
+STORED ANSWER: B
+EXPLANATION: “Yet” expresses contrast between effort and outcome. “Although” introduces a concessive subordinate clause and preserves the contrast.
+---
+ID 85367 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is so foolish that he cannot understand the instruction.”
+  A. He is too foolish that he cannot understand the instruction.
+  B. He is wise enough to understand the instruction.
+  C. He is too foolish to understand the instruction.
+  D. He is foolish enough to understand the instruction.
+STORED ANSWER: C
+EXPLANATION: “So foolish that he cannot understand” is equivalent to “too foolish to understand.” The inability is implied by the adjective phrase “too foolish.”
+---
+ID 85368 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is the only person who can solve this problem.”
+  A. Nobody can solve this problem.
+  B. Everyone can solve this problem.
+  C. Several people can solve this problem.
+  D. None but he can solve this problem.
+STORED ANSWER: D
+EXPLANATION: “None but” means “no one except.” It preserves the original claim that he alone has the ability to solve the problem.
+---
+ID 85371 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “If you do not obey the rules, you will be punished.”
+  A. Unless you obey the rules, you will be punished.
+  B. Unless you do not obey the rules, you will be punished.
+  C. If you obey the rules, you will be punished.
+  D. Provided that you obey the rules, you will be punished.
+STORED ANSWER: A
+EXPLANATION: “Unless” means “if…not.” The correct transformation removes “do not” from the condition and replaces “if” with “unless.”
+---
+ID 85373 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is so intelligent that he can solve difficult problems.”
+  A. He is too intelligent to solve difficult problems.
+  B. He is intelligent enough to solve difficult problems.
+  C. He is not intelligent enough to solve difficult problems.
+  D. He is too intelligent that he can solve difficult problems.
+STORED ANSWER: B
+EXPLANATION: “So intelligent that he can solve” expresses sufficient ability. The equivalent structure is “adjective + enough + to-infinitive.”
+---
+ID 85374 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “The moment the principal arrived, the assembly began.”
+  A. Before the principal arrived, the assembly began.
+  B. The assembly began long after the principal arrived.
+  C. As soon as the principal arrived, the assembly began.
+  D. The assembly began because the principal had left.
+STORED ANSWER: C
+EXPLANATION: “The moment” and “as soon as” both indicate that the second event followed immediately after the first. The original sequence is preserved.
+---
+ID 85376 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is too old to work.”
+  A. He is so old that he can work.
+  B. He is young enough to work.
+  C. He is too old that he cannot work.
+  D. He is so old that he cannot work.
+STORED ANSWER: D
+EXPLANATION: “Too old to work” expresses inability in the given context. The equivalent “so old that he cannot work” makes that consequence explicit.
+---
+ID 85378 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “No other metal is as useful as iron for this purpose.”
+  A. Iron is more useful than any other metal for this purpose.
+  B. Iron is less useful than every other metal for this purpose.
+  C. Every metal is as useful as iron for this purpose.
+  D. Iron is one of the least useful metals for this purpose.
+STORED ANSWER: A
+EXPLANATION: The positive-degree construction “no other…as…as” converts to the comparative “more…than any other.” The phrase “for this purpose” must remain because it limits the comparison.
+---
+ID 85380 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is not only honest but also courageous.”
+  A. He is neither honest nor courageous.
+  B. He is honest and courageous.
+  C. He is honest but cowardly.
+  D. He is courageous instead of honest.
+STORED ANSWER: B
+EXPLANATION: “Not only…but also” emphasizes two positive characteristics. “And” preserves the central meaning that both characteristics apply.
+---
+ID 85381 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “Despite his repeated failures, he never gave up.”
+  A. Because he failed repeatedly, he gave up.
+  B. He gave up after his first failure.
+  C. Although he failed repeatedly, he never gave up.
+  D. He never failed because he gave up.
+STORED ANSWER: C
+EXPLANATION: “Despite” introduces a noun phrase, while “although” introduces a subordinate clause. Both convey the contrast between repeated failures and continued determination.
+---
+ID 85382 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “It is impossible to avoid making mistakes.”
+  A. Nobody makes mistakes.
+  B. Mistakes are always avoidable.
+  C. It is possible that nobody makes mistakes.
+  D. One cannot help making mistakes.
+STORED ANSWER: D
+EXPLANATION: “Cannot help + gerund” means that an action cannot be avoided. The construction “cannot help making” therefore preserves the meaning of unavoidable mistakes.
+---
+ID 85383 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is the most reliable employee in the office.”
+  A. No other employee in the office is as reliable as he is.
+  B. Every employee in the office is more reliable than he is.
+  C. He is less reliable than most employees in the office.
+  D. No employee in the office is reliable.
+STORED ANSWER: A
+EXPLANATION: A superlative can be transformed into a positive-degree comparison using “no other…as…as.” This expresses the same ranking without a superlative adjective.
+---
+ID 85385 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He spoke so softly that nobody could hear him.”
+  A. He spoke too softly that nobody could hear him.
+  B. He spoke too softly for anybody to hear him.
+  C. He spoke loudly enough for everyone to hear him.
+  D. He spoke so softly that everybody heard him.
+STORED ANSWER: B
+EXPLANATION: “So softly that nobody could hear him” expresses a degree that prevented hearing. The equivalent “too softly for anybody to hear him” uses “too…for…to.”
+---
+ID 85387 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is the last person who would betray his country.”
+  A. He is the first person to betray his country.
+  B. He is certain to betray his country.
+  C. He is the least likely person to betray his country.
+  D. He has already betrayed his country.
+STORED ANSWER: C
+EXPLANATION: “The last person who would do something” means that the person is highly unlikely to do it. “The least likely person” conveys the same idiomatic meaning.
+---
+ID 85390 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “As he had completed the work, he went home.”
+  A. He completed the work, but he did not go home.
+  B. He went home before completing the work.
+  C. He went home so that he could complete the work.
+  D. Having completed the work, he went home.
+STORED ANSWER: D
+EXPLANATION: The perfect participial phrase “having completed” indicates that the work was finished before he went home. It replaces the subordinate clause of time or reason with a non-finite construction.
+---
+ID 85392 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “He is too dishonest to be trusted.”
+  A. He is so dishonest that he cannot be trusted.
+  B. He is so honest that he cannot be trusted.
+  C. He is honest enough to be trusted.
+  D. He is too dishonest that nobody trusts him.
+STORED ANSWER: A
+EXPLANATION: “Too dishonest to be trusted” indicates that his dishonesty prevents people from trusting him. The passive infinitive “to be trusted” is retained in the equivalent “so…that” construction.
+---
+ID 85393 | subject 4959 | topic Sentences_and_Transformations | source (none)
+Q: Choose the correct transformation of “Unless you work hard, you cannot succeed.”
+  A. If you work hard, you cannot succeed.
+  B. If you do not work hard, you cannot succeed.
+  C. If you had worked hard, you could not succeed.
+  D. Provided that you do not work hard, you can succeed.
+STORED ANSWER: B
+EXPLANATION: “Unless” means “if…not,” so “unless you work hard” becomes “if you do not work hard.” The negative result clause remains unchanged.
+---
+ID 85668 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: What does the idiom “at sixes and sevens” mean?
+  A. In perfect order
+  B. In a state of confusion
+  C. In great excitement
+  D. In complete agreement
+STORED ANSWER: B
+EXPLANATION: The idiom means being confused or disorganized. Example: The office was at sixes and sevens after the manager resigned.
+---
+ID 85669 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: What is the meaning of “once in a blue moon”?
+  A. Every month
+  B. At the right moment
+  C. Very rarely
+  D. Unexpectedly
+STORED ANSWER: C
+EXPLANATION: It refers to something that happens infrequently. Example: He visits his hometown once in a blue moon.
+---
+ID 85670 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: Choose the meaning of “a blessing in disguise.”
+  A. Something that appears bad but turns out beneficial
+  B. A reward for good behaviour
+  C. A secret religious ceremony
+  D. An unexpected punishment
+STORED ANSWER: A
+EXPLANATION: An apparently unfortunate event may eventually produce a good result. Example: Losing that job was a blessing in disguise because she found a better one.
+---
+ID 85671 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: What does “to smell a rat” mean?
+  A. To detect a bad odour
+  B. To accuse someone publicly
+  C. To discover a hidden object
+  D. To suspect something is wrong
+STORED ANSWER: D
+EXPLANATION: This idiom means to become suspicious that something dishonest or unusual is happening. Example: I smelled a rat when he refused to explain the transaction.
+---
+ID 85672 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: “To add fuel to the fire” means—
+  A. To solve a difficult problem
+  B. To make a bad situation worse
+  C. To encourage peaceful discussion
+  D. To start a new project
+STORED ANSWER: B
+EXPLANATION: The expression describes an action that intensifies an existing conflict or problem. Example: His insulting remarks added fuel to the fire.
+---
+ID 85673 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: What does “to hit the nail on the head” mean?
+  A. To make an accurate point
+  B. To work very slowly
+  C. To make a serious mistake
+  D. To avoid a difficult question
+STORED ANSWER: A
+EXPLANATION: It means identifying the exact cause of a problem or stating something precisely. Example: Your analysis hit the nail on the head.
+---
+ID 85674 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: The idiom “to spill the beans” means—
+  A. To waste food
+  B. To create unnecessary trouble
+  C. To reveal a secret
+  D. To disclose financial losses only
+STORED ANSWER: C
+EXPLANATION: It means disclosing confidential information, intentionally or accidentally. Example: She spilled the beans about the surprise party.
+---
+ID 85675 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: What is meant by “to beat around the bush”?
+  A. To work in a garden
+  B. To defeat an opponent
+  C. To discuss a subject thoroughly
+  D. To avoid coming directly to the point
+STORED ANSWER: D
+EXPLANATION: The idiom describes speaking indirectly instead of addressing the main issue. Example: Stop beating around the bush and tell me what happened.
+---
+ID 85676 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: “To burn the midnight oil” means—
+  A. To waste electricity at night
+  B. To work or study late into the night
+  C. To celebrate until midnight
+  D. To finish work early
+STORED ANSWER: B
+EXPLANATION: This expression refers to staying up late to work or study. Example: She burned the midnight oil before the recruitment examination.
+---
+ID 85677 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: What does “to turn over a new leaf” mean?
+  A. To change one's behaviour for the better
+  B. To change one's profession frequently
+  C. To abandon an unfinished task
+  D. To repeat an old mistake
+STORED ANSWER: A
+EXPLANATION: It means making a fresh start by adopting better habits or conduct. Example: After the warning, he turned over a new leaf.
+---
+ID 85678 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: “To make both ends meet” means—
+  A. To finish two tasks simultaneously
+  B. To settle a dispute
+  C. To live within one's income
+  D. To earn an unusually large profit
+STORED ANSWER: C
+EXPLANATION: The idiom means having just enough money to cover one's expenses. Example: Many families struggle to make both ends meet.
+---
+ID 85679 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: What does “to bury the hatchet” mean?
+  A. To hide evidence of a crime
+  B. To postpone an argument
+  C. To avoid meeting an opponent
+  D. To end a quarrel and make peace
+STORED ANSWER: D
+EXPLANATION: The expression refers to ending hostility between people. Example: The two colleagues finally buried the hatchet.
+---
+ID 85680 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: The phrase “a storm in a teacup” means—
+  A. A serious natural disaster
+  B. A great deal of fuss over a trivial matter
+  C. A sudden financial crisis
+  D. An unexpected change of plan
+STORED ANSWER: B
+EXPLANATION: It describes an exaggerated reaction to something unimportant. Example: Their argument over a minor error was a storm in a teacup.
+---
+ID 85681 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: What does “to keep an eye on” mean?
+  A. To watch or monitor carefully
+  B. To ignore deliberately
+  C. To criticize constantly
+  D. To protect someone secretly
+STORED ANSWER: A
+EXPLANATION: It means observing someone or something attentively. Example: Please keep an eye on the documents while I am away.
+---
+ID 85682 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: “To take something with a grain of salt” means—
+  A. To accept information as absolutely true
+  B. To reject every suggestion
+  C. To treat information with some scepticism
+  D. To make a difficult decision
+STORED ANSWER: C
+EXPLANATION: The expression advises against believing something completely without verification. Example: Take online rumours with a grain of salt.
+---
+ID 85683 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: What is the meaning of “to face the music”?
+  A. To attend a musical performance
+  B. To celebrate an achievement
+  C. To avoid responsibility
+  D. To accept the unpleasant consequences of one's actions
+STORED ANSWER: D
+EXPLANATION: It means confronting the consequences of one's mistakes or decisions. Example: He had to face the music after the audit exposed the irregularities.
+---
+ID 85684 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: “To let the cat out of the bag” means—
+  A. To free oneself from danger
+  B. To reveal a secret accidentally
+  C. To escape from responsibility
+  D. To make an unexpected profit
+STORED ANSWER: B
+EXPLANATION: This idiom refers to unintentionally disclosing confidential information. Example: He let the cat out of the bag about the promotion.
+---
+ID 85685 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: What does “to pull someone's leg” mean?
+  A. To tease or joke with someone
+  B. To physically restrain someone
+  C. To help someone escape
+  D. To persuade someone to resign
+STORED ANSWER: A
+EXPLANATION: It means jokingly deceiving or teasing another person. Example: I was only pulling your leg when I said the exam had been cancelled.
+---
+ID 85686 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: The idiom “to be in hot water” means—
+  A. To be physically exhausted
+  B. To be financially successful
+  C. To be in trouble
+  D. To be extremely busy
+STORED ANSWER: C
+EXPLANATION: It describes being in a difficult situation, especially after doing something wrong. Example: The officer was in hot water for violating the rules.
+---
+ID 85687 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: What does “to break the ice” mean?
+  A. To end a friendship
+  B. To create a serious disagreement
+  C. To interrupt a formal meeting
+  D. To make people feel more comfortable at the beginning
+STORED ANSWER: D
+EXPLANATION: The idiom means reducing initial awkwardness or tension in a social situation. Example: The speaker told a joke to break the ice.
+---
+ID 85688 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: “To cry over spilt milk” means—
+  A. To complain about another person's behaviour
+  B. To regret something that cannot be undone
+  C. To mourn a recent loss publicly
+  D. To exaggerate a minor achievement
+STORED ANSWER: B
+EXPLANATION: The expression advises against wasting time regretting an irreversible event. Example: The deadline has passed, so there is no use crying over spilt milk.
+---
+ID 85689 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: What does “to be on cloud nine” mean?
+  A. To be extremely happy
+  B. To be deeply confused
+  C. To feel physically unwell
+  D. To be financially independent
+STORED ANSWER: A
+EXPLANATION: It describes a state of great happiness or excitement. Example: She was on cloud nine after receiving the appointment letter.
+---
+ID 85690 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: “To cut corners” means—
+  A. To redesign something attractively
+  B. To finish every task carefully
+  C. To take shortcuts, often at the expense of quality
+  D. To reduce the size of an object
+STORED ANSWER: C
+EXPLANATION: The idiom refers to saving time or money by omitting necessary steps. Example: A bank must never cut corners when verifying documents.
+---
+ID 85691 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: What does “to get out of hand” mean?
+  A. To lose a physical object
+  B. To refuse to help someone
+  C. To surrender voluntarily
+  D. To become uncontrollable
+STORED ANSWER: D
+EXPLANATION: It describes a situation that becomes difficult to manage. Example: The dispute got out of hand before the supervisor intervened.
+---
+ID 85692 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: The expression “to put all one's eggs in one basket” means—
+  A. To organise resources efficiently
+  B. To risk everything on a single plan or opportunity
+  C. To distribute investments equally
+  D. To prepare for several alternatives
+STORED ANSWER: B
+EXPLANATION: It warns against depending entirely on one option. Example: Investors should avoid putting all their eggs in one basket.
+---
+ID 85693 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: What does “a man of letters” mean?
+  A. A postman
+  B. A skilled typist
+  C. A learned person or literary scholar
+  D. A person who writes business letters
+STORED ANSWER: C
+EXPLANATION: A man of letters is a person engaged in literary or scholarly pursuits. The expression is traditionally gendered, though literary scholar is a gender-neutral alternative.
+---
+ID 85694 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: “To turn a deaf ear” means—
+  A. To refuse to listen
+  B. To misunderstand a statement
+  C. To speak very loudly
+  D. To lose one's hearing temporarily
+STORED ANSWER: A
+EXPLANATION: The idiom means deliberately ignoring advice, requests or complaints. Example: The authorities turned a deaf ear to the residents' concerns.
+---
+ID 85695 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: What does “to have a heart of gold” mean?
+  A. To be wealthy
+  B. To be courageous in battle
+  C. To be ambitious
+  D. To be very kind and generous
+STORED ANSWER: D
+EXPLANATION: The phrase describes someone who is exceptionally kind and caring. Example: Despite his strict manner, the teacher has a heart of gold.
+---
+ID 85696 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: “To be a wet blanket” means—
+  A. To be physically weak
+  B. To spoil other people's enjoyment
+  C. To avoid financial risks
+  D. To be unnecessarily generous
+STORED ANSWER: B
+EXPLANATION: A wet blanket is someone whose attitude or behaviour dampens other people's enthusiasm. Example: Do not be a wet blanket at the celebration.
+---
+ID 85697 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: What does “to keep someone at arm's length” mean?
+  A. To maintain a safe physical distance only
+  B. To offer someone protection
+  C. To avoid becoming too friendly or involved with someone
+  D. To help someone achieve independence
+STORED ANSWER: C
+EXPLANATION: The expression means maintaining emotional or social distance. Example: He keeps unreliable business partners at arm's length.
+---
+ID 85698 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: The idiom “to have a chip on one's shoulder” means—
+  A. To be easily offended because of a perceived grievance
+  B. To be physically injured
+  C. To carry a heavy responsibility willingly
+  D. To be unusually proud of an achievement
+STORED ANSWER: A
+EXPLANATION: It describes a resentful or defensive attitude arising from a sense of having been wronged. Example: He has a chip on his shoulder about being overlooked for promotion.
+---
+ID 85699 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: What does “to wash one's dirty linen in public” mean?
+  A. To perform household chores publicly
+  B. To expose a competitor's mistakes
+  C. To spread false rumours
+  D. To discuss private or embarrassing matters publicly
+STORED ANSWER: D
+EXPLANATION: The idiom refers to revealing personal disputes or family problems in public. Example: The director refused to wash the company's dirty linen in public.
+---
+ID 85700 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: “To take someone under one's wing” means—
+  A. To criticise someone severely
+  B. To guide and protect someone
+  C. To dismiss someone from a job
+  D. To make someone financially dependent
+STORED ANSWER: B
+EXPLANATION: It means offering support, guidance or protection to a less experienced person. Example: The senior officer took the new recruit under her wing.
+---
+ID 85701 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: What is the meaning of “to put on airs”?
+  A. To behave in a frightened manner
+  B. To act without preparation
+  C. To behave as though one is more important than others
+  D. To speak in a foreign accent
+STORED ANSWER: C
+EXPLANATION: The phrase describes affected superiority or pretentious behaviour. Example: He began putting on airs after his promotion.
+---
+ID 85702 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: “To make a mountain out of a molehill” means—
+  A. To exaggerate a minor problem
+  B. To achieve an impossible goal
+  C. To solve a complicated problem
+  D. To create something from nothing
+STORED ANSWER: A
+EXPLANATION: It means treating a small difficulty as if it were a major crisis. Example: You are making a mountain out of a molehill over a spelling mistake.
+---
+ID 85703 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: What does “to give someone the cold shoulder” mean?
+  A. To offer help reluctantly
+  B. To criticise someone indirectly
+  C. To postpone a meeting
+  D. To deliberately ignore someone
+STORED ANSWER: D
+EXPLANATION: The expression means treating someone in an unfriendly or dismissive manner. Example: His former colleagues gave him the cold shoulder.
+---
+ID 85704 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: “To be all ears” means—
+  A. To be unable to hear clearly
+  B. To listen with keen interest
+  C. To gossip about others
+  D. To speak without interruption
+STORED ANSWER: B
+EXPLANATION: The idiom indicates complete attention and eagerness to hear something. Example: Tell me about the interview; I am all ears.
+---
+ID 85705 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: What does “to have one's hands full” mean?
+  A. To receive a valuable gift
+  B. To be physically strong
+  C. To be very busy with responsibilities
+  D. To have sufficient money
+STORED ANSWER: C
+EXPLANATION: The expression means having more than enough work or responsibilities to manage. Example: The accounts department has its hands full during the annual audit.
+---
+ID 85706 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: “To bite one's tongue” means—
+  A. To refrain from saying something
+  B. To speak rudely
+  C. To admit a serious mistake
+  D. To reveal confidential information
+STORED ANSWER: A
+EXPLANATION: It means deliberately holding back a comment, often to avoid offending someone. Example: She bit her tongue instead of criticising her supervisor.
+---
+ID 85707 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: What does “to put one's foot down” mean?
+  A. To walk with difficulty
+  B. To refuse to participate
+  C. To admit defeat
+  D. To assert authority firmly
+STORED ANSWER: D
+EXPLANATION: The idiom means taking a firm stand and refusing to tolerate something. Example: The manager put his foot down over repeated lateness.
+---
+ID 85708 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: “To have a finger in every pie” means—
+  A. To be an excellent cook
+  B. To be involved in many different activities or affairs
+  C. To be responsible for one particular task
+  D. To interfere only in family matters
+STORED ANSWER: B
+EXPLANATION: The phrase describes someone who participates in numerous matters, sometimes excessively. Example: He has a finger in every pie in the organisation.
+---
+ID 85709 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: What does “to lose face” mean?
+  A. To become physically unattractive
+  B. To forget an important name
+  C. To suffer a loss of respect or prestige
+  D. To lose confidence in a friend
+STORED ANSWER: C
+EXPLANATION: The idiom refers to public embarrassment or a loss of reputation. Example: The official apologised to avoid losing face.
+---
+ID 85710 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: “To get on someone's nerves” means—
+  A. To annoy someone
+  B. To encourage someone
+  C. To frighten someone deliberately
+  D. To gain someone's confidence
+STORED ANSWER: A
+EXPLANATION: It describes behaviour that irritates or exasperates another person. Example: His constant interruptions get on my nerves.
+---
+ID 85711 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: What does “to be in someone's good books” mean?
+  A. To be listed as an author
+  B. To have access to someone's library
+  C. To borrow money successfully
+  D. To be regarded favourably by someone
+STORED ANSWER: D
+EXPLANATION: The phrase means being in someone's favour or enjoying their approval. Example: She is in the manager's good books because of her reliability.
+---
+ID 85712 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: “To see eye to eye” means—
+  A. To compete with someone
+  B. To agree with someone
+  C. To watch someone closely
+  D. To challenge someone's authority
+STORED ANSWER: B
+EXPLANATION: The idiom means sharing the same opinion or viewpoint. Example: The two auditors do not see eye to eye on the proposed changes.
+---
+ID 85713 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: What does “to be a black sheep” mean?
+  A. To be the most successful family member
+  B. To be an outsider because of one's age
+  C. To be a disreputable or embarrassing member of a group or family
+  D. To be a person who avoids social gatherings
+STORED ANSWER: C
+EXPLANATION: The expression refers to a member whose behaviour brings disapproval or embarrassment to the group. Example: He was considered the black sheep of the family.
+---
+ID 85714 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: “To be born with a silver spoon in one's mouth” means—
+  A. To be born into a wealthy family
+  B. To inherit a professional skill
+  C. To be exceptionally intelligent
+  D. To be raised without discipline
+STORED ANSWER: A
+EXPLANATION: This idiom refers to being born into privilege and wealth. Example: Unlike those born with a silver spoon in their mouths, she built her career from scratch.
+---
+ID 85715 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: What does “to have one's heart in the right place” mean?
+  A. To be romantically interested in someone
+  B. To be emotionally unstable
+  C. To be physically healthy
+  D. To have good intentions
+STORED ANSWER: D
+EXPLANATION: It describes someone whose intentions are kind, even if their actions are imperfect. Example: He sometimes makes mistakes, but his heart is in the right place.
+---
+ID 85716 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: “To pull strings” means—
+  A. To manipulate a musical instrument
+  B. To use personal influence to obtain an advantage
+  C. To work hard without assistance
+  D. To threaten someone indirectly
+STORED ANSWER: B
+EXPLANATION: The expression refers to using connections or influence to secure a result. Example: He got the appointment by pulling strings.
+---
+ID 85717 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: What does “to be thick-skinned” mean?
+  A. To be physically strong
+  B. To be dishonest in business
+  C. To be insensitive to criticism or insults
+  D. To be stubborn about every decision
+STORED ANSWER: C
+EXPLANATION: A thick-skinned person is not easily upset by criticism. Example: A public official needs to be thick-skinned when facing harsh scrutiny.
+---
+ID 85718 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: What does “to leave no stone unturned” mean?
+  A. To abandon a difficult task
+  B. To search only in familiar places
+  C. To make a careless attempt
+  D. To make every possible effort
+STORED ANSWER: D
+EXPLANATION: The idiom means doing everything possible to achieve a goal or find something. Example: The investigators left no stone unturned.
+---
+ID 85719 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: “To get the ball rolling” means—
+  A. To start an activity or process
+  B. To complete a difficult assignment
+  C. To delay an important decision
+  D. To repeat an earlier action
+STORED ANSWER: A
+EXPLANATION: It refers to initiating an activity so that progress can begin. Example: The chairperson got the ball rolling by introducing the agenda.
+---
+ID 85720 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: What does “to miss the boat” mean?
+  A. To arrive at a harbour late
+  B. To misunderstand a direction
+  C. To lose an opportunity
+  D. To fail an examination
+STORED ANSWER: C
+EXPLANATION: The expression means failing to take advantage of an opportunity at the right time. Example: Apply now, or you may miss the boat.
+---
+ID 85721 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: “To learn the ropes” means—
+  A. To learn sailing techniques exclusively
+  B. To learn how a job or activity is done
+  C. To understand a complicated theory
+  D. To memorise a set of instructions
+STORED ANSWER: B
+EXPLANATION: The idiom refers to learning the basic procedures of a task or profession. Example: It took her a month to learn the ropes at the bank.
+---
+ID 85722 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: What does “to be back to square one” mean?
+  A. To achieve the first milestone
+  B. To revise a completed project
+  C. To win a competition
+  D. To return to the starting point after a failure or setback
+STORED ANSWER: D
+EXPLANATION: The expression means having to begin again because previous efforts have failed. Example: The software error sent the entire project back to square one.
+---
+ID 85723 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: “To weather the storm” means—
+  A. To survive a difficult period
+  B. To predict the weather accurately
+  C. To avoid making decisions
+  D. To create a new problem
+STORED ANSWER: A
+EXPLANATION: It means enduring adversity without being defeated. Example: The institution weathered the financial storm.
+---
+ID 85724 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: What does “to take the bull by the horns” mean?
+  A. To avoid unnecessary confrontation
+  B. To act without considering consequences
+  C. To confront a difficult situation directly
+  D. To surrender to a stronger opponent
+STORED ANSWER: C
+EXPLANATION: The idiom describes facing a problem boldly instead of avoiding it. Example: The manager took the bull by the horns and addressed the complaints.
+---
+ID 85725 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: “To be in the same boat” means—
+  A. To travel together
+  B. To be in the same difficult situation
+  C. To have identical opinions
+  D. To work for the same organisation
+STORED ANSWER: B
+EXPLANATION: It means sharing similar circumstances, especially an unpleasant or challenging situation. Example: All the candidates are in the same boat.
+---
+ID 85726 | subject 602 | topic Idioms_and_Phrases | source (none)
+Q: What does “to throw in the towel” mean?
+  A. To clean up a workplace
+  B. To ask for additional assistance
+  C. To celebrate a victory
+  D. To admit defeat or give up
+STORED ANSWER: D
+EXPLANATION: The expression originates from boxing, where throwing in the towel signals surrender. Example: Despite repeated failures, she refused to throw in the towel.
+---

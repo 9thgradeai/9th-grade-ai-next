@@ -1,0 +1,55 @@
+{
+  "generatedAt": "2026-11-29T19:13:30.170Z",
+  "expectedRows": 11750,
+  "actualRows": 11750,
+  "postRepairSha256": "7e3bfeaaa97016603f78b95b12ff083f05bb1708a10cce3082faef3c65e61ed5",
+  "expectedSha256": "7e3bfeaaa97016603f78b95b12ff083f05bb1708a10cce3082faef3c65e61ed5",
+  "canonicalMatchesLedger": true,
+  "fieldDiffs": {},
+  "examples": [],
+  "activeCounts": {
+    "active": 10685,
+    "softDeactivated": 1065
+  },
+  "auditStatusCounts": {
+    "VERIFIED_VALID": 5410,
+    "NEEDS_HUMAN_REVIEW": 1486,
+    "INVALID": 936,
+    "REPAIRED": 3918
+  },
+  "relatedTableCountsBefore": {
+    "QuestionAttempt": 2237,
+    "UserQuestionProgress": 1397,
+    "Bookmark": 0,
+    "ExamAttempt": 141,
+    "MockTestResult": 147,
+    "LearningEvent": 3
+  },
+  "relatedTableCountsAfter": {
+    "QuestionAttempt": 2237,
+    "UserQuestionProgress": 1397,
+    "Bookmark": 0,
+    "ExamAttempt": 141,
+    "MockTestResult": 147,
+    "LearningEvent": 3
+  },
+  "relationDiffs": [],
+  "machineFindingsAfter": {
+    "byStatus": {
+      "VERIFIED_VALID": 9444,
+      "NEEDS_HUMAN_REVIEW": 1197,
+      "REPAIRABLE": 1109
+    },
+    "codeCounts": {
+      "TOPIC_MISSING": 1085,
+      "ANSWER_LETTER_NOT_TEXT": 938,
+      "SCAFFOLD_LEAK": 861,
+      "TOPIC_HEURISTIC_MISMATCH": 241,
+      "EXPL_ANSWER_CONTRADICTION": 134,
+      "DUPLICATE_OPTIONS": 99,
+      "AMBIGUOUS_ANSWER_DUPLICATE_OPTION": 49,
+      "ESCAPE_SEQUENCE_LEAK": 14
+    }
+  },
+  "ok": true
+}

@@ -1,0 +1,2702 @@
+ID 56591 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: We should not interfere ___ other people's affairs.
+  A. on
+  B. with
+  C. at
+  D. for
+STORED ANSWER: with
+EXPLANATION: Interfere with means meddle in or disrupt something. Example: Do not interfere with the investigation.
+---
+ID 56592 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The company specializes ___ financial services.
+  A. at
+  B. on
+  C. in
+  D. for
+STORED ANSWER: in
+EXPLANATION: Use specialize in a subject, field, or service. Example: The firm specializes in risk management.
+---
+ID 56593 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: He succeeded ___ solving the problem.
+  A. at
+  B. on
+  C. with
+  D. in
+STORED ANSWER: in
+EXPLANATION: Succeed in is followed by a noun or gerund. Example: She succeeded in passing the examination.
+---
+ID 56594 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The officer objected ___ the proposed changes.
+  A. to
+  B. against
+  C. for
+  D. on
+STORED ANSWER: to
+EXPLANATION: The verb object takes to. When followed by an action, the next verb is usually a gerund: objected to changing the rules.
+---
+ID 56595 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: This product differs ___ the previous model.
+  A. with
+  B. than
+  C. from
+  D. to
+STORED ANSWER: from
+EXPLANATION: In standard formal English, differ from is used to indicate dissimilarity. Example: The new policy differs from the old one.
+---
+ID 56596 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The candidate was selected ___ merit.
+  A. in
+  B. on
+  C. at
+  D. with
+STORED ANSWER: on
+EXPLANATION: The fixed expression is on merit or on the basis of merit. It means selection according to ability or achievement.
+---
+ID 56597 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: He abstained ___ voting.
+  A. of
+  B. against
+  C. to
+  D. from
+STORED ANSWER: from
+EXPLANATION: Abstain from means deliberately refrain from an action. Example: The member abstained from voting.
+---
+ID 56598 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: We must adhere ___ the rules.
+  A. to
+  B. with
+  C. by
+  D. for
+STORED ANSWER: to
+EXPLANATION: Adhere to means follow or remain faithful to a rule, principle, or agreement. Example: Employees must adhere to the code of conduct.
+---
+ID 56599 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The government should invest ___ education.
+  A. at
+  B. for
+  C. in
+  D. on
+STORED ANSWER: in
+EXPLANATION: Use invest in an asset, sector, or activity. Example: The country invests in human capital.
+---
+ID 56600 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The manager is looking ___ a suitable candidate.
+  A. after
+  B. for
+  C. into
+  D. over
+STORED ANSWER: for
+EXPLANATION: Look for means search for something or someone. Do not confuse it with look after (take care of) or look into (investigate).
+---
+ID 56601 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The committee will look ___ the complaint.
+  A. after
+  B. for
+  C. over
+  D. into
+STORED ANSWER: into
+EXPLANATION: Look into means investigate or examine. Example: The authorities will look into the allegations.
+---
+ID 56602 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: She looks ___ her younger brother when their parents are away.
+  A. after
+  B. into
+  C. for
+  D. at
+STORED ANSWER: after
+EXPLANATION: Look after means take care of. Example: The nurse looks after the patients.
+---
+ID 56603 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: You should not look ___ people who are less fortunate.
+  A. over
+  B. into
+  C. down on
+  D. after
+STORED ANSWER: down on
+EXPLANATION: Look down on means regard someone as inferior. The opposite is look up to, meaning admire or respect.
+---
+ID 56604 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: I look ___ my teacher as a role model.
+  A. down on
+  B. up to
+  C. into
+  D. away from
+STORED ANSWER: up to
+EXPLANATION: Look up to means admire and respect someone. Example: Many students look up to their teachers.
+---
+ID 56605 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The meeting was put ___ until next week.
+  A. off
+  B. out
+  C. away
+  D. up
+STORED ANSWER: off
+EXPLANATION: Put off means postpone. Example: The interview was put off because of bad weather.
+---
+ID 56606 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The fire broke ___ at midnight.
+  A. into
+  B. up
+  C. out
+  D. off
+STORED ANSWER: out
+EXPLANATION: Break out means begin suddenly, especially of a fire, war, or disease. Example: A fire broke out in the warehouse.
+---
+ID 56607 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The thief broke ___ the house through a window.
+  A. out
+  B. into
+  C. away
+  D. down
+STORED ANSWER: into
+EXPLANATION: Break into means enter a place by force or unlawfully. Example: Someone broke into the office.
+---
+ID 56608 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The negotiations broke ___ without an agreement.
+  A. out
+  B. into
+  C. away
+  D. down
+STORED ANSWER: down
+EXPLANATION: Break down can mean fail or collapse, including negotiations or a process. Example: The talks broke down after a dispute.
+---
+ID 56609 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The suspect finally gave ___ to police pressure.
+  A. in
+  B. up
+  C. away
+  D. off
+STORED ANSWER: in
+EXPLANATION: Give in means surrender or stop resisting. Give up usually means quit or abandon an activity.
+---
+ID 56610 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: He is afraid ___ snakes.
+  A. from
+  B. of
+  C. with
+  D. at
+STORED ANSWER: of
+EXPLANATION: The standard combination is afraid of. Example: She is afraid of heights.
+---
+ID 56611 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: She is capable ___ handling difficult situations.
+  A. to
+  B. for
+  C. of
+  D. with
+STORED ANSWER: of
+EXPLANATION: Use capable of followed by a noun or gerund. Example: He is capable of managing the team.
+---
+ID 56612 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The manager is responsible ___ supervising the staff.
+  A. for
+  B. of
+  C. to
+  D. with
+STORED ANSWER: for
+EXPLANATION: Responsible for identifies a duty or obligation. Example: She is responsible for preparing the report.
+---
+ID 56613 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: This region is rich ___ natural resources.
+  A. of
+  B. with
+  C. by
+  D. in
+STORED ANSWER: in
+EXPLANATION: The usual expression is rich in resources, minerals, or nutrients. Example: Bangladesh is rich in natural beauty.
+---
+ID 56614 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: He is senior ___ me in the service.
+  A. than
+  B. to
+  C. from
+  D. over
+STORED ANSWER: to
+EXPLANATION: Senior takes to, not than, in standard comparisons. The same pattern applies to junior to, superior to, and inferior to.
+---
+ID 56615 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: This machine is superior ___ the old one.
+  A. than
+  B. from
+  C. to
+  D. over
+STORED ANSWER: to
+EXPLANATION: The correct construction is superior to. Avoid superior than, which is nonstandard in this usage.
+---
+ID 56616 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: His views are contrary ___ mine.
+  A. to
+  B. with
+  C. from
+  D. against
+STORED ANSWER: to
+EXPLANATION: Contrary to means opposite to or in conflict with. Example: His actions were contrary to the rules.
+---
+ID 56617 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The witness was familiar ___ the facts of the case.
+  A. to
+  B. by
+  C. on
+  D. with
+STORED ANSWER: with
+EXPLANATION: Use familiar with when someone knows something. Familiar to means known or recognizable to someone, as in The song is familiar to me.
+---
+ID 56618 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: I am grateful ___ you for your assistance.
+  A. with
+  B. to
+  C. for
+  D. by
+STORED ANSWER: to
+EXPLANATION: Use grateful to someone for something. Example: I am grateful to my teacher for her guidance.
+---
+ID 56619 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: She is keen ___ learning foreign languages.
+  A. on
+  B. at
+  C. in
+  D. for
+STORED ANSWER: on
+EXPLANATION: The expression keen on indicates enthusiasm or strong interest. It is followed by a noun or gerund: keen on reading.
+---
+ID 56620 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The child is fond ___ sweets.
+  A. with
+  B. at
+  C. of
+  D. for
+STORED ANSWER: of
+EXPLANATION: Fond of means having a liking for someone or something. Example: She is fond of classical music.
+---
+ID 56621 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The officer was indifferent ___ the criticism.
+  A. with
+  B. at
+  C. for
+  D. to
+STORED ANSWER: to
+EXPLANATION: Indifferent to means not interested in or not affected by something. Example: He remained indifferent to public opinion.
+---
+ID 56622 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: He is eligible ___ the position.
+  A. to
+  B. for
+  C. of
+  D. with
+STORED ANSWER: for
+EXPLANATION: Use eligible for a position, benefit, or opportunity. Example: She is eligible for promotion.
+---
+ID 56623 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: This medicine is effective ___ treating the infection.
+  A. in
+  B. on
+  C. at
+  D. for
+STORED ANSWER: in
+EXPLANATION: Effective in doing something is a standard construction. Example: The method is effective in reducing costs.
+---
+ID 56624 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: He is accustomed ___ getting up early.
+  A. with
+  B. for
+  C. to
+  D. at
+STORED ANSWER: to
+EXPLANATION: Accustomed to means used to something. Here, to is a preposition, so it is followed by the gerund getting.
+---
+ID 56625 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The new employee is not accustomed ___ this kind of pressure.
+  A. for
+  B. with
+  C. at
+  D. to
+STORED ANSWER: to
+EXPLANATION: The fixed expression is accustomed to. It can be followed by a noun or a gerund: accustomed to pressure, accustomed to working late.
+---
+ID 56626 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: He is addicted ___ gambling.
+  A. to
+  B. with
+  C. for
+  D. on
+STORED ANSWER: to
+EXPLANATION: The correct combination is addicted to. Since to is a preposition here, use a gerund after it: addicted to gambling.
+---
+ID 56627 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: She is anxious ___ her son's health.
+  A. for
+  B. about
+  C. with
+  D. at
+STORED ANSWER: about
+EXPLANATION: Anxious about expresses worry or concern. Example: The parents are anxious about the results.
+---
+ID 56628 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: He is anxious ___ please his superiors.
+  A. about
+  B. with
+  C. to
+  D. for
+STORED ANSWER: to
+EXPLANATION: Anxious to do something can mean eager or strongly wishing to do it. Example: She is anxious to succeed.
+---
+ID 56629 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The teacher was pleased ___ the students' performance.
+  A. at
+  B. for
+  C. with
+  D. by
+STORED ANSWER: with
+EXPLANATION: Pleased with is commonly used for satisfaction with a person, result, or thing. Example: The examiner was pleased with the answer.
+---
+ID 56630 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: He is annoyed ___ me for arriving late.
+  A. with
+  B. at
+  C. for
+  D. on
+STORED ANSWER: with
+EXPLANATION: Annoyed with someone is standard when identifying the person causing irritation. Annoyed at/about something is also possible.
+---
+ID 56631 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The country is dependent ___ imported fuel.
+  A. in
+  B. of
+  C. from
+  D. on
+STORED ANSWER: on
+EXPLANATION: Use dependent on to identify what someone or something relies upon. Example: The company is dependent on foreign investment.
+---
+ID 56632 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: This rule is applicable ___ all employees.
+  A. for
+  B. to
+  C. with
+  D. on
+STORED ANSWER: to
+EXPLANATION: The correct expression is applicable to. Example: The regulation is applicable to all applicants.
+---
+ID 56633 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: He is conscious ___ the importance of discipline.
+  A. about
+  B. at
+  C. of
+  D. with
+STORED ANSWER: of
+EXPLANATION: Conscious of means aware of. Example: She is conscious of her responsibilities.
+---
+ID 56634 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: I am confident ___ his success.
+  A. of
+  B. for
+  C. with
+  D. on
+STORED ANSWER: of
+EXPLANATION: Confident of is used when expressing belief in a likely result. Example: We are confident of victory.
+---
+ID 56635 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: She is disappointed ___ the examination result.
+  A. on
+  B. at
+  C. for
+  D. in
+STORED ANSWER: at
+EXPLANATION: Disappointed at is commonly used for a result or event. Disappointed with a person or thing and disappointed in someone are also valid in appropriate contexts.
+---
+ID 56636 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The child is obedient ___ his parents.
+  A. with
+  B. for
+  C. to
+  D. at
+STORED ANSWER: to
+EXPLANATION: The adjective obedient takes to. Example: The students are obedient to their teachers.
+---
+ID 56637 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: He is notorious ___ his dishonesty.
+  A. with
+  B. about
+  C. of
+  D. for
+STORED ANSWER: for
+EXPLANATION: Notorious for identifies the undesirable conduct or quality for which someone is widely known. Example: The area is notorious for traffic congestion.
+---
+ID 56638 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The two brothers are jealous ___ each other.
+  A. of
+  B. with
+  C. at
+  D. on
+STORED ANSWER: of
+EXPLANATION: The standard combination is jealous of. Example: He was jealous of his colleague's success.
+---
+ID 56639 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The company is committed ___ improving customer service.
+  A. for
+  B. with
+  C. to
+  D. on
+STORED ANSWER: to
+EXPLANATION: Committed to means dedicated to a cause or activity. Because to is a preposition here, it can be followed by a gerund: committed to improving.
+---
+ID 56640 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: There is no alternative ___ hard work.
+  A. than
+  B. to
+  C. for
+  D. with
+STORED ANSWER: to
+EXPLANATION: The fixed expression is an alternative to. Example: There is no alternative to careful planning.
+---
+ID 56641 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The demand ___ skilled workers is increasing.
+  A. of
+  B. with
+  C. for
+  D. to
+STORED ANSWER: for
+EXPLANATION: Use demand for to identify what is wanted or needed. Example: Demand for foreign currency has increased.
+---
+ID 56642 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: He has a great aptitude ___ mathematics.
+  A. for
+  B. in
+  C. to
+  D. at
+STORED ANSWER: for
+EXPLANATION: Aptitude for means a natural ability or talent for something. Example: She has an aptitude for languages.
+---
+ID 56643 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The government should take measures to prevent the spread ___ disease.
+  A. for
+  B. with
+  C. to
+  D. of
+STORED ANSWER: of
+EXPLANATION: The noun spread commonly takes of when identifying what is spreading. Example: the spread of misinformation.
+---
+ID 56644 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The reason ___ his absence is still unknown.
+  A. of
+  B. for
+  C. to
+  D. with
+STORED ANSWER: for
+EXPLANATION: The standard expression is the reason for something. Example: What is the reason for the delay?
+---
+ID 56645 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: What is the cause ___ the accident?
+  A. for
+  B. to
+  C. of
+  D. with
+STORED ANSWER: of
+EXPLANATION: Use the cause of to identify the source of an event or problem. Example: The cause of the fire remains unknown.
+---
+ID 56646 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: His application was rejected on the grounds ___ insufficient evidence.
+  A. of
+  B. for
+  C. to
+  D. with
+STORED ANSWER: of
+EXPLANATION: The fixed phrase is on the grounds of, meaning for the stated reason. Example: The claim was rejected on the grounds of fraud.
+---
+ID 56647 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The bank has introduced a new system for the benefit ___ its customers.
+  A. to
+  B. for
+  C. with
+  D. of
+STORED ANSWER: of
+EXPLANATION: The expression for the benefit of means for someone's advantage or welfare. Example: The programme was designed for the benefit of students.
+---
+ID 56648 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: There is a close relationship ___ education and development.
+  A. among
+  B. between
+  C. with
+  D. for
+STORED ANSWER: between
+EXPLANATION: Use relationship between when identifying the connection between two entities. Example: the relationship between inflation and interest rates.
+---
+ID 56649 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The success of a business depends on the quality ___ its management.
+  A. with
+  B. for
+  C. of
+  D. at
+STORED ANSWER: of
+EXPLANATION: The standard phrase is the quality of something. The preposition of links the noun quality to the thing being described.
+---
+ID 56650 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: He has a strong preference ___ tea rather than coffee.
+  A. for
+  B. to
+  C. over
+  D. with
+STORED ANSWER: for
+EXPLANATION: Use preference for to indicate a liking for something. In a comparison, prefer X to Y is the standard construction.
+---
+ID 56651 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The minister expressed his concern ___ rising unemployment.
+  A. for
+  B. at
+  C. to
+  D. about
+STORED ANSWER: about
+EXPLANATION: Concern about identifies the issue causing worry. Concern for often emphasizes care for a person or their welfare.
+---
+ID 56652 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The report provides an explanation ___ the unexpected decline.
+  A. of
+  B. for
+  C. to
+  D. with
+STORED ANSWER: for
+EXPLANATION: Use an explanation for a result or event. Example: The analyst offered an explanation for the loss.
+---
+ID 56653 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The teacher has great respect ___ honest students.
+  A. to
+  B. for
+  C. with
+  D. of
+STORED ANSWER: for
+EXPLANATION: The usual expression is respect for someone or something. Example: We should show respect for the law.
+---
+ID 56654 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: There is a shortage ___ qualified teachers in rural areas.
+  A. of
+  B. for
+  C. with
+  D. to
+STORED ANSWER: of
+EXPLANATION: The noun shortage takes of to identify what is lacking. Example: a shortage of skilled workers.
+---
+ID 56655 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The company made a profit ___ its investment.
+  A. at
+  B. with
+  C. on
+  D. for
+STORED ANSWER: on
+EXPLANATION: The conventional expression is make a profit on an investment. Example: The firm made a profit on the transaction.
+---
+ID 56656 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The employee has access ___ confidential information.
+  A. with
+  B. to
+  C. for
+  D. at
+STORED ANSWER: to
+EXPLANATION: The fixed phrase is access to. Example: Only authorized staff have access to the records.
+---
+ID 56657 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The police conducted an investigation ___ the incident.
+  A. on
+  B. for
+  C. at
+  D. into
+STORED ANSWER: into
+EXPLANATION: Use an investigation into an event, allegation, or problem. Example: An investigation into the fraud is underway.
+---
+ID 56658 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: He has no control ___ his emotions.
+  A. over
+  B. on
+  C. at
+  D. to
+STORED ANSWER: over
+EXPLANATION: The expression control over means the power to direct or regulate something. Example: The manager has control over the budget.
+---
+ID 56659 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The company has a monopoly ___ the local market.
+  A. at
+  B. for
+  C. on
+  D. in
+STORED ANSWER: in
+EXPLANATION: A monopoly in a market is a standard expression. A monopoly on something is also correct, especially when referring to exclusive control over a particular product or activity.
+---
+ID 56660 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: He has a good command ___ English.
+  A. in
+  B. of
+  C. over
+  D. on
+STORED ANSWER: of
+EXPLANATION: The standard expression is a command of a language. Example: She has an excellent command of English grammar.
+---
+ID 56661 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The proposal is in accordance ___ the existing regulations.
+  A. to
+  B. of
+  C. with
+  D. for
+STORED ANSWER: with
+EXPLANATION: In accordance with means in agreement with or following a rule. Example: The decision was made in accordance with the law.
+---
+ID 56662 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The project was completed in compliance ___ safety standards.
+  A. with
+  B. to
+  C. for
+  D. by
+STORED ANSWER: with
+EXPLANATION: The fixed expression is in compliance with. It means following the applicable rules or requirements.
+---
+ID 56663 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: He is in charge ___ the accounts department.
+  A. for
+  B. to
+  C. with
+  D. of
+STORED ANSWER: of
+EXPLANATION: In charge of identifies the person responsible for a task or department. Example: She is in charge of recruitment.
+---
+ID 56664 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The decision was taken in response ___ public criticism.
+  A. with
+  B. to
+  C. for
+  D. at
+STORED ANSWER: to
+EXPLANATION: In response to means as an answer or reaction to something. Example: The bank revised its policy in response to complaints.
+---
+ID 56665 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The new system is designed with a view ___ reducing costs.
+  A. for
+  B. at
+  C. to
+  D. of
+STORED ANSWER: to
+EXPLANATION: The fixed phrase is with a view to, meaning with the aim of. Here to is a preposition, so it is followed by the gerund reducing.
+---
+ID 56666 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: He has an objection ___ the proposed arrangement.
+  A. against
+  B. to
+  C. for
+  D. with
+STORED ANSWER: to
+EXPLANATION: Use an objection to something. Example: The committee raised an objection to the proposal.
+---
+ID 56667 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: There is a possibility ___ rain this evening.
+  A. for
+  B. to
+  C. with
+  D. of
+STORED ANSWER: of
+EXPLANATION: The standard expression is a possibility of. Example: There is a possibility of delays.
+---
+ID 56668 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The committee reached an agreement ___ the terms of the contract.
+  A. on
+  B. at
+  C. with
+  D. for
+STORED ANSWER: on
+EXPLANATION: Agreement on is used for the subject or terms agreed upon. Agreement with can identify the person or party whose views are shared.
+---
+ID 56669 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: His lack ___ experience made the task difficult.
+  A. for
+  B. to
+  C. of
+  D. with
+STORED ANSWER: of
+EXPLANATION: The noun lack takes of when followed by the thing that is missing. Example: a lack of confidence.
+---
+ID 56670 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: He prefers tea ___ coffee.
+  A. than
+  B. to
+  C. over
+  D. from
+STORED ANSWER: to
+EXPLANATION: In standard exam grammar, prefer X to Y is the usual construction. Example: She prefers reading to watching television.
+---
+ID 56671 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The principal presided ___ the meeting.
+  A. in
+  B. over
+  C. at
+  D. on
+STORED ANSWER: over
+EXPLANATION: The standard expression is preside over a meeting. Example: The chairman presided over the annual meeting.
+---
+ID 56672 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The accused was acquitted ___ the charge of theft.
+  A. from
+  B. with
+  C. of
+  D. for
+STORED ANSWER: of
+EXPLANATION: The legal expression is acquit someone of a charge. Example: The court acquitted him of all charges.
+---
+ID 56673 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: He was deprived ___ his rightful inheritance.
+  A. from
+  B. with
+  C. off
+  D. of
+STORED ANSWER: of
+EXPLANATION: Deprive someone of something means prevent someone from having it. Example: The policy deprived them of their rights.
+---
+ID 56674 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The company was accused ___ violating the regulations.
+  A. of
+  B. for
+  C. with
+  D. to
+STORED ANSWER: of
+EXPLANATION: Use accused of before a noun or gerund describing the alleged offence. Example: She was accused of leaking confidential information.
+---
+ID 56675 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The witness testified ___ the accused.
+  A. for
+  B. against
+  C. to
+  D. with
+STORED ANSWER: against
+EXPLANATION: Testify against means give evidence that may be used to establish someone's guilt. Testify for means give evidence in someone's favour.
+---
+ID 56676 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The new law prohibits people ___ smoking in this area.
+  A. to
+  B. against
+  C. from
+  D. for
+STORED ANSWER: from
+EXPLANATION: The construction is prohibit someone from doing something. Example: The rules prohibit employees from sharing passwords.
+---
+ID 56677 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The officer was entrusted ___ the responsibility of managing the funds.
+  A. to
+  B. for
+  C. by
+  D. with
+STORED ANSWER: with
+EXPLANATION: Use entrust someone with something to assign responsibility. The alternative construction is entrust something to someone.
+---
+ID 56678 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: I cannot dispense ___ your assistance.
+  A. with
+  B. from
+  C. of
+  D. for
+STORED ANSWER: with
+EXPLANATION: Dispense with means manage without or do away with something. Example: We cannot dispense with the required checks.
+---
+ID 56679 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The officer is entitled ___ a leave allowance.
+  A. for
+  B. to
+  C. with
+  D. of
+STORED ANSWER: to
+EXPLANATION: Entitled to means having a right to something. Example: Eligible employees are entitled to the benefit.
+---
+ID 56680 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The chairman presided ___ the proceedings.
+  A. at
+  B. in
+  C. over
+  D. on
+STORED ANSWER: over
+EXPLANATION: Use preside over when someone directs or chairs a meeting or proceedings. This is a common fixed-preposition question.
+---
+ID 56681 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The candidate was prevented ___ attending the interview.
+  A. to
+  B. against
+  C. for
+  D. from
+STORED ANSWER: from
+EXPLANATION: The passive form is be prevented from doing something. Example: He was prevented from entering the examination hall.
+---
+ID 56682 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The employees protested ___ the unfair decision.
+  A. against
+  B. for
+  C. to
+  D. with
+STORED ANSWER: against
+EXPLANATION: Protest against expresses opposition to a decision, policy, or action. Example: Workers protested against the wage cuts.
+---
+ID 56683 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: He has been accused of tampering ___ the evidence.
+  A. at
+  B. with
+  C. to
+  D. for
+STORED ANSWER: with
+EXPLANATION: The standard expression is tamper with, meaning interfere with something improperly. Example: Never tamper with official records.
+---
+ID 56684 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The company embarked ___ an ambitious expansion programme.
+  A. at
+  B. with
+  C. on
+  D. into
+STORED ANSWER: on
+EXPLANATION: Embark on means begin an important activity or undertaking. Example: The bank embarked on a digital transformation programme.
+---
+ID 56685 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The new rule applies ___ every applicant.
+  A. for
+  B. with
+  C. on
+  D. to
+STORED ANSWER: to
+EXPLANATION: The verb apply takes to when identifying the person or situation to which a rule is relevant. Example: This condition applies to all candidates.
+---
+ID 56686 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: He was accused of being involved ___ the fraud.
+  A. in
+  B. at
+  C. with
+  D. on
+STORED ANSWER: in
+EXPLANATION: Involved in identifies participation in an activity or event. Example: Several people were involved in the investigation.
+---
+ID 56687 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The committee arrived ___ a unanimous decision.
+  A. to
+  B. at
+  C. on
+  D. with
+STORED ANSWER: at
+EXPLANATION: The fixed expression is arrive at a decision or conclusion. We usually say arrive at a decision but arrive in Dhaka for reaching a city.
+---
+ID 56688 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The two parties finally agreed ___ the terms of settlement.
+  A. with
+  B. to
+  C. on
+  D. for
+STORED ANSWER: on
+EXPLANATION: Agree on is used when parties reach a common decision about a subject or terms. Agree to means accept a proposal or arrangement.
+---
+ID 56689 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The bank's decision was based ___ the applicant's credit history.
+  A. in
+  B. at
+  C. from
+  D. on
+STORED ANSWER: on
+EXPLANATION: The standard expression is based on. Example: The assessment was based on verified information.
+---
+ID 56690 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The manager warned the staff ___ the consequences of negligence.
+  A. about
+  B. for
+  C. with
+  D. to
+STORED ANSWER: about
+EXPLANATION: Warn someone about something means alert them to a possible danger or problem. Warn someone against doing something advises them not to do it.
+---
+ID 56691 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The doctor advised him to refrain ___ smoking.
+  A. of
+  B. from
+  C. with
+  D. against
+STORED ANSWER: from
+EXPLANATION: Refrain from means deliberately avoid an action. Example: Candidates must refrain from using mobile phones.
+---
+ID 56692 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The manager is accountable ___ the board for the department's performance.
+  A. for
+  B. with
+  C. to
+  D. at
+STORED ANSWER: to
+EXPLANATION: Accountable to identifies the person or body to whom one must answer. Accountable for identifies the responsibility or result.
+---
+ID 56693 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The success of the scheme is attributable ___ effective management.
+  A. for
+  B. with
+  C. from
+  D. to
+STORED ANSWER: to
+EXPLANATION: Attributable to means caused by or explained by something. Example: The improvement is attributable to better planning.
+---
+ID 56694 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: He is averse ___ taking unnecessary risks.
+  A. to
+  B. for
+  C. against
+  D. with
+STORED ANSWER: to
+EXPLANATION: Averse to means opposed or unwilling. Here to is a preposition, so it is followed by the gerund taking.
+---
+ID 56695 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The candidate was eligible ___ appointment.
+  A. to
+  B. for
+  C. of
+  D. with
+STORED ANSWER: for
+EXPLANATION: Use eligible for a job, appointment, or benefit. Example: The applicant is eligible for appointment to the post.
+---
+ID 56696 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: He is not immune ___ criticism.
+  A. with
+  B. from
+  C. to
+  D. against
+STORED ANSWER: to
+EXPLANATION: The standard expression is immune to. Example: No public institution is immune to criticism.
+---
+ID 56697 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The officer was commended ___ his honesty and diligence.
+  A. with
+  B. at
+  C. for
+  D. on
+STORED ANSWER: for
+EXPLANATION: Commend someone for something means praise them because of a quality or achievement. Example: She was commended for her excellent service.
+---
+ID 56698 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The manager was dissatisfied ___ the quality of the report.
+  A. at
+  B. with
+  C. on
+  D. for
+STORED ANSWER: with
+EXPLANATION: Dissatisfied with identifies the person or thing causing dissatisfaction. Example: The customers were dissatisfied with the service.
+---
+ID 56699 | subject 4959 | topic Preposition | source Bank English · prepositions
+Q: The officer has authority ___ approve the expenditure.
+  A. for
+  B. on
+  C. to
+  D. of
+STORED ANSWER: to
+EXPLANATION: The construction authority to do something identifies the power to take an action. Example: The manager has authority to approve the request.
+---
+ID 56700 | subject 4959 | topic Corrections_and_Agreement | source Bank English · prepositions
+Q: Choose the sentence with the correct preposition.
+  A. He is married with a doctor.
+  B. He is married to a doctor.
+  C. He is married by a doctor.
+  D. He is married from a doctor.
+STORED ANSWER: He is married to a doctor.
+EXPLANATION: The standard expression is married to someone. Do not confuse it with marry someone, which takes a direct object without a preposition.
+---
+ID 56701 | subject 4959 | topic Corrections_and_Agreement | source Bank English · prepositions
+Q: Choose the correct sentence.
+  A. She entered into the room quietly.
+  B. She entered at the room quietly.
+  C. She entered the room quietly.
+  D. She entered to the room quietly.
+STORED ANSWER: She entered the room quietly.
+EXPLANATION: Enter normally takes a direct object when it means go into a place. Thus, enter the room is preferred to enter into the room in this context.
+---
+ID 56702 | subject 4959 | topic Corrections_and_Agreement | source Bank English · prepositions
+Q: Choose the correct sentence.
+  A. We discussed about the matter yesterday.
+  B. We discussed on the matter yesterday.
+  C. We discussed over the matter yesterday.
+  D. We discussed the matter yesterday.
+STORED ANSWER: We discussed the matter yesterday.
+EXPLANATION: Discuss is normally transitive and does not take about before its direct object. Say discuss the issue, not discuss about the issue.
+---
+ID 56703 | subject 4959 | topic Corrections_and_Agreement | source Bank English · prepositions
+Q: Choose the correct sentence.
+  A. He resembles his father in appearance.
+  B. He resembles to his father in appearance.
+  C. He resembles with his father in appearance.
+  D. He resembles after his father in appearance.
+STORED ANSWER: He resembles his father in appearance.
+EXPLANATION: Resemble takes a direct object without a preposition. Therefore, resembles his father is correct.
+---
+ID 56704 | subject 4959 | topic Corrections_and_Agreement | source Bank English · prepositions
+Q: Choose the correct sentence.
+  A. The accident happened due to of negligence.
+  B. The accident happened because negligence.
+  C. The accident happened due to negligence.
+  D. The accident happened owing negligence.
+STORED ANSWER: The accident happened due to negligence.
+EXPLANATION: Due to means caused by and is followed by a noun or noun phrase. The expressions owing to negligence and because of negligence are also correct.
+---
+ID 56705 | subject 4959 | topic Corrections_and_Agreement | source Bank English · prepositions
+Q: Choose the correct sentence.
+  A. He has been absent since three days.
+  B. He has been absent for three days.
+  C. He has been absent from three days.
+  D. He has been absent during three days.
+STORED ANSWER: He has been absent for three days.
+EXPLANATION: Use for with a duration and since with a starting point. Compare for three days with since Monday.
+---
+ID 56706 | subject 4959 | topic Corrections_and_Agreement | source Bank English · prepositions
+Q: Choose the correct sentence.
+  A. I have known him since five years.
+  B. I know him for five years.
+  C. I have known him from five years.
+  D. I have known him for five years.
+STORED ANSWER: I have known him for five years.
+EXPLANATION: The present perfect with for expresses a state continuing over a period. Know is a stative verb and is not normally used in the continuous form here.
+---
+ID 56707 | subject 4959 | topic Corrections_and_Agreement | source Bank English · prepositions
+Q: Choose the correct sentence.
+  A. He is capable to solve the problem.
+  B. He is capable for solving the problem.
+  C. He is capable of solving the problem.
+  D. He is capable in solve the problem.
+STORED ANSWER: He is capable of solving the problem.
+EXPLANATION: The adjective capable takes of followed by a noun or gerund. Example: She is capable of completing the task.
+---
+ID 56708 | subject 4959 | topic Corrections_and_Agreement | source Bank English · prepositions
+Q: Choose the correct sentence.
+  A. The teacher emphasized on the importance of discipline.
+  B. The teacher emphasized the importance of discipline.
+  C. The teacher emphasized at the importance of discipline.
+  D. The teacher emphasized for the importance of discipline.
+STORED ANSWER: The teacher emphasized the importance of discipline.
+EXPLANATION: Emphasize takes a direct object without a preposition. Say emphasize the need, emphasize the importance, or place emphasis on something.
+---
+ID 56709 | subject 4959 | topic Corrections_and_Agreement | source Bank English · prepositions
+Q: Choose the correct sentence.
+  A. He is good in English grammar.
+  B. He is good for English grammar.
+  C. He is good with English grammar.
+  D. He is good at English grammar.
+STORED ANSWER: He is good at English grammar.
+EXPLANATION: Use good at to describe skill in a subject or activity. Example: She is good at mathematics.
+---
+ID 56710 | subject 4959 | topic Corrections_and_Agreement | source Bank English · prepositions
+Q: Choose the correct sentence.
+  A. The train consists of ten coaches.
+  B. The train consists with ten coaches.
+  C. The train consists from ten coaches.
+  D. The train consists in ten coaches.
+STORED ANSWER: The train consists of ten coaches.
+EXPLANATION: Consist of identifies the parts that make up a whole. Example: The committee consists of seven members.
+---
+ID 56711 | subject 4959 | topic Corrections_and_Agreement | source Bank English · prepositions
+Q: Choose the correct sentence.
+  A. He ordered for a cup of tea.
+  B. He ordered to a cup of tea.
+  C. He ordered a cup of tea.
+  D. He ordered with a cup of tea.
+STORED ANSWER: He ordered a cup of tea.
+EXPLANATION: Order takes a direct object when requesting food or goods. Example: She ordered a meal.
+---
+ID 56712 | subject 4959 | topic Corrections_and_Agreement | source Bank English · prepositions
+Q: Choose the correct sentence.
+  A. The principal forbade us to enter the hall.
+  B. The principal forbade us from to enter the hall.
+  C. The principal forbade us for entering the hall.
+  D. The principal forbade us against entering the hall.
+STORED ANSWER: The principal forbade us to enter the hall.
+EXPLANATION: Forbid someone to do something is a standard construction. Another correct form is forbid someone from doing something.
+---
+ID 56713 | subject 4959 | topic Corrections_and_Agreement | source Bank English · prepositions
+Q: Choose the correct sentence.
+  A. He is suffering with fever.
+  B. He is suffering by fever.
+  C. He is suffering of fever.
+  D. He is suffering from fever.
+STORED ANSWER: He is suffering from fever.
+EXPLANATION: The usual expression is suffer from an illness. Example: The patient is suffering from a viral infection.
+---
+ID 56714 | subject 4959 | topic Corrections_and_Agreement | source Bank English · prepositions
+Q: Choose the correct sentence.
+  A. The officer prevented him to leave.
+  B. The officer prevented him from leaving.
+  C. The officer prevented him for leaving.
+  D. The officer prevented him against leaving.
+STORED ANSWER: The officer prevented him from leaving.
+EXPLANATION: Use prevent someone from doing something. The verb following from takes the gerund form.
+---
+ID 56715 | subject 4959 | topic Corrections_and_Agreement | source Bank English · prepositions
+Q: Choose the correct sentence.
+  A. She insisted to pay the bill.
+  B. She insisted for paying the bill.
+  C. She insisted on paying the bill.
+  D. She insisted at paying the bill.
+STORED ANSWER: She insisted on paying the bill.
+EXPLANATION: Insist on is followed by a noun or gerund. Example: He insisted on checking the figures himself.
+---
+ID 56716 | subject 4959 | topic Corrections_and_Agreement | source Bank English · prepositions
+Q: Choose the correct sentence.
+  A. I look forward to meet you.
+  B. I look forward for meeting you.
+  C. I look forward to meeting you.
+  D. I look forward at meeting you.
+STORED ANSWER: I look forward to meeting you.
+EXPLANATION: In look forward to, the word to is a preposition, so it is followed by a noun or gerund. Example: I look forward to hearing from you.
+---
+ID 56717 | subject 4959 | topic Corrections_and_Agreement | source Bank English · prepositions
+Q: Choose the correct sentence.
+  A. He prevented me to make a mistake.
+  B. He prevented me from making a mistake.
+  C. He prevented me for making a mistake.
+  D. He prevented me against making a mistake.
+STORED ANSWER: He prevented me from making a mistake.
+EXPLANATION: The pattern is prevent + object + from + gerund. This is a frequent structure in sentence-correction questions.
+---
+ID 56718 | subject 4959 | topic Corrections_and_Agreement | source Bank English · prepositions
+Q: Choose the correct sentence.
+  A. The manager is angry on me.
+  B. The manager is angry from me.
+  C. The manager is angry to me.
+  D. The manager is angry with me.
+STORED ANSWER: The manager is angry with me.
+EXPLANATION: Angry with someone is standard when identifying the person who caused the anger. Angry about something identifies the issue.
+---
+ID 56719 | subject 4959 | topic Corrections_and_Agreement | source Bank English · prepositions
+Q: Choose the correct sentence.
+  A. He was prevented from entering the building.
+  B. He was prevented to enter the building.
+  C. He was prevented for entering the building.
+  D. He was prevented against entering the building.
+STORED ANSWER: He was prevented from entering the building.
+EXPLANATION: In the passive voice, the construction remains be prevented from + gerund. Example: They were prevented from participating.
+---
+ID 56720 | subject 4959 | topic Corrections_and_Agreement | source Bank English · prepositions
+Q: Fill in the blank: The manager congratulated her ___ winning the award.
+  A. for
+  B. at
+  C. on
+  D. with
+STORED ANSWER: on
+EXPLANATION: Use congratulate someone on something. Example: They congratulated him on his promotion.
+---
+ID 56721 | subject 4959 | topic Corrections_and_Agreement | source Bank English · prepositions
+Q: Fill in the blank: The committee is divided ___ the question of recruitment policy.
+  A. among
+  B. over
+  C. between
+  D. beside
+STORED ANSWER: over
+EXPLANATION: Divided over an issue means having opposing opinions about it. Example: The members were divided over the proposed reform.
+---
+ID 56722 | subject 4959 | topic Corrections_and_Agreement | source Bank English · prepositions
+Q: Fill in the blank: The officer was entrusted ___ the task of conducting the inquiry.
+  A. to
+  B. for
+  C. by
+  D. with
+STORED ANSWER: with
+EXPLANATION: Entrust someone with a task means assign that person responsibility for it. Example: She was entrusted with managing the project.
+---
+ID 56723 | subject 4959 | topic Corrections_and_Agreement | source Bank English · prepositions
+Q: Fill in the blank: He has a strong aversion ___ dishonesty.
+  A. to
+  B. for
+  C. against
+  D. with
+STORED ANSWER: to
+EXPLANATION: Aversion to means a strong dislike of something. When followed by an action, the preposition takes a gerund: an aversion to lying.
+---
+ID 56724 | subject 4959 | topic Corrections_and_Agreement | source Bank English · prepositions
+Q: Fill in the blank: The new regulations are in keeping ___ international standards.
+  A. to
+  B. for
+  C. with
+  D. by
+STORED ANSWER: with
+EXPLANATION: In keeping with means consistent with or in agreement with. Example: The policy is in keeping with international best practices.
+---
+ID 56725 | subject 4959 | topic Corrections_and_Agreement | source Bank English · prepositions
+Q: Fill in the blank: He was accused ___ negligence in the performance of his duties.
+  A. with
+  B. of
+  C. for
+  D. by
+STORED ANSWER: of
+EXPLANATION: Accuse someone of something is the correct construction. Here, negligence names the alleged wrongdoing.
+---
+ID 56726 | subject 4959 | topic Corrections_and_Agreement | source Bank English · prepositions
+Q: Fill in the blank: The decision is not consistent ___ the stated policy.
+  A. to
+  B. for
+  C. on
+  D. with
+STORED ANSWER: with
+EXPLANATION: The standard expression is consistent with, meaning in agreement with or compatible with. Example: The evidence is consistent with the findings.
+---
+ID 56727 | subject 4959 | topic Corrections_and_Agreement | source Bank English · prepositions
+Q: Fill in the blank: The company is on the verge ___ bankruptcy.
+  A. of
+  B. for
+  C. to
+  D. with
+STORED ANSWER: of
+EXPLANATION: On the verge of means very close to a particular event or state. Example: The firm was on the verge of collapse.
+---
+ID 56728 | subject 4959 | topic Corrections_and_Agreement | source Bank English · prepositions
+Q: Fill in the blank: The government acted in accordance ___ the court's order.
+  A. to
+  B. of
+  C. with
+  D. for
+STORED ANSWER: with
+EXPLANATION: The fixed expression is in accordance with, meaning in compliance with or following something. Example: The action was taken in accordance with the law.
+---
+ID 56729 | subject 4959 | topic Corrections_and_Agreement | source Bank English · prepositions
+Q: Fill in the blank: Notwithstanding the difficulties, the team succeeded ___ completing the project.
+  A. at
+  B. in
+  C. on
+  D. for
+STORED ANSWER: in
+EXPLANATION: Succeed in doing something means achieve the desired result through an action. Notwithstanding means despite and does not require an additional preposition before the noun phrase that follows it.
+---
+ID 56730 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sentence-correction-error-detection
+Q: Identify the part of the sentence that contains an error. Each of the candidates / have submitted / the application form / before the deadline.
+  A. Each of the candidates
+  B. have submitted
+  C. the application form
+  D. before the deadline
+STORED ANSWER: have submitted
+EXPLANATION: “Each” is singular and takes a singular verb. The correct phrase is “has submitted.”
+---
+ID 56731 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sentence-correction-error-detection
+Q: Choose the grammatically correct sentence.
+  A. Neither the manager nor the employees was present.
+  B. Neither the manager nor the employees were present.
+  C. Neither the manager or the employees were present.
+  D. Neither the manager nor the employees is present yesterday.
+STORED ANSWER: Neither the manager nor the employees were present.
+EXPLANATION: With “neither…nor,” the verb generally agrees with the nearer subject. Since “employees” is plural, “were” is correct.
+---
+ID 56732 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sentence-correction-error-detection
+Q: Identify the error in the sentence. The quality of the products / manufactured by these factories / have improved / significantly.
+  A. The quality of the products
+  B. manufactured by these factories
+  C. have improved
+  D. significantly
+STORED ANSWER: have improved
+EXPLANATION: The subject is “quality,” which is singular. The plural noun “products” is part of a prepositional phrase and does not determine the verb. Use “has improved.”
+---
+ID 56733 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. One of my friends live in Dhaka.
+  B. One of my friends lives in Dhaka.
+  C. One of my friend lives in Dhaka.
+  D. One of my friends are living in Dhaka permanently.
+STORED ANSWER: One of my friends lives in Dhaka.
+EXPLANATION: “One” is the subject and requires a singular verb. The phrase “of my friends” identifies the group from which one friend is selected.
+---
+ID 56734 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sentence-correction-error-detection
+Q: Identify the error. The number of applicants / applying for government jobs / are increasing / every year.
+  A. The number of applicants
+  B. applying for government jobs
+  C. are increasing
+  D. every year
+STORED ANSWER: are increasing
+EXPLANATION: “The number of” takes a singular verb, so the correct form is “is increasing.” In contrast, “a number of applicants” takes a plural verb.
+---
+ID 56735 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. The committee have reached its decision.
+  B. The committee has reached its decision.
+  C. The committee are reach its decision.
+  D. The committee were reached its decision.
+STORED ANSWER: The committee has reached its decision.
+EXPLANATION: When a committee is treated as a single unit, it takes a singular verb. Collective nouns can sometimes take plural verbs when their members are emphasized individually, particularly in British English.
+---
+ID 56736 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sentence-correction-error-detection
+Q: Find the erroneous part. Neither of the two proposals / are acceptable / to the board / at present.
+  A. Neither of the two proposals
+  B. are acceptable
+  C. to the board
+  D. at present
+STORED ANSWER: are acceptable
+EXPLANATION: “Neither” is conventionally treated as singular in formal examination grammar. Therefore, “is acceptable” is the expected form.
+---
+ID 56737 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sentence-correction-error-detection
+Q: Select the correct sentence.
+  A. Mathematics are my favourite subject.
+  B. Mathematics is my favourite subject.
+  C. Mathematics were my favourite subject.
+  D. Mathematics have been my favourite subject.
+STORED ANSWER: Mathematics is my favourite subject.
+EXPLANATION: The names of academic disciplines ending in “-s,” such as mathematics, economics, and physics, generally take singular verbs when referring to a field of study.
+---
+ID 56738 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sentence-correction-error-detection
+Q: Identify the error. The principal, along with the teachers, / were attending / the annual meeting / yesterday.
+  A. The principal, along with the teachers
+  B. were attending
+  C. the annual meeting
+  D. yesterday
+STORED ANSWER: were attending
+EXPLANATION: The main subject is “the principal.” The phrase “along with the teachers” does not change the subject's number. Use “was attending.”
+---
+ID 56739 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. There is many reasons for the delay.
+  B. There are many reasons for the delay.
+  C. There has many reasons for the delay.
+  D. There was many reasons for the delay.
+STORED ANSWER: There are many reasons for the delay.
+EXPLANATION: In sentences beginning with “there,” the verb agrees with the actual subject. “Reasons” is plural, so “are” is correct.
+---
+ID 56740 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sentence-correction-error-detection
+Q: Identify the error. The list of selected candidates / have been published / on the notice board / this morning.
+  A. The list of selected candidates
+  B. have been published
+  C. on the notice board
+  D. this morning
+STORED ANSWER: have been published
+EXPLANATION: “The list” is the singular subject. The correct verb phrase is “has been published.”
+---
+ID 56741 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. Every employee and every officer are required to attend.
+  B. Every employee and every officer is required to attend.
+  C. Every employee and every officer were required to attend tomorrow.
+  D. Every employee and every officer have required to attend.
+STORED ANSWER: Every employee and every officer is required to attend.
+EXPLANATION: When “every” precedes each member of a compound subject, the subject is generally treated as singular. Therefore, “is required” is appropriate.
+---
+ID 56742 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sentence-correction-error-detection
+Q: Identify the error. A pair of shoes / were lying / near the entrance / of the office.
+  A. A pair of shoes
+  B. were lying
+  C. near the entrance
+  D. of the office
+STORED ANSWER: were lying
+EXPLANATION: The grammatical subject is “a pair,” which is singular. Use “was lying.”
+---
+ID 56743 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sentence-correction-error-detection
+Q: Select the correct sentence.
+  A. The news are encouraging.
+  B. The news is encouraging.
+  C. The news have been encouraging.
+  D. The news were encouraging today.
+STORED ANSWER: The news is encouraging.
+EXPLANATION: “News” is an uncountable singular noun despite ending in “-s.” It therefore takes a singular verb.
+---
+ID 56744 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sentence-correction-error-detection
+Q: Identify the erroneous part. More than one applicant / have complained / about the recruitment process / so far.
+  A. More than one applicant
+  B. have complained
+  C. about the recruitment process
+  D. so far
+STORED ANSWER: have complained
+EXPLANATION: “More than one” is normally followed by a singular noun and singular verb in formal English. The correct form is “has complained.”
+---
+ID 56745 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. The police has arrested the suspect.
+  B. The police have arrested the suspect.
+  C. The police is arrested the suspect.
+  D. The police was arresting the suspect yesterday and have finished.
+STORED ANSWER: The police have arrested the suspect.
+EXPLANATION: “Police” generally takes a plural verb when referring to the police force or its members. The correct construction is “the police have arrested.”
+---
+ID 56746 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sentence-correction-error-detection
+Q: Find the error. What he needs / are a good job / and a stable income / to support his family.
+  A. What he needs
+  B. are a good job
+  C. and a stable income
+  D. to support his family
+STORED ANSWER: are a good job
+EXPLANATION: The subject is the noun clause “What he needs,” which is singular in this context. The expected verb is “is.”
+---
+ID 56747 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sentence-correction-error-detection
+Q: Select the correct sentence.
+  A. Bread and butter are my usual breakfast.
+  B. Bread and butter is my usual breakfast.
+  C. Bread and butter have my usual breakfast.
+  D. Bread and butter were my usual breakfast every day now.
+STORED ANSWER: Bread and butter is my usual breakfast.
+EXPLANATION: When two nouns joined by “and” represent one combined item or a single idea, a singular verb may be used. Here, “bread and butter” refers to one customary breakfast.
+---
+ID 56748 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sentence-correction-error-detection
+Q: Identify the error. The captain, as well as his players, / were confident / of winning / the final match.
+  A. The captain, as well as his players
+  B. were confident
+  C. of winning
+  D. the final match
+STORED ANSWER: were confident
+EXPLANATION: “As well as” does not make the main subject plural. Since “captain” is singular, the correct verb is “was.”
+---
+ID 56749 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. Neither the officers nor the manager have signed the document.
+  B. Neither the officers nor the manager has signed the document.
+  C. Neither the officers or the manager has signed the document.
+  D. Neither the officers nor the manager are signing the document yesterday.
+STORED ANSWER: Neither the officers nor the manager has signed the document.
+EXPLANATION: With “neither…nor,” the verb generally agrees with the nearer subject. Here, the nearer subject is the singular “manager,” so “has signed” is correct.
+---
+ID 56750 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sentence-correction-error-detection
+Q: Identify the error. A large number of workers / is demanding / better working conditions / from the company.
+  A. A large number of workers
+  B. is demanding
+  C. better working conditions
+  D. from the company
+STORED ANSWER: is demanding
+EXPLANATION: “A large number of” takes a plural verb when referring to many individual people or things. The correct form is “are demanding.”
+---
+ID 56751 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. Ten kilometres are a long distance to walk.
+  B. Ten kilometres is a long distance to walk.
+  C. Ten kilometres have a long distance to walk.
+  D. Ten kilometres were a long distance to walk tomorrow.
+STORED ANSWER: Ten kilometres is a long distance to walk.
+EXPLANATION: A measurement of distance considered as a single unit generally takes a singular verb. The same principle applies to sums of money, periods of time, and weights treated as units.
+---
+ID 56752 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sentence-correction-error-detection
+Q: Find the erroneous part. The results of the investigation / indicates / that the company violated / several regulations.
+  A. The results of the investigation
+  B. indicates
+  C. that the company violated
+  D. several regulations
+STORED ANSWER: indicates
+EXPLANATION: The subject “results” is plural, so the correct verb is “indicate.”
+---
+ID 56753 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sentence-correction-error-detection
+Q: Select the correct sentence.
+  A. Either of these two methods are suitable.
+  B. Either of these two methods is suitable.
+  C. Either of these two methods were suitable tomorrow.
+  D. Either of these two methods have suitable.
+STORED ANSWER: Either of these two methods is suitable.
+EXPLANATION: “Either” means one or the other and is conventionally singular in formal grammar questions. It therefore takes “is.”
+---
+ID 56754 | subject 4959 | topic Subject-Verb_Agreement | source Bank English · sentence-correction-error-detection
+Q: Identify the error. Not only the employees but also the manager / have expressed / concern about the new policy / recently.
+  A. Not only the employees but also the manager
+  B. have expressed
+  C. concern about the new policy
+  D. recently
+STORED ANSWER: have expressed
+EXPLANATION: With “not only…but also,” the verb generally agrees with the nearer subject. Since “manager” is singular, “has expressed” is correct.
+---
+ID 56755 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sentence-correction-error-detection
+Q: Identify the erroneous part. By the time we reached the station, / the train already left / the platform / without us.
+  A. By the time we reached the station
+  B. the train already left
+  C. the platform
+  D. without us
+STORED ANSWER: the train already left
+EXPLANATION: The earlier of two past actions normally takes the past perfect. The correct form is “the train had already left.”
+---
+ID 56756 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sentence-correction-error-detection
+Q: Choose the grammatically correct sentence.
+  A. If I knew about the meeting, I would have attended it.
+  B. If I had known about the meeting, I would have attended it.
+  C. If I would have known about the meeting, I attended it.
+  D. If I had knew about the meeting, I would attend it.
+STORED ANSWER: If I had known about the meeting, I would have attended it.
+EXPLANATION: This is a third conditional, expressing an unreal past situation. Its usual structure is “if + past perfect,” followed by “would have + past participle.”
+---
+ID 56757 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sentence-correction-error-detection
+Q: Identify the error. She has been working / in this bank / since five years / without a promotion.
+  A. She has been working
+  B. in this bank
+  C. since five years
+  D. without a promotion
+STORED ANSWER: since five years
+EXPLANATION: Use “for” with a duration and “since” with a starting point. The correct phrase is “for five years.”
+---
+ID 56758 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. I am knowing the answer to this question.
+  B. I have been knowing the answer to this question.
+  C. I know the answer to this question.
+  D. I was know the answer to this question.
+STORED ANSWER: I know the answer to this question.
+EXPLANATION: “Know” is generally a stative verb and is not normally used in the continuous form to describe a state of knowledge. The simple present is appropriate.
+---
+ID 56759 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sentence-correction-error-detection
+Q: Identify the error. When the director will arrive, / the meeting / will begin / immediately.
+  A. When the director will arrive
+  B. the meeting
+  C. will begin
+  D. immediately
+STORED ANSWER: When the director will arrive
+EXPLANATION: In a future time clause introduced by “when,” the simple present is normally used. Say, “When the director arrives, the meeting will begin.”
+---
+ID 56760 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. He has completed his degree last year.
+  B. He completed his degree last year.
+  C. He had completed his degree last year and is still completing it.
+  D. He completes his degree last year.
+STORED ANSWER: He completed his degree last year.
+EXPLANATION: The simple past is used with a definite, completed past time such as “last year.” The present perfect is generally incompatible with this time expression.
+---
+ID 56761 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sentence-correction-error-detection
+Q: Identify the erroneous part. I am living / in Rajshahi / since my childhood / with my family.
+  A. I am living
+  B. in Rajshahi
+  C. since my childhood
+  D. with my family
+STORED ANSWER: I am living
+EXPLANATION: For an action or situation that began in the past and continues now, the present perfect or present perfect continuous is appropriate. Use “I have been living in Rajshahi since my childhood.”
+---
+ID 56762 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. No sooner had the bell rung when the students left.
+  B. No sooner did the bell rung than the students left.
+  C. No sooner had the bell rung than the students left.
+  D. No sooner the bell had rung than the students left.
+STORED ANSWER: No sooner had the bell rung than the students left.
+EXPLANATION: The standard construction is “no sooner…than.” When “no sooner” begins the sentence, subject–auxiliary inversion is required: “No sooner had…the bell rung than…”
+---
+ID 56763 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sentence-correction-error-detection
+Q: Identify the error. He said that he is busy / and could not attend / the meeting / that day.
+  A. He said that he is busy
+  B. and could not attend
+  C. the meeting
+  D. that day
+STORED ANSWER: He said that he is busy
+EXPLANATION: In traditional sequence-of-tenses exercises, a past reporting verb usually shifts the present tense to the past. The expected form is “He said that he was busy.” However, an unchanged tense can be acceptable when the statement remains true.
+---
+ID 56764 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sentence-correction-error-detection
+Q: Select the correct sentence.
+  A. I wish I was taller so that I could reach the shelf.
+  B. I wish I were taller so that I could reach the shelf.
+  C. I wish I am taller so that I could reach the shelf.
+  D. I wish I have been taller so that I could reach the shelf.
+STORED ANSWER: I wish I were taller so that I could reach the shelf.
+EXPLANATION: “Were” is the traditional subjunctive form used for an unreal present situation. It expresses a wish contrary to the current facts.
+---
+ID 56765 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sentence-correction-error-detection
+Q: Identify the error. The committee / has been discussing the proposal / for three hours when the chairman arrived / yesterday.
+  A. The committee
+  B. has been discussing the proposal
+  C. for three hours when the chairman arrived
+  D. yesterday
+STORED ANSWER: has been discussing the proposal
+EXPLANATION: The discussion was already in progress before another past event occurred. The past perfect continuous is appropriate: “had been discussing.”
+---
+ID 56766 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. If he studies hard, he would pass the examination.
+  B. If he studied hard, he will pass the examination.
+  C. If he studies hard, he will pass the examination.
+  D. If he will study hard, he will pass the examination.
+STORED ANSWER: If he studies hard, he will pass the examination.
+EXPLANATION: The first conditional describes a realistic future possibility. Its standard structure is “if + simple present,” followed by “will + base verb.”
+---
+ID 56767 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sentence-correction-error-detection
+Q: Find the error. I have finished / the report / before the manager arrived / yesterday.
+  A. I have finished
+  B. the report
+  C. before the manager arrived
+  D. yesterday
+STORED ANSWER: I have finished
+EXPLANATION: The sentence refers to completed past events and includes “yesterday.” Use “I had finished” to emphasize that the report was completed before the manager arrived.
+---
+ID 56768 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sentence-correction-error-detection
+Q: Select the correct sentence.
+  A. Hardly had I reached home when it began to rain.
+  B. Hardly I had reached home when it began to rain.
+  C. Hardly had I reached home than it began to rain.
+  D. Hardly did I reached home when it began to rain.
+STORED ANSWER: Hardly had I reached home when it began to rain.
+EXPLANATION: The standard pattern is “hardly…when,” with inversion after initial “hardly.” The past perfect indicates the earlier action.
+---
+ID 56769 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sentence-correction-error-detection
+Q: Identify the error. The sun / rises in the east / and rose in the west / in the same season.
+  A. The sun
+  B. rises in the east
+  C. and rose in the west
+  D. in the same season
+STORED ANSWER: and rose in the west
+EXPLANATION: The statement describes a general scientific fact, so the simple present should be used consistently. The corrected phrase is “and sets in the west.”
+---
+ID 56770 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. I would rather you leave now.
+  B. I would rather you left now.
+  C. I would rather you had leave now.
+  D. I would rather you will leave now.
+STORED ANSWER: I would rather you left now.
+EXPLANATION: “Would rather + subject” is commonly followed by a past-tense verb when expressing a preference about the present or future. The past tense expresses remoteness, not necessarily past time.
+---
+ID 56771 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sentence-correction-error-detection
+Q: Identify the error. Unless you do not submit the form, / your application / will not be considered / by the authority.
+  A. Unless you do not submit the form
+  B. your application
+  C. will not be considered
+  D. by the authority
+STORED ANSWER: Unless you do not submit the form
+EXPLANATION: “Unless” already means “if…not.” The expected form is “Unless you submit the form, your application will not be considered.”
+---
+ID 56772 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. Had I known the truth, I would help you.
+  B. Had I knew the truth, I would have helped you.
+  C. Had I known the truth, I would have helped you.
+  D. If I had knew the truth, I would have helped you.
+STORED ANSWER: Had I known the truth, I would have helped you.
+EXPLANATION: “Had I known” is an inverted form of “If I had known.” For an unreal past condition, the result clause generally uses “would have + past participle.”
+---
+ID 56773 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sentence-correction-error-detection
+Q: Identify the error. It is high time / we take / effective measures / against corruption.
+  A. It is high time
+  B. we take
+  C. effective measures
+  D. against corruption
+STORED ANSWER: we take
+EXPLANATION: “It is high time” is conventionally followed by a subject and a past-tense verb when urging that something should already happen. The expected form is “we took.”
+---
+ID 56774 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sentence-correction-error-detection
+Q: Select the correct sentence.
+  A. He is used to get up early.
+  B. He is used to getting up early.
+  C. He used to getting up early.
+  D. He is use to getting up early.
+STORED ANSWER: He is used to getting up early.
+EXPLANATION: In “be used to,” the word “to” is a preposition and takes a noun or gerund. Do not confuse it with “used to + base verb,” which describes a past habit.
+---
+ID 56775 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sentence-correction-error-detection
+Q: Find the error. By next December, / she will work / at the bank / for ten years.
+  A. By next December
+  B. she will work
+  C. at the bank
+  D. for ten years
+STORED ANSWER: she will work
+EXPLANATION: The future perfect continuous is appropriate for an activity continuing up to a future point. Use “she will have been working.”
+---
+ID 56776 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. Scarcely had the match started when it began to rain.
+  B. Scarcely had the match started than it began to rain.
+  C. Scarcely the match had started when it began to rain.
+  D. Scarcely did the match started when it began to rain.
+STORED ANSWER: Scarcely had the match started when it began to rain.
+EXPLANATION: The usual pattern is “scarcely…when” or “scarcely…before.” Initial “scarcely” requires subject–auxiliary inversion.
+---
+ID 56777 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sentence-correction-error-detection
+Q: Identify the error. If I were you, / I will accept / the job offer / without hesitation.
+  A. If I were you
+  B. I will accept
+  C. the job offer
+  D. without hesitation
+STORED ANSWER: I will accept
+EXPLANATION: This is a second conditional expressing hypothetical advice. The result clause should use “would accept,” not “will accept.”
+---
+ID 56778 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. She has gone to London last week.
+  B. She went to London last week.
+  C. She had went to London last week.
+  D. She goes to London last week.
+STORED ANSWER: She went to London last week.
+EXPLANATION: “Last week” indicates a finished period in the past, so the simple past is appropriate. The past participle of “go” is “gone,” but it does not fit this sentence's required tense.
+---
+ID 56779 | subject 4959 | topic Tense_and_Structure_Errors | source Bank English · sentence-correction-error-detection
+Q: Identify the error. The moment / he will arrive / we shall inform / the director.
+  A. The moment
+  B. he will arrive
+  C. we shall inform
+  D. the director
+STORED ANSWER: he will arrive
+EXPLANATION: A future time clause beginning with “the moment” normally uses the simple present. The corrected clause is “he arrives.”
+---
+ID 56780 | subject 4959 | topic Noun_Pronoun_Determiner_Gender_Number | source Bank English · sentence-correction-error-detection
+Q: Identify the error. He is / an honest officer / and a university graduate / of considerable experience.
+  A. He is
+  B. an honest officer
+  C. and a university graduate
+  D. of considerable experience
+  ?. No error
+STORED ANSWER: No error
+EXPLANATION: Both articles are correct. “Honest” begins with a vowel sound, so “an” is appropriate; “university” begins with a /juː/ sound, so “a” is appropriate.
+---
+ID 56781 | subject 4959 | topic Noun_Pronoun_Determiner_Gender_Number | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. He is the best of the two candidates.
+  B. He is better of the two candidates.
+  C. He is the better of the two candidates.
+  D. He is best between the two candidates.
+STORED ANSWER: He is the better of the two candidates.
+EXPLANATION: The comparative degree is generally used when comparing two people or things. “The better of the two” is the standard construction.
+---
+ID 56782 | subject 4959 | topic Noun_Pronoun_Determiner_Gender_Number | source Bank English · sentence-correction-error-detection
+Q: Identify the error. Neither of the two sisters / has completed / their assignment / yet.
+  A. Neither of the two sisters
+  B. has completed
+  C. their assignment
+  D. yet
+STORED ANSWER: their assignment
+EXPLANATION: In traditional examination grammar, “neither” is singular, so the expected possessive is “her assignment” if the sisters are female. Singular “their” is widely accepted in modern English when gender is unspecified, but “her” is unambiguous here.
+---
+ID 56783 | subject 4959 | topic Noun_Pronoun_Determiner_Gender_Number | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. He gave me an useful piece of advice.
+  B. He gave me a useful piece of advice.
+  C. He gave me a useful advice.
+  D. He gave me an advice.
+STORED ANSWER: He gave me a useful piece of advice.
+EXPLANATION: “Useful” begins with a /juː/ consonant sound, requiring “a.” Also, “advice” is uncountable, so use “a piece of advice” rather than “an advice.”
+---
+ID 56784 | subject 4959 | topic Noun_Pronoun_Determiner_Gender_Number | source Bank English · sentence-correction-error-detection
+Q: Identify the error. The Ganges / is one of the longest river / in South Asia / and supports millions of people.
+  A. The Ganges
+  B. is one of the longest river
+  C. in South Asia
+  D. and supports millions of people
+STORED ANSWER: is one of the longest river
+EXPLANATION: The pattern “one of the + superlative + plural noun” requires a plural noun. The correction is “one of the longest rivers.”
+---
+ID 56785 | subject 4959 | topic Noun_Pronoun_Determiner_Gender_Number | source Bank English · sentence-correction-error-detection
+Q: Select the correct sentence.
+  A. Each student must bring their admit card.
+  B. Each student must bring his or her admit card.
+  C. Each students must bring his admit card.
+  D. Each student must brings his or her admit card.
+STORED ANSWER: Each student must bring his or her admit card.
+EXPLANATION: In traditional competitive-exam grammar, “each student” is singular and is paired with “his or her.” Modern English also commonly accepts singular “their,” as in option A.
+---
+ID 56786 | subject 4959 | topic Noun_Pronoun_Determiner_Gender_Number | source Bank English · sentence-correction-error-detection
+Q: Identify the error. The officer asked me / that which document / I had submitted / to the department.
+  A. The officer asked me
+  B. that which document
+  C. I had submitted
+  D. to the department
+STORED ANSWER: that which document
+EXPLANATION: An indirect question normally does not use “that” before an interrogative determiner in this construction. Use “which document I had submitted.”
+---
+ID 56787 | subject 4959 | topic Noun_Pronoun_Determiner_Gender_Number | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. This is the same book which I bought yesterday.
+  B. This is the same book as I bought yesterday.
+  C. This is same book that I bought yesterday.
+  D. This is the same book than I bought yesterday.
+STORED ANSWER: This is the same book which I bought yesterday.
+EXPLANATION: “The same book which I bought yesterday” is acceptable in ordinary English. “The same…as” is also used in comparisons of identity, such as “the same book as yours,” but it is not required here.
+---
+ID 56788 | subject 4959 | topic Noun_Pronoun_Determiner_Gender_Number | source Bank English · sentence-correction-error-detection
+Q: Identify the error. The two brothers / resemble to each other / in appearance / and behaviour.
+  A. The two brothers
+  B. resemble to each other
+  C. in appearance
+  D. and behaviour
+STORED ANSWER: resemble to each other
+EXPLANATION: “Resemble” is a transitive verb and does not take “to” before its object. Say “resemble each other.”
+---
+ID 56789 | subject 4959 | topic Noun_Pronoun_Determiner_Gender_Number | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. I have fewer money than my brother.
+  B. I have less money than my brother.
+  C. I have lesser money than my brother.
+  D. I have few money than my brother.
+STORED ANSWER: I have less money than my brother.
+EXPLANATION: “Money” is uncountable, so “less” is normally used. “Fewer” is used with countable plural nouns, such as “fewer coins.”
+---
+ID 56790 | subject 4959 | topic Noun_Pronoun_Determiner_Gender_Number | source Bank English · sentence-correction-error-detection
+Q: Identify the error. There are less applicants / for this position / than the bank / expected.
+  A. There are less applicants
+  B. for this position
+  C. than the bank
+  D. expected
+STORED ANSWER: There are less applicants
+EXPLANATION: “Applicants” is a countable plural noun, so formal grammar prefers “fewer applicants.” The corrected sentence begins “There are fewer applicants.”
+---
+ID 56791 | subject 4959 | topic Noun_Pronoun_Determiner_Gender_Number | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. The teacher explained me the rule.
+  B. The teacher explained the rule to me.
+  C. The teacher explained to me the rule it.
+  D. The teacher explained about me the rule.
+STORED ANSWER: The teacher explained the rule to me.
+EXPLANATION: “Explain” normally takes the thing explained as its direct object, followed by “to” before the recipient. Say “explain something to someone.”
+---
+ID 56792 | subject 4959 | topic Noun_Pronoun_Determiner_Gender_Number | source Bank English · sentence-correction-error-detection
+Q: Identify the error. Between you and I, / the proposal / is unlikely / to be approved.
+  A. Between you and I
+  B. the proposal
+  C. is unlikely
+  D. to be approved
+STORED ANSWER: Between you and I
+EXPLANATION: A preposition takes an object pronoun. Therefore, the standard form is “between you and me.”
+---
+ID 56793 | subject 4959 | topic Noun_Pronoun_Determiner_Gender_Number | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. Whom do you think is responsible?
+  B. Who do you think is responsible?
+  C. Whose do you think is responsible?
+  D. Who do you think him responsible?
+STORED ANSWER: Who do you think is responsible?
+EXPLANATION: “Who” is the subject of “is responsible,” even though the clause is embedded after “do you think.” Use “whom” when the pronoun functions as an object.
+---
+ID 56794 | subject 4959 | topic Noun_Pronoun_Determiner_Gender_Number | source Bank English · sentence-correction-error-detection
+Q: Identify the error. The manager asked / my colleague and I / to prepare the report / before noon.
+  A. The manager asked
+  B. my colleague and I
+  C. to prepare the report
+  D. before noon
+STORED ANSWER: my colleague and I
+EXPLANATION: The pronouns are the object of “asked,” so objective case is required. The correction is “my colleague and me.”
+---
+ID 56795 | subject 4959 | topic Noun_Pronoun_Determiner_Gender_Number | source Bank English · sentence-correction-error-detection
+Q: Select the correct sentence.
+  A. Every one of the files have been checked.
+  B. Every one of the files has been checked.
+  C. Every one of the file have been checked.
+  D. Every one of the files are checked yesterday.
+STORED ANSWER: Every one of the files has been checked.
+EXPLANATION: “Every one” is singular and takes a singular verb. Do not confuse it with “everyone,” which also takes a singular verb but usually refers to people.
+---
+ID 56796 | subject 4959 | topic Noun_Pronoun_Determiner_Gender_Number | source Bank English · sentence-correction-error-detection
+Q: Identify the error. This is the officer / which approved / the loan application / yesterday.
+  A. This is the officer
+  B. which approved
+  C. the loan application
+  D. yesterday
+STORED ANSWER: which approved
+EXPLANATION: “Who” is normally used for people, while “which” refers to things or animals. The corrected clause is “who approved.”
+---
+ID 56797 | subject 4959 | topic Noun_Pronoun_Determiner_Gender_Number | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. The furniture in these rooms are expensive.
+  B. The furniture in these rooms is expensive.
+  C. The furnitures in these rooms are expensive.
+  D. The furniture in these rooms have expensive.
+STORED ANSWER: The furniture in these rooms is expensive.
+EXPLANATION: “Furniture” is an uncountable noun and takes a singular verb. Use “pieces of furniture” when counting individual items.
+---
+ID 56798 | subject 4959 | topic Noun_Pronoun_Determiner_Gender_Number | source Bank English · sentence-correction-error-detection
+Q: Identify the error. He is senior than me / in the department / although we joined / at the same time.
+  A. He is senior than me
+  B. in the department
+  C. although we joined
+  D. at the same time
+STORED ANSWER: He is senior than me
+EXPLANATION: “Senior” takes “to,” not “than,” in standard English. The correct phrase is “senior to me.”
+---
+ID 56799 | subject 4959 | topic Noun_Pronoun_Determiner_Gender_Number | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. Neither answer are correct.
+  B. Neither answers is correct.
+  C. Neither answer is correct.
+  D. Neither of answer are correct.
+STORED ANSWER: Neither answer is correct.
+EXPLANATION: “Neither” means not one nor the other and is conventionally singular in formal examination grammar. Hence, “neither answer is correct.”
+---
+ID 56800 | subject 4959 | topic Preposition | source Bank English · sentence-correction-error-detection
+Q: Identify the error. He is good in mathematics / but weak in English / and general knowledge / according to his results.
+  A. He is good in mathematics
+  B. but weak in English
+  C. and general knowledge
+  D. according to his results
+STORED ANSWER: He is good in mathematics
+EXPLANATION: The conventional expression is “good at mathematics.” Use “weak in English” or “weak at English,” depending on the intended emphasis.
+---
+ID 56801 | subject 4959 | topic Preposition | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. She is married with a banker.
+  B. She is married to a banker.
+  C. She is married by a banker.
+  D. She is married from a banker.
+STORED ANSWER: She is married to a banker.
+EXPLANATION: The standard expression is “married to someone.” “Married by” identifies the person performing the ceremony, not the spouse.
+---
+ID 56802 | subject 4959 | topic Preposition | source Bank English · sentence-correction-error-detection
+Q: Identify the error. The candidate is capable / to solve / difficult mathematical problems / within seconds.
+  A. The candidate is capable
+  B. to solve
+  C. difficult mathematical problems
+  D. within seconds
+STORED ANSWER: to solve
+EXPLANATION: “Capable” is followed by “of” and a noun or gerund. The correct construction is “capable of solving.”
+---
+ID 56803 | subject 4959 | topic Preposition | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. He insisted to pay the bill.
+  B. He insisted on paying the bill.
+  C. He insisted for paying the bill.
+  D. He insisted at paying the bill.
+STORED ANSWER: He insisted on paying the bill.
+EXPLANATION: “Insist” is commonly followed by “on” plus a gerund when expressing determination to do something. Thus, “insisted on paying” is correct.
+---
+ID 56804 | subject 4959 | topic Preposition | source Bank English · sentence-correction-error-detection
+Q: Identify the error. The meeting was postponed / due to of / the absence of the chairman / and several directors.
+  A. The meeting was postponed
+  B. due to of
+  C. the absence of the chairman
+  D. and several directors
+STORED ANSWER: due to of
+EXPLANATION: “Due to” already expresses the reason and must not be followed by another “of.” The correct phrase is “due to the absence.”
+---
+ID 56805 | subject 4959 | topic Preposition | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. Despite of the rain, the match continued.
+  B. Despite the rain, the match continued.
+  C. In spite the rain, the match continued.
+  D. Although of the rain, the match continued.
+STORED ANSWER: Despite the rain, the match continued.
+EXPLANATION: “Despite” is followed directly by a noun or gerund. The alternative “in spite of the rain” is also correct.
+---
+ID 56806 | subject 4959 | topic Preposition | source Bank English · sentence-correction-error-detection
+Q: Identify the error. He congratulated me / for my success / in the competitive examination / last month.
+  A. He congratulated me
+  B. for my success
+  C. in the competitive examination
+  D. last month
+STORED ANSWER: for my success
+EXPLANATION: The usual construction is “congratulate someone on something.” Use “congratulated me on my success.”
+---
+ID 56807 | subject 4959 | topic Preposition | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. I prefer tea than coffee.
+  B. I prefer tea over than coffee.
+  C. I prefer tea to coffee.
+  D. I prefer more tea than coffee.
+STORED ANSWER: I prefer tea to coffee.
+EXPLANATION: In the standard construction “prefer X to Y,” the preposition “to” introduces the preferred alternative. “Prefer X over Y” is also acceptable in contemporary usage.
+---
+ID 56808 | subject 4959 | topic Preposition | source Bank English · sentence-correction-error-detection
+Q: Identify the error. The officer is responsible of / maintaining the records / and preparing monthly statements / for the department.
+  A. The officer is responsible of
+  B. maintaining the records
+  C. and preparing monthly statements
+  D. for the department
+STORED ANSWER: The officer is responsible of
+EXPLANATION: The standard expression is “responsible for.” The corrected phrase is “responsible for maintaining the records.”
+---
+ID 56809 | subject 4959 | topic Preposition | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. He has been absent since Monday.
+  B. He has been absent for Monday.
+  C. He has been absent from Monday ago.
+  D. He is absent since Monday.
+STORED ANSWER: He has been absent since Monday.
+EXPLANATION: “Since” identifies the starting point of a continuing situation. “For” introduces its duration, as in “for three days.”
+---
+ID 56810 | subject 4959 | topic Preposition | source Bank English · sentence-correction-error-detection
+Q: Identify the error. The new policy aims / at reduce / administrative costs / across all branches.
+  A. The new policy aims
+  B. at reduce
+  C. administrative costs
+  D. across all branches
+STORED ANSWER: at reduce
+EXPLANATION: When “aim at” is followed by a verb, use the gerund. The correct form is “aims at reducing.”
+---
+ID 56811 | subject 4959 | topic Preposition | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. He prevented me to enter the room.
+  B. He prevented me from entering the room.
+  C. He prevented that I enter the room.
+  D. He prevented me for entering the room.
+STORED ANSWER: He prevented me from entering the room.
+EXPLANATION: The standard pattern is “prevent someone from doing something.” “From” is followed by the gerund “entering.”
+---
+ID 56812 | subject 4959 | topic Preposition | source Bank English · sentence-correction-error-detection
+Q: Identify the error. The employee complied to / all the rules / prescribed by the authority / without objection.
+  A. The employee complied to
+  B. all the rules
+  C. prescribed by the authority
+  D. without objection
+STORED ANSWER: The employee complied to
+EXPLANATION: “Comply” takes the preposition “with.” The correct expression is “complied with all the rules.”
+---
+ID 56813 | subject 4959 | topic Preposition | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. He is addicted with gambling.
+  B. He is addicted to gambling.
+  C. He is addicted for gambling.
+  D. He is addicted by gambling.
+STORED ANSWER: He is addicted to gambling.
+EXPLANATION: The standard construction is “addicted to.” Since “to” is a preposition here, it can be followed by the gerund “gambling.”
+---
+ID 56814 | subject 4959 | topic Preposition | source Bank English · sentence-correction-error-detection
+Q: Identify the error. Although he was tired, / but he continued / working until midnight / to finish the report.
+  A. Although he was tired
+  B. but he continued
+  C. working until midnight
+  D. to finish the report
+STORED ANSWER: but he continued
+EXPLANATION: “Although” already introduces a concessive clause, so “but” is normally unnecessary. Use “Although he was tired, he continued working.”
+---
+ID 56815 | subject 4959 | topic Preposition | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. Unless you hurry, you will miss the train.
+  B. Unless you do not hurry, you will miss the train.
+  C. Unless you hurried, you will miss the train.
+  D. Unless you will hurry, you miss the train.
+STORED ANSWER: Unless you hurry, you will miss the train.
+EXPLANATION: “Unless” means “if not.” The first conditional uses the simple present in the unless-clause and a future form in the main clause.
+---
+ID 56816 | subject 4959 | topic Preposition | source Bank English · sentence-correction-error-detection
+Q: Identify the error. He is not only intelligent / but also works hard / to achieve his goals / in life.
+  A. He is not only intelligent
+  B. but also works hard
+  C. to achieve his goals
+  D. in life
+STORED ANSWER: but also works hard
+EXPLANATION: The elements joined by “not only…but also” should be parallel. A better construction is “He is not only intelligent but also hardworking,” or “He not only thinks intelligently but also works hard.”
+---
+ID 56817 | subject 4959 | topic Preposition | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. The manager discussed about the new proposal.
+  B. The manager discussed on the new proposal.
+  C. The manager discussed the new proposal.
+  D. The manager discussed regarding the new proposal.
+STORED ANSWER: The manager discussed the new proposal.
+EXPLANATION: “Discuss” is a transitive verb and normally takes its topic directly without a preposition. Say “discuss the proposal,” not “discuss about the proposal.”
+---
+ID 56818 | subject 4959 | topic Preposition | source Bank English · sentence-correction-error-detection
+Q: Identify the error. The candidate is eligible / to apply for the post / because he meets / all the required qualifications.
+  A. The candidate is eligible
+  B. to apply for the post
+  C. because he meets
+  D. all the required qualifications
+  ?. No error
+STORED ANSWER: No error
+EXPLANATION: “Eligible to apply for the post” is grammatically correct. “Eligible for the post” is another acceptable construction.
+---
+ID 56819 | subject 4959 | topic Preposition | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. He was accused for stealing the money.
+  B. He was accused of stealing the money.
+  C. He was accused with stealing the money.
+  D. He was accused to steal the money.
+STORED ANSWER: He was accused of stealing the money.
+EXPLANATION: The standard expression is “accuse someone of something” or “accuse someone of doing something.” Hence, “accused of stealing” is correct.
+---
+ID 56820 | subject 4959 | topic Adjective_and_Adverb | source Bank English · sentence-correction-error-detection
+Q: Identify the error. Walking along the road, / the beautiful flowers / attracted my attention / near the park.
+  A. Walking along the road
+  B. the beautiful flowers
+  C. attracted my attention
+  D. near the park
+STORED ANSWER: Walking along the road
+EXPLANATION: The introductory participial phrase should logically describe the subject that follows. The original sentence suggests that the flowers were walking. Write “Walking along the road, I noticed the beautiful flowers.”
+---
+ID 56821 | subject 4959 | topic Adjective_and_Adverb | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. He is more wiser than his brother.
+  B. He is wiser than his brother.
+  C. He is most wiser than his brother.
+  D. He is more wise than his brother is more wise.
+STORED ANSWER: He is wiser than his brother.
+EXPLANATION: “Wiser” is already the comparative form of “wise.” Adding “more” creates a double comparative.
+---
+ID 56822 | subject 4959 | topic Adjective_and_Adverb | source Bank English · sentence-correction-error-detection
+Q: Identify the error. The manager explained the procedure / very careful / to the newly appointed officers / yesterday.
+  A. The manager explained the procedure
+  B. very careful
+  C. to the newly appointed officers
+  D. yesterday
+STORED ANSWER: very careful
+EXPLANATION: The verb “explained” needs an adverb describing how the action was performed. Use “very carefully,” not the adjective “careful.”
+---
+ID 56823 | subject 4959 | topic Adjective_and_Adverb | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. Of the two proposals, this is the best.
+  B. Of the two proposals, this is the better.
+  C. Of the two proposals, this is the most better.
+  D. Of the two proposals, this is more best.
+STORED ANSWER: Of the two proposals, this is the better.
+EXPLANATION: When comparing two alternatives, the comparative degree is generally preferred. “The better of the two” is the standard exam construction.
+---
+ID 56824 | subject 4959 | topic Adjective_and_Adverb | source Bank English · sentence-correction-error-detection
+Q: Identify the error. He speaks English / more fluent / than any other candidate / in his department.
+  A. He speaks English
+  B. more fluent
+  C. than any other candidate
+  D. in his department
+STORED ANSWER: more fluent
+EXPLANATION: The word modifies the verb “speaks,” so an adverb is required. The correct form is “more fluently.”
+---
+ID 56825 | subject 4959 | topic Adjective_and_Adverb | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. She is the most intelligent of the two sisters.
+  B. She is the more intelligent of the two sisters.
+  C. She is more intelligent of the two sisters.
+  D. She is the most intelligent between two sisters.
+STORED ANSWER: She is the more intelligent of the two sisters.
+EXPLANATION: The comparative form “more intelligent” is generally used to compare two people. The superlative is normally used when comparing three or more.
+---
+ID 56826 | subject 4959 | topic Adjective_and_Adverb | source Bank English · sentence-correction-error-detection
+Q: Identify the error. The report was / so much lengthy / that nobody could finish it / within the allotted time.
+  A. The report was
+  B. so much lengthy
+  C. that nobody could finish it
+  D. within the allotted time
+STORED ANSWER: so much lengthy
+EXPLANATION: “So” can modify an adjective directly, as in “so lengthy.” Alternatively, use “so long” or “very lengthy.”
+---
+ID 56827 | subject 4959 | topic Adjective_and_Adverb | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. He is too weak that he cannot walk.
+  B. He is so weak that he cannot walk.
+  C. He is very weak that he cannot walk.
+  D. He is such weak that he cannot walk.
+STORED ANSWER: He is so weak that he cannot walk.
+EXPLANATION: The standard result construction is “so + adjective + that-clause.” “Too…to” is another possible pattern: “He is too weak to walk.”
+---
+ID 56828 | subject 4959 | topic Adjective_and_Adverb | source Bank English · sentence-correction-error-detection
+Q: Identify the error. The sooner you start / the more better / your chances of success / will become.
+  A. The sooner you start
+  B. the more better
+  C. your chances of success
+  D. will become
+STORED ANSWER: the more better
+EXPLANATION: “Better” is already comparative, so “more” is unnecessary. The correct correlative structure is “The sooner you start, the better your chances of success will become.”
+---
+ID 56829 | subject 4959 | topic Adjective_and_Adverb | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. He returned back to the office.
+  B. He returned to the office.
+  C. He returned again back to the office.
+  D. He did return back again to the office.
+STORED ANSWER: He returned to the office.
+EXPLANATION: “Return” already means to come or go back. “Returned back” is redundant in standard formal writing.
+---
+ID 56830 | subject 4959 | topic Adjective_and_Adverb | source Bank English · sentence-correction-error-detection
+Q: Identify the error. Being a rainy day, / we decided to cancel / the outdoor meeting / and work from home.
+  A. Being a rainy day
+  B. we decided to cancel
+  C. the outdoor meeting
+  D. and work from home
+STORED ANSWER: Being a rainy day
+EXPLANATION: The introductory phrase should logically relate to the subject “we.” People are not a rainy day. Write “As it was a rainy day, we decided to cancel the outdoor meeting.”
+---
+ID 56831 | subject 4959 | topic Adjective_and_Adverb | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. The more you practise, the better you become.
+  B. The more you practise, better you become.
+  C. More you practise, the best you become.
+  D. The most you practise, the better you become.
+STORED ANSWER: The more you practise, the better you become.
+EXPLANATION: The standard correlative comparative structure is “the + comparative…, the + comparative….” It shows that a change in one factor corresponds to a change in another.
+---
+ID 56832 | subject 4959 | topic Adjective_and_Adverb | source Bank English · sentence-correction-error-detection
+Q: Identify the error. He is enough experienced / to handle / the responsibilities / of a senior officer.
+  A. He is enough experienced
+  B. to handle
+  C. the responsibilities
+  D. of a senior officer
+STORED ANSWER: He is enough experienced
+EXPLANATION: “Enough” normally follows an adjective or adverb but precedes a noun. The correct phrase is “experienced enough.”
+---
+ID 56833 | subject 4959 | topic Adjective_and_Adverb | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. She hardly never makes mistakes.
+  B. She hardly makes mistakes.
+  C. She does hardly never make mistakes.
+  D. She hardly does never make mistakes.
+STORED ANSWER: She hardly makes mistakes.
+EXPLANATION: “Hardly” already has a negative meaning, so combining it with “never” creates a nonstandard double negative in this context. Use “hardly ever” for the meaning “almost never.”
+---
+ID 56834 | subject 4959 | topic Adjective_and_Adverb | source Bank English · sentence-correction-error-detection
+Q: Identify the error. The reason why he failed / is because he did not prepare / adequately for the examination / despite repeated warnings.
+  A. The reason why he failed
+  B. is because he did not prepare
+  C. adequately for the examination
+  D. despite repeated warnings
+STORED ANSWER: is because he did not prepare
+EXPLANATION: In formal examination English, “the reason is that” is preferred. The corrected sentence is “The reason why he failed is that he did not prepare adequately.”
+---
+ID 56835 | subject 4959 | topic Adjective_and_Adverb | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. She is as taller as her sister.
+  B. She is as tall as her sister.
+  C. She is so tall than her sister.
+  D. She is taller as her sister.
+STORED ANSWER: She is as tall as her sister.
+EXPLANATION: Equality is expressed by “as + adjective/adverb in the positive degree + as.” Do not use the comparative form “taller” in this construction.
+---
+ID 56836 | subject 4959 | topic Adjective_and_Adverb | source Bank English · sentence-correction-error-detection
+Q: Identify the error. Having completed the assignment, / the television was switched on / by the student / for relaxation.
+  A. Having completed the assignment
+  B. the television was switched on
+  C. by the student
+  D. for relaxation
+STORED ANSWER: Having completed the assignment
+EXPLANATION: The participial phrase should describe the person who completed the assignment. The television did not complete it. Write “Having completed the assignment, the student switched on the television.”
+---
+ID 56837 | subject 4959 | topic Adjective_and_Adverb | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. He is the tallest of all the boys in the class.
+  B. He is taller of all the boys in the class.
+  C. He is the taller of all boys in the class.
+  D. He is most tall of all the boys in the class.
+STORED ANSWER: He is the tallest of all the boys in the class.
+EXPLANATION: The superlative degree is appropriate when comparing one person with an entire group of more than two. “Tallest” is the superlative form of “tall.”
+---
+ID 56838 | subject 4959 | topic Adjective_and_Adverb | source Bank English · sentence-correction-error-detection
+Q: Identify the error. The officer spoke / in a confident manner / and answered all questions / correct.
+  A. The officer spoke
+  B. in a confident manner
+  C. and answered all questions
+  D. correct
+STORED ANSWER: correct
+EXPLANATION: The word modifies the verb “answered,” so an adverb is required. The correct form is “correctly.”
+---
+ID 56839 | subject 4959 | topic Adjective_and_Adverb | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. The project was completed in a most efficient manner.
+  B. The project was completed in most efficiently manner.
+  C. The project was completed in a more efficientest manner.
+  D. The project was completed in an efficientliest manner.
+STORED ANSWER: The project was completed in a most efficient manner.
+EXPLANATION: “Efficient” is an adjective modifying “manner.” The phrase “in a most efficient manner” is grammatically correct, with “most” functioning as an intensifier.
+---
+ID 56840 | subject 4959 | topic Parallelism_and_Modifiers | source Bank English · sentence-correction-error-detection
+Q: Identify the error. The job requires / accuracy, patience, / and to be punctual / at all times.
+  A. The job requires
+  B. accuracy, patience
+  C. and to be punctual
+  D. at all times
+STORED ANSWER: and to be punctual
+EXPLANATION: Items in a series should follow a parallel grammatical structure. Replace “to be punctual” with “punctuality” to match the nouns “accuracy” and “patience.”
+---
+ID 56841 | subject 4959 | topic Parallelism_and_Modifiers | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. He enjoys to read books and writing essays.
+  B. He enjoys reading books and writing essays.
+  C. He enjoys reading books and to write essays.
+  D. He enjoys to read books and to writing essays.
+STORED ANSWER: He enjoys reading books and writing essays.
+EXPLANATION: “Enjoy” is followed by a gerund. Both “reading books” and “writing essays” are gerund phrases, creating a parallel structure.
+---
+ID 56842 | subject 4959 | topic Parallelism_and_Modifiers | source Bank English · sentence-correction-error-detection
+Q: Identify the error. The new officer is responsible / for preparing reports, / checking documents, / and to maintain records.
+  A. The new officer is responsible
+  B. for preparing reports
+  C. checking documents
+  D. and to maintain records
+STORED ANSWER: and to maintain records
+EXPLANATION: The list requires parallel gerund forms. Use “maintaining records” to match “preparing” and “checking.”
+---
+ID 56843 | subject 4959 | topic Parallelism_and_Modifiers | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. She suggested me to apply for the position.
+  B. She suggested that I apply for the position.
+  C. She suggested me applying for the position.
+  D. She suggested to me that apply for the position.
+STORED ANSWER: She suggested that I apply for the position.
+EXPLANATION: “Suggest” is not normally followed by an object plus infinitive in the pattern “suggested me to apply.” Use “suggest that someone do something” or “suggest applying.”
+---
+ID 56844 | subject 4959 | topic Parallelism_and_Modifiers | source Bank English · sentence-correction-error-detection
+Q: Identify the error. The manager made the staff / to work overtime / to complete the audit / before the deadline.
+  A. The manager made the staff
+  B. to work overtime
+  C. to complete the audit
+  D. before the deadline
+STORED ANSWER: to work overtime
+EXPLANATION: In the active causative construction “make + object,” the bare infinitive is used. The correct form is “made the staff work overtime.”
+---
+ID 56845 | subject 4959 | topic Parallelism_and_Modifiers | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. I look forward to meet you.
+  B. I look forward to meeting you.
+  C. I look forward meeting you.
+  D. I look forward to have met you.
+STORED ANSWER: I look forward to meeting you.
+EXPLANATION: In “look forward to,” the word “to” is a preposition rather than an infinitive marker. It is followed by a noun or gerund.
+---
+ID 56846 | subject 4959 | topic Parallelism_and_Modifiers | source Bank English · sentence-correction-error-detection
+Q: Identify the error. He denied / to have taken / the confidential document / from the office.
+  A. He denied
+  B. to have taken
+  C. the confidential document
+  D. from the office
+STORED ANSWER: to have taken
+EXPLANATION: “Deny” is followed by a gerund, not an infinitive. The correct form is “denied having taken” or simply “denied taking.”
+---
+ID 56847 | subject 4959 | topic Parallelism_and_Modifiers | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. The teacher made him to rewrite the essay.
+  B. The teacher made him rewrite the essay.
+  C. The teacher made him rewriting the essay.
+  D. The teacher made him rewritten the essay.
+STORED ANSWER: The teacher made him rewrite the essay.
+EXPLANATION: The active construction “make + object + bare infinitive” does not use “to.” In the passive, however, the infinitive takes “to”: “He was made to rewrite the essay.”
+---
+ID 56848 | subject 4959 | topic Parallelism_and_Modifiers | source Bank English · sentence-correction-error-detection
+Q: Identify the error. He is accustomed / to work late / during the financial year-end / every year.
+  A. He is accustomed
+  B. to work late
+  C. during the financial year-end
+  D. every year
+STORED ANSWER: to work late
+EXPLANATION: “Accustomed to” is followed by a noun or gerund because “to” is a preposition. Use “accustomed to working late.”
+---
+ID 56849 | subject 4959 | topic Parallelism_and_Modifiers | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. It is no use to cry over spilt milk.
+  B. It is no use crying over spilt milk.
+  C. It is no use cry over spilt milk.
+  D. It is no use cried over spilt milk.
+STORED ANSWER: It is no use crying over spilt milk.
+EXPLANATION: The expression “it is no use” is followed by a gerund. The idiom means that regretting something that cannot be changed is pointless.
+---
+ID 56850 | subject 4959 | topic Parallelism_and_Modifiers | source Bank English · sentence-correction-error-detection
+Q: Identify the error. The candidate was asked / explain the reasons / for choosing the bank / as his preferred employer.
+  A. The candidate was asked
+  B. explain the reasons
+  C. for choosing the bank
+  D. as his preferred employer
+STORED ANSWER: explain the reasons
+EXPLANATION: In the passive construction “was asked,” the infinitive marker “to” is required before the verb. Use “was asked to explain.”
+---
+ID 56851 | subject 4959 | topic Parallelism_and_Modifiers | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. I would like going to the interview tomorrow.
+  B. I would like to go to the interview tomorrow.
+  C. I would like go to the interview tomorrow.
+  D. I would like gone to the interview tomorrow.
+STORED ANSWER: I would like to go to the interview tomorrow.
+EXPLANATION: “Would like” is followed by a to-infinitive when expressing a wish or preference. Therefore, “to go” is correct.
+---
+ID 56852 | subject 4959 | topic Parallelism_and_Modifiers | source Bank English · sentence-correction-error-detection
+Q: Identify the error. The purpose of this training / is improving communication, / developing leadership, / and to enhance teamwork.
+  A. The purpose of this training
+  B. is improving communication
+  C. developing leadership
+  D. and to enhance teamwork
+STORED ANSWER: and to enhance teamwork
+EXPLANATION: The listed activities should be parallel. Use “enhancing teamwork” to match “improving communication” and “developing leadership.”
+---
+ID 56853 | subject 4959 | topic Parallelism_and_Modifiers | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. He stopped to smoke because the doctor advised him to quit.
+  B. He stopped smoking because the doctor advised him to quit.
+  C. He stopped smoke because the doctor advised him to quit.
+  D. He stopped smoked because the doctor advised him to quit.
+STORED ANSWER: He stopped smoking because the doctor advised him to quit.
+EXPLANATION: “Stop + gerund” means to cease an activity. “Stop to smoke” would mean stopping another activity in order to smoke.
+---
+ID 56854 | subject 4959 | topic Parallelism_and_Modifiers | source Bank English · sentence-correction-error-detection
+Q: Identify the error. She is interested / in learn foreign languages / to improve her career prospects / in banking.
+  A. She is interested
+  B. in learn foreign languages
+  C. to improve her career prospects
+  D. in banking
+STORED ANSWER: in learn foreign languages
+EXPLANATION: The preposition “in” must be followed by a noun or gerund. The correct phrase is “interested in learning foreign languages.”
+---
+ID 56855 | subject 4959 | topic Parallelism_and_Modifiers | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. He not only lost his job but also his reputation.
+  B. He lost not only his job but also his reputation.
+  C. He not only lost his job but also lost his reputation.
+  D. All three sentences are grammatically acceptable.
+STORED ANSWER: All three sentences are grammatically acceptable.
+EXPLANATION: Each construction can be grammatical, although the placement of “not only” affects emphasis. In formal writing, ensure that the intended elements are clearly parallel.
+---
+ID 56856 | subject 4959 | topic Parallelism_and_Modifiers | source Bank English · sentence-correction-error-detection
+Q: Identify the error. The committee decided / postponing the meeting / until the financial report / was available.
+  A. The committee decided
+  B. postponing the meeting
+  C. until the financial report
+  D. was available
+STORED ANSWER: postponing the meeting
+EXPLANATION: “Decide” is commonly followed by a to-infinitive when expressing a decision to act. Use “decided to postpone.”
+---
+ID 56857 | subject 4959 | topic Parallelism_and_Modifiers | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. He admitted to make a mistake.
+  B. He admitted making a mistake.
+  C. He admitted make a mistake.
+  D. He admitted to made a mistake.
+STORED ANSWER: He admitted making a mistake.
+EXPLANATION: “Admit” is normally followed by a gerund when acknowledging an action. “He admitted to making a mistake” is also correct because “to” there is a preposition.
+---
+ID 56858 | subject 4959 | topic Parallelism_and_Modifiers | source Bank English · sentence-correction-error-detection
+Q: Identify the error. The supervisor let the employees / to leave early / after they completed / the assigned task.
+  A. The supervisor let the employees
+  B. to leave early
+  C. after they completed
+  D. the assigned task
+STORED ANSWER: to leave early
+EXPLANATION: “Let” takes an object followed by a bare infinitive. The correct construction is “let the employees leave early.”
+---
+ID 56859 | subject 4959 | topic Parallelism_and_Modifiers | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. He is too proud that he cannot apologise.
+  B. He is too proud to apologise.
+  C. He is so proud to apologise that.
+  D. He is proud enough to cannot apologise.
+STORED ANSWER: He is too proud to apologise.
+EXPLANATION: The structure “too + adjective + to-infinitive” expresses an excessive degree that prevents an action. Here, his pride prevents him from apologising.
+---
+ID 56860 | subject 4959 | topic Active_and_Passive_Voice | source Bank English · sentence-correction-error-detection
+Q: Choose the correct passive form of “The bank approved the loan.”
+  A. The loan was approved by the bank.
+  B. The loan is approved by the bank yesterday.
+  C. The loan had approve by the bank.
+  D. The bank was approved by the loan.
+STORED ANSWER: The loan was approved by the bank.
+EXPLANATION: The simple past active verb “approved” becomes “was approved” in the passive. The object of the active sentence becomes the subject of the passive sentence.
+---
+ID 56861 | subject 4959 | topic Direct_and_Indirect_Narration | source Bank English · sentence-correction-error-detection
+Q: Identify the error. The report / has been prepared / by the officers / last week.
+  A. The report
+  B. has been prepared
+  C. by the officers
+  D. last week
+STORED ANSWER: has been prepared
+EXPLANATION: “Last week” refers to a completed past time, so the simple past passive is appropriate. Use “was prepared.”
+---
+ID 56862 | subject 4959 | topic Direct_and_Indirect_Narration | source Bank English · sentence-correction-error-detection
+Q: Choose the correct indirect speech form. He said, “I am busy now.”
+  A. He said that I am busy now.
+  B. He said that he was busy then.
+  C. He said that he is busy yesterday.
+  D. He said that he had been busy tomorrow.
+STORED ANSWER: He said that he was busy then.
+EXPLANATION: Under the conventional rules of reported speech, “am” changes to “was,” and “now” changes to “then.” Pronouns also change according to the reporting context.
+---
+ID 56863 | subject 4959 | topic Direct_and_Indirect_Narration | source Bank English · sentence-correction-error-detection
+Q: Identify the error. The officer asked me / where was I going / after the interview / had ended.
+  A. The officer asked me
+  B. where was I going
+  C. after the interview
+  D. had ended
+STORED ANSWER: where was I going
+EXPLANATION: An indirect question uses statement word order, not direct-question inversion. The correct form is “where I was going.”
+---
+ID 56864 | subject 4959 | topic Direct_and_Indirect_Narration | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. He asked me that whether I was ready.
+  B. He asked me whether I was ready.
+  C. He asked me was I ready.
+  D. He asked whether was I ready.
+STORED ANSWER: He asked me whether I was ready.
+EXPLANATION: “Whether” introduces an indirect yes/no question without requiring “that.” The embedded clause follows normal statement word order.
+---
+ID 56865 | subject 4959 | topic Direct_and_Indirect_Narration | source Bank English · sentence-correction-error-detection
+Q: Identify the error. The book / which I borrowed it / from the library / is very useful.
+  A. The book
+  B. which I borrowed it
+  C. from the library
+  D. is very useful
+STORED ANSWER: which I borrowed it
+EXPLANATION: “Which” already serves as the object of “borrowed,” so the additional pronoun “it” is redundant. Write “The book which I borrowed from the library.”
+---
+ID 56866 | subject 4959 | topic Direct_and_Indirect_Narration | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. The man who you met yesterday is my uncle.
+  B. The man whom you met yesterday is my uncle.
+  C. The man whose you met yesterday is my uncle.
+  D. Both A and B are acceptable in modern English.
+STORED ANSWER: Both A and B are acceptable in modern English.
+EXPLANATION: “Whom” is traditionally preferred as the object of “met,” but “who” is widely accepted in contemporary usage. Both forms are grammatical.
+---
+ID 56867 | subject 4959 | topic Direct_and_Indirect_Narration | source Bank English · sentence-correction-error-detection
+Q: Identify the error. Unless you study regularly, / you cannot pass / the examination / with a good result.
+  A. Unless you study regularly
+  B. you cannot pass
+  C. the examination
+  D. with a good result
+STORED ANSWER: with a good result
+EXPLANATION: The phrase is understandable but not idiomatic in this context. “Achieve a good result” or “pass the examination with good marks” is more natural.
+---
+ID 56868 | subject 4959 | topic Direct_and_Indirect_Narration | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. Despite he was ill, he attended the meeting.
+  B. Although he was ill, he attended the meeting.
+  C. In spite he was ill, he attended the meeting.
+  D. Despite of being ill, he attended the meeting.
+STORED ANSWER: Although he was ill, he attended the meeting.
+EXPLANATION: “Although” introduces a subordinate clause containing a subject and verb. “Despite” and “in spite of” are followed by a noun phrase or gerund instead.
+---
+ID 56869 | subject 4959 | topic Direct_and_Indirect_Narration | source Bank English · sentence-correction-error-detection
+Q: Identify the error. The proposal was rejected / because it was incomplete / and because of it lacked / supporting evidence.
+  A. The proposal was rejected
+  B. because it was incomplete
+  C. and because of it lacked
+  D. supporting evidence
+STORED ANSWER: and because of it lacked
+EXPLANATION: “Because” introduces a clause, while “because of” introduces a noun phrase or gerund. Use “and because it lacked supporting evidence.”
+---
+ID 56870 | subject 4959 | topic Direct_and_Indirect_Narration | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. Being honest, everyone trusts him.
+  B. Because he is honest, everyone trusts him.
+  C. Being honest, everyone trust him.
+  D. He being honest, everyone trust him.
+STORED ANSWER: Because he is honest, everyone trusts him.
+EXPLANATION: The sentence needs a clear subject for the reason clause. Option A has a dangling modifier because “everyone,” not the person described as honest, follows the introductory phrase.
+---
+ID 56871 | subject 4959 | topic Direct_and_Indirect_Narration | source Bank English · sentence-correction-error-detection
+Q: Identify the error. The candidate, / who application was rejected, / appealed to the authority / for reconsideration.
+  A. The candidate
+  B. who application was rejected
+  C. appealed to the authority
+  D. for reconsideration
+STORED ANSWER: who application was rejected
+EXPLANATION: The possessive relative pronoun “whose” is required before “application.” The correct phrase is “whose application was rejected.”
+---
+ID 56872 | subject 4959 | topic Direct_and_Indirect_Narration | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. It was he who made the decision.
+  B. It was him who made the decision.
+  C. It was his who made the decision.
+  D. It was himself who made the decision.
+STORED ANSWER: It was he who made the decision.
+EXPLANATION: In traditional formal grammar, the pronoun following the linking verb “was” takes the subjective form “he.” Informal English often uses “him,” but “he” is preferred in conventional examination questions.
+---
+ID 56873 | subject 4959 | topic Direct_and_Indirect_Narration | source Bank English · sentence-correction-error-detection
+Q: Identify the error. The reason for his absence / was due to / his sudden illness / during the night.
+  A. The reason for his absence
+  B. was due to
+  C. his sudden illness
+  D. during the night
+STORED ANSWER: was due to
+EXPLANATION: “The reason was due to” is often criticized as redundant in formal editing. Prefer “His absence was due to his sudden illness” or “The reason for his absence was his sudden illness.”
+---
+ID 56874 | subject 4959 | topic Direct_and_Indirect_Narration | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. No matter how he tries, he cannot solve the problem.
+  B. No matter how does he try, he cannot solve the problem.
+  C. No matter how he try, he cannot solves the problem.
+  D. No matter how he tries, he cannot solved the problem.
+STORED ANSWER: No matter how he tries, he cannot solve the problem.
+EXPLANATION: A clause introduced by “no matter how” follows normal statement word order. The modal “cannot” is followed by the base form “solve.”
+---
+ID 56875 | subject 4959 | topic Direct_and_Indirect_Narration | source Bank English · sentence-correction-error-detection
+Q: Identify the error. He asked me / if I had finished the work / and was I ready / to submit it.
+  A. He asked me
+  B. if I had finished the work
+  C. and was I ready
+  D. to submit it
+STORED ANSWER: and was I ready
+EXPLANATION: Both embedded clauses should use statement word order. The correct form is “and whether I was ready” or “and if I was ready.”
+---
+ID 56876 | subject 4959 | topic Direct_and_Indirect_Narration | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. The more he earns, more he spends.
+  B. The more he earns, the more he spends.
+  C. More he earns, the more he spends.
+  D. The more he earns, the most he spends.
+STORED ANSWER: The more he earns, the more he spends.
+EXPLANATION: The standard paired comparative construction requires “the” before both comparative phrases. It expresses a corresponding increase in two quantities or actions.
+---
+ID 56877 | subject 4959 | topic Direct_and_Indirect_Narration | source Bank English · sentence-correction-error-detection
+Q: Identify the error. The officer said / that honesty is the best policy / and added that / everyone should follows it.
+  A. The officer said
+  B. that honesty is the best policy
+  C. and added that
+  D. everyone should follows it
+STORED ANSWER: everyone should follows it
+EXPLANATION: A modal verb such as “should” is followed by the base form of the verb. Use “should follow.”
+---
+ID 56878 | subject 4959 | topic Direct_and_Indirect_Narration | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. Unless otherwise instructed, submit the form by Monday.
+  B. Unless otherwise instructing, submit the form by Monday.
+  C. Unless otherwise to instruct, submit the form by Monday.
+  D. Unless otherwise instruction, submit the form by Monday.
+STORED ANSWER: Unless otherwise instructed, submit the form by Monday.
+EXPLANATION: “Unless otherwise instructed” is a standard reduced passive clause. It means “unless you are instructed otherwise.”
+---
+ID 56879 | subject 4959 | topic Direct_and_Indirect_Narration | source Bank English · sentence-correction-error-detection
+Q: Identify the error. The question is / so difficult as / nobody can answer it / correctly.
+  A. The question is
+  B. so difficult as
+  C. nobody can answer it
+  D. correctly
+STORED ANSWER: so difficult as
+EXPLANATION: To express a result, use “so + adjective + that-clause.” The corrected form is “so difficult that nobody can answer it correctly.”
+---
+ID 56880 | subject 4959 | topic Meanings_of_Idioms | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. The bank has taken necessary steps to mitigate the risk.
+  B. The bank has taken necessary steps for mitigate the risk.
+  C. The bank has taken necessary steps to mitigating the risk.
+  D. The bank has taken necessary steps mitigated the risk.
+STORED ANSWER: The bank has taken necessary steps to mitigate the risk.
+EXPLANATION: The infinitive “to mitigate” expresses the purpose of the steps. “Mitigate” means to make something less severe or harmful.
+---
+ID 56881 | subject 4959 | topic Meanings_of_Idioms | source Bank English · sentence-correction-error-detection
+Q: Identify the error. The new regulation will have / a great impact in / the operations of commercial banks / across the country.
+  A. The new regulation will have
+  B. a great impact in
+  C. the operations of commercial banks
+  D. across the country
+STORED ANSWER: a great impact in
+EXPLANATION: The conventional collocation is “impact on.” The corrected phrase is “a great impact on the operations.”
+---
+ID 56882 | subject 4959 | topic Meanings_of_Idioms | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. The principal reason is because the funds were insufficient.
+  B. The principal reason is that the funds were insufficient.
+  C. The principal reason is due the funds were insufficient.
+  D. The principal reason because the funds were insufficient.
+STORED ANSWER: The principal reason is that the funds were insufficient.
+EXPLANATION: “The reason is that” introduces the explanation directly. It avoids the redundant construction “the reason is because.”
+---
+ID 56883 | subject 4959 | topic Meanings_of_Idioms | source Bank English · sentence-correction-error-detection
+Q: Identify the error. The authority should / take an action / immediately to resolve / the ongoing dispute.
+  A. The authority should
+  B. take an action
+  C. immediately to resolve
+  D. the ongoing dispute
+STORED ANSWER: take an action
+EXPLANATION: In this context, “take action” is the more natural uncountable expression. “Take an action” can be grammatical when referring to a specific individual measure, but “take action” is the preferred formal collocation here.
+---
+ID 56884 | subject 4959 | topic Meanings_of_Idioms | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. We must discuss about the matter thoroughly.
+  B. We must discuss the matter thoroughly.
+  C. We must discuss on the matter thoroughly.
+  D. We must discuss regarding the matter thoroughly.
+STORED ANSWER: We must discuss the matter thoroughly.
+EXPLANATION: “Discuss” takes a direct object without an intervening preposition. Use “discuss the matter,” not “discuss about the matter.”
+---
+ID 56885 | subject 4959 | topic Meanings_of_Idioms | source Bank English · sentence-correction-error-detection
+Q: Identify the error. The bank is looking forward / to expand its digital services / in rural areas / over the next two years.
+  A. The bank is looking forward
+  B. to expand its digital services
+  C. in rural areas
+  D. over the next two years
+STORED ANSWER: to expand its digital services
+EXPLANATION: “Look forward to” takes a noun or gerund. The corrected form is “looking forward to expanding its digital services.”
+---
+ID 56886 | subject 4959 | topic Meanings_of_Idioms | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. The meeting was postponed due to the chairman was ill.
+  B. The meeting was postponed because the chairman was ill.
+  C. The meeting was postponed because of the chairman was ill.
+  D. The meeting was postponed owing the chairman was ill.
+STORED ANSWER: The meeting was postponed because the chairman was ill.
+EXPLANATION: “Because” introduces a clause containing a subject and verb. “Due to” and “because of” are followed by a noun phrase, as in “due to the chairman's illness.”
+---
+ID 56887 | subject 4959 | topic Meanings_of_Idioms | source Bank English · sentence-correction-error-detection
+Q: Identify the error. The employee is / more preferable / for the position / because of his experience.
+  A. The employee is
+  B. more preferable
+  C. for the position
+  D. because of his experience
+STORED ANSWER: more preferable
+EXPLANATION: “Preferable” already expresses a comparative preference. Use “preferable,” not “more preferable,” in standard exam English.
+---
+ID 56888 | subject 4959 | topic Meanings_of_Idioms | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. Please return back the documents by tomorrow.
+  B. Please return the documents by tomorrow.
+  C. Please return again back the documents by tomorrow.
+  D. Please returning the documents by tomorrow.
+STORED ANSWER: Please return the documents by tomorrow.
+EXPLANATION: “Return” already conveys the idea of bringing or sending something back. The additional word “back” is unnecessary here.
+---
+ID 56889 | subject 4959 | topic Meanings_of_Idioms | source Bank English · sentence-correction-error-detection
+Q: Identify the error. The new system is / capable to process / thousands of transactions / every minute.
+  A. The new system is
+  B. capable to process
+  C. thousands of transactions
+  D. every minute
+STORED ANSWER: capable to process
+EXPLANATION: “Capable” is followed by “of” and a gerund. Use “capable of processing.”
+---
+ID 56890 | subject 4959 | topic Meanings_of_Idioms | source Bank English · sentence-correction-error-detection
+Q: Choose the correct sentence.
+  A. The officer made a mistake unintentionally by accident.
+  B. The officer made a mistake by accident.
+  C. The officer made an intentional mistake by accident.
+  D. The officer accidentally made an intentional mistake unintentionally.
+STORED ANSWER: The officer made a mistake by accident.
+EXPLANATION: “By accident” already means unintentionally. Adding “unintentionally” is redundant.
+---

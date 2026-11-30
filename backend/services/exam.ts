@@ -126,7 +126,9 @@ export async function getExamSelectionTree(ecosystemId?: number): Promise<ExamSu
     const subjectWhere = ecosystemId ? { ecosystemId } : {};
     const subjects = await prisma.subject.findMany({ where: subjectWhere, orderBy: { sortOrder: "asc" } });
     const subjectIds = subjects.map((s) => s.id);
-    const countWhere = subjectIds.length > 0 ? { subjectId: { in: subjectIds } } : {};
+    const countWhere = subjectIds.length > 0
+      ? { subjectId: { in: subjectIds }, active: true }
+      : { active: true };
     const [topicRows, countRows] = await Promise.all([
       prisma.topic.findMany({
         orderBy: [{ subjectId: "asc" }, { sortOrder: "asc" }, { id: "asc" }],
@@ -236,9 +238,10 @@ export async function getExamSelectionTree(ecosystemId?: number): Promise<ExamSu
 // Leaf question counts per subject: path -> count. The path on a Question row
 // is always a leaf path, so this is the "available question pool" per subject.
 async function getLeafCounts(difficulty?: string): Promise<Map<number, Map<string, number>>> {
-  const where = difficulty
-    ? { difficulty: difficulty as "EASY" | "MEDIUM" | "HARD" }
-    : undefined;
+  const where = {
+    active: true,
+    ...(difficulty ? { difficulty: difficulty as "EASY" | "MEDIUM" | "HARD" } : {}),
+  };
   const rows = await prisma.question.groupBy({
     by: ["subjectId", "path"],
     where,
@@ -483,7 +486,7 @@ async function pickQuestionIds(
   seed: number,
 ): Promise<number[]> {
   const rows = await prisma.question.findMany({
-    where,
+    where: { ...where, active: true },
     select: { id: true },
     orderBy: { id: "asc" },
   });

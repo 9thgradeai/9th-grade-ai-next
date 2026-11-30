@@ -1,0 +1,2700 @@
+ID 90403 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “They can solve the problem.”
+  A. The problem can be solved by them.
+  B. The problem can solved by them.
+  C. The problem could be solved by them.
+  D. The problem is able to solve by them.
+STORED ANSWER: The problem can be solved by them.
+EXPLANATION: The modal “can” is retained, followed by “be + solved.” Changing “can” to “could” may alter the original meaning.
+---
+ID 90404 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “We should respect the law.”
+  A. The law should respected by us.
+  B. The law should be respected by us.
+  C. The law should have respected by us.
+  D. The law is should be respected by us.
+STORED ANSWER: The law should be respected by us.
+EXPLANATION: The passive construction after “should” is should + be + V3. This expresses advice or duty.
+---
+ID 90405 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “The authorities may extend the deadline.”
+  A. The deadline may extended by the authorities.
+  B. The deadline may be extended by the authorities.
+  C. The deadline might have extended by the authorities.
+  D. The deadline is may be extended by the authorities.
+STORED ANSWER: The deadline may be extended by the authorities.
+EXPLANATION: “May” is followed by “be” and the past participle “extended.” The modal retains the possibility expressed in the active sentence.
+---
+ID 90406 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “They ought to follow the instructions.”
+  A. The instructions ought to be followed.
+  B. The instructions ought be followed.
+  C. The instructions ought to followed.
+  D. The instructions ought to have follow.
+STORED ANSWER: The instructions ought to be followed.
+EXPLANATION: The passive of “ought to” is ought to be + V3. It expresses duty or strong advice.
+---
+ID 90407 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “The bank will have to verify the documents.”
+  A. The documents will have to verify by the bank.
+  B. The documents will have to be verified by the bank.
+  C. The documents would have to be verified by the bank.
+  D. The documents will be have to verified by the bank.
+STORED ANSWER: The documents will have to be verified by the bank.
+EXPLANATION: The passive structure of “will have to” is will have to be + V3. The future obligation remains unchanged.
+---
+ID 90408 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “You must not disclose confidential information.”
+  A. Confidential information must not disclose.
+  B. Confidential information must not be disclosed.
+  C. Confidential information should not disclosed.
+  D. Confidential information must not have disclose.
+STORED ANSWER: Confidential information must not be disclosed.
+EXPLANATION: The negative modal passive uses must not + be + V3. The prohibition is preserved.
+---
+ID 90409 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “They could have prevented the accident.”
+  A. The accident could have prevented.
+  B. The accident could have been prevented.
+  C. The accident could be prevented.
+  D. The accident could have been prevent.
+STORED ANSWER: The accident could have been prevented.
+EXPLANATION: The modal perfect passive is modal + have + been + V3. It refers to a possible past action that could have occurred.
+---
+ID 90410 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “The manager might approve your proposal.”
+  A. Your proposal might be approved by the manager.
+  B. Your proposal might approved by the manager.
+  C. Your proposal might have approve by the manager.
+  D. Your proposal may have approved by the manager.
+STORED ANSWER: Your proposal might be approved by the manager.
+EXPLANATION: The passive of “might approve” is “might be approved.” The modal “might” expresses possibility.
+---
+ID 90411 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “We ought to help the needy.”
+  A. The needy ought to help.
+  B. The needy ought to be helped.
+  C. The needy ought be helped.
+  D. The needy ought to have helped.
+STORED ANSWER: The needy ought to be helped.
+EXPLANATION: The modal expression “ought to” takes “be + V3” in the passive. The sentence retains its sense of moral duty.
+---
+ID 90412 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “They need not submit the documents again.”
+  A. The documents need not be submitted again.
+  B. The documents need not submitted again.
+  C. The documents do not need submitted again.
+  D. The documents need not have submit again.
+STORED ANSWER: The documents need not be submitted again.
+EXPLANATION: “Need not” can function as a modal auxiliary and is followed by be + V3 in the passive. The sentence expresses the absence of an obligation.
+---
+ID 90413 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “The committee would consider your application.”
+  A. Your application would be considered by the committee.
+  B. Your application would considered by the committee.
+  C. Your application will have considered by the committee.
+  D. Your application would have been considered by the committee.
+STORED ANSWER: Your application would be considered by the committee.
+EXPLANATION: The passive structure for “would consider” is would + be + V3. “Would have been considered” would indicate a different, perfect modal construction.
+---
+ID 90414 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “The authorities should have repaired the road.”
+  A. The road should be repaired by the authorities.
+  B. The road should have been repaired by the authorities.
+  C. The road should have repaired by the authorities.
+  D. The road should had been repaired by the authorities.
+STORED ANSWER: The road should have been repaired by the authorities.
+EXPLANATION: The modal perfect passive follows should + have + been + V3. It often expresses an action that was advisable but was not completed.
+---
+ID 90415 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “You are to complete the form today.”
+  A. The form is to be completed today.
+  B. The form is to completed today.
+  C. The form has to completed today.
+  D. The form was to be completed yesterday.
+STORED ANSWER: The form is to be completed today.
+EXPLANATION: The passive of “be to + verb” is be to be + V3. The obligation or arrangement remains in the sentence.
+---
+ID 90416 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “They have to maintain the equipment.”
+  A. The equipment has to be maintained.
+  B. The equipment has to maintained.
+  C. The equipment had to be maintained.
+  D. The equipment is having to maintain.
+STORED ANSWER: The equipment has to be maintained.
+EXPLANATION: The passive construction is has/have to be + V3. “Equipment” is an uncountable noun treated as singular, so “has” is used.
+---
+ID 90417 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “The government is going to introduce a new law.”
+  A. A new law is going to be introduced by the government.
+  B. A new law is going to introduced by the government.
+  C. A new law was going to introduce by the government.
+  D. A new law has been going to introduce by the government.
+STORED ANSWER: A new law is going to be introduced by the government.
+EXPLANATION: The passive form of “is going to introduce” is is going to be introduced. The future intention is retained.
+---
+ID 90418 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “The police had to arrest the suspect.”
+  A. The suspect had to arrested by the police.
+  B. The suspect had to be arrested by the police.
+  C. The suspect has to be arrested by the police.
+  D. The suspect was had to be arrested by the police.
+STORED ANSWER: The suspect had to be arrested by the police.
+EXPLANATION: The past obligation “had to” takes “be + V3” in the passive. “Had to be arrested” preserves the past reference.
+---
+ID 90419 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “They may have overlooked an important detail.”
+  A. An important detail may have overlooked.
+  B. An important detail may have been overlooked.
+  C. An important detail may be overlooked.
+  D. An important detail might have overlook.
+STORED ANSWER: An important detail may have been overlooked.
+EXPLANATION: The modal perfect passive is may + have + been + V3. It expresses the possibility that an event occurred in the past.
+---
+ID 90420 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Someone should inform the applicants immediately.”
+  A. The applicants should be informed immediately.
+  B. The applicants should informed immediately.
+  C. The applicants should have inform immediately.
+  D. The applicants are should be informed immediately.
+STORED ANSWER: The applicants should be informed immediately.
+EXPLANATION: The modal “should” is followed by “be informed” in the passive. The agent can be omitted when it is unimportant.
+---
+ID 90421 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “You cannot rely on his promises.”
+  A. His promises cannot be relied on.
+  B. His promises cannot be relied.
+  C. His promises cannot rely on.
+  D. His promises could not have relied on.
+STORED ANSWER: His promises cannot be relied on.
+EXPLANATION: The preposition “on” must remain because “rely on” is a prepositional verb. The passive uses cannot + be + V3.
+---
+ID 90422 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “They must have completed the investigation.”
+  A. The investigation must be completed.
+  B. The investigation must have been completed.
+  C. The investigation must have completed.
+  D. The investigation must had been completed.
+STORED ANSWER: The investigation must have been completed.
+EXPLANATION: The modal perfect passive uses must + have + been + V3. It can express a strong inference about a completed past action.
+---
+ID 90423 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “The board may reject the proposal.”
+  A. The proposal may rejected by the board.
+  B. The proposal may be rejected by the board.
+  C. The proposal might have rejected by the board.
+  D. The proposal is may be rejected by the board.
+STORED ANSWER: The proposal may be rejected by the board.
+EXPLANATION: The modal passive is may + be + V3. It expresses a possibility without changing the original modal.
+---
+ID 90424 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “The authorities should not have ignored the complaint.”
+  A. The complaint should not be ignored.
+  B. The complaint should not have been ignored.
+  C. The complaint should not have ignored.
+  D. The complaint should not had been ignored.
+STORED ANSWER: The complaint should not have been ignored.
+EXPLANATION: The modal perfect passive is should not have been + V3. It expresses criticism of a past failure.
+---
+ID 90425 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “You can make use of this opportunity.”
+  A. This opportunity can be made use of.
+  B. This opportunity can be made use.
+  C. This opportunity can make use of.
+  D. This opportunity could have made use of.
+STORED ANSWER: This opportunity can be made use of.
+EXPLANATION: “Make use of” is a fixed expression whose preposition “of” must remain in the passive. The structure is can + be + made use of.
+---
+ID 90426 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “They would not permit him to enter.”
+  A. He would not be permitted to enter.
+  B. He would not permitted to enter.
+  C. He would not have permitted to enter.
+  D. He was not would be permitted to enter.
+STORED ANSWER: He would not be permitted to enter.
+EXPLANATION: The passive of “would not permit him” is “he would not be permitted.” The to-infinitive “to enter” remains unchanged.
+---
+ID 90427 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “The doctor may advise the patient to rest.”
+  A. The patient may be advised to rest by the doctor.
+  B. The patient may advised to rest by the doctor.
+  C. The patient might have advised to rest by the doctor.
+  D. The patient may be advising to rest by the doctor.
+STORED ANSWER: The patient may be advised to rest by the doctor.
+EXPLANATION: The modal passive is may + be + V3. The complement “to rest” follows the past participle “advised.”
+---
+ID 90428 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “The bank will not release the funds without authorization.”
+  A. The funds will not released without authorization.
+  B. The funds will not be released without authorization.
+  C. The funds would not have released without authorization.
+  D. The funds are not will be released without authorization.
+STORED ANSWER: The funds will not be released without authorization.
+EXPLANATION: The future negative passive is will not + be + V3. The condition “without authorization” remains unchanged.
+---
+ID 90429 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “People must abide by the law.”
+  A. The law must be abided by.
+  B. The law must be abided.
+  C. The law must abide by.
+  D. The law must have abided by.
+STORED ANSWER: The law must be abided by.
+EXPLANATION: “Abide by” requires the preposition “by,” which remains at the end of the passive construction. The modal passive is must + be + V3.
+---
+ID 90430 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “The team could not overcome the difficulty.”
+  A. The difficulty could not overcome by the team.
+  B. The difficulty could not be overcome by the team.
+  C. The difficulty cannot have overcome by the team.
+  D. The difficulty could not have been overcome by the team.
+STORED ANSWER: The difficulty could not be overcome by the team.
+EXPLANATION: The original modal is “could,” not “could have.” Therefore, the correct passive is could not + be + V3.
+---
+ID 90431 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “They ought not to disregard the warning.”
+  A. The warning ought not to be disregarded.
+  B. The warning ought not be disregarded.
+  C. The warning ought not to disregarded.
+  D. The warning should not have disregarded.
+STORED ANSWER: The warning ought not to be disregarded.
+EXPLANATION: The passive of “ought not to disregard” is “ought not to be disregarded.” The infinitive marker “to” remains before “be.”
+---
+ID 90432 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “The authorities will need to inspect the building.”
+  A. The building will need to inspect.
+  B. The building will need to be inspected by the authorities.
+  C. The building will be needed to inspect.
+  D. The building would need to be inspected.
+STORED ANSWER: The building will need to be inspected by the authorities.
+EXPLANATION: The passive construction for “will need to inspect” is will need to be inspected. The modal-like expression “will need to” is retained.
+---
+ID 90433 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “They might be watching the suspect.”
+  A. The suspect might be watched.
+  B. The suspect might be being watched.
+  C. The suspect might have been watched.
+  D. The suspect might have being watched.
+STORED ANSWER: The suspect might be being watched.
+EXPLANATION: The original tense is modal continuous: “might be watching.” Its passive counterpart is might + be + being + V3, although this structure is less common in everyday usage.
+---
+ID 90434 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “You should keep the documents safely.”
+  A. The documents should be kept safely.
+  B. The documents should kept safely.
+  C. The documents should have kept safely.
+  D. The documents are should be kept safely.
+STORED ANSWER: The documents should be kept safely.
+EXPLANATION: The passive uses should + be + V3. The adverb “safely” remains with the verb phrase.
+---
+ID 90435 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “The government must provide the victims with shelter.”
+  A. The victims must be provided with shelter by the government.
+  B. The victims must provided with shelter by the government.
+  C. Shelter must provide the victims by the government.
+  D. The victims must have provided with shelter.
+STORED ANSWER: The victims must be provided with shelter by the government.
+EXPLANATION: The verb “provide” can take an indirect object followed by “with.” The passive construction “be provided with” is standard.
+---
+ID 90436 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “The authorities could have rescued the passengers.”
+  A. The passengers could be rescued by the authorities.
+  B. The passengers could have been rescued by the authorities.
+  C. The passengers could have rescued by the authorities.
+  D. The passengers could had been rescued by the authorities.
+STORED ANSWER: The passengers could have been rescued by the authorities.
+EXPLANATION: The modal perfect passive follows could + have + been + V3. It refers to a possible past rescue.
+---
+ID 90437 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “We should look into the matter.”
+  A. The matter should be looked into.
+  B. The matter should be looked.
+  C. The matter should look into.
+  D. The matter should have looked into.
+STORED ANSWER: The matter should be looked into.
+EXPLANATION: “Look into” means “investigate.” The preposition “into” remains after the past participle in passive voice.
+---
+ID 90438 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “They cannot put up with such behaviour.”
+  A. Such behaviour cannot be put up with.
+  B. Such behaviour cannot be put up.
+  C. Such behaviour cannot put up with.
+  D. Such behaviour could not have put up with.
+STORED ANSWER: Such behaviour cannot be put up with.
+EXPLANATION: The phrasal verb “put up with” means “tolerate.” Its complete form must be retained when transforming the sentence into passive voice.
+---
+ID 90439 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “The officer must account for the discrepancy.”
+  A. The discrepancy must be accounted for by the officer.
+  B. The discrepancy must account for by the officer.
+  C. The discrepancy must be accounted.
+  D. The discrepancy must have account for by the officer.
+STORED ANSWER: The discrepancy must be accounted for by the officer.
+EXPLANATION: “Account for” means “explain.” The preposition “for” remains in the passive structure must + be + accounted for.
+---
+ID 90440 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “They may call off the strike.”
+  A. The strike may be called off.
+  B. The strike may called off.
+  C. The strike may have call off.
+  D. The strike is may be called off.
+STORED ANSWER: The strike may be called off.
+EXPLANATION: “Call off” means “cancel.” The modal passive is may + be + called off.
+---
+ID 90441 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “The company should carry out the plan.”
+  A. The plan should be carried out by the company.
+  B. The plan should carried out by the company.
+  C. The plan should have carry out by the company.
+  D. The plan should be carrying out by the company.
+STORED ANSWER: The plan should be carried out by the company.
+EXPLANATION: The phrasal verb “carry out” means “execute” or “implement.” Its particle “out” remains in the passive construction.
+---
+ID 90442 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “The officials might have leaked the information.”
+  A. The information might be leaked by the officials.
+  B. The information might have been leaked by the officials.
+  C. The information might have leaked by the officials.
+  D. The information might had been leaked by the officials.
+STORED ANSWER: The information might have been leaked by the officials.
+EXPLANATION: The modal perfect passive uses might + have + been + V3. It expresses a possibility concerning a past event.
+---
+ID 90443 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “You should not take the matter lightly.”
+  A. The matter should not be taken lightly.
+  B. The matter should not take lightly.
+  C. The matter should not have taken lightly.
+  D. The matter is not should be taken lightly.
+STORED ANSWER: The matter should not be taken lightly.
+EXPLANATION: The negative modal passive is should not + be + V3. “Take something lightly” is retained through “be taken lightly.”
+---
+ID 90444 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “The board has to reconsider the decision.”
+  A. The decision has to reconsider by the board.
+  B. The decision has to be reconsidered by the board.
+  C. The decision had to be reconsidered by the board.
+  D. The decision has been to reconsider by the board.
+STORED ANSWER: The decision has to be reconsidered by the board.
+EXPLANATION: The passive form of “has to reconsider” is “has to be reconsidered.” The present obligation remains unchanged.
+---
+ID 90445 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “They would have accepted the offer.”
+  A. The offer would be accepted.
+  B. The offer would have been accepted.
+  C. The offer would have accepted.
+  D. The offer will have been accepted.
+STORED ANSWER: The offer would have been accepted.
+EXPLANATION: The conditional perfect passive is would + have + been + V3. It preserves the hypothetical or conditional past meaning.
+---
+ID 90446 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “The authorities are to announce the final list.”
+  A. The final list is to be announced by the authorities.
+  B. The final list is to announced by the authorities.
+  C. The final list was to announce by the authorities.
+  D. The final list has to announced by the authorities.
+STORED ANSWER: The final list is to be announced by the authorities.
+EXPLANATION: The passive form of “are to announce” is “is/are to be announced.” Since “the final list” is singular, “is” is required.
+---
+ID 90447 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: He said, “I am busy.”
+  A. He said that I am busy.
+  B. He said that he was busy.
+  C. He says that he was busy.
+  D. He told that he is busy.
+STORED ANSWER: He said that he was busy.
+EXPLANATION: With a past reporting verb, the present simple form of “be” in reported content commonly changes from “am” to “was.” The pronoun “I” changes to “he” to match the speaker.
+---
+ID 90448 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: She said, “I have finished my work.”
+  A. She said that she has finished her work.
+  B. She said that she had finished her work.
+  C. She said that I had finished my work.
+  D. She told that she finished her work.
+STORED ANSWER: She said that she had finished her work.
+EXPLANATION: In standard backshift, the present perfect changes to the past perfect after a past reporting verb. Pronouns and possessives change according to the speaker.
+---
+ID 90449 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: Rahim said, “I will visit Dhaka tomorrow.”
+  A. Rahim said that he would visit Dhaka the following day.
+  B. Rahim said that he will visit Dhaka tomorrow.
+  C. Rahim said that I would visit Dhaka the following day.
+  D. Rahim told that he would visit Dhaka tomorrow.
+STORED ANSWER: Rahim said that he would visit Dhaka the following day.
+EXPLANATION: “Will” normally changes to “would,” and “tomorrow” changes to “the following day” when the reporting time is later. The first-person pronoun changes to “he.”
+---
+ID 90450 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: He said, “I bought a new phone yesterday.”
+  A. He said that he bought a new phone yesterday.
+  B. He said that he had bought a new phone the previous day.
+  C. He said that I had bought a new phone the previous day.
+  D. He told that he has bought a new phone the day before.
+STORED ANSWER: He said that he had bought a new phone the previous day.
+EXPLANATION: The simple past commonly changes to the past perfect in reported speech. “Yesterday” becomes “the previous day” when the reporting time requires a change.
+---
+ID 90451 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: She said, “I can solve the problem.”
+  A. She said that she can solve the problem.
+  B. She said that she could solve the problem.
+  C. She told that she could solve the problem.
+  D. She said that I could solve the problem.
+STORED ANSWER: She said that she could solve the problem.
+EXPLANATION: “Can” commonly changes to “could” after a past reporting verb. The pronoun changes according to the speaker.
+---
+ID 90452 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: The teacher said, “The Earth revolves around the Sun.”
+  A. The teacher said that the Earth revolved around the Sun.
+  B. The teacher said that the Earth revolves around the Sun.
+  C. The teacher told that the Earth had revolved around the Sun.
+  D. The teacher said that the Earth is revolving around the Sun.
+STORED ANSWER: The teacher said that the Earth revolves around the Sun.
+EXPLANATION: A universal scientific truth generally remains in the present tense in reported speech. Backshift is not obligatory for facts that remain true.
+---
+ID 90453 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: He said, “I had already eaten.”
+  A. He said that he has already eaten.
+  B. He said that he had already eaten.
+  C. He said that he already ate.
+  D. He told that he had already eaten.
+STORED ANSWER: He said that he had already eaten.
+EXPLANATION: The past perfect normally remains unchanged in reported speech. “Said” does not require the object “that” to be replaced by “told.”
+---
+ID 90454 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: Mina said, “I am reading a novel.”
+  A. Mina said that she was reading a novel.
+  B. Mina said that she is reading a novel.
+  C. Mina said that I was reading a novel.
+  D. Mina told that she had read a novel.
+STORED ANSWER: Mina said that she was reading a novel.
+EXPLANATION: The present continuous generally changes to the past continuous after a past reporting verb. “I” changes to “she.”
+---
+ID 90455 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: He said, “I may attend the meeting.”
+  A. He said that he may attend the meeting.
+  B. He said that he might attend the meeting.
+  C. He told that he might attend the meeting.
+  D. He said that he must attend the meeting.
+STORED ANSWER: He said that he might attend the meeting.
+EXPLANATION: “May” commonly changes to “might” in reported speech. This preserves the original meaning of possibility.
+---
+ID 90456 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: She said, “I must finish this today.”
+  A. She said that she must finish this today.
+  B. She said that she had to finish that that day.
+  C. She told that she had to finish this today.
+  D. She said that I must finish that the following day.
+STORED ANSWER: She said that she had to finish that that day.
+EXPLANATION: “Must” expressing obligation commonly changes to “had to.” “This” and “today” may become “that” and “that day” when the context shifts.
+---
+ID 90457 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: He said, “I have been waiting for an hour.”
+  A. He said that he had been waiting for an hour.
+  B. He said that he has been waiting for an hour.
+  C. He said that he was waiting for an hour.
+  D. He told that he had waited for an hour.
+STORED ANSWER: He said that he had been waiting for an hour.
+EXPLANATION: The present perfect continuous usually changes to the past perfect continuous. This preserves the duration of an action continuing up to the original speaking time.
+---
+ID 90458 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: She said, “I shall return soon.”
+  A. She said that she shall return soon.
+  B. She said that she would return soon.
+  C. She told that she would return shortly yesterday.
+  D. She said that I would return soon.
+STORED ANSWER: She said that she would return soon.
+EXPLANATION: “Shall” used for a future action commonly changes to “would.” The pronoun “I” changes to “she.”
+---
+ID 90459 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: He said, “I was sleeping when you called.”
+  A. He said that he had been sleeping when I called.
+  B. He said that he was sleeping when you called.
+  C. He said that he has slept when I called.
+  D. He told that he had slept when I had called.
+STORED ANSWER: He said that he had been sleeping when I called.
+EXPLANATION: The past continuous can shift to the past perfect continuous in reported speech. The pronoun “you” must be interpreted according to the original addressee; “I” is correct only if the reporter was the person who called.
+---
+ID 90460 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: He said, “I do not like coffee.”
+  A. He said that he did not like coffee.
+  B. He said that he does not liked coffee.
+  C. He told that he did not like coffee.
+  D. He said that I did not like coffee.
+STORED ANSWER: He said that he did not like coffee.
+EXPLANATION: The simple present negative usually changes to the simple past negative. “Said” can introduce the reported clause without an object.
+---
+ID 90461 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: She said, “I have never seen such a place.”
+  A. She said that she never saw such a place.
+  B. She said that she had never seen such a place.
+  C. She said that she has never saw such a place.
+  D. She told that she had never saw such a place.
+STORED ANSWER: She said that she had never seen such a place.
+EXPLANATION: The present perfect changes to the past perfect. The past participle “seen” must be retained after “had.”
+---
+ID 90462 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: He said, “I would help you.”
+  A. He said that he would help me.
+  B. He said that he will help me.
+  C. He told that he would help you.
+  D. He said that he had helped me.
+STORED ANSWER: He said that he would help me.
+EXPLANATION: “Would” generally remains unchanged in reported speech. “You” changes to “me” only if the reporter was the original addressee.
+---
+ID 90463 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: The officer said, “We are investigating the case.”
+  A. The officer said that they were investigating the case.
+  B. The officer said that we are investigating the case.
+  C. The officer told that they had investigated the case.
+  D. The officer said that they have been investigating the case.
+STORED ANSWER: The officer said that they were investigating the case.
+EXPLANATION: The present continuous normally changes to the past continuous. “We” becomes “they” when it refers to the officer and the officer’s group rather than the reporter.
+---
+ID 90464 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: He said, “I had completed the task before noon.”
+  A. He said that he completed the task before noon.
+  B. He said that he had completed the task before noon.
+  C. He said that he has completed the task before noon.
+  D. He told that he had complete the task before noon.
+STORED ANSWER: He said that he had completed the task before noon.
+EXPLANATION: The past perfect remains unchanged in reported speech. “Had completed” already indicates an action completed before another past reference point.
+---
+ID 90465 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: She said, “I cannot attend the conference.”
+  A. She said that she cannot attend the conference.
+  B. She said that she could not attend the conference.
+  C. She told that she could not attend the conference.
+  D. She said that I could not attend the conference.
+STORED ANSWER: She said that she could not attend the conference.
+EXPLANATION: “Cannot” generally changes to “could not” after a past reporting verb. The pronoun changes according to the original speaker.
+---
+ID 90466 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: He said, “I was ill last week.”
+  A. He said that he was ill last week.
+  B. He said that he had been ill the previous week.
+  C. He told that he has been ill the previous week.
+  D. He said that he is ill the following week.
+STORED ANSWER: He said that he had been ill the previous week.
+EXPLANATION: The past tense may shift to the past perfect, and “last week” becomes “the previous week” when the reporting time changes. The exact time expression depends on context.
+---
+ID 90467 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: He said, “I need not go there.”
+  A. He said that he need not go there.
+  B. He said that he did not need to go there.
+  C. He told that he did not needed to go there.
+  D. He said that he had not need to go there.
+STORED ANSWER: He said that he did not need to go there.
+EXPLANATION: “Need not” expressing absence of obligation can be reported as “did not need to.” The base form “need” follows “did not.”
+---
+ID 90468 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: She said, “I ought to apologize.”
+  A. She said that she ought to apologize.
+  B. She said that she ought apologized.
+  C. She told that she ought to have apologize.
+  D. She said that she must apologized.
+STORED ANSWER: She said that she ought to apologize.
+EXPLANATION: “Ought to” generally remains unchanged in reported speech. It is followed by the base verb “apologize.”
+---
+ID 90469 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: He said, “I was reading when the lights went out.”
+  A. He said that he had been reading when the lights had gone out.
+  B. He said that he was reading when the lights went out.
+  C. He said that he had read when the lights went out.
+  D. He told that he has been reading when the lights went out.
+STORED ANSWER: He said that he had been reading when the lights had gone out.
+EXPLANATION: In formal backshift, the past continuous can become the past perfect continuous, and the simple past can become the past perfect. In natural English, some backshifting may be omitted when the sequence is already clear.
+---
+ID 90470 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: The manager said, “We will review the proposal.”
+  A. The manager said that they would review the proposal.
+  B. The manager said that we will review the proposal.
+  C. The manager told that they would review the proposal.
+  D. The manager said that they had reviewed the proposal.
+STORED ANSWER: The manager said that they would review the proposal.
+EXPLANATION: “Will” normally changes to “would.” “We” becomes “they” when it refers to the manager and the manager’s team.
+---
+ID 90471 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: He said, “I have to leave now.”
+  A. He said that he has to leave now.
+  B. He said that he had to leave then.
+  C. He told that he had to leave now.
+  D. He said that I had to leave then.
+STORED ANSWER: He said that he had to leave then.
+EXPLANATION: “Have to” commonly changes to “had to,” and “now” becomes “then” when the reporting time differs. Pronouns are adjusted to the speaker.
+---
+ID 90472 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: She said, “I may have made a mistake.”
+  A. She said that she might have made a mistake.
+  B. She said that she may had made a mistake.
+  C. She told that she might have make a mistake.
+  D. She said that she must have made a mistake.
+STORED ANSWER: She said that she might have made a mistake.
+EXPLANATION: “May” commonly changes to “might,” while “have made” remains the perfect infinitive. The structure expresses uncertainty about a past action.
+---
+ID 90473 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: He said, “I am going to apply for the post.”
+  A. He said that he was going to apply for the post.
+  B. He said that he is going to applied for the post.
+  C. He told that he had gone to apply for the post.
+  D. He said that I was going to apply for the post.
+STORED ANSWER: He said that he was going to apply for the post.
+EXPLANATION: “Am going to” commonly changes to “was going to” in reported speech. The verb after “going to” remains in its base form.
+---
+ID 90474 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: He said, “I used to live in Chattogram.”
+  A. He said that he used to live in Chattogram.
+  B. He said that he use to live in Chattogram.
+  C. He told that he had use to live in Chattogram.
+  D. He said that he was used to live in Chattogram.
+STORED ANSWER: He said that he used to live in Chattogram.
+EXPLANATION: “Used to” describing a past habit generally remains unchanged in reported speech. It must not be confused with “be used to,” which is followed by a noun or gerund.
+---
+ID 90475 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: She said, “I will not tolerate dishonesty.”
+  A. She said that she would not tolerate dishonesty.
+  B. She said that she will not tolerated dishonesty.
+  C. She told that she would not tolerated dishonesty.
+  D. She said that I would not tolerate dishonesty.
+STORED ANSWER: She said that she would not tolerate dishonesty.
+EXPLANATION: “Will not” normally changes to “would not.” The verb after “would not” remains in the base form.
+---
+ID 90476 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: He said, “Honesty is the best policy.”
+  A. He said that honesty was the best policy.
+  B. He said that honesty is the best policy.
+  C. He told that honesty had been the best policy.
+  D. He said that honesty has been the best policy.
+STORED ANSWER: He said that honesty is the best policy.
+EXPLANATION: A general maxim or widely accepted truth can remain in the present tense in reported speech. Backshift is not compulsory when the statement is still considered universally valid.
+---
+ID 90477 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: He said to me, “Are you ready?”
+  A. He asked me if I was ready.
+  B. He told me if I am ready.
+  C. He asked me that I was ready.
+  D. He said to me whether was I ready.
+STORED ANSWER: He asked me if I was ready.
+EXPLANATION: A yes/no question is reported using “asked” and “if” or “whether.” The question order changes to statement order, and “are” normally backshifts to “was.”
+---
+ID 90478 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: She said to him, “Where do you live?”
+  A. She asked him where did he live.
+  B. She asked him where he lived.
+  C. She told him where he lived.
+  D. She asked him where does he live.
+STORED ANSWER: She asked him where he lived.
+EXPLANATION: WH-questions retain their question word but use statement word order in indirect speech. “Do” disappears, and “live” becomes “lived” under standard backshift.
+---
+ID 90479 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: The teacher said to the student, “Why are you late?”
+  A. The teacher asked the student why was he late.
+  B. The teacher asked the student why he was late.
+  C. The teacher told the student why he was late.
+  D. The teacher asked the student why is he late.
+STORED ANSWER: The teacher asked the student why he was late.
+EXPLANATION: The reporting verb “asked” introduces the question. The auxiliary moves after the subject in indirect speech.
+---
+ID 90480 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: He said to me, “Have you finished your work?”
+  A. He asked me if I had finished my work.
+  B. He asked me have I finished my work.
+  C. He told me whether I finished my work.
+  D. He asked me that I had finished my work.
+STORED ANSWER: He asked me if I had finished my work.
+EXPLANATION: A present perfect yes/no question normally changes to the past perfect. “If” introduces the reported question, which uses statement word order.
+---
+ID 90481 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: She said to me, “Can you help me?”
+  A. She asked me if I could help her.
+  B. She asked me can I help her.
+  C. She told me if I can help me.
+  D. She asked that I could help her.
+STORED ANSWER: She asked me if I could help her.
+EXPLANATION: “Can” normally changes to “could” in reported speech. The pronouns change according to the original speaker and listener.
+---
+ID 90482 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: The officer said to the applicant, “Submit your documents tomorrow.”
+  A. The officer said that the applicant submitted the documents tomorrow.
+  B. The officer ordered the applicant to submit the documents the following day.
+  C. The officer asked that the applicant submits the documents tomorrow.
+  D. The officer told to the applicant submit the documents the next day.
+STORED ANSWER: The officer ordered the applicant to submit the documents the following day.
+EXPLANATION: An order is reported using ordered + object + to-infinitive. “Tomorrow” changes to “the following day” when the reporting time requires it.
+---
+ID 90483 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: He said to me, “Please lend me your pen.”
+  A. He ordered me that I lent him my pen.
+  B. He requested me to lend him my pen.
+  C. He said me to lend him my pen.
+  D. He requested that lend him my pen.
+STORED ANSWER: He requested me to lend him my pen.
+EXPLANATION: A polite request is reported using requested + object + to-infinitive. The possessive “your” changes to “my” if the original listener is the reporter.
+---
+ID 90484 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: The mother said to the child, “Do not touch the fire.”
+  A. The mother told the child do not touch the fire.
+  B. The mother warned the child not to touch the fire.
+  C. The mother said that the child did not touch the fire.
+  D. The mother warned that the child not touched the fire.
+STORED ANSWER: The mother warned the child not to touch the fire.
+EXPLANATION: A negative command is reported using warned/told + object + not to + verb. The base form “touch” follows “not to.”
+---
+ID 90485 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: He said to me, “When will you return?”
+  A. He asked me when would I return.
+  B. He asked me when I would return.
+  C. He told me when I would return.
+  D. He asked me when will I return.
+STORED ANSWER: He asked me when I would return.
+EXPLANATION: The WH-word “when” remains, but the auxiliary follows the subject in reported speech. “Will” normally becomes “would.”
+---
+ID 90486 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: She said to him, “Did you see the accident?”
+  A. She asked him did he see the accident.
+  B. She asked him whether he had seen the accident.
+  C. She told him whether he saw the accident.
+  D. She asked him that he had seen the accident.
+STORED ANSWER: She asked him whether he had seen the accident.
+EXPLANATION: The simple past question generally changes to the past perfect in reported speech. “Whether” introduces the yes/no question.
+---
+ID 90487 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: The teacher said to us, “Work hard.”
+  A. The teacher told us to work hard.
+  B. The teacher said us work hard.
+  C. The teacher told that we worked hard.
+  D. The teacher asked us that work hard.
+STORED ANSWER: The teacher told us to work hard.
+EXPLANATION: An instruction is reported using told + object + to-infinitive. “Work” remains in the base form after “to.”
+---
+ID 90488 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: He said to me, “Do you know the answer?”
+  A. He asked me that I knew the answer.
+  B. He asked me if I knew the answer.
+  C. He told me if I know the answer.
+  D. He asked me do I know the answer.
+STORED ANSWER: He asked me if I knew the answer.
+EXPLANATION: A yes/no question is introduced by “if” or “whether.” “Do” disappears, and the verb normally shifts to the past.
+---
+ID 90489 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: The doctor said to the patient, “Take this medicine twice daily.”
+  A. The doctor told the patient to take that medicine twice daily.
+  B. The doctor said the patient take this medicine twice daily.
+  C. The doctor asked that the patient took that medicine twice daily.
+  D. The doctor told to the patient that take the medicine twice daily.
+STORED ANSWER: The doctor told the patient to take that medicine twice daily.
+EXPLANATION: Advice or instruction is reported with told + object + to-infinitive. “This” commonly changes to “that” when the context shifts.
+---
+ID 90490 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: He said to her, “Why did you leave early?”
+  A. He asked her why did she leave early.
+  B. He asked her why she had left early.
+  C. He told her why she left early.
+  D. He asked her why had she left early.
+STORED ANSWER: He asked her why she had left early.
+EXPLANATION: The simple past commonly changes to the past perfect. Indirect WH-questions use statement word order.
+---
+ID 90491 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: She said to me, “Please wait here.”
+  A. She ordered me that I waited there.
+  B. She requested me to wait there.
+  C. She requested that I wait here.
+  D. She said me to wait there.
+STORED ANSWER: She requested me to wait there.
+EXPLANATION: “Requested + object + to-infinitive” is appropriate for a polite command. “Here” generally becomes “there” when the place reference changes.
+---
+ID 90492 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: The manager said to the clerk, “Have you sent the email?”
+  A. The manager asked the clerk if he had sent the email.
+  B. The manager asked the clerk had he sent the email.
+  C. The manager told the clerk if he has sent the email.
+  D. The manager asked that the clerk sent the email.
+STORED ANSWER: The manager asked the clerk if he had sent the email.
+EXPLANATION: The present perfect question changes to the past perfect. The reported question uses “if” and statement word order.
+---
+ID 90493 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: He said to me, “Never tell a lie.”
+  A. He advised me never to tell a lie.
+  B. He said me never tell a lie.
+  C. He advised that I never told a lie.
+  D. He ordered me that never tell a lie.
+STORED ANSWER: He advised me never to tell a lie.
+EXPLANATION: A negative instruction can be reported using advised + object + never to + verb. The base form “tell” follows the infinitive marker.
+---
+ID 90494 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: She said to him, “Will you attend the meeting?”
+  A. She asked him whether he would attend the meeting.
+  B. She asked him will he attend the meeting.
+  C. She told him if he would attend the meeting.
+  D. She asked whether would he attend the meeting.
+STORED ANSWER: She asked him whether he would attend the meeting.
+EXPLANATION: “Will” generally becomes “would,” and the yes/no question takes “whether” or “if.” The subject precedes the verb in the reported clause.
+---
+ID 90495 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: The policeman said to the driver, “Show me your licence.”
+  A. The policeman ordered the driver to show him his licence.
+  B. The policeman said the driver showed me your licence.
+  C. The policeman told to the driver show him his licence.
+  D. The policeman asked the driver that he show my licence.
+STORED ANSWER: The policeman ordered the driver to show him his licence.
+EXPLANATION: A direct order is reported with ordered + object + to-infinitive. “Me” becomes “him,” and “your” becomes “his” according to the reporting context.
+---
+ID 90496 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: He said to me, “Where have you been?”
+  A. He asked me where had I been.
+  B. He asked me where I had been.
+  C. He told me where I had been.
+  D. He asked me where have I been.
+STORED ANSWER: He asked me where I had been.
+EXPLANATION: The present perfect changes to the past perfect in standard backshift. The WH-question uses statement word order.
+---
+ID 90497 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: She said to the boy, “Do not waste your time.”
+  A. She advised the boy not to waste his time.
+  B. She told the boy do not waste his time.
+  C. She advised that the boy did not waste his time.
+  D. She said to the boy not wasting his time.
+STORED ANSWER: She advised the boy not to waste his time.
+EXPLANATION: A negative piece of advice is reported with advised + object + not to + verb. The possessive “your” changes to “his.”
+---
+ID 90498 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: He said to her, “Could you open the window?”
+  A. He asked her if she could open the window.
+  B. He told her could she open the window.
+  C. He asked her that she opened the window.
+  D. He asked her if could she open the window.
+STORED ANSWER: He asked her if she could open the window.
+EXPLANATION: The modal “could” usually remains unchanged. The question is reported with “if” and statement word order.
+---
+ID 90499 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: The teacher said to the students, “Let us begin the lesson.”
+  A. The teacher suggested that they should begin the lesson.
+  B. The teacher told the students to let us begin the lesson.
+  C. The teacher said that let them begin the lesson.
+  D. The teacher ordered that they began the lesson.
+STORED ANSWER: The teacher suggested that they should begin the lesson.
+EXPLANATION: “Let us” often expresses a suggestion. It can be reported using suggested that + subject + should + base verb.
+---
+ID 90500 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: He said to me, “What a beautiful painting it is!”
+  A. He exclaimed that it was a very beautiful painting.
+  B. He asked me what a beautiful painting it was.
+  C. He said that what a beautiful painting it is.
+  D. He exclaimed with sorrow that it was beautiful.
+STORED ANSWER: He exclaimed that it was a very beautiful painting.
+EXPLANATION: An exclamation of admiration can be reported using “exclaimed that” and an appropriate intensifier such as “very.” The exclamatory word order changes to a statement.
+---
+ID 90501 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: She said, “Alas! I have lost my purse.”
+  A. She exclaimed with joy that she had lost her purse.
+  B. She exclaimed with sorrow that she had lost her purse.
+  C. She said alas that she has lost her purse.
+  D. She asked whether she had lost her purse.
+STORED ANSWER: She exclaimed with sorrow that she had lost her purse.
+EXPLANATION: “Alas” expresses sorrow or distress. The present perfect changes to the past perfect in standard reported speech.
+---
+ID 90502 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: He said to me, “May you succeed!”
+  A. He wished that I might succeed.
+  B. He asked whether I might succeed.
+  C. He ordered me to succeed.
+  D. He said that I may succeeded.
+STORED ANSWER: He wished that I might succeed.
+EXPLANATION: “May you succeed!” expresses a wish. It is commonly reported with “wished that” and “might.”
+---
+ID 90503 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: The teacher said to the student, “Why don't you work harder?”
+  A. The teacher suggested that the student should work harder.
+  B. The teacher asked why the student did not work harder.
+  C. The teacher told the student why he did not work harder.
+  D. The teacher suggested the student worked harder.
+STORED ANSWER: The teacher suggested that the student should work harder.
+EXPLANATION: “Why don’t you…?” can be a suggestion rather than a genuine request for information. Context determines whether “asked why” or “suggested that” is appropriate.
+---
+ID 90504 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: He said to me, “Don't be late.”
+  A. He told me not to be late.
+  B. He told me that I was not late.
+  C. He said me not to be late.
+  D. He asked that I did not be late.
+STORED ANSWER: He told me not to be late.
+EXPLANATION: A negative command uses told + object + not to + base verb. The verb “be” remains in its base form.
+---
+ID 90505 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: She said to him, “Who gave you this book?”
+  A. She asked him who had given him that book.
+  B. She asked him who did give him that book.
+  C. She told him who had given him this book.
+  D. She asked him who had he given that book.
+STORED ANSWER: She asked him who had given him that book.
+EXPLANATION: The simple past commonly changes to the past perfect, and “this” may become “that.” Because “who” is the subject of “gave,” no inversion is needed in the reported clause.
+---
+ID 90506 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: The officer said to the applicants, “Do not enter the room.”
+  A. The officer prohibited the applicants from entering the room.
+  B. The officer prohibited the applicants to enter the room.
+  C. The officer said the applicants did not enter the room.
+  D. The officer told that the applicants not enter the room.
+STORED ANSWER: The officer prohibited the applicants from entering the room.
+EXPLANATION: “Prohibit” is followed by an object and “from + gerund.” The structure “prohibited them to enter” is not standard English.
+---
+ID 90507 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: He said to me, “Would you mind closing the door?”
+  A. He requested me to close the door.
+  B. He asked me would I mind closing the door.
+  C. He ordered me that I closed the door.
+  D. He told me to mind closing the door.
+STORED ANSWER: He requested me to close the door.
+EXPLANATION: “Would you mind…?” is a polite request, not merely a question about willingness. Its reported form can be “requested me to close the door.”
+---
+ID 90508 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: She said, “How clever the boy is!”
+  A. She exclaimed that the boy was very clever.
+  B. She asked how clever the boy was.
+  C. She said that how clever the boy is.
+  D. She exclaimed with sorrow that the boy was clever.
+STORED ANSWER: She exclaimed that the boy was very clever.
+EXPLANATION: An exclamation expressing admiration is converted into a statement using “exclaimed that.” The adjective is commonly intensified with “very.”
+---
+ID 90509 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: He said to his friend, “Let me use your phone.”
+  A. He requested his friend to let him use the friend's phone.
+  B. He ordered his friend that he used his phone.
+  C. He said his friend to let me use your phone.
+  D. He suggested that his friend used the phone.
+STORED ANSWER: He requested his friend to let him use the friend's phone.
+EXPLANATION: “Let me…” can express a request for permission. The reported sentence uses “requested” and preserves the meaning of allowing the speaker to use the phone.
+---
+ID 90510 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: He said, “What a terrible mistake I have made!”
+  A. He exclaimed with regret that he had made a terrible mistake.
+  B. He asked what a terrible mistake he had made.
+  C. He exclaimed with joy that he had made a mistake.
+  D. He said that what a terrible mistake he made.
+STORED ANSWER: He exclaimed with regret that he had made a terrible mistake.
+EXPLANATION: The exclamation expresses regret. The present perfect changes to the past perfect, and the exclamatory construction becomes a statement.
+---
+ID 90511 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: The teacher said to me, “Can you explain this rule?”
+  A. The teacher asked me if I could explain that rule.
+  B. The teacher asked me can I explain that rule.
+  C. The teacher told me if I can explain this rule.
+  D. The teacher asked that I explained the rule.
+STORED ANSWER: The teacher asked me if I could explain that rule.
+EXPLANATION: The yes/no question takes “if” and statement word order. “Can” changes to “could,” and “this” may become “that.”
+---
+ID 90512 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: He said to me, “Please don't tell anyone.”
+  A. He requested me not to tell anyone.
+  B. He requested that I did not tell anyone.
+  C. He said me not to tell anyone.
+  D. He ordered me that I not told anyone.
+STORED ANSWER: He requested me not to tell anyone.
+EXPLANATION: A polite negative request is reported using requested + object + not to + verb. The base verb “tell” follows “to.”
+---
+ID 90513 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: She said to me, “Where should I put these files?”
+  A. She asked me where she should put those files.
+  B. She asked me where should she put those files.
+  C. She told me where she should put these files.
+  D. She asked me where she put those files should.
+STORED ANSWER: She asked me where she should put those files.
+EXPLANATION: The WH-word remains at the beginning, followed by statement word order. “Should” can remain unchanged, and “these” may become “those.”
+---
+ID 90514 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: He said to me, “Please forgive me.”
+  A. He requested me to forgive him.
+  B. He ordered me that I forgave him.
+  C. He said me to forgive him.
+  D. He requested that I forgiven him.
+STORED ANSWER: He requested me to forgive him.
+EXPLANATION: “Please” signals a polite request. The correct structure is requested + object + to-infinitive, with “me” changing to “him.”
+---
+ID 90515 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: The captain said, “Bravo! You have played well.”
+  A. The captain applauded the players, saying that they had played well.
+  B. The captain exclaimed with sorrow that they had played well.
+  C. The captain asked whether they had played well.
+  D. The captain told that they have played well.
+STORED ANSWER: The captain applauded the players, saying that they had played well.
+EXPLANATION: “Bravo!” expresses praise or approval. The present perfect changes to the past perfect under standard backshift.
+---
+ID 90516 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: He said to me, “Let us not waste time.”
+  A. He suggested that we should not waste time.
+  B. He ordered me not to waste time.
+  C. He told that we did not waste time.
+  D. He suggested us not wasting time.
+STORED ANSWER: He suggested that we should not waste time.
+EXPLANATION: “Let us” expresses a proposal or suggestion involving the speaker and listener. The standard construction is suggested that + subject + should + base verb.
+---
+ID 90517 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: He said, “Hurrah! We have won the match.”
+  A. He exclaimed with sorrow that they had won the match.
+  B. He exclaimed with joy that they had won the match.
+  C. He asked whether they had won the match.
+  D. He said that they have won the match.
+STORED ANSWER: He exclaimed with joy that they had won the match.
+EXPLANATION: “Hurrah!” expresses joy or triumph. The present perfect commonly changes to the past perfect in reported speech.
+---
+ID 90518 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: She said, “Alas! My brother is dead.”
+  A. She exclaimed with joy that her brother was dead.
+  B. She exclaimed with sorrow that her brother was dead.
+  C. She asked whether her brother was dead.
+  D. She said that my brother had died.
+STORED ANSWER: She exclaimed with sorrow that her brother was dead.
+EXPLANATION: “Alas!” expresses sorrow. The pronoun “my” changes to “her,” and “is” normally changes to “was.”
+---
+ID 90519 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: He said to me, “May God bless you!”
+  A. He prayed that God might bless me.
+  B. He ordered God to bless me.
+  C. He asked whether God blessed me.
+  D. He said that God may blessed me.
+STORED ANSWER: He prayed that God might bless me.
+EXPLANATION: A sentence beginning with “May God…” commonly expresses a prayer or blessing. “May” generally changes to “might” in reported speech.
+---
+ID 90520 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: The teacher said, “What a brilliant answer!”
+  A. The teacher exclaimed that it was a very brilliant answer.
+  B. The teacher asked what a brilliant answer it was.
+  C. The teacher said what a brilliant answer.
+  D. The teacher exclaimed with sorrow that it was brilliant.
+STORED ANSWER: The teacher exclaimed that it was a very brilliant answer.
+EXPLANATION: An exclamation expressing admiration becomes a statement introduced by “exclaimed that.” The exclamatory emphasis can be preserved with “very.”
+---
+ID 90521 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: He said to me, “Let us go for a walk.”
+  A. He ordered me to go for a walk.
+  B. He suggested that we should go for a walk.
+  C. He told me that we went for a walk.
+  D. He requested me that we go for a walk.
+STORED ANSWER: He suggested that we should go for a walk.
+EXPLANATION: “Let us” usually expresses a suggestion involving both the speaker and listener. A standard reported form is suggested that + subject + should + verb.
+---
+ID 90522 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: She said, “If only I were rich!”
+  A. She exclaimed that she wished she were rich.
+  B. She asked whether she was rich.
+  C. She said that she is rich.
+  D. She exclaimed with joy that she had been rich.
+STORED ANSWER: She exclaimed that she wished she were rich.
+EXPLANATION: “If only” expresses a strong wish or regret. The subjunctive “were” is appropriate for an unreal present condition.
+---
+ID 90523 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: He said, “What a fool I have been!”
+  A. He exclaimed that he had been a great fool.
+  B. He asked what a fool he had been.
+  C. He said that he has been a fool.
+  D. He exclaimed with joy that he had been a fool.
+STORED ANSWER: He exclaimed that he had been a great fool.
+EXPLANATION: The exclamation expresses regret or self-criticism. The present perfect changes to the past perfect, and the exclamatory structure becomes a statement.
+---
+ID 90524 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: The old man said to me, “May you live long!”
+  A. The old man wished that I might live long.
+  B. The old man ordered me to live long.
+  C. The old man asked whether I lived long.
+  D. The old man said that I may lived long.
+STORED ANSWER: The old man wished that I might live long.
+EXPLANATION: The sentence expresses a good wish or blessing. The appropriate reporting verb is “wished,” followed by a clause using “might.”
+---
+ID 90525 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: He said to his friends, “Let us celebrate the victory.”
+  A. He suggested to his friends that they should celebrate the victory.
+  B. He ordered his friends that they celebrated the victory.
+  C. He told his friends to let us celebrate the victory.
+  D. He said that his friends had celebrated the victory.
+STORED ANSWER: He suggested to his friends that they should celebrate the victory.
+EXPLANATION: “Let us” introduces a proposal. The reporting structure preserves the collective meaning of the original suggestion.
+---
+ID 90526 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: She said, “How foolish of me to make that mistake!”
+  A. She exclaimed that it was foolish of her to make that mistake.
+  B. She asked how foolish she was to make that mistake.
+  C. She said that how foolish of me to make that mistake.
+  D. She exclaimed with joy that she made that mistake.
+STORED ANSWER: She exclaimed that it was foolish of her to make that mistake.
+EXPLANATION: An exclamation expressing regret or self-reproach can be reported as a statement. The pronoun “me” changes to “her.”
+---
+ID 90527 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: The audience said, “Bravo! What a performance!”
+  A. The audience applauded the performance enthusiastically.
+  B. The audience asked what a performance it was.
+  C. The audience exclaimed with sorrow about the performance.
+  D. The audience said that the performance is brilliant.
+STORED ANSWER: The audience applauded the performance enthusiastically.
+EXPLANATION: “Bravo!” expresses approval or praise. The meaning can be conveyed naturally using “applauded” rather than reproducing the exclamation word for word.
+---
+ID 90528 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: He said, “Would that I could fly!”
+  A. He wished that he could fly.
+  B. He asked whether he could fly.
+  C. He said that he would fly.
+  D. He exclaimed that he had flown.
+STORED ANSWER: He wished that he could fly.
+EXPLANATION: “Would that” expresses a wish, often about an unreal situation. It is commonly reported with “wished that.”
+---
+ID 90529 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: She said to me, “What a pleasant surprise!”
+  A. She exclaimed that it was a very pleasant surprise.
+  B. She asked me what a pleasant surprise it was.
+  C. She told me that what a pleasant surprise.
+  D. She exclaimed with sorrow that it was a surprise.
+STORED ANSWER: She exclaimed that it was a very pleasant surprise.
+EXPLANATION: The sentence expresses pleasant surprise or delight. The exclamatory phrase becomes a statement with an appropriate reporting verb.
+---
+ID 90530 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: He said, “May all your dreams come true!”
+  A. He wished that all my dreams might come true.
+  B. He asked whether all my dreams came true.
+  C. He ordered all my dreams to come true.
+  D. He said that all your dreams may came true.
+STORED ANSWER: He wished that all my dreams might come true.
+EXPLANATION: This sentence expresses a good wish. “May” can change to “might,” and “your” changes according to the original listener.
+---
+ID 90531 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: He said to me, “Let me explain the matter.”
+  A. He requested me to let him explain the matter.
+  B. He suggested that I explained the matter.
+  C. He ordered me to explain the matter.
+  D. He said me that he would explain the matter.
+STORED ANSWER: He requested me to let him explain the matter.
+EXPLANATION: “Let me…” can be a request for permission to do something. The reported sentence retains the speaker as the person who wants to explain.
+---
+ID 90532 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: She said, “How beautiful the moon is!”
+  A. She exclaimed that the moon was very beautiful.
+  B. She asked how beautiful the moon was.
+  C. She said that the moon is beautiful.
+  D. She exclaimed with sorrow that the moon was beautiful.
+STORED ANSWER: She exclaimed that the moon was very beautiful.
+EXPLANATION: The sentence expresses admiration. “Is” normally changes to “was” under backshift, while “very beautiful” preserves the emphasis.
+---
+ID 90533 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: The man said, “Good heavens! I have lost my wallet.”
+  A. The man exclaimed with dismay that he had lost his wallet.
+  B. The man asked whether he had lost his wallet.
+  C. The man exclaimed with joy that he had lost his wallet.
+  D. The man said that I had lost my wallet.
+STORED ANSWER: The man exclaimed with dismay that he had lost his wallet.
+EXPLANATION: “Good heavens!” conveys shock or dismay in this context. The present perfect changes to the past perfect.
+---
+ID 90534 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: He said to me, “May you be happy!”
+  A. He wished that I might be happy.
+  B. He ordered me to be happy.
+  C. He asked if I were happy.
+  D. He said that I may happy.
+STORED ANSWER: He wished that I might be happy.
+EXPLANATION: The sentence expresses a wish for another person's happiness. “Wished that” is the appropriate reporting construction.
+---
+ID 90535 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: The teacher said, “What a shame!”
+  A. The teacher exclaimed that it was a great shame.
+  B. The teacher asked what a shame it was.
+  C. The teacher said that what a shame.
+  D. The teacher exclaimed with joy that it was a shame.
+STORED ANSWER: The teacher exclaimed that it was a great shame.
+EXPLANATION: The exclamation expresses disapproval or regret. It is transformed into a statement rather than retained as a direct exclamation.
+---
+ID 90536 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: She said to me, “Let us not argue over this issue.”
+  A. She suggested that we should not argue over that issue.
+  B. She ordered me not to argue over that issue.
+  C. She told me that we did not argue over that issue.
+  D. She suggested us not arguing over this issue.
+STORED ANSWER: She suggested that we should not argue over that issue.
+EXPLANATION: “Let us not” expresses a joint proposal to avoid an action. The standard reported structure is suggested that + subject + should not + verb.
+---
+ID 90537 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: He said, “Alas! We are ruined.”
+  A. He exclaimed with sorrow that they were ruined.
+  B. He exclaimed with joy that they were ruined.
+  C. He asked whether they were ruined.
+  D. He said that we are ruined.
+STORED ANSWER: He exclaimed with sorrow that they were ruined.
+EXPLANATION: “Alas!” indicates grief or distress. The pronoun “we” changes to “they” if the reporting speaker is outside the original group.
+---
+ID 90538 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: She said, “If only I had listened to your advice!”
+  A. She exclaimed with regret that she had listened to my advice.
+  B. She exclaimed with regret that she had not listened to my advice.
+  C. She asked whether she had listened to my advice.
+  D. She said that she would listen to my advice.
+STORED ANSWER: She exclaimed with regret that she had not listened to my advice.
+EXPLANATION: “If only” with the past perfect expresses regret about a past event or omission. The implied meaning is that she did not listen to the advice.
+---
+ID 90539 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: He said to me, “What a wonderful idea you have suggested!”
+  A. He exclaimed that I had suggested a wonderful idea.
+  B. He asked what a wonderful idea I had suggested.
+  C. He told me what a wonderful idea I suggested.
+  D. He exclaimed with sorrow that I had suggested an idea.
+STORED ANSWER: He exclaimed that I had suggested a wonderful idea.
+EXPLANATION: The sentence expresses admiration for the idea. “Have suggested” normally changes to “had suggested,” and “you” becomes “I” if the reporter was the original addressee.
+---
+ID 90540 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: The teacher said to the class, “May you all succeed in life!”
+  A. The teacher wished that they might all succeed in life.
+  B. The teacher ordered them all to succeed in life.
+  C. The teacher asked whether they all succeeded in life.
+  D. The teacher said that they may all succeeded in life.
+STORED ANSWER: The teacher wished that they might all succeed in life.
+EXPLANATION: This is a blessing or good wish. “May” commonly changes to “might” in the reported form.
+---
+ID 90541 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: He said, “What a pity that we missed the train!”
+  A. He exclaimed with regret that they had missed the train.
+  B. He asked why they had missed the train.
+  C. He exclaimed with joy that they had missed the train.
+  D. He said that we miss the train.
+STORED ANSWER: He exclaimed with regret that they had missed the train.
+EXPLANATION: “What a pity” expresses regret or disappointment. The simple past “missed” can change to the past perfect “had missed” in reported speech.
+---
+ID 90542 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “People say that the officer is honest.”
+  A. The officer is said to be honest.
+  B. The officer is said that he is honest.
+  C. The officer was said to be honest yesterday.
+  D. The officer says to be honest.
+STORED ANSWER: The officer is said to be honest.
+EXPLANATION: An impersonal reporting construction can be transformed using subject + passive reporting verb + to-infinitive. The original present tense is retained in “to be.”
+---
+ID 90543 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “They believe that the suspect escaped.”
+  A. The suspect is believed to escape.
+  B. The suspect is believed to have escaped.
+  C. The suspect was believed that he escaped.
+  D. The suspect believes to have escaped.
+STORED ANSWER: The suspect is believed to have escaped.
+EXPLANATION: The escape occurred before the reporting belief, so the perfect infinitive “to have escaped” is appropriate. This construction is a standard alternative to “It is believed that the suspect escaped.”
+---
+ID 90544 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “The teacher made him rewrite the essay.”
+  A. He was made rewrite the essay by the teacher.
+  B. He was made to rewrite the essay by the teacher.
+  C. He made to rewrite the essay by the teacher.
+  D. He was made rewriting the essay by the teacher.
+STORED ANSWER: He was made to rewrite the essay by the teacher.
+EXPLANATION: The active construction “make + object + bare infinitive” takes a to-infinitive in the passive. Therefore, “made to rewrite” is correct.
+---
+ID 90545 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “They saw the thief enter the building.”
+  A. The thief was seen enter the building.
+  B. The thief was seen to enter the building.
+  C. The thief had seen to enter the building.
+  D. The thief was seeing to enter the building.
+STORED ANSWER: The thief was seen to enter the building.
+EXPLANATION: Verbs of perception such as “see” generally take a to-infinitive when the object-and-infinitive construction becomes passive. Thus, “saw him enter” becomes “he was seen to enter.”
+---
+ID 90546 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “Someone has stolen my bicycle.”
+  A. My bicycle has been stolen.
+  B. My bicycle has stolen.
+  C. My bicycle was being stolen.
+  D. My bicycle had stolen.
+STORED ANSWER: My bicycle has been stolen.
+EXPLANATION: The present perfect passive is has/have + been + V3. The agent is omitted because “someone” is unidentified and unimportant.
+---
+ID 90547 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “They laughed at the proposal.”
+  A. The proposal was laughed.
+  B. The proposal was laughed at.
+  C. The proposal had laughed at.
+  D. The proposal was laughing at.
+STORED ANSWER: The proposal was laughed at.
+EXPLANATION: The preposition “at” must remain because “laugh at” is a prepositional verb. The simple past passive is “was laughed at.”
+---
+ID 90548 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: He said to me, “You must finish this work today.”
+  A. He told me that I had to finish that work that day.
+  B. He said me that I must finished this work today.
+  C. He told that I had to finish this work that day.
+  D. He asked me whether I must finish that work that day.
+STORED ANSWER: He told me that I had to finish that work that day.
+EXPLANATION: “Must” expressing obligation commonly changes to “had to.” “This” and “today” change to “that” and “that day” when required by the reporting context.
+---
+ID 90549 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Who taught you English?”
+  A. Who was taught English by you?
+  B. By whom were you taught English?
+  C. By whom you were taught English?
+  D. Whom were you taught English?
+STORED ANSWER: By whom were you taught English?
+EXPLANATION: The question asks about the agent, so “who” becomes “by whom.” The indirect object “you” becomes the subject of the passive sentence.
+---
+ID 90550 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “They elected him chairman.”
+  A. He was elected chairman.
+  B. He elected chairman.
+  C. He was elected as a chairman by them.
+  D. He had elected chairman.
+STORED ANSWER: He was elected chairman.
+EXPLANATION: Some verbs take an object complement, which remains after the object becomes the passive subject. “Elected chairman” is a standard construction without “as.”
+---
+ID 90551 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: She said to me, “Don't forget to call me.”
+  A. She reminded me not to forget to call her.
+  B. She told me that I did not forget to call her.
+  C. She asked me don't forget to call her.
+  D. She reminded that I should not forgot to call her.
+STORED ANSWER: She reminded me not to forget to call her.
+EXPLANATION: A reminder can be reported using reminded + object + not to + verb. “Me” changes to “her” because it refers to the original speaker.
+---
+ID 90552 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “The authorities denied him admission.”
+  A. He was denied admission by the authorities.
+  B. He denied admission by the authorities.
+  C. Admission was denied him by the authorities only.
+  D. He had denied admission by the authorities.
+STORED ANSWER: He was denied admission by the authorities.
+EXPLANATION: The indirect object “him” can become the passive subject. The simple past verb “denied” becomes “was denied.”
+---
+ID 90553 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “We must look after the children.”
+  A. The children must be looked after.
+  B. The children must be looked.
+  C. The children must look after.
+  D. The children must have looked after.
+STORED ANSWER: The children must be looked after.
+EXPLANATION: “Look after” means “take care of.” The preposition “after” remains in the passive construction.
+---
+ID 90554 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: He said, “I will help you if you need me.”
+  A. He said that he would help me if I needed him.
+  B. He said that he will help you if you need him.
+  C. He told that he would help me if I needed him.
+  D. He said that he would help me if I had needed him.
+STORED ANSWER: He said that he would help me if I needed him.
+EXPLANATION: “Will” normally changes to “would,” and the present simple in the conditional clause can change to the past simple under backshift. Pronouns depend on the original speaker and listener.
+---
+ID 90555 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “The police caught the criminal red-handed.”
+  A. The criminal was caught red-handed by the police.
+  B. The criminal caught red-handed by the police.
+  C. The criminal was catching red-handed by the police.
+  D. The criminal had caught red-handed by the police.
+STORED ANSWER: The criminal was caught red-handed by the police.
+EXPLANATION: The simple past passive is was/were + V3. The phrase “red-handed” remains unchanged because it describes the circumstances of the capture.
+---
+ID 90556 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “The company will give the successful candidates appointment letters.”
+  A. The successful candidates will be given appointment letters by the company.
+  B. The successful candidates will give appointment letters by the company.
+  C. Appointment letters will be given the successful candidates by the company only.
+  D. The successful candidates will have given appointment letters.
+STORED ANSWER: The successful candidates will be given appointment letters by the company.
+EXPLANATION: With two objects, the indirect object “the successful candidates” can become the passive subject. The future passive uses “will be given.”
+---
+ID 90557 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: The examiner said to the candidate, “Why have you left the answer blank?”
+  A. The examiner asked the candidate why he had left the answer blank.
+  B. The examiner asked the candidate why had he left the answer blank.
+  C. The examiner told the candidate why he has left the answer blank.
+  D. The examiner asked that why he had left the answer blank.
+STORED ANSWER: The examiner asked the candidate why he had left the answer blank.
+EXPLANATION: The present perfect changes to the past perfect under standard backshift. Indirect WH-questions use statement word order, and “that” is not needed after “asked why.”
+---
+ID 90558 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Do they expect you to resign?”
+  A. Are you expected to resign?
+  B. Do you expected to resign?
+  C. Have you been expected resign?
+  D. Were you expected to resign yesterday?
+STORED ANSWER: Are you expected to resign?
+EXPLANATION: The passive of “expect + object + to-infinitive” is “object + be expected + to-infinitive.” The simple present question becomes “Are you expected…?”
+---
+ID 90559 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “The principal gave the winner a certificate.”
+  A. The winner was given a certificate by the principal.
+  B. The winner gave a certificate by the principal.
+  C. A certificate was given the winner by the principal only.
+  D. The winner has given a certificate by the principal.
+STORED ANSWER: The winner was given a certificate by the principal.
+EXPLANATION: The indirect object “the winner” becomes the passive subject. “Gave” changes to “was given” in the simple past passive.
+---
+ID 90560 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: He said to me, “You had better consult a doctor.”
+  A. He advised me to consult a doctor.
+  B. He said that I had better consulted a doctor.
+  C. He told me that I should consulted a doctor.
+  D. He asked me whether I had better consult a doctor.
+STORED ANSWER: He advised me to consult a doctor.
+EXPLANATION: “Had better” expresses strong advice or warning. It can be reported naturally using “advised + object + to-infinitive.”
+---
+ID 90561 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “The committee awarded her the first prize.”
+  A. She was awarded the first prize by the committee.
+  B. She awarded the first prize by the committee.
+  C. The first prize awarded her by the committee.
+  D. She has awarded the first prize by the committee.
+STORED ANSWER: She was awarded the first prize by the committee.
+EXPLANATION: The indirect object “her” becomes the passive subject. The simple past passive requires “was awarded.”
+---
+ID 90562 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into passive voice: “Nobody has ever solved this mystery.”
+  A. This mystery has ever been solved.
+  B. This mystery has never been solved by anyone.
+  C. This mystery was never solved by nobody.
+  D. This mystery has not ever solved by anyone.
+STORED ANSWER: This mystery has never been solved by anyone.
+EXPLANATION: The negative meaning of “nobody” is retained through “never” or “not … by anyone.” The present perfect passive uses “has been solved.”
+---
+ID 90563 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct indirect speech: He said to me, “I wish I were in your position.”
+  A. He said that he wished he were in my position.
+  B. He said that he wishes he was in my position.
+  C. He told me that I wished I were in his position.
+  D. He asked whether he was in my position.
+STORED ANSWER: He said that he wished he were in my position.
+EXPLANATION: The subjunctive “were” expresses an unreal situation and can remain unchanged in reported speech. “Your” changes to “my” if the reporter was the original listener.
+---
+ID 90564 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “People know him to be an honest officer.”
+  A. He is known to be an honest officer.
+  B. He is known that he is an honest officer.
+  C. He knows to be an honest officer.
+  D. He was known to have been an honest officer.
+STORED ANSWER: He is known to be an honest officer.
+EXPLANATION: The construction “know + object + to be” becomes “object + be known + to be” in passive voice. The present meaning is preserved.
+---
+ID 90565 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Change into indirect speech: She said to me, “You should have informed me earlier.”
+  A. She told me that I should have informed her earlier.
+  B. She asked me whether I should inform her earlier.
+  C. She told me that I should informed her earlier.
+  D. She said that she should have informed me earlier.
+STORED ANSWER: She told me that I should have informed her earlier.
+EXPLANATION: “Should have informed” is a modal perfect construction and normally remains unchanged. The pronouns are adjusted to reflect the original speaker and listener.
+---
+ID 90566 | subject 4959 | topic Active_and_Passive_Voice | source English Grammar · voice and narration transformation
+Q: Choose the correct passive form: “The authorities must put an end to corruption.”
+  A. An end must be put to corruption by the authorities.
+  B. Corruption must put an end by the authorities.
+  C. An end must put to corruption by the authorities.
+  D. Corruption must be put an end by the authorities.
+STORED ANSWER: An end must be put to corruption by the authorities.
+EXPLANATION: The expression “put an end to” means “stop” or “terminate.” The passive must preserve the grammatical object “an end” and the preposition “to.”
+---
+ID 90567 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Efflorescence
+  B. Effloressence
+  C. Eflorescence
+  D. Efflorescense
+STORED ANSWER: Efflorescence
+EXPLANATION: Efflorescence means the process of flowering or developing vividly. Remember the spelling pattern -escence.
+---
+ID 90568 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Scintilating
+  B. Scintillating
+  C. Scintillatting
+  D. Scintilleting
+STORED ANSWER: Scintillating
+EXPLANATION: Scintillating means sparkling or brilliantly clever. It contains double l and ends in -ating.
+---
+ID 90569 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correctly spelled word.
+  A. Accomodation
+  B. Acommodation
+  C. Accommodation
+  D. Accommadation
+STORED ANSWER: Accommodation
+EXPLANATION: Accommodation means lodging or an adjustment. It has double c and double m.
+---
+ID 90570 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Identify the correct spelling.
+  A. Consciencious
+  B. Conscientous
+  C. Conscietious
+  D. Conscientious
+STORED ANSWER: Conscientious
+EXPLANATION: Conscientious means careful, responsible, and guided by conscience. The sequence is s-c-i-e-n-t-i-o-u-s after the initial con.
+---
+ID 90571 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Miscellaneous
+  B. Miscellanous
+  C. Miscelaneous
+  D. Miscelleneous
+STORED ANSWER: Miscellaneous
+EXPLANATION: Miscellaneous means consisting of various kinds of things. The ending is -aneous, not -anous.
+---
+ID 90572 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correctly spelled word.
+  A. Priviledge
+  B. Privilege
+  C. Privelege
+  D. Privillage
+STORED ANSWER: Privilege
+EXPLANATION: Privilege means a special right or advantage. It is spelled with -lege, not -ledge.
+---
+ID 90573 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Entreprenuer
+  B. Enterpreneur
+  C. Entrepreneur
+  D. Entreprenur
+STORED ANSWER: Entrepreneur
+EXPLANATION: An entrepreneur organizes and operates a business venture. Pay attention to the vowel sequence e-u-e-u across the word.
+---
+ID 90574 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Select the correct spelling.
+  A. Maintenence
+  B. Maintainance
+  C. Maintanance
+  D. Maintenance
+STORED ANSWER: Maintenance
+EXPLANATION: Maintenance means the process of preserving something in good condition. Although the verb is maintain, the noun is spelled maintenance.
+---
+ID 90575 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which is the correctly spelled word?
+  A. Questionnaire
+  B. Questionaire
+  C. Questionnairre
+  D. Questionnare
+STORED ANSWER: Questionnaire
+EXPLANATION: A questionnaire is a set of questions used to collect information. It contains double n and ends in -naire.
+---
+ID 90576 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Identify the correct spelling.
+  A. Embarrasment
+  B. Embarrassment
+  C. Embarassment
+  D. Embarrasement
+STORED ANSWER: Embarrassment
+EXPLANATION: Embarrassment means a feeling of shame or awkwardness. It contains double r and double s.
+---
+ID 90577 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Occurence
+  B. Occurrance
+  C. Occurrence
+  D. Ocurrence
+STORED ANSWER: Occurrence
+EXPLANATION: Occurrence means an event or incident. The correct form contains double c and double r.
+---
+ID 90578 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correctly spelled word.
+  A. Seperate
+  B. Separete
+  C. Separeit
+  D. Separate
+STORED ANSWER: Separate
+EXPLANATION: Separate means to divide or keep apart. A useful memory aid is that there is “a rat” in sep-a-rat-e.
+---
+ID 90579 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Acquaintance
+  B. Aquaintance
+  C. Acquaintence
+  D. Acquaintanse
+STORED ANSWER: Acquaintance
+EXPLANATION: An acquaintance is someone one knows but may not know well. The word begins with acqu- and ends in -ance.
+---
+ID 90580 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Select the correct spelling.
+  A. Perseverence
+  B. Perseverance
+  C. Perserverance
+  D. Perseveranse
+STORED ANSWER: Perseverance
+EXPLANATION: Perseverance means continued effort despite difficulties. Notice the order per-se-ver-ance.
+---
+ID 90581 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which is the correctly spelled word?
+  A. Exhilerate
+  B. Exhilirate
+  C. Exhilarate
+  D. Exhilerete
+STORED ANSWER: Exhilarate
+EXPLANATION: Exhilarate means to make someone feel extremely happy or excited. The correct vowel sequence in the final part is -arate.
+---
+ID 90582 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Identify the correct spelling.
+  A. Acommodate
+  B. Accommadate
+  C. Accomodate
+  D. Accommodate
+STORED ANSWER: Accommodate
+EXPLANATION: Accommodate means to provide space for or adapt to something. It has double c and double m.
+---
+ID 90583 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Belligerent
+  B. Beligerent
+  C. Belligerant
+  D. Beligerant
+STORED ANSWER: Belligerent
+EXPLANATION: Belligerent means hostile or aggressive. It contains double l and ends in -ent.
+---
+ID 90584 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correctly spelled word.
+  A. Millenium
+  B. Millennium
+  C. Millenniam
+  D. Milennium
+STORED ANSWER: Millennium
+EXPLANATION: A millennium is a period of one thousand years. The correct spelling has double l and double n.
+---
+ID 90585 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Irresistable
+  B. Irresistibile
+  C. Irresistible
+  D. Irresisteble
+STORED ANSWER: Irresistible
+EXPLANATION: Irresistible means impossible or very difficult to resist. It ends in -ible, not -able.
+---
+ID 90586 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Liaison
+  B. Liason
+  C. Liasion
+  D. Liaision
+STORED ANSWER: Liaison
+EXPLANATION: Liaison means communication or cooperation between people or groups. Remember the vowel sequence i-a-i.
+---
+ID 90587 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Identify the correct spelling.
+  A. Recomendation
+  B. Recommendation
+  C. Reccommendation
+  D. Recommondation
+STORED ANSWER: Recommendation
+EXPLANATION: A recommendation is a suggestion or endorsement. It contains double m and a single c.
+---
+ID 90588 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correctly spelled word.
+  A. Supercede
+  B. Superscede
+  C. Supersede
+  D. Superseed
+STORED ANSWER: Supersede
+EXPLANATION: Supersede means to replace something older or less effective. It is an exception among many words ending in -cede, because it is spelled -sede.
+---
+ID 90589 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Inoculate
+  B. Innoculate
+  C. Inocullate
+  D. Innocullate
+STORED ANSWER: Inoculate
+EXPLANATION: Inoculate means to introduce a vaccine or another substance to provide protection. It has one n and one c.
+---
+ID 90590 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Select the correctly spelled word.
+  A. Exagerate
+  B. Exaggerate
+  C. Exaggerrate
+  D. Exagerrate
+STORED ANSWER: Exaggerate
+EXPLANATION: Exaggerate means to represent something as greater than it is. It contains double g and ends in -erate.
+---
+ID 90591 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Acquiesence
+  B. Acquescence
+  C. Acquiescence
+  D. Acquiescense
+STORED ANSWER: Acquiescence
+EXPLANATION: Acquiescence means passive acceptance or agreement. It ends in -escence and begins with acqui-.
+---
+ID 90592 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Identify the correct spelling.
+  A. Dilema
+  B. Dilemna
+  C. Dillemma
+  D. Dilemma
+STORED ANSWER: Dilemma
+EXPLANATION: A dilemma is a situation requiring a difficult choice between alternatives. It contains double m.
+---
+ID 90593 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Fluorescent
+  B. Flourescent
+  C. Fluorecent
+  D. Flourescentt
+STORED ANSWER: Fluorescent
+EXPLANATION: Fluorescent describes something that emits light after absorbing radiation. The correct beginning is fluor-, and the word contains sc.
+---
+ID 90594 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correctly spelled word.
+  A. Rhythym
+  B. Rhythm
+  C. Rythm
+  D. Rhythum
+STORED ANSWER: Rhythm
+EXPLANATION: Rhythm refers to a regular pattern of sound or movement. It has no conventional vowel letter in its standard spelling.
+---
+ID 90595 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Beleive
+  B. Belive
+  C. Believe
+  D. Beleave
+STORED ANSWER: Believe
+EXPLANATION: Believe means to accept something as true. The useful rule is “i before e” in this word.
+---
+ID 90596 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Identify the correct spelling.
+  A. Recieve
+  B. Receeve
+  C. Receve
+  D. Receive
+STORED ANSWER: Receive
+EXPLANATION: Receive means to get or be given something. It follows the familiar i before e except after c pattern.
+---
+ID 90597 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Occasional
+  B. Ocassional
+  C. Occassional
+  D. Ocacional
+STORED ANSWER: Occasional
+EXPLANATION: Occasional means happening sometimes rather than regularly. It has double c and a single s.
+---
+ID 90598 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correctly spelled word.
+  A. Committment
+  B. Commitment
+  C. Commitement
+  D. Comitment
+STORED ANSWER: Commitment
+EXPLANATION: Commitment means dedication or an obligation. Although commit has double t, the standard noun commitment has one t in the suffix sequence.
+---
+ID 90599 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Existence
+  B. Existance
+  C. Exsistence
+  D. Existense
+STORED ANSWER: Existence
+EXPLANATION: Existence means the state of being real or alive. The noun ends in -ence, not -ance.
+---
+ID 90600 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Select the correct spelling.
+  A. Apparantly
+  B. Apperently
+  C. Apparently
+  D. Apparentely
+STORED ANSWER: Apparently
+EXPLANATION: Apparently means seemingly or according to what can be understood. It is formed from apparent plus -ly.
+---
+ID 90601 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which is the correctly spelled word?
+  A. Definately
+  B. Definitly
+  C. Definetely
+  D. Definitely
+STORED ANSWER: Definitely
+EXPLANATION: Definitely means certainly or without doubt. It derives from definite, so remember the i after the n.
+---
+ID 90602 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correct spelling.
+  A. Acquiesce
+  B. Acquesce
+  C. Aquiesce
+  D. Acquiese
+STORED ANSWER: Acquiesce
+EXPLANATION: Acquiesce means to accept something without protest. Its spelling includes acqui- and ends in -esce.
+---
+ID 90603 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Cemetary
+  B. Cemetery
+  C. Cemetry
+  D. Cemetaryy
+STORED ANSWER: Cemetery
+EXPLANATION: A cemetery is a burial ground. The middle vowel sequence is e-e, not e-a.
+---
+ID 90604 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Identify the correct spelling.
+  A. Preserverance
+  B. Perseverence
+  C. Perseverance
+  D. Perserverence
+STORED ANSWER: Perseverance
+EXPLANATION: Perseverance means persistence in doing something despite obstacles. Remember the sequence per-se-ver-ance.
+---
+ID 90605 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Hieght
+  B. Heigth
+  C. Hight
+  D. Height
+STORED ANSWER: Height
+EXPLANATION: Height refers to how tall or high something is. Although high contains gh, the noun is spelled height.
+---
+ID 90606 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Select the correctly spelled word.
+  A. Hierarchy
+  B. Heirarchy
+  C. Hierarcy
+  D. Hierarchey
+STORED ANSWER: Hierarchy
+EXPLANATION: Hierarchy is a system in which people or things are ranked. The initial sequence is hier-, as in hierarchical.
+---
+ID 90607 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Succesful
+  B. Successful
+  C. Successfull
+  D. Sucessful
+STORED ANSWER: Successful
+EXPLANATION: Successful means achieving a desired result. It has double c, double s in success, and a single l in the suffix -ful.
+---
+ID 90608 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correctly spelled word.
+  A. Pronounciation
+  B. Pronunciaton
+  C. Pronunciasion
+  D. Pronunciation
+STORED ANSWER: Pronunciation
+EXPLANATION: Pronunciation is the way a word is spoken. Despite the verb pronounce, the noun uses -nun-ci-a-, not -noun-ci-a-.
+---
+ID 90609 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Privilege
+  B. Priviledge
+  C. Privillage
+  D. Privilage
+STORED ANSWER: Privilege
+EXPLANATION: Privilege means a special benefit or right. The ending is -lege, and the word does not contain a d.
+---
+ID 90610 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Select the correctly spelled word.
+  A. Treshold
+  B. Threshold
+  C. Threshhold
+  D. Threshould
+STORED ANSWER: Threshold
+EXPLANATION: Threshold means a doorway's bottom sill or the starting point of a process. It is spelled with th at the beginning and double h is incorrect.
+---
+ID 90611 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Occassion
+  B. Ocassion
+  C. Occasion
+  D. Occation
+STORED ANSWER: Occasion
+EXPLANATION: Occasion means a particular event or time. It contains double c but only one s.
+---
+ID 90612 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Identify the correct spelling.
+  A. Gramatically
+  B. Grammaticaly
+  C. Grammatically
+  D. Gramaticaly
+STORED ANSWER: Grammatically
+EXPLANATION: Grammatically means in accordance with grammatical rules. It is formed from grammatical plus -ly and retains the double m.
+---
+ID 90613 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Embarrassing
+  B. Embarassing
+  C. Embarrasing
+  D. Embarasing
+STORED ANSWER: Embarrassing
+EXPLANATION: Embarrassing means causing discomfort or shame. It contains double r and double s.
+---
+ID 90614 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correctly spelled word.
+  A. Connoisseur
+  B. Connoiseur
+  C. Connoisieur
+  D. Connoiseurr
+STORED ANSWER: Connoisseur
+EXPLANATION: A connoisseur is an expert judge in matters such as art, food, or wine. The spelling includes double n and ends in -isseur.
+---
+ID 90615 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Millenial
+  B. Millennial
+  C. Millenialle
+  D. Milennial
+STORED ANSWER: Millennial
+EXPLANATION: Millennial refers to a person belonging to a generation or a period associated with a millennium. It contains double n and ends in -ial.
+---
+ID 90616 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correct spelling.
+  A. Acquaintence
+  B. Aquaintance
+  C. Acquantance
+  D. Acquaintance
+STORED ANSWER: Acquaintance
+EXPLANATION: An acquaintance is a person one knows slightly. The word begins with acqu- and ends in -ance.
+---
+ID 90617 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Harassment
+  B. Harrassment
+  C. Harasment
+  D. Harrasment
+STORED ANSWER: Harassment
+EXPLANATION: Harassment means persistent unwanted conduct. The standard spelling has one r and double s.
+---
+ID 90618 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Identify the correctly spelled word.
+  A. Relevent
+  B. Relevant
+  C. Relevante
+  D. Relevint
+STORED ANSWER: Relevant
+EXPLANATION: Relevant means closely connected with the matter under discussion. Its ending is -ant, not -ent.
+---
+ID 90619 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Definately
+  B. Definetely
+  C. Definitely
+  D. Definatly
+STORED ANSWER: Definitely
+EXPLANATION: Definitely means certainly. Remember the spelling of the base word definite.
+---
+ID 90620 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Jewellery
+  B. Jewelery
+  C. Jewellary
+  D. Jwellery
+STORED ANSWER: Jewellery
+EXPLANATION: Jewellery is the standard British spelling, commonly used in Bangladesh. American English generally spells it jewelry.
+---
+ID 90621 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Identify the correctly spelled word.
+  A. Commitee
+  B. Committee
+  C. Comittee
+  D. Committe
+STORED ANSWER: Committee
+EXPLANATION: A committee is a group appointed for a particular task. It contains double m, double t, and double e.
+---
+ID 90622 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Neccessary
+  B. Necesary
+  C. Necessary
+  D. Necessery
+STORED ANSWER: Necessary
+EXPLANATION: Necessary means required or essential. It has one c and double s.
+---
+ID 90623 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Select the correct spelling.
+  A. Occassionally
+  B. Ocassionally
+  C. Occassionaly
+  D. Occasionally
+STORED ANSWER: Occasionally
+EXPLANATION: Occasionally means from time to time. It has double c, one s, and double l.
+---
+ID 90624 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Existence
+  B. Existance
+  C. Exsistence
+  D. Exsistance
+STORED ANSWER: Existence
+EXPLANATION: Existence refers to the state of being. The correct noun suffix is -ence.
+---
+ID 90625 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correctly spelled word.
+  A. Agression
+  B. Aggression
+  C. Aggresion
+  D. Agresssion
+STORED ANSWER: Aggression
+EXPLANATION: Aggression means hostile or forceful behaviour. It contains double g and double s.
+---
+ID 90626 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Perseverence
+  B. Perserverance
+  C. Perseverance
+  D. Perseveranse
+STORED ANSWER: Perseverance
+EXPLANATION: Perseverance is continued effort despite difficulty. Do not reverse the middle syllables: per-se-ver-ance.
+---
+ID 90627 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Identify the correct spelling.
+  A. Priviledge
+  B. Privillage
+  C. Privelege
+  D. Privilege
+STORED ANSWER: Privilege
+EXPLANATION: Privilege means a special advantage or right. It has no d and ends in -lege.
+---
+ID 90628 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Accommodate
+  B. Acommodate
+  C. Accomodate
+  D. Accommadate
+STORED ANSWER: Accommodate
+EXPLANATION: Accommodate means to provide room for or adapt to. Remember the two pairs: cc and mm.
+---
+ID 90629 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Acknowlegement
+  B. Acknowledgmentt
+  C. Acknowledgement
+  D. Acknowlidgement
+STORED ANSWER: Acknowledgement
+EXPLANATION: Acknowledgement means recognition or confirmation. This is the British spelling; acknowledgment is also accepted in standard American English.
+---
+ID 90630 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correct spelling.
+  A. Occurence
+  B. Occurrance
+  C. Ocurrence
+  D. Occurrence
+STORED ANSWER: Occurrence
+EXPLANATION: Occurrence means an event or incident. It contains double c and double r.
+---
+ID 90631 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Entrepreneur
+  B. Entreprenuer
+  C. Enterpreneur
+  D. Entreprenur
+STORED ANSWER: Entrepreneur
+EXPLANATION: An entrepreneur starts or manages a business venture. Memorize the complete spelling rather than relying on pronunciation.
+---
+ID 90632 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Identify the correctly spelled word.
+  A. Questionaire
+  B. Questionnaire
+  C. Questionnair
+  D. Questionnare
+STORED ANSWER: Questionnaire
+EXPLANATION: A questionnaire is a form containing questions. It has double n and the ending -naire.
+---
+ID 90633 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Priviledge
+  B. Privillage
+  C. Privilege
+  D. Privilage
+STORED ANSWER: Privilege
+EXPLANATION: Privilege refers to a special right or benefit. The final syllable is -lege.
+---
+ID 90634 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correct spelling.
+  A. Independance
+  B. Independancee
+  C. Indepandence
+  D. Independence
+STORED ANSWER: Independence
+EXPLANATION: Independence means freedom from external control. The correct ending is -ence.
+---
+ID 90635 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Liaison
+  B. Liason
+  C. Liasion
+  D. Liaision
+STORED ANSWER: Liaison
+EXPLANATION: Liaison means a link or channel of communication. Its spelling contains the vowel sequence i-a-i.
+---
+ID 90636 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Select the correctly spelled word.
+  A. Consciencious
+  B. Conscientious
+  C. Conscientous
+  D. Conscientiouos
+STORED ANSWER: Conscientious
+EXPLANATION: Conscientious describes someone who is careful and responsible. The word ends in -tious.
+---
+ID 90637 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Miscellanous
+  B. Miscelaneous
+  C. Miscellaneous
+  D. Miscelleneous
+STORED ANSWER: Miscellaneous
+EXPLANATION: Miscellaneous means composed of different kinds of things. The correct spelling preserves the sequence -cellan-eous.
+---
+ID 90638 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Belligerent
+  B. Beligerent
+  C. Belligerant
+  D. Beligerant
+STORED ANSWER: Belligerent
+EXPLANATION: Belligerent means aggressive or hostile. It has double l and ends in -ent.
+---
+ID 90639 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correctly spelled word.
+  A. Millenium
+  B. Millennium
+  C. Milennium
+  D. Millenniam
+STORED ANSWER: Millennium
+EXPLANATION: A millennium is one thousand years. Both l and n are doubled.
+---
+ID 90640 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Irresistable
+  B. Irresisteble
+  C. Irresistible
+  D. Irresistibile
+STORED ANSWER: Irresistible
+EXPLANATION: Irresistible means impossible or very difficult to resist. It ends in -ible.
+---
+ID 90641 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Fluorescent
+  B. Flourescent
+  C. Fluorecent
+  D. Fluorescant
+STORED ANSWER: Fluorescent
+EXPLANATION: Fluorescent describes something that emits visible light under particular conditions. The spelling begins with fluor-.
+---
+ID 90642 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Identify the correctly spelled word.
+  A. Rhythm
+  B. Rhythym
+  C. Rythm
+  D. Rhythum
+STORED ANSWER: Rhythm
+EXPLANATION: Rhythm means a regular pattern of sound or movement. Its standard spelling contains no conventional vowel letter.
+---
+ID 90643 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Cemetary
+  B. Cemetery
+  C. Cemetry
+  D. Cemeterry
+STORED ANSWER: Cemetery
+EXPLANATION: A cemetery is a place where the dead are buried. The middle vowels are e-e.
+---
+ID 90644 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correct spelling.
+  A. Grammer
+  B. Gramar
+  C. Grammar
+  D. Grammarr
+STORED ANSWER: Grammar
+EXPLANATION: Grammar concerns the rules of language structure. The word ends in -ar.
+---
+ID 90645 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Pronounciation
+  B. Pronunciaton
+  C. Pronounciaton
+  D. Pronunciation
+STORED ANSWER: Pronunciation
+EXPLANATION: Pronunciation refers to the way a word is spoken. Unlike pronounce, it uses -nun-ci- rather than -noun-ci-.
+---
+ID 90646 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Select the correctly spelled word.
+  A. Harassment
+  B. Harrassment
+  C. Harasment
+  D. Harrasement
+STORED ANSWER: Harassment
+EXPLANATION: Harassment means repeated unwanted conduct. The correct spelling has one r and double s.
+---
+ID 90647 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Recomend
+  B. Recommend
+  C. Reccommend
+  D. Recommed
+STORED ANSWER: Recommend
+EXPLANATION: Recommend means to suggest or endorse. It contains double m but only one c.
+---
+ID 90648 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Identify the correct spelling.
+  A. Embarrasment
+  B. Embarassment
+  C. Embarrassment
+  D. Embarrasement
+STORED ANSWER: Embarrassment
+EXPLANATION: Embarrassment is a feeling of shame or awkwardness. It contains double r and double s.
+---
+ID 90649 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Aquire
+  B. Acquier
+  C. Aquuire
+  D. Acquire
+STORED ANSWER: Acquire
+EXPLANATION: Acquire means to obtain or gain possession of something. The opening is acqu-, not aqu-.
+---
+ID 90650 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correctly spelled word.
+  A. Exaggerate
+  B. Exagerate
+  C. Exaggerrate
+  D. Exagerrate
+STORED ANSWER: Exaggerate
+EXPLANATION: Exaggerate means to overstate something. It contains double g.
+---
+ID 90651 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Occassion
+  B. Occasion
+  C. Ocassion
+  D. Occation
+STORED ANSWER: Occasion
+EXPLANATION: Occasion means an event or particular time. The spelling has double c but one s.
+---
+ID 90652 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Identify the correct spelling.
+  A. Definately
+  B. Definetely
+  C. Definitely
+  D. Definatly
+STORED ANSWER: Definitely
+EXPLANATION: Definitely means certainly. It derives from definite, which helps preserve the correct vowel sequence.
+---
+ID 90653 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Beleive
+  B. Belive
+  C. Beleave
+  D. Believe
+STORED ANSWER: Believe
+EXPLANATION: Believe means to accept something as true. The correct sequence is ie.
+---
+ID 90654 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Select the correctly spelled word.
+  A. Receive
+  B. Recieve
+  C. Receeve
+  D. Receve
+STORED ANSWER: Receive
+EXPLANATION: Receive means to get something. It follows the familiar rule i before e except after c.
+---
+ID 90655 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Neccessary
+  B. Necessary
+  C. Necesary
+  D. Necessery
+STORED ANSWER: Necessary
+EXPLANATION: Necessary means essential or required. Remember one c and two s letters.
+---
+ID 90656 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correct spelling.
+  A. Seperate
+  B. Separete
+  C. Separate
+  D. Seperete
+STORED ANSWER: Separate
+EXPLANATION: Separate means to divide or distinguish. A useful mnemonic is “there is a rat in separate.”
+---
+ID 90657 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Priviledge
+  B. Privelege
+  C. Privillage
+  D. Privilege
+STORED ANSWER: Privilege
+EXPLANATION: Privilege means a special advantage or right. It contains neither d nor a in its final syllable.
+---
+ID 90658 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Identify the correctly spelled word.
+  A. Supercede
+  B. Supersede
+  C. Superscede
+  D. Superseed
+STORED ANSWER: Supersede
+EXPLANATION: Supersede means to replace something older or less effective. It is an important spelling exception ending in -sede.
+---
+ID 90659 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Acquiescence
+  B. Acquiesence
+  C. Acquiescense
+  D. Acquescence
+STORED ANSWER: Acquiescence
+EXPLANATION: Acquiescence means passive acceptance. The correct ending is -escence.
+---
+ID 90660 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correctly spelled word.
+  A. Effloressence
+  B. Efflorescence
+  C. Eflorescence
+  D. Efflorescense
+STORED ANSWER: Efflorescence
+EXPLANATION: Efflorescence refers to flowering or a state of flourishing. Its final sequence is -escence.
+---
+ID 90661 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correct spelling.
+  A. Phosphoresence
+  B. Phosphorrescence
+  C. Phosphorescence
+  D. Phosphorescense
+STORED ANSWER: Phosphorescence
+EXPLANATION: Phosphorescence is the emission of light without significant heat. The ending is -escence.
+---
+ID 90662 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Bellwether
+  B. Bellweather
+  C. Belwether
+  D. Bellwethar
+STORED ANSWER: Bellwether
+EXPLANATION: A bellwether is a person or thing that indicates future trends. It is spelled with -wether, not -weather.
+---
+ID 90663 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Identify the correctly spelled word.
+  A. Bourgeoise
+  B. Bourgoisie
+  C. Bourgoise
+  D. Bourgeoisie
+STORED ANSWER: Bourgeoisie
+EXPLANATION: Bourgeoisie refers to the middle or capitalist class in a social or economic system. The final sequence is -geoisie.
+---
+ID 90664 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Kaleidoscope
+  B. Kaliedoscope
+  C. Kaleidescope
+  D. Kaleidoskope
+STORED ANSWER: Kaleidoscope
+EXPLANATION: A kaleidoscope produces changing patterns through reflected light. Remember kaleido-, not kaliedo-.
+---
+ID 90665 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correct spelling.
+  A. Chrysanthemum
+  B. Chrysantemum
+  C. Chrysanthimum
+  D. Chrysanthamum
+STORED ANSWER: Chrysantemum
+EXPLANATION: A chrysanthemum is a flowering plant. The spelling includes th and the ending -mum.
+---
+ID 90666 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Identify the correct spelling.
+  A. Bourgeois
+  B. Bourgois
+  C. Bourgeouis
+  D. Bourgeios
+STORED ANSWER: Bourgeois
+EXPLANATION: Bourgeois refers to the middle class or its characteristic attitudes. The spelling ends in -geois.
+---
+ID 90667 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Sacrilegious
+  B. Sacreligious
+  C. Sacriligious
+  D. Sacrilegous
+STORED ANSWER: Sacrilegious
+EXPLANATION: Sacrilegious means showing disrespect toward something sacred. It is derived from sacrilege and ends in -gious.
+---
+ID 90668 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correctly spelled word.
+  A. Omniscient
+  B. Omniscent
+  C. Omniscientt
+  D. Omniscant
+STORED ANSWER: Omniscient
+EXPLANATION: Omniscient means knowing everything. The word combines the idea of all with the Latin root associated with knowing.
+---
+ID 90669 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Indispensible
+  B. Indispensable
+  C. Indispensabel
+  D. Indispensiblee
+STORED ANSWER: Indispensable
+EXPLANATION: Indispensable means absolutely necessary. It ends in -able, unlike irresistible.
+---
+ID 90670 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Identify the correctly spelled word.
+  A. Inocculation
+  B. Innoculation
+  C. Inoculation
+  D. Inocullation
+STORED ANSWER: Inoculation
+EXPLANATION: Inoculation is the process of introducing a vaccine or another substance to produce protection. It has one n and one l.
+---
+ID 90671 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correct spelling.
+  A. Acquiesce
+  B. Aquiesce
+  C. Acquesce
+  D. Acquiese
+STORED ANSWER: Acquiesce
+EXPLANATION: Acquiesce means to accept something without protest. It begins with acqu- and ends in -esce.
+---
+ID 90672 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Perogative
+  B. Prerogative
+  C. Prerogetive
+  D. Prerogitive
+STORED ANSWER: Prerogative
+EXPLANATION: A prerogative is an exclusive right or privilege. The correct initial sequence is prerog-.
+---
+ID 90673 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Identify the correctly spelled word.
+  A. Convalesence
+  B. Convalescense
+  C. Convalescence
+  D. Convalesencee
+STORED ANSWER: Convalescence
+EXPLANATION: Convalescence is the gradual recovery of health after illness. Its ending is -escence.
+---
+ID 90674 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Miscellaneous
+  B. Miscellanous
+  C. Miscelaneous
+  D. Miscelleneous
+STORED ANSWER: Miscellaneous
+EXPLANATION: Miscellaneous means consisting of a variety of things. The word contains double l and ends in -eous.
+---
+ID 90675 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Select the correct spelling.
+  A. Encycolpedia
+  B. Encyclopedia
+  C. Encyclopaediaa
+  D. Enclopedia
+STORED ANSWER: Encyclopedia
+EXPLANATION: An encyclopedia is a reference work containing information on many subjects. Encyclopaedia is also a valid British variant.
+---
+ID 90676 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correctly spelled word.
+  A. Eccentricity
+  B. Eccentrisity
+  C. Eccentricety
+  D. Ecentricity
+STORED ANSWER: Eccentricity
+EXPLANATION: Eccentricity refers to unusual behaviour or the quality of being unconventional. It contains double c at the beginning.
+---
+ID 90677 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Grandiloquous
+  B. Grandiloquent
+  C. Grandilloqent
+  D. Grandiloquint
+STORED ANSWER: Grandiloquent
+EXPLANATION: Grandiloquent means using pompous or extravagant language. The standard ending is -quent.
+---
+ID 90678 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Identify the correct spelling.
+  A. Magnanimus
+  B. Magnanimous
+  C. Magnanimious
+  D. Magnanimouse
+STORED ANSWER: Magnanimous
+EXPLANATION: Magnanimous means generous and forgiving, especially toward a rival. It ends in -mous.
+---
+ID 90679 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correctly spelled word.
+  A. Ubiquitous
+  B. Ubiqitous
+  C. Ubiquitious
+  D. Ubiqueitous
+STORED ANSWER: Ubiquitous
+EXPLANATION: Ubiquitous means present or found everywhere. The correct spelling is u-b-i-q-u-i-t-o-u-s.
+---
+ID 90680 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Select the correct spelling.
+  A. Recalcitrent
+  B. Recalcitrant
+  C. Recalcitrentt
+  D. Recalcitrint
+STORED ANSWER: Recalcitrant
+EXPLANATION: Recalcitrant means stubbornly resistant to authority or control. It ends in -ant.
+---
+ID 90681 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Fastidious
+  B. Fastidous
+  C. Fastideous
+  D. Fastidiouss
+STORED ANSWER: Fastidious
+EXPLANATION: Fastidious means very attentive to detail or cleanliness. The ending is -dious.
+---
+ID 90682 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Ineffable
+  B. Ineffible
+  C. Ineffabel
+  D. Ineffabble
+STORED ANSWER: Ineffable
+EXPLANATION: Ineffable means too great or extreme to be expressed in words. It ends in -able.
+---
+ID 90683 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Incontrovertible
+  B. Incontrovertable
+  C. Incontrovertibel
+  D. Incontrovertibile
+STORED ANSWER: Incontrovertible
+EXPLANATION: Incontrovertible means impossible to dispute. It ends in -ible.
+---
+ID 90684 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Recalcitrant
+  B. Recalcitrent
+  C. Recalcitrint
+  D. Recalcitrantt
+STORED ANSWER: Recalcitrant
+EXPLANATION: Recalcitrant describes stubborn resistance to authority. Remember the final -ant.
+---
+ID 90685 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Exorbitant
+  B. Exhorbitant
+  C. Exorbitent
+  D. Exorbidant
+STORED ANSWER: Exorbitant
+EXPLANATION: Exorbitant means unreasonably high or excessive. It begins with exor-, not exhor-.
+---
+ID 90686 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Identify the correctly spelled word.
+  A. Philanthrophy
+  B. Philanthropy
+  C. Philantrophy
+  D. Philanthropie
+STORED ANSWER: Philanthropy
+EXPLANATION: Philanthropy means charitable concern for human welfare. It contains anthrop, the root associated with human beings.
+---
+ID 90687 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Pseudonym
+  B. Pseudonim
+  C. Psuedonym
+  D. Pseudonam
+STORED ANSWER: Pseudonym
+EXPLANATION: A pseudonym is a fictitious name used by an author or another person. The initial letters are p-s-e-u.
+---
+ID 90688 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Epitome
+  B. Epitomy
+  C. Epitomee
+  D. Epitamie
+STORED ANSWER: Epitome
+EXPLANATION: An epitome is a perfect example of a quality or type. It ends in -tome, not -tomy.
+---
+ID 90689 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Connoisseur
+  B. Connoiseur
+  C. Connoisieur
+  D. Connoiseurr
+STORED ANSWER: Connoisseur
+EXPLANATION: A connoisseur is a knowledgeable judge of art, food, or similar subjects. It has double n.
+---
+ID 90690 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correct spelling.
+  A. Entrepreneurial
+  B. Entreprenurial
+  C. Entrepreneural
+  D. Enterpreneurial
+STORED ANSWER: Entrepreneurial
+EXPLANATION: Entrepreneurial describes activities associated with starting and managing businesses. It preserves the spelling of entrepreneur.
+---
+ID 90691 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Rejuvenate
+  B. Rejuvinate
+  C. Rejuvenete
+  D. Rejuvanate
+STORED ANSWER: Rejuvenate
+EXPLANATION: Rejuvenate means to make young, fresh, or energetic again. The middle vowel is e.
+---
+ID 90692 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Identify the correctly spelled word.
+  A. Quintessential
+  B. Quintessencial
+  C. Quintesential
+  D. Quintessentiall
+STORED ANSWER: Quintessential
+EXPLANATION: Quintessential means representing the purest or most typical example of something. It contains double s and ends in -tial.
+---
+ID 90693 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Inadvertent
+  B. Inadvertant
+  C. Inadverent
+  D. Inadvertentt
+STORED ANSWER: Inadvertent
+EXPLANATION: Inadvertent means accidental or unintentional. It ends in -ent.
+---
+ID 90694 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correct spelling.
+  A. Indefatigable
+  B. Indefatiguable
+  C. Indefatigible
+  D. Indefatigeble
+STORED ANSWER: Indefatigable
+EXPLANATION: Indefatigable means incapable of being tired out. It ends in -gable, with the sequence -fatigable.
+---
+ID 90695 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Equanimity
+  B. Equanimety
+  C. Equanimaty
+  D. Equanemity
+STORED ANSWER: Equanimity
+EXPLANATION: Equanimity means calmness and composure, especially under stress. The final syllables are -mity.
+---
+ID 90696 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Identify the correct spelling.
+  A. Surreptitious
+  B. Surrepticious
+  C. Surreptitous
+  D. Sureptitious
+STORED ANSWER: Surreptitious
+EXPLANATION: Surreptitious means secretive or done without being noticed. It begins with double r and ends in -tious.
+---
+ID 90697 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Perspicacious
+  B. Perspicatious
+  C. Perspicacous
+  D. Perspicaciouss
+STORED ANSWER: Perspicacious
+EXPLANATION: Perspicacious means having a sharp ability to understand things. It ends in -acious.
+---
+ID 90698 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Select the correctly spelled word.
+  A. Effervescent
+  B. Effervessent
+  C. Efervescent
+  D. Effervesant
+STORED ANSWER: Effervescent
+EXPLANATION: Effervescent means bubbling or lively in character. It contains double f and ends in -escent.
+---
+ID 90699 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Judgement
+  B. Judgemant
+  C. Judgemennt
+  D. Judjement
+STORED ANSWER: Judgement
+EXPLANATION: Judgement is an accepted British spelling; judgment is also standard, especially in legal usage and American English. The spelling judgemant is incorrect.
+---
+ID 90700 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Choose the correctly spelled word.
+  A. Manoeuvre
+  B. Maneouvre
+  C. Manouvre
+  D. Manoevre
+STORED ANSWER: Manoeuvre
+EXPLANATION: Manoeuvre is the standard British spelling for a planned movement or skilful action. American English uses maneuver.
+---
+ID 90701 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which spelling is correct?
+  A. Priviledge
+  B. Privilege
+  C. Privillage
+  D. Privelege
+STORED ANSWER: Privilege
+EXPLANATION: Privilege means a special right or advantage. The word ends in -lege, without a d.
+---
+ID 90702 | subject 4959 | topic Spellings | source English Grammar · orthography
+Q: Which word is correctly spelled?
+  A. Aestethic
+  B. Esthetic
+  C. Aesthetic
+  D. Aesthetick
+STORED ANSWER: Aesthetic
+EXPLANATION: Aesthetic relates to beauty or the appreciation of art. The British spelling begins with ae-; esthetic is an accepted American variant.
+---

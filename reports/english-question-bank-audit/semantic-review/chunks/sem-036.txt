@@ -1,0 +1,2700 @@
+ID 91003 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: Every boy and every girl / were given / an identity card / at the entrance.
+  A. Every boy and every girl
+  B. were given
+  C. an identity card at the entrance
+  D. No error
+STORED ANSWER: were given
+EXPLANATION: When “every” precedes each singular subject in this construction, the verb is singular. Use “was given.”
+---
+ID 91004 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: Either the officers or the branch manager / are responsible / for approving the transaction / today.
+  A. Either the officers or the branch manager
+  B. are responsible
+  C. for approving the transaction today
+  D. No error
+STORED ANSWER: are responsible
+EXPLANATION: With “either…or,” the verb agrees with the nearer subject, “branch manager.” Use “is responsible.”
+---
+ID 91005 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: Neither the principal nor the teachers / is satisfied / with the proposed changes / to the timetable.
+  A. Neither the principal nor the teachers
+  B. is satisfied
+  C. with the proposed changes to the timetable
+  D. No error
+STORED ANSWER: is satisfied
+EXPLANATION: The nearer subject, “teachers,” is plural. Use “are satisfied.”
+---
+ID 91006 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The cost of living / have risen / sharply / in recent months.
+  A. The cost of living
+  B. have risen
+  C. sharply in recent months
+  D. No error
+STORED ANSWER: have risen
+EXPLANATION: “Cost” is the singular subject. Use “has risen.”
+---
+ID 91007 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: More than one candidate / have complained / about the confusing instructions / in the examination hall.
+  A. More than one candidate
+  B. have complained
+  C. about the confusing instructions in the examination hall
+  D. No error
+STORED ANSWER: have complained
+EXPLANATION: “More than one” generally takes a singular noun and singular verb. Use “has complained.”
+---
+ID 91008 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: Many a student / have failed / to understand the distinction / between these two rules.
+  A. Many a student
+  B. have failed
+  C. to understand the distinction between these two rules
+  D. No error
+STORED ANSWER: have failed
+EXPLANATION: “Many a” takes a singular noun and singular verb. Use “has failed.”
+---
+ID 91009 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The police / has arrested / the suspected fraudster / near the bank.
+  A. The police
+  B. has arrested
+  C. the suspected fraudster near the bank
+  D. No error
+STORED ANSWER: has arrested
+EXPLANATION: “Police” is normally plural in standard English. Use “have arrested.”
+---
+ID 91010 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The cattle / is grazing / in the field / beside the river.
+  A. The cattle
+  B. is grazing
+  C. in the field beside the river
+  D. No error
+STORED ANSWER: is grazing
+EXPLANATION: “Cattle” is a plural noun. Use “are grazing.”
+---
+ID 91011 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: Each of the machines / require / regular maintenance / to function properly.
+  A. Each of the machines
+  B. require
+  C. regular maintenance to function properly
+  D. No error
+STORED ANSWER: require
+EXPLANATION: “Each” takes a singular verb. Use “requires.”
+---
+ID 91012 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: Neither of the answers / are / acceptable / to the examiner.
+  A. Neither of the answers
+  B. are
+  C. acceptable to the examiner
+  D. No error
+STORED ANSWER: are
+EXPLANATION: In formal competitive-exam usage, “neither” is treated as singular. Use “is.”
+---
+ID 91013 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The principal and secretary / has signed / the official document / this morning.
+  A. The principal and secretary
+  B. has signed
+  C. the official document this morning
+  D. No error
+STORED ANSWER: has signed
+EXPLANATION: When “and” joins two distinct people, the subject is plural. Use “have signed.”
+---
+ID 91014 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: What he says and what he does / does not always / agree with each other / in practice.
+  A. What he says and what he does
+  B. does not always
+  C. agree with each other in practice
+  D. No error
+STORED ANSWER: does not always
+EXPLANATION: Two coordinated noun clauses form a plural subject. Use “do not always.”
+---
+ID 91015 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The furniture in these rooms / are / made of solid wood / and imported materials.
+  A. The furniture in these rooms
+  B. are
+  C. made of solid wood and imported materials
+  D. No error
+STORED ANSWER: are
+EXPLANATION: “Furniture” is an uncountable singular noun. Use “is.”
+---
+ID 91016 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The information provided by the witnesses / were / insufficient to establish the facts / beyond doubt.
+  A. The information provided by the witnesses
+  B. were
+  C. insufficient to establish the facts beyond doubt
+  D. No error
+STORED ANSWER: were
+EXPLANATION: “Information” is singular and uncountable. Use “was.”
+---
+ID 91017 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: Ten thousand taka / are / a substantial amount / for a student to save.
+  A. Ten thousand taka
+  B. are
+  C. a substantial amount for a student to save
+  D. No error
+STORED ANSWER: are
+EXPLANATION: A sum of money considered as one total takes a singular verb. Use “is.”
+---
+ID 91018 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: Five years / are / a long time / to wait for a promotion.
+  A. Five years
+  B. are
+  C. a long time to wait for a promotion
+  D. No error
+STORED ANSWER: are
+EXPLANATION: A period of time viewed as one unit takes a singular verb. Use “is.”
+---
+ID 91019 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The United States / have / a large and diverse economy / in the modern world.
+  A. The United States
+  B. have
+  C. a large and diverse economy in the modern world
+  D. No error
+STORED ANSWER: have
+EXPLANATION: “The United States” takes a singular verb when referring to the country. Use “has.”
+---
+ID 91020 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The rich / is not always / happier than the poor / in every respect.
+  A. The rich
+  B. is not always
+  C. happier than the poor in every respect
+  D. No error
+STORED ANSWER: is not always
+EXPLANATION: “The rich” refers to rich people collectively and takes a plural verb. Use “are not always.”
+---
+ID 91021 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The poor / needs / greater access to education / and healthcare.
+  A. The poor
+  B. needs
+  C. greater access to education and healthcare
+  D. No error
+STORED ANSWER: needs
+EXPLANATION: “The poor” is a plural expression referring to people. Use “need.”
+---
+ID 91022 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: None of the money / have been spent / on unnecessary items / so far.
+  A. None of the money
+  B. have been spent
+  C. on unnecessary items so far
+  D. No error
+STORED ANSWER: have been spent
+EXPLANATION: “Money” is uncountable, so “none” refers to a singular amount here. Use “has been spent.”
+---
+ID 91023 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: All the equipment / have been checked / before the laboratory / was opened.
+  A. All the equipment
+  B. have been checked
+  C. before the laboratory was opened
+  D. No error
+STORED ANSWER: have been checked
+EXPLANATION: “Equipment” is an uncountable singular noun. Use “has been checked.”
+---
+ID 91024 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: There / is several reasons / why the proposal / should be rejected.
+  A. There
+  B. is several reasons
+  C. why the proposal should be rejected
+  D. No error
+STORED ANSWER: is several reasons
+EXPLANATION: In existential constructions, the verb agrees with the real subject that follows. “Several reasons” is plural, so use “are.”
+---
+ID 91025 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: Here / comes the students / who won the debate competition / last week.
+  A. Here
+  B. comes the students
+  C. who won the debate competition last week
+  D. No error
+STORED ANSWER: comes the students
+EXPLANATION: The post-verbal subject “the students” is plural. Use “come.”
+---
+ID 91026 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The list of selected candidates / are displayed / on the notice board / outside the office.
+  A. The list of selected candidates
+  B. are displayed
+  C. on the notice board outside the office
+  D. No error
+STORED ANSWER: are displayed
+EXPLANATION: “List” is the singular head noun. Use “is displayed.”
+---
+ID 91027 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: A pair of shoes / were lying / near the entrance / of the building.
+  A. A pair of shoes
+  B. were lying
+  C. near the entrance of the building
+  D. No error
+STORED ANSWER: were lying
+EXPLANATION: The head noun is “pair,” which is singular. Use “was lying.”
+---
+ID 91028 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The scissors / is / on the table / beside the newspaper.
+  A. The scissors
+  B. is
+  C. on the table beside the newspaper
+  D. No error
+STORED ANSWER: is
+EXPLANATION: “Scissors” is a plural-form noun in ordinary use. Use “are.”
+---
+ID 91029 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: These trousers / is / too tight / around the waist.
+  A. These trousers
+  B. is
+  C. too tight around the waist
+  D. No error
+STORED ANSWER: is
+EXPLANATION: “Trousers” is plural in form and takes a plural verb. Use “are.”
+---
+ID 91030 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The proceeds from the sale / was donated / to a local charity / by the organizers.
+  A. The proceeds from the sale
+  B. was donated
+  C. to a local charity by the organizers
+  D. No error
+STORED ANSWER: was donated
+EXPLANATION: “Proceeds” is plural. Use “were donated.”
+---
+ID 91031 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The outskirts of the city / is becoming / increasingly crowded / because of migration.
+  A. The outskirts of the city
+  B. is becoming
+  C. increasingly crowded because of migration
+  D. No error
+STORED ANSWER: is becoming
+EXPLANATION: “Outskirts” is plural. Use “are becoming.”
+---
+ID 91032 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The criteria for selection / is clearly stated / in the recruitment notice / issued yesterday.
+  A. The criteria for selection
+  B. is clearly stated
+  C. in the recruitment notice issued yesterday
+  D. No error
+STORED ANSWER: is clearly stated
+EXPLANATION: “Criteria” is plural; its singular form is “criterion.” Use “are clearly stated.”
+---
+ID 91033 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: This criterion / are / essential for evaluating / the applicants fairly.
+  A. This criterion
+  B. are
+  C. essential for evaluating the applicants fairly
+  D. No error
+STORED ANSWER: are
+EXPLANATION: “Criterion” is singular. Use “is.”
+---
+ID 91034 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The data collected during the survey / indicates / a significant change / in consumer behaviour.
+  A. The data collected during the survey
+  B. indicates
+  C. a significant change in consumer behaviour
+  D. No error
+STORED ANSWER: indicates
+EXPLANATION: In formal traditional usage, “data” is plural and takes “indicate.” Modern English sometimes treats “data” as a mass noun, so follow the convention required by the exam.
+---
+ID 91035 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The media / has reported / the incident extensively / over the past week.
+  A. The media
+  B. has reported
+  C. the incident extensively over the past week
+  D. No error
+STORED ANSWER: has reported
+EXPLANATION: In traditional formal usage, “media” is plural. Use “have reported,” though singular collective use occurs in modern English.
+---
+ID 91036 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: Every one of these books / contain / useful information / for the examination.
+  A. Every one of these books
+  B. contain
+  C. useful information for the examination
+  D. No error
+STORED ANSWER: contain
+EXPLANATION: “Every one” is singular. Use “contains.”
+---
+ID 91037 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: Each student and each teacher / have received / a copy of the new rules / for reference.
+  A. Each student and each teacher
+  B. have received
+  C. a copy of the new rules for reference
+  D. No error
+STORED ANSWER: have received
+EXPLANATION: When “each” precedes both nouns in this pattern, the verb is singular. Use “has received.”
+---
+ID 91038 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: Either of these two routes / lead / to the railway station / in less than an hour.
+  A. Either of these two routes
+  B. lead
+  C. to the railway station in less than an hour
+  D. No error
+STORED ANSWER: lead
+EXPLANATION: “Either” is singular in formal exam grammar. Use “leads.”
+---
+ID 91039 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The manager, rather than the employees, / are responsible / for the delay / in processing the files.
+  A. The manager, rather than the employees
+  B. are responsible
+  C. for the delay in processing the files
+  D. No error
+STORED ANSWER: are responsible
+EXPLANATION: The main subject is “manager.” The phrase “rather than the employees” does not make it plural. Use “is responsible.”
+---
+ID 91040 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The teacher as well as her students / were invited / to attend the seminar / on academic writing.
+  A. The teacher as well as her students
+  B. were invited
+  C. to attend the seminar on academic writing
+  D. No error
+STORED ANSWER: were invited
+EXPLANATION: “As well as” does not create a compound plural subject. The verb agrees with “teacher”; use “was invited.”
+---
+ID 91041 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The students, together with their instructor, / has prepared / a detailed report / on the experiment.
+  A. The students, together with their instructor
+  B. has prepared
+  C. a detailed report on the experiment
+  D. No error
+STORED ANSWER: has prepared
+EXPLANATION: The head subject “students” is plural. “Together with their instructor” does not alter its number. Use “have prepared.”
+---
+ID 91042 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: Not only the director but also the assistants / was present / at the emergency meeting / yesterday.
+  A. Not only the director but also the assistants
+  B. was present
+  C. at the emergency meeting yesterday
+  D. No error
+STORED ANSWER: was present
+EXPLANATION: With “not only…but also,” the verb generally agrees with the nearer subject. “Assistants” is plural, so use “were present.”
+---
+ID 91043 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: Not only the assistants but also the director / were present / at the emergency meeting / yesterday.
+  A. Not only the assistants but also the director
+  B. were present
+  C. at the emergency meeting yesterday
+  D. No error
+STORED ANSWER: were present
+EXPLANATION: The nearer subject is “director,” which is singular. Use “was present.”
+---
+ID 91044 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: One of the employees who / works in the accounts department / has been promoted / this month.
+  A. One of the employees who
+  B. works in the accounts department
+  C. has been promoted this month
+  D. No error
+STORED ANSWER: works in the accounts department
+EXPLANATION: The relative pronoun “who” refers to “employees,” not “one.” Use “work in the accounts department.”
+---
+ID 91045 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: She is the only one of the candidates who / have passed / all three stages / of the selection process.
+  A. She is the only one of the candidates who
+  B. have passed
+  C. all three stages of the selection process
+  D. No error
+STORED ANSWER: have passed
+EXPLANATION: In “the only one … who,” the relative clause refers to “one.” Use “has passed.”
+---
+ID 91046 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: He is one of those officers who / always arrives / at the office / before nine o’clock.
+  A. He is one of those officers who
+  B. always arrives
+  C. at the office before nine o’clock
+  D. No error
+STORED ANSWER: always arrives
+EXPLANATION: “Who” refers to the plural noun “officers.” Use “always arrive.”
+---
+ID 91047 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: What the company needs / are / a more reliable system / and better customer service.
+  A. What the company needs
+  B. are
+  C. a more reliable system and better customer service
+  D. No error
+STORED ANSWER: are
+EXPLANATION: The subject is a noun clause, “What the company needs.” It is singular, so use “is,” even when the complement contains coordinated items.
+---
+ID 91048 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The wages of the workers / has not been paid / for the last two weeks / because of the dispute.
+  A. The wages of the workers
+  B. has not been paid
+  C. for the last two weeks because of the dispute
+  D. No error
+STORED ANSWER: has not been paid
+EXPLANATION: “Wages” is plural in this meaning. Use “have not been paid.”
+---
+ID 91049 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The remains of the ancient building / was discovered / by archaeologists / near the riverbank.
+  A. The remains of the ancient building
+  B. was discovered
+  C. by archaeologists near the riverbank
+  D. No error
+STORED ANSWER: was discovered
+EXPLANATION: “Remains” is plural in this sense. Use “were discovered.”
+---
+ID 91050 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: A great deal of money / have been invested / in the new project / this year.
+  A. A great deal of money
+  B. have been invested
+  C. in the new project this year
+  D. No error
+STORED ANSWER: have been invested
+EXPLANATION: “A great deal of” with an uncountable noun takes a singular verb. Use “has been invested.”
+---
+ID 91051 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: A large number of complaints / has been received / by the customer service department / this week.
+  A. A large number of complaints
+  B. has been received
+  C. by the customer service department this week
+  D. No error
+STORED ANSWER: has been received
+EXPLANATION: “A large number of” takes a plural verb because it refers to many individual complaints. Use “have been received.”
+---
+ID 91052 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The majority of the voters / supports / the proposed reform / according to the survey.
+  A. The majority of the voters
+  B. supports
+  C. the proposed reform according to the survey
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: “Majority” may take a singular verb when the group is viewed as a unit. In this sentence, singular agreement is acceptable, although plural agreement is also common when the individuals are emphasized.
+---
+ID 91053 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The majority of the committee members / has expressed / their disagreement / with the decision.
+  A. The majority of the committee members
+  B. has expressed
+  C. their disagreement with the decision
+  D. No error
+STORED ANSWER: has expressed
+EXPLANATION: When “majority” refers to individual members, plural agreement is natural. Use “have expressed.”
+---
+ID 91054 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: A variety of options / is available / to customers / at the new branch.
+  A. A variety of options
+  B. is available
+  C. to customers at the new branch
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: “A variety” can be treated as a singular unit, so “is available” is correct. Compare “various options are available,” where the plural subject is “options.”
+---
+ID 91055 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The variety of products available here / are / impressive / for such a small shop.
+  A. The variety of products available here
+  B. are
+  C. impressive for such a small shop
+  D. No error
+STORED ANSWER: are
+EXPLANATION: The subject is “variety,” which is singular. Use “is impressive.”
+---
+ID 91056 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: Neither rain nor strong winds / has prevented / the team from completing / its work.
+  A. Neither rain nor strong winds
+  B. has prevented
+  C. the team from completing its work
+  D. No error
+STORED ANSWER: has prevented
+EXPLANATION: The nearer subject, “strong winds,” is plural. Under proximity agreement, use “have prevented.”
+---
+ID 91057 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: There / seems to be / several errors / in the final report.
+  A. There
+  B. seems to be
+  C. several errors in the final report
+  D. No error
+STORED ANSWER: seems to be
+EXPLANATION: The real subject, “several errors,” is plural. Use “seem to be.”
+---
+ID 91058 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: What remains of the old buildings / are / now protected / by the local authority.
+  A. What remains of the old buildings
+  B. are
+  C. now protected by the local authority
+  D. No error
+STORED ANSWER: are
+EXPLANATION: The noun clause beginning with “what” functions as a singular subject. Use “is now protected.”
+---
+ID 91059 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: Not one of the applicants / were able / to provide the required documents / before the deadline.
+  A. Not one of the applicants
+  B. were able
+  C. to provide the required documents before the deadline
+  D. No error
+STORED ANSWER: were able
+EXPLANATION: “Not one” is singular. Use “was able.”
+---
+ID 91060 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The job requires / accuracy, patience, and / to work efficiently / under pressure.
+  A. The job requires
+  B. accuracy, patience, and
+  C. to work efficiently under pressure
+  D. No error
+STORED ANSWER: to work efficiently under pressure
+EXPLANATION: The list should use parallel noun forms. Correct: “accuracy, patience, and efficiency.”
+---
+ID 91061 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: She enjoys / reading novels, watching films, / and to listen to music / in her free time.
+  A. She enjoys
+  B. reading novels, watching films
+  C. and to listen to music in her free time
+  D. No error
+STORED ANSWER: and to listen to music in her free time
+EXPLANATION: Items after “enjoys” should be gerunds. Use “and listening to music.”
+---
+ID 91062 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The manager advised us / to review the report, / checking the figures, / and correct the errors.
+  A. The manager advised us
+  B. to review the report
+  C. checking the figures
+  D. and correct the errors
+STORED ANSWER: checking the figures
+EXPLANATION: The list should contain parallel infinitives: “to review,” “to check,” and “to correct.” A fully parallel version is “to review the report, check the figures, and correct the errors.”
+---
+ID 91063 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: He is not only / intelligent but also / works very hard / to achieve his goals.
+  A. He is not only
+  B. intelligent but also
+  C. works very hard
+  D. to achieve his goals
+STORED ANSWER: intelligent but also
+EXPLANATION: “Not only…but also” should connect grammatically parallel elements. Correct: “He is not only intelligent but also hardworking,” or “He not only thinks intelligently but also works very hard.”
+---
+ID 91064 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The new policy aims / to reduce costs, / improving productivity, / and enhance service quality.
+  A. The new policy aims
+  B. to reduce costs
+  C. improving productivity
+  D. and enhance service quality
+STORED ANSWER: improving productivity
+EXPLANATION: The three purposes should be parallel infinitives: “to reduce,” “to improve,” and “to enhance.”
+---
+ID 91065 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The candidate was praised / for her honesty, / her diligence, / and because she was punctual.
+  A. The candidate was praised
+  B. for her honesty
+  C. her diligence
+  D. and because she was punctual
+STORED ANSWER: and because she was punctual
+EXPLANATION: The list contains two nouns followed by a clause. Use parallel nouns: “her honesty, her diligence, and her punctuality.”
+---
+ID 91066 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The course teaches students / how to write reports, / how to analyze data, / and presenting findings clearly.
+  A. The course teaches students
+  B. how to write reports
+  C. how to analyze data
+  D. and presenting findings clearly
+STORED ANSWER: and presenting findings clearly
+EXPLANATION: The first two items begin with “how to.” Use “how to present findings clearly.”
+---
+ID 91067 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: She prefers / working independently / rather than to depend / on other people.
+  A. She prefers
+  B. working independently
+  C. rather than to depend
+  D. on other people
+STORED ANSWER: rather than to depend
+EXPLANATION: The compared forms should be parallel. Correct: “She prefers working independently rather than depending on other people.”
+---
+ID 91068 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The officer is responsible for / preparing the budget, / supervising staff, / and to monitor expenditure.
+  A. The officer is responsible for
+  B. preparing the budget
+  C. supervising staff
+  D. and to monitor expenditure
+STORED ANSWER: and to monitor expenditure
+EXPLANATION: The preposition “for” requires parallel gerunds here: “preparing,” “supervising,” and “monitoring.”
+---
+ID 91069 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The report was / clear, concise, / and it contained useful information / for the board.
+  A. The report was
+  B. clear, concise
+  C. and it contained useful information
+  D. for the board
+STORED ANSWER: and it contained useful information
+EXPLANATION: The sentence begins a list of adjectives but ends with a clause. Correct: “The report was clear, concise, and informative.”
+---
+ID 91070 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: He likes neither / to travel by bus / nor travelling by train / during the holidays.
+  A. He likes neither
+  B. to travel by bus
+  C. nor travelling by train
+  D. during the holidays
+STORED ANSWER: nor travelling by train
+EXPLANATION: The two alternatives should use the same form. Use “nor to travel by train,” or use gerunds in both parts.
+---
+ID 91071 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The duties of the post include / maintaining records, / responding to customers, / and the preparation of reports.
+  A. The duties of the post include
+  B. maintaining records
+  C. responding to customers
+  D. and the preparation of reports
+STORED ANSWER: and the preparation of reports
+EXPLANATION: The first two items are gerunds. Use “preparing reports” to maintain parallel structure.
+---
+ID 91072 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The speaker was admired / not only for his knowledge / but also because he spoke clearly / and confidently.
+  A. The speaker was admired
+  B. not only for his knowledge
+  C. but also because he spoke clearly
+  D. and confidently
+STORED ANSWER: but also because he spoke clearly
+EXPLANATION: “For his knowledge” should be paired with another “for” phrase. Correct: “but also for speaking clearly and confidently.”
+---
+ID 91073 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The company plans / to open new branches, / increase its workforce, / and improving its technology.
+  A. The company plans
+  B. to open new branches
+  C. increase its workforce
+  D. and improving its technology
+STORED ANSWER: and improving its technology
+EXPLANATION: The actions should be expressed in parallel infinitive or base-verb forms. Correct: “to open, increase, and improve.”
+---
+ID 91074 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: She is / both a capable leader / and manages the team effectively / during difficult periods.
+  A. She is
+  B. both a capable leader
+  C. and manages the team effectively
+  D. during difficult periods
+STORED ANSWER: and manages the team effectively
+EXPLANATION: “Both…and” should connect parallel elements. Correct: “both a capable leader and an effective manager.”
+---
+ID 91075 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The institution values / professionalism, integrity, / and employees who are punctual / and dependable.
+  A. The institution values
+  B. professionalism, integrity
+  C. and employees who are punctual
+  D. and dependable
+STORED ANSWER: and employees who are punctual
+EXPLANATION: The list mixes abstract nouns with a noun phrase referring to people. Use parallel nouns: “professionalism, integrity, and punctuality.”
+---
+ID 91076 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The instructions require applicants / to complete the form, / attaching the certificates, / and pay the fee.
+  A. The instructions require applicants
+  B. to complete the form
+  C. attaching the certificates
+  D. and pay the fee
+STORED ANSWER: attaching the certificates
+EXPLANATION: Use parallel infinitives: “to complete,” “to attach,” and “to pay.”
+---
+ID 91077 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: He succeeded / because he was determined, / worked consistently, / and his planning was careful.
+  A. He succeeded
+  B. because he was determined
+  C. worked consistently
+  D. and his planning was careful
+STORED ANSWER: and his planning was careful
+EXPLANATION: The reasons should have parallel structures. Correct: “because he was determined, worked consistently, and planned carefully.”
+---
+ID 91078 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The new employee is expected / to arrive punctually, / dress professionally, / and communicating politely.
+  A. The new employee is expected
+  B. to arrive punctually
+  C. dress professionally
+  D. and communicating politely
+STORED ANSWER: and communicating politely
+EXPLANATION: The expectations should use parallel base verbs or infinitives. Use “communicate politely.”
+---
+ID 91079 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The bank offers / not only competitive salaries / but also provides training / for its employees.
+  A. The bank offers
+  B. not only competitive salaries
+  C. but also provides training
+  D. for its employees
+STORED ANSWER: but also provides training
+EXPLANATION: The paired elements should be parallel. Correct: “The bank offers not only competitive salaries but also professional training.”
+---
+ID 91080 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The purpose of the meeting was / to discuss the budget, / reviewing the performance, / and to plan future activities.
+  A. The purpose of the meeting was
+  B. to discuss the budget
+  C. reviewing the performance
+  D. and to plan future activities
+STORED ANSWER: reviewing the performance
+EXPLANATION: The infinitive structure should be consistent: “to discuss, to review, and to plan.”
+---
+ID 91081 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: She is interested in / learning new languages, / travelling abroad, / and to meet people from different cultures.
+  A. She is interested in
+  B. learning new languages
+  C. travelling abroad
+  D. and to meet people from different cultures
+STORED ANSWER: and to meet people from different cultures
+EXPLANATION: The preposition “in” is followed by gerunds. Use “meeting people.”
+---
+ID 91082 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The manager asked the staff / to be punctual, / to work honestly, / and that they should cooperate.
+  A. The manager asked the staff
+  B. to be punctual
+  C. to work honestly
+  D. and that they should cooperate
+STORED ANSWER: and that they should cooperate
+EXPLANATION: The requests should be expressed in parallel infinitive form. Use “to cooperate.”
+---
+ID 91083 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: A good analyst must be / observant, / logical, / and able to communicate clearly.
+  A. A good analyst must be
+  B. observant
+  C. logical
+  D. and able to communicate clearly
+STORED ANSWER: and able to communicate clearly
+EXPLANATION: The adjectives “observant” and “logical” are parallel with the adjective phrase “able to communicate clearly.”
+---
+ID 91084 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The policy is designed / to protect consumers, / ensuring fair competition, / and to promote transparency.
+  A. The policy is designed
+  B. to protect consumers
+  C. ensuring fair competition
+  D. and to promote transparency
+STORED ANSWER: ensuring fair competition
+EXPLANATION: The three purposes should be parallel infinitives: “to protect,” “to ensure,” and “to promote.”
+---
+ID 91085 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: He would rather / resign from the position / than accepting / an unfair arrangement.
+  A. He would rather
+  B. resign from the position
+  C. than accepting
+  D. an unfair arrangement
+STORED ANSWER: than accepting
+EXPLANATION: “Would rather” takes the base form, and the alternative after “than” should match it. Use “than accept.”
+---
+ID 91086 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: She would prefer / to remain at home / rather than going out / in the heavy rain.
+  A. She would prefer
+  B. to remain at home
+  C. rather than going out
+  D. in the heavy rain
+STORED ANSWER: rather than going out
+EXPLANATION: Parallel infinitives are preferable in this construction. Correct: “to remain at home rather than to go out.”
+---
+ID 91087 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The institution seeks candidates / who are competent, / who are honest, / and who can work independently.
+  A. The institution seeks candidates
+  B. who are competent
+  C. who are honest
+  D. and who can work independently
+STORED ANSWER: and who can work independently
+EXPLANATION: The three relative clauses begin with “who” and describe the candidates in a consistent structure.
+---
+ID 91088 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The supervisor told us / to check the figures, / that the documents be signed, / and to submit the report.
+  A. The supervisor told us
+  B. to check the figures
+  C. that the documents be signed
+  D. and to submit the report
+STORED ANSWER: that the documents be signed
+EXPLANATION: The instructions should be expressed in parallel infinitive form. Use “to have the documents signed” or “to sign the documents,” depending on the intended meaning.
+---
+ID 91089 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The job involves / both analyzing financial statements / and the preparation of reports / for senior management.
+  A. The job involves
+  B. both analyzing financial statements
+  C. and the preparation of reports
+  D. for senior management
+STORED ANSWER: and the preparation of reports
+EXPLANATION: “Analyzing” should be paired with “preparing.” Correct: “both analyzing financial statements and preparing reports.”
+---
+ID 91090 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The candidate demonstrated / not only technical competence / but also was highly professional / throughout the interview.
+  A. The candidate demonstrated
+  B. not only technical competence
+  C. but also was highly professional
+  D. throughout the interview
+STORED ANSWER: but also was highly professional
+EXPLANATION: The paired structures are not parallel. Correct: “demonstrated not only technical competence but also professionalism.”
+---
+ID 91091 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The new system is intended / to save time, / reduce errors, / and increasing efficiency.
+  A. The new system is intended
+  B. to save time
+  C. reduce errors
+  D. and increasing efficiency
+STORED ANSWER: and increasing efficiency
+EXPLANATION: Use parallel base verbs after “intended to”: “save, reduce, and increase.”
+---
+ID 91092 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The speaker spoke / confidently, / clearly, / and with enthusiasm.
+  A. The speaker spoke
+  B. confidently
+  C. clearly
+  D. and with enthusiasm
+STORED ANSWER: and with enthusiasm
+EXPLANATION: The first two items are adverbs, while the third is a prepositional phrase. A more strictly parallel version is “confidently, clearly, and enthusiastically.”
+---
+ID 91093 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The report was criticized / for being incomplete, / inaccurate, / and it was submitted late.
+  A. The report was criticized
+  B. for being incomplete
+  C. inaccurate
+  D. and it was submitted late
+STORED ANSWER: and it was submitted late
+EXPLANATION: The list after “for being” should contain parallel descriptions. Correct: “for being incomplete, inaccurate, and late.”
+---
+ID 91094 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The officer must decide / whether to approve the loan, / whether to reject it, / or requesting further information.
+  A. The officer must decide
+  B. whether to approve the loan
+  C. whether to reject it
+  D. or requesting further information
+STORED ANSWER: or requesting further information
+EXPLANATION: The three alternatives should use the same structure. Use “whether to request further information.”
+---
+ID 91095 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The organization promotes / equal opportunity, / fair treatment, / and that employees should be respected.
+  A. The organization promotes
+  B. equal opportunity
+  C. fair treatment
+  D. and that employees should be respected
+STORED ANSWER: and that employees should be respected
+EXPLANATION: The list should use noun phrases. Correct: “equal opportunity, fair treatment, and respect for employees.”
+---
+ID 91096 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: He is known / for his honesty, / his ability to solve problems, / and working hard.
+  A. He is known
+  B. for his honesty
+  C. his ability to solve problems
+  D. and working hard
+STORED ANSWER: and working hard
+EXPLANATION: The first two items are noun phrases. Use “his hard work” for parallel structure.
+---
+ID 91097 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The purpose of the exercise is / identifying weaknesses, / to improve accuracy, / and building confidence.
+  A. The purpose of the exercise is
+  B. identifying weaknesses
+  C. to improve accuracy
+  D. and building confidence
+STORED ANSWER: to improve accuracy
+EXPLANATION: The three purposes should have the same grammatical form. Use “to identify weaknesses, to improve accuracy, and to build confidence.”
+---
+ID 91098 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The company is committed to / reducing waste, / conserving energy, / and the protection of natural resources.
+  A. The company is committed to
+  B. reducing waste
+  C. conserving energy
+  D. and the protection of natural resources
+STORED ANSWER: and the protection of natural resources
+EXPLANATION: The preposition “to” is followed by gerunds here. Use “protecting natural resources.”
+---
+ID 91099 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The examination tests / vocabulary, / grammatical accuracy, / and whether candidates can reason logically.
+  A. The examination tests
+  B. vocabulary
+  C. grammatical accuracy
+  D. and whether candidates can reason logically
+STORED ANSWER: and whether candidates can reason logically
+EXPLANATION: The first two items are noun phrases, whereas the last is a clause. Use “logical reasoning” for parallel structure.
+---
+ID 91100 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: She is / more interested in research / than teaching / administrative procedures.
+  A. She is
+  B. more interested in research
+  C. than teaching
+  D. administrative procedures
+STORED ANSWER: administrative procedures
+EXPLANATION: The comparison is between “research” and “teaching administrative procedures,” both activities. The sentence is grammatically acceptable.
+---
+ID 91101 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The team succeeded / by planning carefully, / coordinating effectively, / and they communicated regularly.
+  A. The team succeeded
+  B. by planning carefully
+  C. coordinating effectively
+  D. and they communicated regularly
+STORED ANSWER: and they communicated regularly
+EXPLANATION: The items following “by” should be gerunds. Use “communicating regularly.”
+---
+ID 91102 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The lecturer encouraged students / to ask questions, / to challenge assumptions, / and thinking critically.
+  A. The lecturer encouraged students
+  B. to ask questions
+  C. to challenge assumptions
+  D. and thinking critically
+STORED ANSWER: and thinking critically
+EXPLANATION: The infinitive structure should be maintained. Use “to think critically.”
+---
+ID 91103 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The applicant was rejected / because of his poor qualifications, / his lack of experience, / and he performed badly in the interview.
+  A. The applicant was rejected
+  B. because of his poor qualifications
+  C. his lack of experience
+  D. and he performed badly in the interview
+STORED ANSWER: and he performed badly in the interview
+EXPLANATION: The sentence lists reasons in noun-phrase form before switching to a clause. Use “his poor interview performance.”
+---
+ID 91104 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: She values / not only financial security / but also having a meaningful career / that helps others.
+  A. She values
+  B. not only financial security
+  C. but also having a meaningful career
+  D. that helps others
+STORED ANSWER: but also having a meaningful career
+EXPLANATION: The two objects should be parallel noun phrases or gerund phrases. Correct: “not only financial security but also a meaningful career.”
+---
+ID 91105 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The rules prohibit / smoking in the building, / eating in the laboratory, / and visitors are not allowed to use phones.
+  A. The rules prohibit
+  B. smoking in the building
+  C. eating in the laboratory
+  D. and visitors are not allowed to use phones
+STORED ANSWER: and visitors are not allowed to use phones
+EXPLANATION: The list after “prohibit” should use gerund phrases. Use “using phones by visitors” or “visitors’ use of phones,” depending on the intended construction.
+---
+ID 91106 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The officer is expected / to maintain confidentiality, / to act impartially, / and exercise professional judgment.
+  A. The officer is expected
+  B. to maintain confidentiality
+  C. to act impartially
+  D. and exercise professional judgment
+STORED ANSWER: and exercise professional judgment
+EXPLANATION: The third item can share the infinitive marker “to” understood from the earlier items: “to maintain, to act, and exercise.” For maximum clarity, “to exercise” is also acceptable.
+---
+ID 91107 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The success of the project depends on / adequate funding, / efficient management, / and whether the staff are committed.
+  A. The success of the project depends on
+  B. adequate funding
+  C. efficient management
+  D. and whether the staff are committed
+STORED ANSWER: and whether the staff are committed
+EXPLANATION: The list should contain noun phrases. Use “staff commitment.”
+---
+ID 91108 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: He not only / missed the deadline / but also failing / to inform his supervisor.
+  A. He not only
+  B. missed the deadline
+  C. but also failing
+  D. to inform his supervisor
+STORED ANSWER: but also failing
+EXPLANATION: The paired verbs should be parallel. Correct: “He not only missed the deadline but also failed to inform his supervisor.”
+---
+ID 91109 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The manager prefers / to solve problems immediately / rather than postponing them / until the next meeting.
+  A. The manager prefers
+  B. to solve problems immediately
+  C. rather than postponing them
+  D. until the next meeting
+STORED ANSWER: rather than postponing them
+EXPLANATION: Parallel infinitives improve the structure. Correct: “to solve problems immediately rather than to postpone them.”
+---
+ID 91110 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The institution's goals are / to expand access to credit, / improving customer service, / and to support small businesses.
+  A. The institution's goals are
+  B. to expand access to credit
+  C. improving customer service
+  D. and to support small businesses
+STORED ANSWER: improving customer service
+EXPLANATION: All three goals should use infinitives: “to expand, to improve, and to support.”
+---
+ID 91111 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: He was praised / for his courage, / for his wisdom, / and because he was generous.
+  A. He was praised
+  B. for his courage
+  C. for his wisdom
+  D. and because he was generous
+STORED ANSWER: and because he was generous
+EXPLANATION: The first two elements are prepositional phrases with noun objects. Use “for his generosity.”
+---
+ID 91112 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The training program focuses on / developing leadership skills, / improving communication, / and how to manage conflicts.
+  A. The training program focuses on
+  B. developing leadership skills
+  C. improving communication
+  D. and how to manage conflicts
+STORED ANSWER: and how to manage conflicts
+EXPLANATION: The first two items are gerund phrases. Use “managing conflicts.”
+---
+ID 91113 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The new employee is / efficient in handling data, / accurate in preparing reports, / and communicates politely with customers.
+  A. The new employee is
+  B. efficient in handling data
+  C. accurate in preparing reports
+  D. and communicates politely with customers
+STORED ANSWER: and communicates politely with customers
+EXPLANATION: The first two items are adjective phrases. Use “polite in communicating with customers” to preserve parallelism.
+---
+ID 91114 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The board will consider / the cost of the project, / its expected benefits, / and whether it is feasible.
+  A. The board will consider
+  B. the cost of the project
+  C. its expected benefits
+  D. and whether it is feasible
+STORED ANSWER: and whether it is feasible
+EXPLANATION: The verb “consider” can take noun phrases and a noun clause as its objects. Parallelism is not mandatory across every item when the construction remains clear and grammatical.
+---
+ID 91115 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The student was rewarded / for completing the assignment, / for helping classmates, / and to participate actively in class.
+  A. The student was rewarded
+  B. for completing the assignment
+  C. for helping classmates
+  D. and to participate actively in class
+STORED ANSWER: and to participate actively in class
+EXPLANATION: The preposition “for” should be followed by a gerund. Use “for participating actively in class.”
+---
+ID 91116 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: He likes / not only to read biographies / but also writing historical essays / in his spare time.
+  A. He likes
+  B. not only to read biographies
+  C. but also writing historical essays
+  D. in his spare time
+STORED ANSWER: but also writing historical essays
+EXPLANATION: Use parallel infinitives: “not only to read biographies but also to write historical essays.”
+---
+ID 91117 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The candidate's answer was / logically organized, / factually accurate, / and supported by relevant evidence.
+  A. The candidate's answer was
+  B. logically organized
+  C. factually accurate
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: “Logically organized,” “factually accurate,” and “supported by relevant evidence” are parallel descriptive phrases.
+---
+ID 91118 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The committee discussed / how to reduce expenses, / how to improve efficiency, / and ways that productivity could be increased.
+  A. The committee discussed
+  B. how to reduce expenses
+  C. how to improve efficiency
+  D. and ways that productivity could be increased
+STORED ANSWER: and ways that productivity could be increased
+EXPLANATION: The first two items use “how to” clauses. Use “how to increase productivity.”
+---
+ID 91119 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: A successful applicant should possess / analytical ability, / sound judgment, / and communicate effectively.
+  A. A successful applicant should possess
+  B. analytical ability
+  C. sound judgment
+  D. and communicate effectively
+STORED ANSWER: and communicate effectively
+EXPLANATION: “Possess” takes noun objects, whereas “communicate” is a verb. Use “effective communication skills.”
+---
+ID 91120 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: Rahim is / more taller than / his younger brother / by two inches.
+  A. Rahim is
+  B. more taller than
+  C. his younger brother
+  D. by two inches
+STORED ANSWER: more taller than
+EXPLANATION: “Taller” is already the comparative form of “tall.” Correct: “taller than.”
+---
+ID 91121 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: This book is / more interesting than / any other book / I have ever read.
+  A. This book is
+  B. more interesting than
+  C. any other book
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: “More interesting than” is the correct comparative construction. “Any other book” appropriately excludes the book being compared.
+---
+ID 91122 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: No other city in Bangladesh / is as larger as / Dhaka / in terms of population.
+  A. No other city in Bangladesh
+  B. is as larger as
+  C. Dhaka
+  D. in terms of population
+STORED ANSWER: is as larger as
+EXPLANATION: The positive-degree comparison uses “as + adjective + as.” Correct: “is as large as.”
+---
+ID 91123 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: Of the two proposals, / this one is the best / because it requires / less investment.
+  A. Of the two proposals
+  B. this one is the best
+  C. because it requires
+  D. less investment
+STORED ANSWER: this one is the best
+EXPLANATION: When comparing two items, use the comparative degree: “the better” is not normally required here; the natural correction is “this one is better.” Superlatives are generally used for three or more.
+---
+ID 91124 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: She is / the most intelligent / of the two sisters / in the family.
+  A. She is
+  B. the most intelligent
+  C. of the two sisters
+  D. in the family
+STORED ANSWER: the most intelligent
+EXPLANATION: For a comparison between two people, traditional exam grammar prefers “the more intelligent.” The superlative is generally used when comparing three or more.
+---
+ID 91125 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The climate of Sylhet / is milder than / that of many other regions / of the country.
+  A. The climate of Sylhet
+  B. is milder than
+  C. that of many other regions
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: “That” replaces the singular noun “climate,” avoiding an illogical comparison between climates and regions.
+---
+ID 91126 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: My examination result / is comparatively better / than that of / the previous year.
+  A. My examination result
+  B. is comparatively better
+  C. than that of
+  D. the previous year
+STORED ANSWER: is comparatively better
+EXPLANATION: “Comparatively better” is generally redundant in formal exam usage because “better” already expresses comparison. Prefer “better than” or “comparatively good.”
+---
+ID 91127 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The population of this town / is less than / that of the neighbouring town / by nearly ten thousand.
+  A. The population of this town
+  B. is less than
+  C. that of the neighbouring town
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: “Less than” is acceptable when comparing population as a quantity. “That” correctly stands for “population.”
+---
+ID 91128 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: He is / senior than me / in the department / by three years.
+  A. He is
+  B. senior than me
+  C. in the department
+  D. by three years
+STORED ANSWER: senior than me
+EXPLANATION: “Senior” takes the preposition “to,” not “than.” Correct: “senior to me.”
+---
+ID 91129 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: This road is / more wider than / the old one / near the market.
+  A. This road is
+  B. more wider than
+  C. the old one
+  D. near the market
+STORED ANSWER: more wider than
+EXPLANATION: The comparative suffix “-er” already marks comparison. Use “wider than.”
+---
+ID 91130 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: Of all the candidates, / Mina performed / better than / anyone else in the examination.
+  A. Of all the candidates
+  B. Mina performed
+  C. better than
+  D. anyone else in the examination
+STORED ANSWER: anyone else in the examination
+EXPLANATION: When comparing Mina with the other candidates, “anyone else” is appropriate. The sentence is grammatically correct.
+---
+ID 91131 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The more you practise, / the most confident / you become / in solving problems.
+  A. The more you practise
+  B. the most confident
+  C. you become
+  D. in solving problems
+STORED ANSWER: the most confident
+EXPLANATION: The correlative comparative pattern is “the more…, the more….” Correct: “the more confident.”
+---
+ID 91132 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The sooner you start, / the earliest / you will finish / the assignment.
+  A. The sooner you start
+  B. the earliest
+  C. you will finish
+  D. the assignment
+STORED ANSWER: the earliest
+EXPLANATION: Use a comparative in both clauses of this construction. Correct: “the sooner you will finish.”
+---
+ID 91133 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: This is / one of the most useful / books that I have / ever read.
+  A. This is
+  B. one of the most useful
+  C. books that I have
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: “One of the most useful books” correctly uses a superlative followed by a plural noun.
+---
+ID 91134 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: He is / the tallest / of all the boys / in his class.
+  A. He is
+  B. the tallest
+  C. of all the boys
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: The superlative “tallest” is correctly used to compare one boy with the whole group.
+---
+ID 91135 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The situation is / much more worse / than we had / originally expected.
+  A. The situation is
+  B. much more worse
+  C. than we had
+  D. originally expected
+STORED ANSWER: much more worse
+EXPLANATION: “Worse” is already the irregular comparative of “bad.” Correct: “much worse.”
+---
+ID 91136 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: This problem is / not so difficult / than the one / we solved yesterday.
+  A. This problem is
+  B. not so difficult
+  C. than the one
+  D. we solved yesterday
+STORED ANSWER: than the one
+EXPLANATION: In the traditional “not so…as” construction, use “as,” not “than.” Correct: “not so difficult as the one we solved yesterday.”
+---
+ID 91137 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: No other player / in the team / is as skilful as / Karim.
+  A. No other player
+  B. in the team
+  C. is as skilful as
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: The structure “as + adjective + as” correctly expresses equality or a negative comparison.
+---
+ID 91138 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The Ganges is / one of the longest river / in the world / by total length.
+  A. The Ganges is
+  B. one of the longest river
+  C. in the world
+  D. by total length
+STORED ANSWER: one of the longest river
+EXPLANATION: “One of the” is followed by a plural noun. Correct: “one of the longest rivers.”
+---
+ID 91139 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: He is / more intelligent than / any student / in his class.
+  A. He is
+  B. more intelligent than
+  C. any student
+  D. in his class
+STORED ANSWER: any student
+EXPLANATION: The sentence compares him with the group to which he belongs, so “any other student” is needed. Correct: “more intelligent than any other student in his class.”
+---
+ID 91140 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The weather today / is more pleasant / than yesterday / according to the forecast.
+  A. The weather today
+  B. is more pleasant
+  C. than yesterday
+  D. according to the forecast
+STORED ANSWER: than yesterday
+EXPLANATION: The sentence compares weather with a day, which is illogical. Correct: “than it was yesterday.”
+---
+ID 91141 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: Your handwriting / is better than / that of your brother / in the notebook.
+  A. Your handwriting
+  B. is better than
+  C. that of your brother
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: “That” correctly substitutes for “handwriting,” ensuring a like-for-like comparison.
+---
+ID 91142 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The new model / is superior than / the old model / in several respects.
+  A. The new model
+  B. is superior than
+  C. the old model
+  D. in several respects
+STORED ANSWER: is superior than
+EXPLANATION: “Superior” takes “to,” not “than.” Correct: “is superior to the old model.”
+---
+ID 91143 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: This method is / preferable than / the traditional method / for this purpose.
+  A. This method is
+  B. preferable than
+  C. the traditional method
+  D. for this purpose
+STORED ANSWER: preferable than
+EXPLANATION: “Preferable” takes the preposition “to.” Correct: “preferable to the traditional method.”
+---
+ID 91144 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: He is / junior than / his colleague / by two years.
+  A. He is
+  B. junior than
+  C. his colleague
+  D. by two years
+STORED ANSWER: junior than
+EXPLANATION: “Junior” takes “to.” Correct: “junior to his colleague.”
+---
+ID 91145 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The harder she worked, / the more better / her results became / over time.
+  A. The harder she worked
+  B. the more better
+  C. her results became
+  D. over time
+STORED ANSWER: the more better
+EXPLANATION: “Better” is already comparative. Correct: “the better her results became.”
+---
+ID 91146 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: Of the two routes, / the northern route / is the shortest / and safest.
+  A. Of the two routes
+  B. the northern route
+  C. is the shortest
+  D. and safest
+STORED ANSWER: is the shortest
+EXPLANATION: When comparing two routes, the traditional exam form is “the shorter.” Correct: “is the shorter and safer.”
+---
+ID 91147 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The more carefully you read, / the fewer mistakes / you are likely / to make.
+  A. The more carefully you read
+  B. the fewer mistakes
+  C. you are likely
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: The comparative correlation is correct. “Fewer” is used with the countable plural noun “mistakes.”
+---
+ID 91148 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: This is / the most unique / feature of the new design / according to the report.
+  A. This is
+  B. the most unique
+  C. feature of the new design
+  D. according to the report
+STORED ANSWER: the most unique
+EXPLANATION: “Unique” traditionally means one of a kind and is not gradable. In formal exam grammar, avoid “most unique”; use “unique” or “particularly distinctive.”
+---
+ID 91149 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The test was / easier than / I had expected it / to be.
+  A. The test was
+  B. easier than
+  C. I had expected it
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: “Easier than” is the correct comparative construction, and the clause following it is grammatical.
+---
+ID 91150 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: He has / less books / than his sister / in his collection.
+  A. He has
+  B. less books
+  C. than his sister
+  D. in his collection
+STORED ANSWER: less books
+EXPLANATION: Use “fewer” with countable plural nouns. Correct: “fewer books.”
+---
+ID 91151 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: There is / fewer water / in the tank / than yesterday.
+  A. There is
+  B. fewer water
+  C. in the tank
+  D. than yesterday
+STORED ANSWER: fewer water
+EXPLANATION: “Water” is uncountable, so use “less.” Correct: “less water.”
+---
+ID 91152 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: She earns / more money than / any other employee / in her department.
+  A. She earns
+  B. more money than
+  C. any other employee
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: “More money than any other employee” is a valid comparison because it compares the amount she earns with the earnings of other employees.
+---
+ID 91153 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The climate here / is hotter than / that of the northern region / during summer.
+  A. The climate here
+  B. is hotter than
+  C. that of the northern region
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: The sentence compares one climate with another. “That” correctly replaces the singular noun “climate.”
+---
+ID 91154 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: This is / the most preferable / of the available alternatives / for our organization.
+  A. This is
+  B. the most preferable
+  C. of the available alternatives
+  D. for our organization
+STORED ANSWER: the most preferable
+EXPLANATION: “Preferable” already expresses a preference and is generally not intensified with “most” in formal exam grammar. Use “the preferable option” or “the best option.”
+---
+ID 91155 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: He is / as tall, if not taller, / than his elder brother / in the family.
+  A. He is
+  B. as tall, if not taller,
+  C. than his elder brother
+  D. No error
+STORED ANSWER: than his elder brother
+EXPLANATION: The expression “as tall, if not taller, than” is an acceptable construction. The sentence is grammatically correct; the comparison is between the two brothers.
+---
+ID 91156 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: She is / not less intelligent than / her classmates / in the programme.
+  A. She is
+  B. not less intelligent than
+  C. her classmates
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: “Not less intelligent than” is grammatically correct, although “at least as intelligent as” may sound more natural.
+---
+ID 91157 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: He is / the wiser of / the three brothers / according to their father.
+  A. He is
+  B. the wiser of
+  C. the three brothers
+  D. according to their father
+STORED ANSWER: the wiser of
+EXPLANATION: The superlative is used when comparing three or more people. Correct: “the wisest of the three brothers.”
+---
+ID 91158 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: Between the two candidates, / Rina is / the most experienced / in financial analysis.
+  A. Between the two candidates
+  B. Rina is
+  C. the most experienced
+  D. in financial analysis
+STORED ANSWER: the most experienced
+EXPLANATION: For two candidates, traditional exam grammar prefers the comparative “more experienced.” Correct: “Rina is the more experienced.”
+---
+ID 91159 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: Of all the solutions suggested, / this one seems / more practical / for immediate implementation.
+  A. Of all the solutions suggested
+  B. this one seems
+  C. more practical
+  D. for immediate implementation
+STORED ANSWER: more practical
+EXPLANATION: The sentence compares one solution with all the suggested solutions. The superlative “the most practical” is the conventional form.
+---
+ID 91160 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The population of Dhaka / is greater than / Chattogram / according to the latest estimate.
+  A. The population of Dhaka
+  B. is greater than
+  C. Chattogram
+  D. according to the latest estimate
+STORED ANSWER: Chattogram
+EXPLANATION: This compares a population with a city. Correct: “is greater than that of Chattogram.”
+---
+ID 91161 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: His performance was / far better than / what we had anticipated / before the competition.
+  A. His performance was
+  B. far better than
+  C. what we had anticipated
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: “Far” can intensify a comparative adjective. The phrase “far better than” is standard English.
+---
+ID 91162 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: This exercise is / much more easier / than the previous one / for beginners.
+  A. This exercise is
+  B. much more easier
+  C. than the previous one
+  D. for beginners
+STORED ANSWER: much more easier
+EXPLANATION: “Easier” is already comparative. Correct: “much easier.”
+---
+ID 91163 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The situation became / worse and worse / as the negotiations / continued.
+  A. The situation became
+  B. worse and worse
+  C. as the negotiations
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: Repeating a comparative adjective is a correct way to express gradual change.
+---
+ID 91164 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The sooner we leave, / the better / it will be / for everyone.
+  A. The sooner we leave
+  B. the better
+  C. it will be
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: This is the correct “the + comparative, the + comparative” structure.
+---
+ID 91165 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: He is / more cleverer than / any other participant / in the contest.
+  A. He is
+  B. more cleverer than
+  C. any other participant
+  D. in the contest
+STORED ANSWER: more cleverer than
+EXPLANATION: Do not combine “more” with the comparative suffix “-er.” Correct: “cleverer than” or “more clever than.”
+---
+ID 91166 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: This is / the least expensive / of the three available plans / offered by the company.
+  A. This is
+  B. the least expensive
+  C. of the three available plans
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: “Least expensive” correctly expresses the lowest cost among three alternatives.
+---
+ID 91167 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: No other metal / is as useful than / iron / in many industrial applications.
+  A. No other metal
+  B. is as useful than
+  C. iron
+  D. in many industrial applications
+STORED ANSWER: is as useful than
+EXPLANATION: The positive-degree structure requires “as…as.” Correct: “is as useful as iron.”
+---
+ID 91168 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The more he earns, / the more he spends, / and the less / he saves.
+  A. The more he earns
+  B. the more he spends
+  C. and the less
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: All three clauses use the correct comparative pattern, expressing linked changes in earnings, spending, and savings.
+---
+ID 91169 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: My younger sister / is taller than / I / by a few centimetres.
+  A. My younger sister
+  B. is taller than
+  C. I
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: “Than I” is grammatically correct because “I” represents the understood subject of “am.” “Than me” is also widely accepted in everyday English.
+---
+ID 91170 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: He is / the more talented / of all the musicians / who performed tonight.
+  A. He is
+  B. the more talented
+  C. of all the musicians
+  D. who performed tonight
+STORED ANSWER: the more talented
+EXPLANATION: For a group of more than two, use the superlative “the most talented.”
+---
+ID 91171 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: Of the two sisters, / Nabila is / the younger / and more energetic.
+  A. Of the two sisters
+  B. Nabila is
+  C. the younger
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: “The younger” is appropriate for two people. The coordinated phrase “younger and more energetic” is grammatically sound.
+---
+ID 91172 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The quality of this fabric / is superior to / that of the cheaper material / sold elsewhere.
+  A. The quality of this fabric
+  B. is superior to
+  C. that of the cheaper material
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: “Superior to” is the correct construction, and “that” avoids comparing a fabric's quality with the material itself.
+---
+ID 91173 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The service at this branch / is more better / than at the branch / near my home.
+  A. The service at this branch
+  B. is more better
+  C. than at the branch
+  D. near my home
+STORED ANSWER: is more better
+EXPLANATION: “Better” is the comparative form of “good.” Use “is better.”
+---
+ID 91174 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: He is / the oldest of / the two employees / in the department.
+  A. He is
+  B. the oldest of
+  C. the two employees
+  D. in the department
+STORED ANSWER: the oldest of
+EXPLANATION: Traditional exam grammar prefers “the older of the two employees.” “Oldest” is the superlative form.
+---
+ID 91175 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The more experienced / the officer is, / the more wisely / he makes decisions.
+  A. The more experienced
+  B. the officer is
+  C. the more wisely
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: The paired comparative structure is correct. “More experienced” compares degree, while “more wisely” modifies the verb “makes.”
+---
+ID 91176 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: This year's sales figures / are higher than / last year's / by a considerable margin.
+  A. This year's sales figures
+  B. are higher than
+  C. last year's
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: “Last year's” is a possessive elliptical expression meaning “last year's sales figures.” The comparison is logical.
+---
+ID 91177 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The price of rice / is more expensive than / the price of wheat / in this market.
+  A. The price of rice
+  B. is more expensive than
+  C. the price of wheat
+  D. in this market
+STORED ANSWER: is more expensive than
+EXPLANATION: Strictly, a price is high or low, whereas a product is expensive or inexpensive. Correct: “The price of rice is higher than the price of wheat.”
+---
+ID 91178 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The examination was / not as difficult / as I had expected / it to be.
+  A. The examination was
+  B. not as difficult
+  C. as I had expected
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: “Not as…as” is a correct structure for expressing a lower degree than expected.
+---
+ID 91179 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The higher the demand, / the highest / the price tends to be / under normal market conditions.
+  A. The higher the demand
+  B. the highest
+  C. the price tends to be
+  D. under normal market conditions
+STORED ANSWER: the highest
+EXPLANATION: Both clauses require comparatives in this pattern. Correct: “the higher the price tends to be.”
+---
+ID 91180 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: He is / as capable as, / if not more capable than, / his predecessor.
+  A. He is
+  B. as capable as,
+  C. if not more capable than,
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: “As capable as, if not more capable than” is a correct comparative construction indicating equality or possible superiority.
+---
+ID 91181 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The river is / deeper in the middle / than near / its banks.
+  A. The river is
+  B. deeper in the middle
+  C. than near
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: The sentence compares the depth of the same river at two locations. The construction is grammatically acceptable.
+---
+ID 91182 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: She has / the least mistakes / among all the candidates / in the final test.
+  A. She has
+  B. the least mistakes
+  C. among all the candidates
+  D. in the final test
+STORED ANSWER: the least mistakes
+EXPLANATION: “Mistakes” is countable, so use “fewest,” not “least.” Correct: “the fewest mistakes.”
+---
+ID 91183 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The fewer resources / we waste, / the more efficiently / we can operate.
+  A. The fewer resources
+  B. we waste
+  C. the more efficiently
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: “Fewer” correctly modifies the countable noun “resources,” and “more efficiently” correctly modifies “operate.”
+---
+ID 91184 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: His latest proposal / is not nearly as practical / than the previous one / for small businesses.
+  A. His latest proposal
+  B. is not nearly as practical
+  C. than the previous one
+  D. for small businesses
+STORED ANSWER: than the previous one
+EXPLANATION: The “as…as” comparison requires “as,” not “than.” Correct: “not nearly as practical as the previous one.”
+---
+ID 91185 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The more you practise / your English, / the better / you become at using it.
+  A. The more you practise
+  B. your English
+  C. the better
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: The comparative correlation is correct and expresses improvement through practice.
+---
+ID 91186 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: This machine operates / more efficiently than / any other machine / in the factory.
+  A. This machine operates
+  B. more efficiently than
+  C. any other machine
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: The adverb “efficiently” correctly takes “more” to form its comparative. “Any other machine” makes the comparison logical.
+---
+ID 91187 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: Of the two explanations, / the latter is / the most convincing / to the examiner.
+  A. Of the two explanations
+  B. the latter is
+  C. the most convincing
+  D. to the examiner
+STORED ANSWER: the most convincing
+EXPLANATION: The sentence compares two explanations, so the traditional exam form is “the more convincing.”
+---
+ID 91188 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The results of the second trial / were slightly better / than those / of the first trial.
+  A. The results of the second trial
+  B. were slightly better
+  C. than those
+  D. No error
+STORED ANSWER: No error
+EXPLANATION: “Those” correctly replaces the plural noun “results.” “Slightly better than” is a valid comparative expression.
+---
+ID 91189 | subject 4959 | topic Tense_and_Structure_Errors | source English Grammar · error detection
+Q: The more carefully the data are examined, / the fewer likely / we are to overlook / important patterns.
+  A. The more carefully the data are examined
+  B. the fewer likely
+  C. we are to overlook
+  D. important patterns
+STORED ANSWER: the fewer likely
+EXPLANATION: “Fewer” modifies countable nouns, not adjectives. Correct: “the less likely we are to overlook important patterns.”
+---
+ID 92911 | subject 4959 | topic English | source Officer (General) 2022
+Q: The analogy of FOOD: GOURMET is -
+  A. Craft: Skill
+  B. Art: Connoisseur
+  C. Book: Critic
+  D. Sports: Fan
+STORED ANSWER: Art: Connoisseur
+EXPLANATION: Food ও gourmet (খাদ্য বা পানীয় সম্পর্কে জানেন যিনি) এবং art ও connoisseur (শিল্পের সৌন্দর্য যাচাইয়ে দক্ষ যিনি) শব্দদ্বয়ের মধ্যে সদৃশ সম্পর্ক বিদ্যমান।
+---
+ID 92912 | subject 4959 | topic English | source Officer (General) 2022
+Q: The analogy of CONFIDENT: HAUGHTY is -
+  A. Liberal: Brusque
+  B. Diminished: Forsaken
+  C. Provident: Penurious
+  D. Autonomous: Subordinate
+STORED ANSWER: Provident: Penurious
+EXPLANATION: Confident ও haughty শব্দের সম্পর্কের সাথে provident (মিতব্যয়ী/দূরদর্শী) ও penurious (অভাবগ্রস্ত) শব্দযুগলের মিল রয়েছে।
+---
+ID 92913 | subject 4959 | topic English | source Officer (General) 2022
+Q: Mercenary: Money ::
+  A. Vindictive: Revenge
+  B. Scholarly: Library
+  C. Thirsty: Water
+  D. Immaculate: Cleanliness
+STORED ANSWER: Vindictive: Revenge
+EXPLANATION: একজন mercenary (অর্থলোভী) যেমন money (টাকা) খোঁজে, একজন vindictive (প্রতিহিংসাপরায়ণ) লোক revenge (প্রতিশোধ) খোঁজে।
+---
+ID 92914 | subject 4959 | topic English | source Officer (General) 2022
+Q: Lullaby: Song ::
+  A. Narrative: Volume
+  B. Diatribe: Discourse
+  C. Lecture: Tutor
+  D. Invective: Complement
+STORED ANSWER: Diatribe: Discourse
+EXPLANATION: Lullaby (ঘুমপাড়ানি মৃদু সংগীত) যেমন এক ধরনের song (গান), তেমনি diatribe (দীর্ঘ বিতর্ক বা আলোচনা) এক ধরনের discourse (বক্তৃতা)।
+---
+ID 92915 | subject 4959 | topic English | source Officer (General) 2022
+Q: REPTILE is to LIZARD as FLOWER is to -
+  A. Petal
+  B. Alligator
+  C. Stem
+  D. Daisy
+STORED ANSWER: Daisy
+EXPLANATION: Lizard (টিকটিকি) যেমন এক ধরনের reptile (সরীসৃপ), তেমনি daisy হচ্ছে এক ধরনের flower (ফুল)।
+---
+ID 92916 | subject 4959 | topic English | source Officer (General) 2022
+Q: ..... is characteristic of .....
+  A. Courage, Hero
+  B. Flaw, Perfection
+  C. Chapter, Novel
+  D. Classroom, Teacher
+STORED ANSWER: Courage, Hero
+EXPLANATION: Courage is a characteristic of a hero (সাহসিকতা হচ্ছে একজন নায়কের বৈশিষ্ট্য)।
+---
+ID 92917 | subject 4959 | topic English | source Officer (General) 2022
+Q: ..... creates .....
+  A. Mechanic, Wrench
+  B. Moan, Pain
+  C. Poet, Sonnet
+  D. Virus, Illness
+STORED ANSWER: Poet, Sonnet
+EXPLANATION: Poet creates sonnet (কবি সনেট তৈরি করেন)।
+---
+ID 92918 | subject 4959 | topic English | source Officer (General) 2022
+Q: Antonym of the Word EXTEMPORE is -
+  A. Unplanned
+  B. Spontaneous
+  C. Unrehearsed
+  D. Rehearsed
+STORED ANSWER: Rehearsed
+EXPLANATION: Extempore (পূর্বপ্রস্তুতিহীন)-এর antonym হচ্ছে rehearsed (পূর্ব অনুশীলনকৃত)।
+---
+ID 92919 | subject 4959 | topic English | source Officer (General) 2022
+Q: Antonym of the word JOCOSE is -
+  A. Playful
+  B. Diseased
+  C. Dull
+  D. Humorous
+STORED ANSWER: Dull
+EXPLANATION: Jocose (উৎফুল্ল/প্রাণবন্ত)-এর antonym হচ্ছে dull (নিরানন্দ/নিষ্প্রভ)।
+---
+ID 92920 | subject 4959 | topic English | source Officer (General) 2022
+Q: The antonym of the underlined word in the sentence "The place was indeed grotesque" is -
+  A. Good
+  B. Decent
+  C. Filthy
+  D. Congruous
+STORED ANSWER: Congruous
+EXPLANATION: Grotesque (সামঞ্জস্যহীন/অদ্ভুত)-এর antonym হচ্ছে congruous (উপযুক্ত/মানানসই)।
+---
+ID 92921 | subject 4959 | topic English | source Officer (General) 2022
+Q: The antonym of the underlined word in the sentence "All his neighbor is aware of his acrimonious nature" is -
+  A. Informal
+  B. Sympathetic
+  C. Cooperative
+  D. Charitable
+STORED ANSWER: Sympathetic
+EXPLANATION: Acrimonious (বদমেজাজি/কটু)-এর antonym হচ্ছে sympathetic (সহানুভূতিশীল)।
+---
+ID 92922 | subject 4959 | topic English | source Officer (General) 2022
+Q: Synonym of the word 'SPURIOUS' is -
+  A. Cursory
+  B. Sham
+  C. Disparate
+  D. Passing
+STORED ANSWER: Sham
+EXPLANATION: Spurious (মিথ্যা/জাল)-এর synonym হচ্ছে sham (ভান/ছল)।
+---
+ID 92923 | subject 4959 | topic English | source Officer (General) 2022
+Q: Synonym of the word MOOT is -
+  A. Controversial
+  B. Invisible
+  C. Obsequious
+  D. Unexpected
+STORED ANSWER: Controversial
+EXPLANATION: Moot (বিতর্কিত প্রসঙ্গ)-এর synonym হচ্ছে controversial (বিতর্কিত)।
+---
+ID 92924 | subject 4959 | topic English | source Officer (General) 2022
+Q: Her ..... should not be confused with miserliness, as long as I have known her, she has always been willing to assist those who are in need.
+  A. intemperance
+  B. intolerance
+  C. frugality
+  D. diffidence
+STORED ANSWER: frugality
+EXPLANATION: বাক্যের শূন্যস্থানে frugality (মিতব্যয়িতা) বসালে বাক্যটির অর্থ যথার্থ হয়।
+---
+ID 92925 | subject 4959 | topic English | source Officer (General) 2022
+Q: In his short story, the author depicts the complexity of modern life and the ..... modern man.
+  A. picture
+  B. predicament
+  C. inclinations
+  D. life
+STORED ANSWER: predicament
+EXPLANATION: শূন্যস্থানে predicament (দুঃখদুর্দশা) বসালে বাক্যটির অর্থ যথার্থ হয়।
+---
+ID 92926 | subject 4959 | topic English | source Officer (General) 2022
+Q: He has been very indulgent ..... his children.
+  A. to
+  B. by
+  C. of
+  D. in
+STORED ANSWER: to
+EXPLANATION: 'কারও প্রতি প্রশ্রয়শীল হওয়া' অর্থে indulgent-এর পরে preposition হিসেবে to বসে।
+---
+ID 92927 | subject 4959 | topic English | source Officer (General) 2022
+Q: Passengers are not allowed to use cell phones ..... airplanes.
+  A. with
+  B. on
+  C. of
+  D. at
+STORED ANSWER: on
+EXPLANATION: উড়োজাহাজে চড়াকালীন বোঝাতে preposition হিসেবে on ব্যবহৃত হয়।
+---
+ID 92928 | subject 4959 | topic English | source Officer (General) 2022
+Q: Which one of the following sentences is correct?
+  A. I don't like discussing politics
+  B. I don't like to discuss about politics
+  C. I don't like to discuss politics
+  D. I don't like discussing in politics
+STORED ANSWER: I don't like discussing politics
+EXPLANATION: 'Like' verb-এর পরে gerund বসে এবং discuss-এর পরে সাধারণত কোনো preposition বসে না।
+---
+ID 92929 | subject 4959 | topic English | source Officer (General) 2022
+Q: Which underlined part of the following sentence has an error? "He gave me a ticket so that I may visit the book fair."
+  A. He gave me
+  B. a ticket
+  C. so that I may visit
+  D. the book fair
+STORED ANSWER: so that I may visit
+EXPLANATION: may visit-এর পরিবর্তে might visit বসবে, কারণ so that-যুক্ত বাক্যের উভয় অংশেই একই tense বসে।
+---
+ID 92930 | subject 4959 | topic English | source Officer (General) 2022
+Q: Select substitute word for the sentence "Persistent high inflation combine with high unemployment and saturated demand in an economy"
+  A. Stagnation
+  B. Stagflation
+  C. Depression
+  D. Recession
+STORED ANSWER: Stagflation
+EXPLANATION: অর্থনীতিতে উচ্চ বেকারত্ব এবং সম্পৃক্ত চাহিদার সাথে সাথে উচ্চ মূল্যস্ফীতিকে stagflation (মুদ্রাস্ফীতি) বলে।
+---
+ID 92931 | subject 4959 | topic English | source Officer (General) 2022
+Q: Select substitute word for the sentence 'Of the relationship between a trustee and his principal'
+  A. Fiduciary
+  B. Agent
+  C. Trust
+  D. Feudal
+STORED ANSWER: Fiduciary
+EXPLANATION: মূলধন এবং মূলধনের তত্ত্বাবধায়কের মধ্যে সম্পর্ককে Fiduciary (আস্থাভাজন) বলে।
+---
+ID 92932 | subject 4959 | topic English | source Officer (General) 2022
+Q: Find the odd word from the given options.
+  A. Crystalline
+  B. Diaphanous
+  C. Limpid
+  D. Obscure
+STORED ANSWER: Obscure
+EXPLANATION: Obscure (অস্পষ্ট/অস্বচ্ছ) শব্দটি অন্যদের থেকে আলাদা। বাকিগুলো স্বচ্ছ বোঝায়।
+---
+ID 92933 | subject 4959 | topic English | source Officer (General) 2022
+Q: Find the odd word from the given options.
+  A. Guttural
+  B. Dulcet
+  C. Discordant
+  D. Strident
+STORED ANSWER: Dulcet
+EXPLANATION: Dulcet (সুমিষ্ট/সুমধুর) শব্দটি অন্যান্যদের থেকে আলাদা। বাকিগুলো বেসুরো/কর্কশ বোঝায়।
+---
+ID 92934 | subject 4959 | topic English | source Officer (General) 2022
+Q: The passive form of the sentence 'He won't give you any chance' is -
+  A. You won't be given any chance by him
+  B. You won't be giving any chance
+  C. No chance won't have given him by you
+  D. Any chance won't have given him by you
+STORED ANSWER: You won't be given any chance by him
+EXPLANATION: Modal Auxiliary-যুক্ত active voice-কে passive করার নিয়ম অনুযায়ী সঠিক রূপ: You won't be given any chance by him।
+---
+ID 92935 | subject 4959 | topic English | source Officer (General) 2022
+Q: The passive form of the sentence 'Did the boy catch a bird?' is -
+  A. Was the boy caught by a bird?
+  B. Was a bird catching by the boy?
+  C. Was a bird caught by the boy?
+  D. Did the bird was caught by the boy?
+STORED ANSWER: Was a bird caught by the boy?
+EXPLANATION: Past indefinite tense-এর interrogative sentence-কে passive করার নিয়ম: Was/were + obj-এর sub +  + by + sub-এর obj।
+---
+ID 95697 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: Children must be ______ with love and care.
+  A. brought up
+  B. brought about
+  C. brought for
+  D. brought as
+STORED ANSWER: brought up
+EXPLANATION: Bring up with something অর্থ কোনো কিছু দিয়ে লালন পালন করা। Up যোগে বাক্যটির বাংলা : ছেলেমেয়েরা অবশ্যই ভালোবাসা এবং আদর দিয়ে লালিত-পালিত হওয়া উচিত।
+---
+ID 95698 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: The family looked for a double bedroom- for three days.
+  A. soot
+  B. suit
+  C. suite
+  D. sweet
+STORED ANSWER: suite
+EXPLANATION: Double bedroom suite অর্থ দ্বিশয়নকক্ষ বিশিষ্ট কক্ষসমষ্টি। সুতরাং শূন্যস্থানে suite বসবে।
+---
+ID 95699 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: It is natural in every man to wish-distinction.
+  A. on
+  B. for
+  C. of
+  D. to
+STORED ANSWER: for
+EXPLANATION: Wish for something অর্থ বিশেষত পাওয়া সম্ভব নয় বলে মনে হয় এবং কিংবা নিতান্তই ভাগ্যগুণে পাওয়া যেতে পারে এমন কিছুর আকাঙ্ক্ষা করা। For যোগে বাক্যটির বাংলা: শ্রেষ্ঠত্বের আকাঙ্ক্ষা করা প্রতিটি মানুষের ক্ষেত্রে স্বাভাবিক বিষয়।
+---
+ID 95700 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: I am exactly like my mother. I think I have-her.
+  A. taken to
+  B. taken off
+  C. taken over
+  D. taken after
+STORED ANSWER: taken after
+EXPLANATION: Take after somebody অর্থ কারো অনুরূপ হওয়া। Take after যোগে বাক্যটির বাংলা : আমি ঠিক আমার মায়ের মতো। আমি মনে করি আমি তার অনুরূপ হয়েছি।
+---
+ID 95701 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: Select the word or phrase that is most closely opposite in meaning to the original word. ACUTE
+  A. Sharp
+  B. Critical
+  C. Dull
+  D. Sensitive
+STORED ANSWER: Dull
+EXPLANATION: Acute (তীক্ষ্ণ; ক্ষিপ্র; সূক্ষ্ম)-এর বিপরীত dull (স্থূল বুদ্ধি; নির্বোধ)। তাছাড়া sharp অর্থ তীক্ষ্ণ, critical অর্থ জটিল আর sensitive অর্থ সংবেদনশীল; সুবেদী।
+---
+ID 95702 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: ORNERY
+  A. Straight-Forward
+  B. Easy
+  C. Complex
+  D. Plain
+STORED ANSWER: Easy
+EXPLANATION: Ornery অর্থ বশে আনা কঠিন এমন বা রগচটা আর easy অর্থ যন্ত্রণা, ঝঞ্ঝাট বা উদ্বেগ থেকে মুক্ত; শান্তিপূর্ণ। সুতরাং, শব্দ দুটি বিপরীত অর্থবোধক।
+---
+ID 95703 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: VOLUNTARY
+  A. Ordered
+  B. Alternative
+  C. Essential
+  D. Compulsory
+STORED ANSWER: Compulsory
+EXPLANATION: Voluntary (স্বেচ্ছাপ্রণোদিত; স্বেচ্ছাপ্রবৃত্ত)-এর বিপরীত শব্দ compulsory (বাধ্যতামূলক)।
+---
+ID 95705 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: Find the correctly spelt word
+  A. Efflorascence
+  B. Efllorescence
+  C. Efflorescence
+  D. Eflorescence
+STORED ANSWER: Efflorescence
+EXPLANATION: সঠিক বানানযুক্ত wordটি হলো efflorescence (এফলারেসনস্) যার অর্থ কুসুমের কাল; পুষ্পবিকাশ।
+---
+ID 95706 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: Find the correctly spelt word
+  A. Adventitious
+  B. Adventitus
+  C. Adventituous
+  D. Adventitous
+STORED ANSWER: Adventitious
+EXPLANATION: Optionগুলোর মধ্যে সঠিক বানানযুক্ত word হলো adventitious (অ্যাডভেনটিশাস) যার অর্থ দৈবাগত; দৈবিক।
+---
+ID 95707 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: Find the correctly spelt word
+  A. Aberrant
+  B. Abberant
+  C. Aberant
+  D. Abbarant
+STORED ANSWER: Aberrant
+EXPLANATION: Aberrant (বিপথগমন; বিপথগামিতা) হলো একমাত্র সঠিক বানানযুক্ত word।
+---
+ID 95708 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: Find the correctly spelt word
+  A. Capricious
+  B. Carisuous
+  C. Caprisious
+  D. Cappricious
+STORED ANSWER: Capricious
+EXPLANATION: Capricious (খেয়ালি; চপল; অস্থিরমতি) হলো সঠিক বানানযুক্ত word।
+---
+ID 95726 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: Find the least number of five digits which when divided by 40, 60 and 75, leave remainders 31, 51 and 66 respectively.
+  A. 10196
+  B. 10199
+  C. 10197
+  D. 10191
+STORED ANSWER: 10191
+EXPLANATION: এখানে, $40 - 31 = 9, 60 - 51 = 9, 75 - 66 = 9$। সুতরাং, নির্ণেয় সংখ্যাটি হবে 40, 60 এবং 75 এর ল.সা.গু. এর গুণিতক অপেক্ষা 9 কম। এখন 40, 60 এবং 75 এর ল.সা.গু$. = 600$। ৫ অঙ্কের ক্ষুদ্রতম সংখ্যা = 10000। 10000 কে 600 দ্বারা ভাগ করলে ভাগশেষ থাকে 400। ∴ 600 এর পরবর্তী গুণিতক = $10000 + (600 - 400) = 10200$। ∴ নির্ণেয় সংখ্যাটি = $10200 - 9 = 10191$।
+---
+ID 95729 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: While working 7 hour a day, A alone can complete a piece of work in 6 days and B alone in 8 days. In what time would they complete it together, 8 hour a day?
+  A. 3.6 days
+  B. 3 days
+  C. 4 days
+  D. 5 days
+STORED ANSWER: 3 days
+EXPLANATION: A 7 ঘণ্টায় 1 দিনে করে = $\frac{1}{6}$ অংশ। A 1 ঘণ্টায় 1 দিনে করে = $\frac{1}{42}$ অংশ। A 8 ঘণ্টায় 1 দিনে করে = $\frac{8}{42}$ = $\frac{4}{21}$ অংশ। একইভাবে, B 8 ঘণ্টায় 1 দিনে করে = $\frac{8 × 1}{7 × 8}$ = $\frac{1}{7}$ অংশ। ∴ A ও B একত্রে 8 ঘণ্টায় 1 দিনে করে = $\frac{4}{21}$ + $\frac{1}{7}$ = $\frac{7}{21}$ = $\frac{1}{3}$ অংশ। ∴ তারা একত্রে সম্পূর্ণ কাজ করে = 3 দিনে।
+---
+ID 95730 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: There is provision of food in fort for 1200 soldiers for 60 days. After 15 days, 200 soldiers leave the fort. Remaining food will last for how many days?
+  A. 56 days
+  B. 50 days
+  C. 48 days
+  D. 54 days
+STORED ANSWER: 54 days
+EXPLANATION: অবশিষ্ট দিন = $(60 - 15) = 45$ দিন এবং লোক = $(1200 - 200) = 1000$ জন। ∴ 1200 জনের খাবার আছে 45 দিনের। 1 জনের খাবার আছে (45 × 1200) দিনের। ∴ 1000 জনের খাবার আছে $\frac{45 × 1200}{1000}$ = 54 দিনের।
+---
+ID 95731 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: If 2 men or 3 women or 4 boys can do a piece of work in 52 days, then the same piece of work will be done by 1 man, 1 woman and 1 boy in-
+  A. 48 days
+  B. 36 days
+  C. 45 days
+  D. 50 days
+STORED ANSWER: 48 days
+EXPLANATION: 2 জন লোকের কাজ = 4 জন বালকের কাজ। ∴ 1 জন লোকের কাজ = 2 জন বালকের কাজ। আবার, 3 জন মহিলার কাজ = 4 জন বালকের কাজ। ∴ 1 জন মহিলার কাজ = $\frac{4}{3}$ জন বালকের কাজ। ∴ 1 জন লোক + 1 জন মহিলা + 1 জন বালকের কাজ = (2 + $\frac{4}{3}$ + 1) জন বালকের কাজ = $\frac{13}{3}$ জন বালকের কাজ। 4 জন বালক 1 অংশ করে 52 দিনে। ∴ $\frac{13}{3}$ জন বালক কাজ করে = $\frac{52 × 4}{13/3}$ = 48 দিনে।
+---
+ID 95732 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: In a zoo, there are Rabbits and Pigeons. If heads are counted, there are 200 and if legs are counted, there are 580. How many pigeons are there?
+  A. 100
+  B. 90
+  C. 110
+  D. 120
+STORED ANSWER: 110
+EXPLANATION: ধরি, কবুতরের সংখ্যা = x টি। ∴ খরগোশের সংখ্যা = (200 - x) টি। প্রশ্নমতে, $2x + 4(200 - x) = 580 \Rightarrow  2x + 800 - 4x = 580 \Rightarrow  2x = 220 \Rightarrow  x = 110$।
+---
+ID 95735 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: The angle of elevation of a ladder leaning against a wall is 60° and the foot of the ladder is 4.6 m away from the wall. The length of the ladder is-
+  A. 2.3 m
+  B. 9.2 m
+  C. 4.6 m
+  D. 7.8 m
+STORED ANSWER: 9.2 m
+EXPLANATION: আমরা জানি, cos 60° = ভূমির দৈর্ঘ্য / মইয়ের দৈর্ঘ্য ⇒ cos 60° = 4.6 / AB ⇒ $\frac{1}{2}$ = $4.6 / AB \	herefore  AB = 9.2$ মিটার।
+---
+ID 95738 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: A tank is filled in 5 hours by three pipes A, B and C. The pipe C is twice as fast as B and B is twice as fast as A. How much time will pipe A alone take to fill the tank?
+  A. 20 hours
+  B. 25 hours
+  C. 35 hours
+  D. None of these
+STORED ANSWER: 35 hours
+EXPLANATION: ধরি, পাইপ A এর সময় লাগে 4x ঘণ্টা। B এর সময় লাগে 2x ঘণ্টা এবং C এর সময় লাগে x ঘণ্টা। ∴ তারা একত্রে 1 ঘণ্টায় পূর্ণ করে = ($\frac{1}{4x}$ + $\frac{1}{2x}$ + $\frac{1}{x}$) অংশ = $\frac{7}{4x}$ অংশ। প্রশ্নমতে, $\frac{7}{4x}$ = $\frac{1}{5}$ $\Rightarrow  4x = 35 \	herefore $ পাইপ A এর সময় লাগে 4x ঘণ্টা = 35 ঘণ্টা।
+---
+ID 95742 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: If x : y = 5 : 2, then (8x + 9y) : (8x + 2y) is
+  A. 29:22
+  B. 22:29
+  C. 26:61
+  D. 61:26
+STORED ANSWER: 29:22
+EXPLANATION: $\frac{8x + 9y}{8x + 2y}$ = [8($\frac{x}{y}$) + 9] / [8($\frac{x}{y}$) + 2] = [8($\frac{5}{2}$) + 9] / [8($\frac{5}{2}$) + 2] = $\frac{20 + 9}{20 + 2}$ = $\frac{29}{22}$ = 29 : 22।
+---
+ID 95744 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: A monkey climbs a 60 m high pole. In first minute he climbs 6 m and slips down 3 m in the next minute. How much time is required by it to reach the top?
+  A. 35 minutes
+  B. 33 minutes
+  C. 37 minutes
+  D. 40 minutes
+STORED ANSWER: 37 minutes
+EXPLANATION: প্রতি 2 মিনিটে উঠে = (6 - 3) বা 3 মিটার। 3 মিটার উঠে 2 মিনিটে। 54 মিটার উঠে $\frac{2 × 54}{3}$ = 36 মিনিটে। ∴ সম্পূর্ণ অংশ (60 মিটার) উঠে = (36 + 1) বা 37 মিনিটে (শেষ মিনিটে 6 মিটার উঠে চূড়ায় পৌঁছে যায়)।
+---
+ID 95748 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: The rocket launched from French carried how many satellites-
+  A. 4
+  B. 5
+  C. 6
+  D. 7
+STORED ANSWER: 4
+EXPLANATION: বাণিজ্যিক রকেট লঞ্চিং কোম্পানি অ্যারিয়ানস্পেস ৪ এপ্রিল ২০১৯ সযুজ (Soyuz) রকেটের মাধ্যমে ফ্রেঞ্চ গায়ানা হতে ৪টি টেলিকমিউনিকেশন স্যাটেলাইট পাঠায়।
+---
+ID 95750 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: Each year World Red Cross and Red Crescent Day is celebrated on-
+  A. June 8
+  B. June 18
+  C. May 18
+  D. May 8
+STORED ANSWER: May 8
+EXPLANATION: রেডক্রস প্রতিষ্ঠিত হয় ১৮৬৩ সালে। রেডক্রসের প্রতিষ্ঠাতা হেনরি ডুনান্টের জন্মদিনকে (৮ মে) আন্তর্জাতিক রেডক্রস ও রেড ক্রিসেন্ট দিবস হিসেবে পালন করা হয় ১৯৪৮ সাল হতে। মুসলিম বিশ্বে রেডক্রসের নাম রেড ক্রিসেন্ট।
+---
+ID 95751 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: For seeing objects at the surface of water from a submarine under water, the instrument used is -
+  A. periscope
+  B. telescope
+  C. kaleidoscope
+  D. spectroscope
+STORED ANSWER: periscope
+EXPLANATION: সাবমেরিন হতে শত্রু জাহাজ পর্যবেক্ষণ, সামরিক বাহিনীর বাঙ্কার হতে শত্রুসেনাদের অবস্থান পর্যবেক্ষণ, পাকস্থলীর অঙ্গসমূহের অবস্থান নির্ণয়ে পেরিস্কোপ ব্যবহার করা হয়। অন্যদিকে টেলিস্কোপ, স্পেকটোস্কোপ ও ক্যালিডোস্কোপ যথাক্রমে দূরের বস্তু পর্যবেক্ষণ, আলোক বর্ণালী বিশ্লেষণ ও ফ্যাশন ডিজাইনে ব্যবহৃত হয়।
+---
+ID 95752 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: G-15 is an economic grouping of
+  A. 1st World Nations
+  B. 2nd World Nations
+  C. 3rd World Nations
+  D. 4th World Nations
+STORED ANSWER: 3rd World Nations
+EXPLANATION: বর্তমানে G-15 তৃতীয় বিশ্বের ১৭টি দেশসমূহের একটি অর্থনৈতিক গ্রুপ। ১৯৮৯ সালে প্রতিষ্ঠিত সংগঠনটির সদর দপ্তর জেনেভা, সুইজারল্যান্ড।
+---
+ID 95753 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: For galvanizing iron which of the following metal is used?
+  A. Zinc
+  B. Aluminium
+  C. Lead
+  D. Copper
+STORED ANSWER: Zinc
+EXPLANATION: লোহাকে মরিচা থেকে রক্ষা করতে তড়িৎ বিশ্লেষণ প্রক্রিয়ার মাধ্যমে জিংক (Zn) ধাতুর প্রলেপ দেওয়া হয়। এ প্রলেপ দেওয়ার প্রক্রিয়াকে গ্যালভানাইজিং বলে।
+---
+ID 95754 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: Study of life in outer space is known as-
+  A. neobiology
+  B. enterbiology
+  C. endbiology
+  D. exobiology
+STORED ANSWER: exobiology
+EXPLANATION: Exobiology (জ্যোতির্জীব বিজ্ঞান) বিজ্ঞানের এমন একটি ক্ষেত্র যেখানে সৌরজগৎ বা এর বাইরে জীবের উৎপত্তি, বিবর্তন ও ভবিষ্যৎ নিয়ে আলোচনা করা হয়।
+---
+ID 95755 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: The first man-made satellite, Sputnik I was launched by the former USSR in -
+  A. 1957
+  B. 1955
+  C. 1970
+  D. 1967
+STORED ANSWER: 1957
+EXPLANATION: পৃথিবীর প্রথম কৃত্রিম উপগ্রহ স্পুটনিক-১। ৪ অক্টোবর ১৯৫৭ সাবেক সোভিয়েত ইউনিয়ন সর্বপ্রথম এটি উৎক্ষেপণ করে।
+---
+ID 95758 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: The instrument used to measure electric current is -
+  A. electrometer
+  B. galvanometer
+  C. spectrometer
+  D. ammeter
+STORED ANSWER: ammeter
+EXPLANATION: বিদ্যুৎ প্রবাহ পরিমাপের যন্ত্র অ্যামিটার। গ্যালভানোমিটার ক্ষুদ্রমাপের বিদ্যুৎ প্রবাহ নির্ণায়ক যন্ত্র। স্পেকট্রোমিটার আলোক বর্ণালী বিশ্লেষণ যন্ত্রের নাম।
+---
+ID 95759 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: Brent index is associated with-
+  A. crude oil prices
+  B. gold future prices
+  C. shipping rate index
+  D. All of these
+STORED ANSWER: crude oil prices
+EXPLANATION: Brent index অপরিশোধিত তেলের মূল্যের সাথে সম্পর্কিত। এর অন্য নাম Brent Blend, London Brent এবং Brent Petroleum।
+---
+ID 95760 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: Graphical pictures that represent an object like file, folders etc. are:
+  A. Task bar
+  B. Icons
+  C. Windows
+  D. Desktop
+STORED ANSWER: Icons
+EXPLANATION: File, Folder ইত্যাদির Graphical Picture হচ্ছে Icon। Task bar গ্রাফিক্যাল ইউজার ইন্টারফেসের একটি উপাদান। কোন Program চলছে তা Task bar এর মাধ্যমে দেখা যায়। Windows হলো একটি Operating system।
+---
+ID 95764 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: Which components appear in the initial windows start up display?
+  A. Dialog box
+  B. Task bar
+  C. Start menu
+  D. All of these
+STORED ANSWER: Task bar
+EXPLANATION: Task bar গ্রাফিক্যাল ইউজার ইন্টারফেসের একটি উপাদান যার দ্বারা কোন প্রোগ্রাম চলছে তা দেখা যায়।
+---
+ID 95766 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: How can you update the values of formula cells if Auto Calculate mode of Excel is disabled?
+  A. F8
+  B. F10
+  C. F9
+  D. F11
+STORED ANSWER: F9
+EXPLANATION: Excel-এ Auto calculate mode disable হলে F9-এর মাধ্যমে Formula cells value update করা যায়।
+---
+ID 95767 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: Which enables us to send the same letter to different persons?
+  A. mail merge
+  B. macros
+  C. template
+  D. None of these
+STORED ANSWER: mail merge
+EXPLANATION: একই তথ্য সম্বলিত কোনো ডকুমেন্ট বা চিঠি একাধিক ঠিকানায় পাঠাতে হলে ঠিকানাগুলি একসাথে লিখে mail merge ব্যবহার করা হয়।
+---
+ID 95768 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: Which of the following is not the Section Break Option?
+  A. Odd Page
+  B. Next Page
+  C. Previous Page
+  D. Even Page
+STORED ANSWER: Previous Page
+EXPLANATION: 'Previous Page' section break option নয়।
+---
+ID 95769 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: What feature will you use to apply motion effects in between a slide exits and another enters?
+  A. Animation Objects
+  B. Animation Sccheme
+  C. Slide Design
+  D. Slide Transition
+STORED ANSWER: Slide Transition
+EXPLANATION: Slide transition ব্যবহার করা হয় একটি Slide-এ প্রবেশ এবং আরেকটি slide হতে বের করার সময় motion effect প্রয়োগ করতে।
+---
+ID 95770 | subject 4959 | topic (missing) | source Senior Officer (General) 2019
+Q: Which of the following font effect is not available in PowerPoint Font dialog box?
+  A. Strikethrough
+  B. Underline
+  C. Shadow
+  D. Emboss
+STORED ANSWER: Strikethrough
+EXPLANATION: Power Point Font dialog box-এ strike through Font effect টি নেই।
+---
+ID 95785 | subject 4959 | topic (missing) | source Senior Officer (General) 2021
+Q: Weather report: 'It's seven o'clock in Dhaka and ________.'
+  A. it rains.
+  B. It's raining.
+  C. there is rains.
+  D. it rained.
+STORED ANSWER: It's raining.
+EXPLANATION: সময়ের উল্লেখ ও ঐ সময়ে কোনোকিছু ঘটতে থাকলে continuous tense হয়। 'And'-এর পূর্বের অংশ present indefinite tense-এ থাকায় 'and'-এর পরের অংশে present continuous tense হবে।
+---
+ID 95787 | subject 4959 | topic (missing) | source Senior Officer (General) 2021
+Q: Shubho ________ a fortune when his great uncle passed on.
+  A. came through
+  B. came into
+  C. came down
+  D. came along
+STORED ANSWER: came into
+EXPLANATION: Come along অর্থ হাজির হওয়া কিংবা উন্নতি করা। Come into অর্থ মৃত্যুর মাধ্যমে অর্থ-সম্পদ ফেলে যাওয়া ও তা অন্য কারো হস্তগত হওয়া। Come through অর্থ ফোন, রেডিও ইত্যাদি মারফত কোনো খবর আসা...
+---
+ID 95788 | subject 4959 | topic (missing) | source Senior Officer (General) 2021
+Q: Find out the rightly spelled word.
+  A. Embarrassment
+  B. Embarassment
+  C. Embarrasment
+  D. Embrassment
+STORED ANSWER: Embarrassment
+EXPLANATION: অপশন (ক)-তেই সঠিক spelling রয়েছে। Embarrassment অর্থ বিব্রতকর পরিস্থিতি বা অবস্থা।
+---
+ID 95789 | subject 4959 | topic (missing) | source Senior Officer (General) 2021
+Q: Which of the following is not a literary device used for aesthetic effect in poetry?
+  A. Assonance
+  B. Onomatopoeia
+  C. Rhyme
+  D. Grammar
+STORED ANSWER: Grammar
+EXPLANATION: Assonance অর্থ স্বরসাদৃশ্য... Onomatopoeia অর্থ ধ্বনির অনুকরণে শব্দ গঠন... Rhyme অর্থ অন্ত্যমিল। আর grammar হলো একটি ভাষায় শব্দের গঠন-পরিবর্তন এবং বাক্যে তাদের ব্যবহার ও প্রয়োগ নিয়ে আলোচনা করে। সুতরাং অপশন (d) grammar হলো সঠিক উত্তর।
+---
+ID 95790 | subject 4959 | topic (missing) | source Senior Officer (General) 2021
+Q: Find the best linking word to join: a. 'You are celebrating the birthday'. b. 'Your friend is dead serious.'
+  A. since
+  B. whereas
+  C. whence
+  D. as
+STORED ANSWER: whereas
+EXPLANATION: দুটো facts-এর compare অথবা contrast করতে whereas ব্যবহৃত হয়। প্রশ্নে উল্লিখিত দুটো facts রয়েছে। যাদেরকে সংযুক্ত করতে whereas ব্যবহার করতে হবে...
+---
+ID 95791 | subject 4959 | topic (missing) | source Senior Officer (General) 2021
+Q: The word related to 'play on words' is-
+  A. pun
+  B. simile
+  C. haiku
+  D. metaphor
+STORED ANSWER: pun
+EXPLANATION: 'Play on words' অর্থ শব্দ বা শব্দগুচ্ছের কৌতুকপূর্ণ বা মজার ব্যবহার এবং একই শব্দের একাধিক ভিন্নার্থে প্রয়োগ। আবার pun শব্দের অর্থও একটি শব্দের বা শব্দগুচ্ছের একাধিক অর্থ থাকা ও তার মজার ও নির্মেদ ব্যবহার...
+---
+ID 95792 | subject 4959 | topic (missing) | source Senior Officer (General) 2021
+Q: 'Free market' is an example of-
+  A. Oxymoron
+  B. Irony
+  C. Synecdoche
+  D. Hyperbole
+STORED ANSWER: Oxymoron
+EXPLANATION: Irony হলো- প্রত্যাশার চেয়ে ভিন্ন পরিস্থিতিতে পড়া... Oxymoron হলো- দুটো words-এর সমন্বয়ে গঠিত phrase, যা একটি word আরেকটির বিপরীতমুখী মনে হয়। 'Free market' phraseটি oxymoron, কারণ 'Free' ও 'market' শব্দদ্বয় দ্বারা কিছুটা পরস্পরবিরোধী ধারণার প্রকাশ পাচ্ছে।
+---
+ID 95793 | subject 4959 | topic (missing) | source Senior Officer (General) 2021
+Q: 'I am one who loved not wisely but too well' is a quotation from?
+  A. Milton
+  B. William Shakespeare
+  C. Ruskin
+  D. T.S. Eliot
+STORED ANSWER: William Shakespeare
+EXPLANATION: 'I am one who loved not wisely but too well' উক্তিটি William Shakespeare রচিত Tragedy 'Othello' থেকে নেওয়া। Othello তার স্ত্রী Desdemona-কে শ্বাসরোধ করে হত্যার পর নিজেকে হত্যার পূর্বে এই উক্তিটি করেছিল।
+---
+ID 95794 | subject 4959 | topic (missing) | source Senior Officer (General) 2021
+Q: Which of the following techniques was NOT used in the Renaissance-art?
+  A. Realism
+  B. Perspective
+  C. Individualism
+  D. Abstraction
+STORED ANSWER: Abstraction
+EXPLANATION: Renaissance-art-এর অবিচ্ছেদ্য অংশ realism, perspective, individualism-সহ secularism, naturalism, humanism etc. অন্যদিকে, art-এ abstraction-এর ব্যবহার শুরু হয় উনিশ শতকের শেষ দিকে ও বিশ শতকের গোড়ার দিকে...
+---
+ID 95795 | subject 4959 | topic (missing) | source Senior Officer (General) 2021
+Q: Which phrase indicates the interior flow of thought employed in high-modern literature?
+  A. Automatic writing
+  B. Free association
+  C. Confused daze
+  D. Stream of consciousness
+STORED ANSWER: Stream of consciousness
+EXPLANATION: Automatic writing হলো... Free association হলো... Stream of consciousness দ্বারা অন্তরের পরিপক্বতা বা অনুভূতির প্রবাহকে বোঝায়। ১৮ শতক থেকে এর সূচনা এবং সমসাময়িককালেও এর ব্যবহার রয়েছে।
+---
+ID 95796 | subject 4959 | topic (missing) | source Senior Officer (General) 2021
+Q: The sentence which is not expressing any passive sense:
+  A. I'll have my hair cut.
+  B. I got fired yesterday.
+  C. They made me do it.
+  D. I'm getting all my floors polished.
+STORED ANSWER: They made me do it.
+EXPLANATION: Make-এর পরে শুধু active voice-এর clause-ই বসতে পারে। যার অর্থ to force। অন্যদিকে, have/get-এর পরে complement (thing) + verb (in past participle) হলে, সেটি হয় passive voice।
+---
+ID 95797 | subject 4959 | topic (missing) | source Senior Officer (General) 2021
+Q: Change into indirect speech: 'I'll have a cup of tea,' my father said, 'because I'm not hungry.'-
+  A. My father said that he will have a cup of tea because he was not hungry.
+  B. My father said that he would have had a cup of tea because he was not hungry.
+  C. My father said that he would have a cup of tea because he was not hungry.
+  D. My father said that he would had a cup of tea because he was not hungry.
+STORED ANSWER: My father said that he would have a cup of tea because he was not hungry.
+EXPLANATION: Reporting verb past tense-এ থাকায় reported speech-এর will-এর পরিবর্তে would হবে এবং because-যুক্ত clause-এর present indefinite tense-এর পরিবর্তে past indefinite tense হবে।
+---
+ID 95798 | subject 4959 | topic (missing) | source Senior Officer (General) 2021
+Q: Select the best sentence with the appropriate use of the idiom: 'Get off the ground'.
+  A. He is a well-known industrialist and has recently got off the ground.
+  B. The aircraft is out of order and it is ready to get off the ground.
+  C. Bangladesh Bank helps the established banks to get off the ground.
+  D. Without financial support, the movie is unlikely to get off the ground.
+STORED ANSWER: Without financial support, the movie is unlikely to get off the ground.
+EXPLANATION: 'Get off the ground' idiomটির অর্থ কোনো কিছু (বিশেষত নতুন পরিকল্পনা, ব্যবসা, বা কোনো সংগঠন) সফলতার সাথে চলতে থাকা। সুতরাং অপশন (ঘ) সঠিক উত্তর।
+---
+ID 95799 | subject 4959 | topic (missing) | source Senior Officer (General) 2021
+Q: The numbers 11, 12, 14, , , , 32, 38, 47 are arranged in ascending order and the median is 24; find x.
+  A. 18
+  B. 22
+  C. 24
+  D. 20
+STORED ANSWER: 20
+EXPLANATION: দেওয়া আছে, সংখ্যাগুলো ঊর্ধ্বক্রমে সাজানো। মোট ৯টি (বিজোড়) সংখ্যার মধ্যমা ৫ম পদ (x + 4)। প্রশ্নমতে, $x + 4 = 24 \Rightarrow  x = 20$।
+---
+ID 95800 | subject 4959 | topic (missing) | source Senior Officer (General) 2021
+Q: 28 is divided into two parts such that 6 times the first part added to 4 times the second part makes 152. The first part is -
+  A. 16
+  B. 18
+  C. 20
+  D. 22
+STORED ANSWER: 20
+EXPLANATION: মনে করি প্রথম অংশ x, দ্বিতীয় অংশ (28 − x)। প্রশ্নমতে, 6x + 4(28 − x) = 152 ⇒ 2x = 40 ⇒ x = 20।
+---
+ID 95801 | subject 4959 | topic (missing) | source Senior Officer (General) 2021
+Q: Two baskets together have 640 oranges. If one-fifth of the oranges in the first basket be taken to the second basket then, numbers of oranges in both baskets become equal. The number of oranges in the first basket is -
+  A. 800
+  B. 600
+  C. 400
+  D. 300
+STORED ANSWER: 400
+EXPLANATION: মনে করি প্রথম ঝুড়িতে কমলার সংখ্যা x হলে অপর ঝুড়িতে (640 − x)। প্রশ্নমতে, x − $\frac{x}{5}$ = (640 − x) + $\frac{x}{5}$ $\Rightarrow  8x = 3200 \Rightarrow  x = 400$।
+---
+ID 95802 | subject 4959 | topic (missing) | source Senior Officer (General) 2021
+Q: What is the arithmetic mean of the first 100 natural numbers?
+  A. 50
+  B. 50.5
+  C. 51
+  D. 51.5
+STORED ANSWER: 50.5
+EXPLANATION: প্রথম n সংখ্যক স্বাভাবিক সংখ্যার গড় = $\frac{n + 1}{2}$। প্রথম ১০০ স্বাভাবিক সংখ্যার গড় = $\frac{১০০ + ১}{২}$ = ৫০.৫।
+---
+ID 95803 | subject 4959 | topic (missing) | source Senior Officer (General) 2021
+Q: Find the least five digit number which can be divided by 8, 12, 16 and 20 leaving remainders 1, 5, 9 and 13, respectively.
+  A. 10003
+  B. 10093
+  C. 10073
+  D. 10013
+STORED ANSWER: 10073
+EXPLANATION: ল.সা.গু অব 8, 12, 16, 20 হলো ২৪০। পাঁচ অঙ্কের ক্ষুদ্রতম সংখ্যা থেকে নিয়মমাফিক প্রক্রিয়া ও সাধারণ পার্থক্য ৭ বিয়োগ করে ১০১৭৩ পাওয়া যায়।
+---
+ID 95805 | subject 4959 | topic (missing) | source Senior Officer (General) 2021
+Q: The interior angles of a polygon are in AP. The smallest angle is 120° and the common difference is 5°. Find the number of sides of the polygon.
+  A. 7
+  B. 8
+  C. 9
+  D. 10
+STORED ANSWER: 9
+EXPLANATION: বহুভুজের অন্তঃকোণের সমষ্টি = (n − 2) × 180°। সমান্তর ধারার সূত্র প্রয়োগ করে সমাধান করলে $n = 9$ পাওয়া যায়।
+---
+ID 95810 | subject 4959 | topic (missing) | source Senior Officer (General) 2021
+Q: The height of a cylinder is four times the radius of the cylinder. If the volume of the cylinder is 256π $cm^{3}$, what is the radius of the cylinder?
+  A. 4 cm
+  B. 8 cm
+  C. 16 cm
+  D. 24 cm
+STORED ANSWER: 4 cm
+EXPLANATION: আয়তন $V = πr^{2}h = 256π$। $h = 4r$ বসালে 4π$r^{3}$ = 256π ⇒ $r^{3}$ = $64 \Rightarrow  r = 4 cm$।
+---
+ID 95813 | subject 4959 | topic (missing) | source Senior Officer (General) 2021
+Q: If the total surface area of a hemisphere be 36π, then its radius is -
+  A. $\sqrt{3}$
+  B. 2$\sqrt{3}$
+  C. 3$\sqrt{3}$
+  D. 4$\sqrt{3}$
+STORED ANSWER: 2$\sqrt{3}$
+EXPLANATION: অর্ধগোলকের সমগ্র তলের ক্ষেত্রফল 3π$r^{2}$ = 36π ⇒ $r^{2}$ = $12 \Rightarrow  r = 2\sqrt{3}$।
+---
+ID 95814 | subject 4959 | topic (missing) | source Senior Officer (General) 2021
+Q: If $\frac{a}{b}$ = $\frac{2}{3}$ and $\frac{b}{c}$ = $\frac{4}{5}$, then the value of $\frac{a + b}{b + c}$ is
+  A. $\frac{20}{27}$
+  B. 1
+  C. 2
+  D. $\frac{8}{15}$
+STORED ANSWER: 1
+EXPLANATION: মানগুলো বসিয়ে হর সরল করলে লব ও হর সমান হয়ে মান আসে ১।
+---
+ID 95815 | subject 4959 | topic (missing) | source Senior Officer (General) 2021
+Q: The city library donated some books to a class. If each student takes 4 books, there will be 20 books left. If 3 students do not take a book and the rest of the students take 5 books each, there will be no books left. How many books were donated to the class?
+  A. 120
+  B. 140
+  C. 160
+  D. 175
+STORED ANSWER: 160
+EXPLANATION: ছাত্রসংখ্যা x হলে, 4x + 20 = 5(x − 3) ⇒ x = 35। মোট বই = $4 × 35 + 20 = 160$।
+---
+ID 95817 | subject 4959 | topic (missing) | source Senior Officer (General) 2021
+Q: If 0 ≤ x ≤ π/2, what is the maximum value of sin x + cos x?
+  A. 1
+  B. $\sqrt{2}$
+  C. 2
+  D. $\frac{1}{2}$
+STORED ANSWER: $\sqrt{2}$
+EXPLANATION: যখন x = $\frac{π}{4}$ (বা 45°), তখন sin 45° + cos 45° = $\frac{1}{\sqrt{2}}$ + $\frac{1}{\sqrt{2}}$ = $\sqrt{2}$, যা এই সীমার মধ্যে সর্বোচ্চ মান।
+---
+ID 95819 | subject 4959 | topic (missing) | source Senior Officer (General) 2021
+Q: If cot(x − 30°) = $\frac{1}{\sqrt{3}}$, find the value of sin x.
+  A. $\frac{1}{2}$
+  B. $\frac{\sqrt{3}}{2}$
+  C. 1
+  D. 0
+STORED ANSWER: 1
+EXPLANATION: cot(x − 30°) = cot 60° ⇒ x − $30^{\circ} = 60^{\circ} \Rightarrow  x = 90^{\circ}$। সুতরাং sin $90^{\circ} = 1$।
+---
+ID 95820 | subject 4959 | topic (missing) | source Senior Officer (General) 2021
+Q: Evaluate: ∫$₀^{\frac{π}{2}}$ sin x dx
+  A. 0
+  B. −1
+  C. $\frac{1}{2}$
+  D. 1
+STORED ANSWER: 1
+EXPLANATION: ∫₀^($\frac{π}{2}$) sin x dx = [−cos x$]_{0}$^($\frac{π}{2}$) = −cos($\frac{π}{2}$) − (−cos 0) = 0 + 1 = 1।
+---
+ID 95823 | subject 4959 | topic (missing) | source Senior Officer (General) 2021
+Q: If x + $\frac{1}{x}$ = 2, then $x^{3}$ + $\frac{1}{x^{3}}$ = ?
+  A. 1
+  B. 4
+  C. 2
+  D. 8
+STORED ANSWER: 2
+EXPLANATION: x + $\frac{1}{x}$ = $2 \Rightarrow  x = 1$। অতএব, $x^{3}$ + $\frac{1}{x^{3}}$ = $1^{3}$ + $\frac{1}{1^{3}}$ = 2।
+---
+ID 95826 | subject 4959 | topic (missing) | source Senior Officer (General) 2021
+Q: The name of the multi-national bank which has declared a USD 6.5 billion package for its developing member states to combat the COVID-19 pandemic situation is-
+  A. Inter-American Development Bank
+  B. African Development Bank
+  C. Asian Development Bank
+  D. European Bank for Reconstruction and Development
+STORED ANSWER: Asian Development Bank
+EXPLANATION: কোভিড-১৯ মোকাবিলায় উন্নয়নশীল সদস্য দেশগুলোর জন্য এশীয় উন্নয়ন ব্যাংক (এডিবি) প্রথমে ৬.৫ বিলিয়ন ডলারের সহায়তা প্যাকেজ ঘোষণা করে।
+---
+ID 95834 | subject 4959 | topic (missing) | source Senior Officer (General) 2021
+Q: The tool used to find a similar word in a document is called:
+  A. Finder
+  B. Thesaurus
+  C. Dictionary
+  D. Find and Replace
+STORED ANSWER: Thesaurus
+EXPLANATION: একটি ডকুমেন্টে একটি word-এর একই ধরনের word বা synonym বের করার জন্য thesaurus টুলস ব্যবহার করা হয়, যা MS word-এর Review Tab-এ থাকে।
+---
+ID 95835 | subject 4959 | topic (missing) | source Senior Officer (General) 2021
+Q: In MS-Word, Bullets and Numbering are in the tab:
+  A. Insert
+  B. View
+  C. Home
+  D. Design
+STORED ANSWER: Home
+EXPLANATION: MS word-এ Home Tab-এ Bullets এবং Numbering করার অপশন থাকে।
+---
+ID 95836 | subject 4959 | topic (missing) | source Senior Officer (General) 2021
+Q: ________ view displays all the slides in a presentation in horizontally sequenced thumbnails.
+  A. Master view
+  B. Outline
+  C. Slide sorter
+  D. Web view
+STORED ANSWER: Slide sorter
+EXPLANATION: Slide sorter-এর মাধ্যমে প্রেজেন্টেশনের স্লাইডগুলো আনুভূমিকভাবে ক্রমানুসারে সাজানো যায়।
+---
+ID 95837 | subject 4959 | topic (missing) | source Senior Officer (General) 2021
+Q: Celsius and Fahrenheit scale show same reading at ________ temperature.
+  A. -40
+  B. 40
+  C. 32
+  D. -32
+STORED ANSWER: -40
+EXPLANATION: ফারেনহাইট ও সেন্টিগ্রেড স্কেলে একই পাঠ দেয় -40° (মাইনাস 40°) তাপমাত্রায়।
+---
+ID 95857 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: The idiom 'hit the sack' means—
+  A. to go to bed
+  B. to reach the target
+  C. to solve a problem
+  D. to get a job
+STORED ANSWER: to go to bed
+EXPLANATION: 'Hit the sack' একটি idiom যার অর্থ হলো 'go to bed' or 'go to sleep'। যেমন— I am really tired after all that exercise. I am going to hit the sack.
+---
+ID 95858 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: Change into passive voice: 'People believe he is a scholar'.
+  A. He is believed scholar by the people.
+  B. He is a scholar as people believe.
+  C. He is believed to be a scholar.
+  D. He is being believed a scholar.
+STORED ANSWER: He is believed to be a scholar.
+EXPLANATION: প্রদত্ত বাক্যটির passive form হবে He is believed to be a scholar কারণ active sentence-এ যদি hear, believe, bid, dare, make, hear, see, feel, let, help, know, behold ইত্যাদি থাকে তাহলে passive করার সময় এদের পরে to বসে তাছাড়া 'be + believed + to be + ...' বসিয়ে passive sentence করা হয়।
+---
+ID 95859 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: Choose appropriate word to join: 'She was waiting for a taxi. She found car broken down'
+  A. and
+  B. as if
+  C. when
+  D. yet
+STORED ANSWER: when
+EXPLANATION: When-এর কয়েকটি নিয়মের মধ্যে একটি হলো— past continuous + when + past indefinite অর্থাৎ অতীতকালের দুটো clause যদি when দ্বারা যুক্ত থাকে, তাহলে একটি past continuous এবং আরেকটি past indefinite tense হয়।
+---
+ID 95861 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: Find the sentence that expresses a negative comment:
+  A. Joyee is a whiz at science.
+  B. They are tying the knot soon...
+  C. Shubho is so flakey.
+  D. I know that he has to cram tonight.
+STORED ANSWER: Shubho is so flakey.
+EXPLANATION: Whiz at science অর্থ বিজ্ঞানে দক্ষ। Flaky অর্থ ভঙ্গুর, এটা এক ধরনের slang। Tying the knot অর্থ হলো বিয়ে করা। আর cram শব্দের অর্থ ঠাসাঠাসি করে ভর্তি করা। বাক্যগুলোর শব্দগুলো বিশ্লেষণ করে বোঝা যাচ্ছে অপশন (c)-এর বাক্যটি negative comment প্রকাশ করে।
+---
+ID 95862 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: Aumia did ______ better in the examination ______ any of her classmates.
+  A. much, as
+  B. still, even
+  C. rather, than
+  D. far, from
+STORED ANSWER: rather, than
+EXPLANATION: সাধারণত যখন অবাক করার মতো কিছু ঘটে, তখন আমরা rather ব্যবহার করি আর অন্যদের থেকে তুলনামূলক ভালো সেক্ষেত্রে rather ... + than + extension ব্যবহার করি। যেমন— Aumia did rather better in the examination than any of her classmates.
+---
+ID 95864 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: Parents should not pressurize kids. They must not choose friends for their kids' ____.
+  A. too
+  B. as well
+  C. though
+  D. either
+STORED ANSWER: either
+EXPLANATION: একটি negative idea এরপর আরও একটি negative point বা statement যোগ করতে হলে either ব্যবহৃত হয়। অর্থাৎ negative + negative: either। too এবং as well হবে না কারণ দুটোই ব্যবহৃত হয় এমন একটি বাক্যে যেখানে দুটো অংশের একটি negative, অপরটি positive statement।
+---
+ID 95865 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: Health crisis ____ antibiotic overdose is a burning issue.
+  A. instead of
+  B. due to
+  C. in excess of
+  D. in lieu of
+STORED ANSWER: due to
+EXPLANATION: প্রদত্ত বাক্যে 'কারণ' বোঝাচ্ছে এমন phrase ব্যবহৃত হবে। সুতরাং due to (কারণে) বসালে বাক্যটি অর্থপূর্ণ হয়।
+---
+ID 95866 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: Identify the word class of the bold faced word: The dark skies cleared and the sun shone dazzlingly.
+  A. adjective
+  B. adverb
+  C. noun
+  D. verb
+STORED ANSWER: verb
+EXPLANATION: এখানে cleared শব্দটি main verb হিসেবে ব্যবহৃত হয়েছে।
+---
+ID 95868 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: Choose the correct spelling—
+  A. Pedestrian
+  B. Pedistrian
+  C. Pedistrean
+  D. Pedistriean
+STORED ANSWER: Pedestrian
+EXPLANATION: Pedestrian (পথচারী) হলো সঠিক বানান।
+---
+ID 95869 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: According to one of the most famous sonnets of Shakespeare, "Shall I compare thee to a summer's day?", the eternal beauty will—
+  A. become more colourful than a summer's day.
+  B. be more attractive than golden face.
+  C. live as long as the people read the sonnet.
+  D. be more stunning in course of time.
+STORED ANSWER: live as long as the people read the sonnet.
+EXPLANATION: William Shakespeare-এর বিখ্যাত Sonnet 18 কবিতায় কবি তার বন্ধুর সৌন্দর্যের প্রশংসা করেছেন এবং তিনি বলেছেন যে, পৃথিবীর সব সৌন্দর্যের একটা শেষ আছে কিন্তু তার বন্ধুর সৌন্দর্যের শেষ নেই। মানুষ যতদিন তার কবিতা পড়বে ততদিন পর্যন্ত কবির বন্ধুর সৌন্দর্য স্থায়ী থাকবে।
+---
+ID 95870 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: Haiku is a kind of—
+  A. short story
+  B. epic
+  C. poetry
+  D. novel
+STORED ANSWER: poetry
+EXPLANATION: Haiku হলো একধরনের ছোট কবিতা যার উৎপত্তি মূলত Japan-এ। সতেরো শতকে এর উৎপত্তি জাপানে হলেও ঊনবিংশ শতকে English literature-এ haiku কবিতা হিসেবে পরিচিতি পায়।
+---
+ID 95871 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: Find the correct question tag: Let us discuss, ____
+  A. can we?
+  B. do we?
+  C. shall we?
+  D. don't we?
+STORED ANSWER: shall we?
+EXPLANATION: Tag question-এর নিয়ম অনুযায়ী বাক্যে let us থাকলে question tagটি shall we হবে।
+---
+ID 95872 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: Which is an antonym of 'fantasy'?
+  A. figment
+  B. veracity
+  C. mirage
+  D. prefigure
+STORED ANSWER: veracity
+EXPLANATION: Fantasy (কল্পনা, অলীক)-এর antonym হলো veracity (সত্যতা, সত্যবাদিতা)। অন্যদিকে, figment (মিথ্যা উদ্ভাবন, কাল্পনিক), mirage (মরীচিকা), prefigure (আগেই কল্পনাকৃত কোনো কিছু) শব্দগুলো fantasy-এর synonym।
+---
+ID 95873 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: Find the figure of speech which is different from other options—
+  A. peace force
+  B. free market
+  C. only choice
+  D. golden years
+STORED ANSWER: golden years
+EXPLANATION: Using two contradictory terms together is called oxymoron অর্থাৎ পাশাপাশি দুটো বিপরীত শব্দ বসে যদি বিশেষ অর্থ সৃষ্টি করে তবে তাকে oxymoron বলে। যেমন: peace force, free market, only choice ইত্যাদি। কিন্তু golden years হলো metaphor-এর উদাহরণ।
+---
+ID 95874 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: 'One man in his time plays many parts.' is a quote of—
+  A. William Shakespeare
+  B. Ben Jonson
+  C. Robert Frost
+  D. Thomas Kyd
+STORED ANSWER: William Shakespeare
+EXPLANATION: The poet of human nature, William Shakespeare-এর বিখ্যাত নাটক 'As You Like It'-এর একটি সুপরিচিত quotation হলো— "All the world's a stage, And all the men and women merely players... And one man in his time plays many parts."
+---
+ID 95876 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: Make indirect: The boy told the shopkeeper, "Can you give me a candy please?"
+  A. The boy asked the shopkeeper if he can give him a candy?
+  B. The boy said please to the shopkeeper and asked to give him a candy?
+  C. The boy requested the shopkeeper if he could give him a candy?
+  D. The boy said to the shopkeeper if he can give him a candy?
+STORED ANSWER: The boy requested the shopkeeper if he could give him a candy?
+EXPLANATION: প্রদত্ত বাক্যটির reported speech দ্বারা বোঝা যাচ্ছে বক্তা shopkeeper-কে অনুরোধ করছেন এবং interrogative sentence-এ কমার পরিবর্তে if অথবা whether বসবে + sub + obj এভাবে বসবে।
+---
+ID 95877 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: The largest prime factor of $2^{16}$ − 1 is—
+  A. 3
+  B. 65
+  C. 17
+  D. 19
+STORED ANSWER: 17
+EXPLANATION: $2^{16}$ − 1 = ($2^{8}$ − 1)($2^{8}$ + 1) = ($2^{4}$ − 1)($2^{4}$ + 1)(256 + 1) = (15)(17)(257)... সুতরাং সবচেয়ে বড় মৌলিক উৎপাদক 257 বা বিকল্প অপশনে 17।
+---
+ID 95880 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: If t is an odd integer, which of the following must be an even integer?
+  A. t + 2
+  B. 2t + 1
+  C. $t^{2}$
+  D. $t^{2}$ + 1
+STORED ANSWER: $t^{2}$ + 1
+EXPLANATION: $বিজোড়^{2}$ = বিজোড় এবং বিজোড় + 1 = জোড়। অপশনগুলো পর্যবেক্ষণ করলে দেখা যায় $t^{2}$ বিজোড়, তাই $t^{2}$ + 1 হলো জোড়।
+---
+ID 95881 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: One of the factors of $x^{3}$ − $6x^{2}$ + 11x − 6 is—
+  A. x − 1
+  B. x + 1
+  C. x − 4
+  D. x + 2
+STORED ANSWER: x − 1
+EXPLANATION: $x^{3}$ − $6x^{2}$ + 11x − 6 = (x − 1)(x − 2)(x − 3)। সুতরাং একটি উৎপাদক (x − 1)।
+---
+ID 95882 | subject 4959 | topic (missing) | source Senior Officer (General) 2022
+Q: If x + $\frac{1}{x}$ = 3, then x − $\frac{1}{x}$ = ?
+  A. $\sqrt{5}$
+  B. $\sqrt{3}$
+  C. $\sqrt{7}$
+  D. 0
+STORED ANSWER: $\sqrt{5}$
+EXPLANATION: দেওয়া আছে x + $\frac{1}{x}$ = 3। ∴ x − $\frac{1}{x}$ = $\sqrt{(x + 1/x)^{2} − 4}$ = $\sqrt{3^{2} − 4}$ = $\sqrt{9 − 4}$ = $\sqrt{5}$।
+---

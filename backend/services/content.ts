@@ -55,7 +55,9 @@ type QuestionFilters = {
 };
 
 async function buildQuestionWhere(opts?: QuestionFilters): Promise<Record<string, unknown>> {
-  const conditions: Record<string, unknown>[] = [];
+  // Soft-deactivated rows stay in the DB for attempt history but are never
+  // served to learners by the question bank, practice, or paper assembly.
+  const conditions: Record<string, unknown>[] = [{ active: true }];
   // Bangla union (Practice: BCS Bangla pool shared into Bank Bangla and vice
   // versa — see backend/services/bangla-union.ts). When active, the subject
   // constraint spans both Bangla subjects and the ecosystem constraint is
@@ -313,7 +315,7 @@ export async function getSpotlightQuestions(
     const counts = await prisma.question.groupBy({
       by: ["subjectId"],
       _count: { _all: true },
-      where: { ...notIn, ...(opts?.ecosystemId !== undefined ? { ecosystemId: opts.ecosystemId } : {}) },
+      where: { active: true, ...notIn, ...(opts?.ecosystemId !== undefined ? { ecosystemId: opts.ecosystemId } : {}) },
     });
     const availableBySubject = new Map(counts.map((c) => [c.subjectId, c._count._all]));
     const live = subjects.filter((s) => (availableBySubject.get(s.id) ?? 0) > 0);
@@ -338,7 +340,7 @@ export async function getSpotlightQuestions(
         if (avail <= 0) return [];
         const skip = avail > perSubject ? Math.floor(Math.random() * (avail - perSubject + 1)) : 0;
         return prisma.question.findMany({
-          where: { subjectId: s.id, ...notIn, ...ecoFilter },
+          where: { subjectId: s.id, active: true, ...notIn, ...ecoFilter },
           skip,
           take: perSubject,
           orderBy: { id: "asc" },
@@ -371,7 +373,9 @@ export async function getSpotlightQuestions(
 // keep using it as the subject filter in buildQuestionWhere.
 export async function getQuestionBankCategories(ecosystemId?: number): Promise<QuestionBankCategoryDTO[]> {
   try {
-    const pyqWhere = ecosystemId ? { ecosystemId, paperId: { not: null } } : { paperId: { not: null } };
+    const pyqWhere = ecosystemId
+      ? { ecosystemId, paperId: { not: null }, active: true }
+      : { paperId: { not: null }, active: true };
     const subjectWhere = ecosystemId ? { ecosystemId } : {};
     const [subjects, counts] = await Promise.all([
       prisma.subject.findMany({ where: subjectWhere, select: { id: true, nameBn: true } }),
@@ -922,7 +926,7 @@ export async function getDashboardStats(
     : 7;
   try {
     const [questionCount, progress, activity, streak] = await Promise.all([
-      prisma.question.count(),
+      prisma.question.count({ where: { active: true } }),
       prisma.userProgress.upsert({
         where: { userId },
         update: {},
