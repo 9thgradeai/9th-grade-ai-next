@@ -6,3 +6,4 @@
 # carries a `// gitleaks:allow` comment, so only this historical fingerprint
 # needs ignoring; all future commits are covered by the inline comment.
 0cdb731be4d71b0dca16c126a30d08dda7a6c836:frontend/components/dashboard/SettingsTab.tsx:generic-api-key:36
+addf5d3ba3184e751697322046b4c1d6006c87cd:tests/api/adaptive-exam.generation-job-routes.test.ts:generic-api-key:82
