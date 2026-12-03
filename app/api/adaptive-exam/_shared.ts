@@ -21,6 +21,18 @@ const RATE_WINDOW_MS = 60_000;
 const RATE_LIMIT = 60;
 const rateBuckets = new Map<string, { count: number; resetAt: number }>();
 
+/**
+ * Wall-clock budget for one request that drives paper generation. Kept below
+ * the route's 300s maxDuration so the handler can persist progress and return a
+ * resumable QUEUED job instead of being killed mid-write.
+ */
+export const GENERATION_REQUEST_BUDGET_MS = 180_000;
+
+/** Absolute epoch millis after which generation should stop starting new work. */
+export function generationDeadline(): number {
+  return Date.now() + GENERATION_REQUEST_BUDGET_MS;
+}
+
 export function enforceRateLimit(userId: string, bucket: string): void {
   const key = `${bucket}:${userId}`;
   const now = Date.now();

@@ -9,14 +9,17 @@ import { randomUUID } from "node:crypto";
 import type {
   AdaptiveExamOrchestrator,
   EntityId,
+  GenerationCheckpointStore,
   GenerationJob,
   GenerationJobService,
   GenerationJobStage,
   GenerationJobStore,
+  GenerationRunOptions,
   GenerationTelemetrySummary,
   PaperSnapshot,
 } from "./contracts";
 import { adaptiveError, isAdaptiveExamError } from "./errors";
+import { GenerationPendingError } from "./question-generation";
 
 const STAGES: GenerationJobStage[] = [
   "prepare",
@@ -105,6 +108,11 @@ export type CreateGenerationJobServiceOptions = Readonly<{
   clock: { now(): string };
   newId?(): string;
   maxAttempts?: number;
+  /**
+   * Durable mid-paper progress. When present, generation is chunked: each run
+   * persists verified questions and may return QUEUED without being a failure.
+   */
+  checkpointStore?: GenerationCheckpointStore;
 }>;
 
 export function createGenerationJobService(
@@ -113,6 +121,7 @@ export function createGenerationJobService(
   const { store, orchestrator, clock } = options;
   const newId = options.newId ?? (() => randomUUID());
   const maxAttempts = options.maxAttempts ?? 2;
+  const checkpointStore = options.checkpointStore;
 
   function fail(code: Parameters<typeof adaptiveError>[0], message: string, metadata: Record<string, unknown> = {}): never {
     throw adaptiveError(code, message, {
@@ -153,7 +162,7 @@ export function createGenerationJobService(
       return job;
     },
 
-    async run(jobId, ctx) {
+    async run(jobId, ctx, runOptions: GenerationRunOptions = {}) {
       const job = await store.get(jobId);
       if (!job) fail("ADAPTIVE_SUBMISSION_NOT_FOUND", "Generation job not found.", { jobId });
       if (job.userId !== ctx.userId) {
@@ -161,11 +170,16 @@ export function createGenerationJobService(
       }
       if (job.status === "COMPLETED" && job.paperId) return job;
 
+      const savedCheckpoint = checkpointStore ? await checkpointStore.load(job.id) : null;
+
+      // Attempts count real failures, not chunks. A chunk that freely returns
+      // QUEUED must not consume the retry budget or a large paper could never
+      // finish its many chunks.
       let current = await update(job, {
         status: "RUNNING",
         stage: "prepare",
         progress: 0,
-        attempts: job.attempts + 1,
+        total: STAGES.length,
         error: undefined,
       });
 
@@ -176,21 +190,45 @@ export function createGenerationJobService(
           // Orchestration performs select/generate/verify/dedupe/assemble/persist
           // atomically; the durable stage markers bound the work for observers.
           if (stage === "generate") {
-            const paper = await orchestrator.generatePaper(ctx, job.blueprintId);
+            const paper = await orchestrator.generatePaper(ctx, job.blueprintId, {
+              ...(savedCheckpoint ? { checkpoint: savedCheckpoint } : {}),
+              ...(checkpointStore
+                ? { saveCheckpoint: (next) => checkpointStore.save(job.id, next) }
+                : {}),
+              ...(runOptions.deadlineAt !== undefined
+                ? { deadlineAt: runOptions.deadlineAt }
+                : {}),
+            });
             current = await update(current, {
               paperId: paper.id,
               telemetry: summarizePaperTelemetry(paper),
             });
           }
         }
+        if (checkpointStore) await checkpointStore.clear(job.id);
         return update(current, {
           status: "COMPLETED",
           stage: "done",
           progress: STAGES.length,
+          total: STAGES.length,
         });
       } catch (error) {
+        if (error instanceof GenerationPendingError) {
+          // Not a failure: the paper simply needs another request. Keep the
+          // checkpoint, the attempt budget, and show honest question progress.
+          return update(current, {
+            status: "QUEUED",
+            stage: "generate",
+            progress: error.completed,
+            total: Math.max(error.total, error.completed, 1),
+            paperId: undefined,
+            telemetry: undefined,
+            error: undefined,
+          });
+        }
+
         const code = isAdaptiveExamError(error) ? error.adaptiveCode : "ADAPTIVE_GENERATION_FAILED";
-        const attempts = current.attempts;
+        const attempts = job.attempts + 1;
         // Persist the underlying cause. Without it the client only ever sees
         // {"code":"ADAPTIVE_GENERATION_FAILED"}, which hides the actionable
         // provider error (bad model id, unreachable endpoint, 524, ...).
@@ -203,14 +241,19 @@ export function createGenerationJobService(
             status: "QUEUED",
             stage: "prepare",
             progress: 0,
+            total: STAGES.length,
             paperId: undefined,
             telemetry: undefined,
+            attempts,
             error: { code, retryable: true, attempts, message },
           });
         }
+        // Terminal failure: the persisted plan is now unusable, so drop it.
+        if (checkpointStore) await checkpointStore.clear(job.id);
         return update(current, {
           status: "FAILED",
           stage: "failed",
+          attempts,
           error: { code, retryable: false, message },
         });
       }

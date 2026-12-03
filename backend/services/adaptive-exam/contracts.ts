@@ -885,10 +885,25 @@ export type AdaptiveExecutionContext = {
 // Module contracts — one interface per logical module
 // ─────────────────────────────────────────────────────────────
 
+/**
+ * Optional resumable-generation controls for {@link AdaptiveExamOrchestrator.generatePaper}.
+ * `checkpoint` is the previously persisted progress (absent on the first call);
+ * `saveCheckpoint` persists plan/progress; `deadlineAt` caps work per request.
+ */
+export type GeneratePaperOptions = Readonly<{
+  checkpoint?: GenerationCheckpoint | null;
+  saveCheckpoint?: (checkpoint: GenerationCheckpoint) => Promise<void>;
+  deadlineAt?: number;
+}>;
+
 /** Coordinates CONFIGURATION → … → PERFORMANCE ANALYSIS. */
 export interface AdaptiveExamOrchestrator {
   prepare(ctx: AdaptiveExecutionContext, command: PrepareAdaptiveExamCommand): Promise<PreparedExam>;
-  generatePaper(ctx: AdaptiveExecutionContext, blueprintId: EntityId): Promise<PaperSnapshot>;
+  generatePaper(
+    ctx: AdaptiveExecutionContext,
+    blueprintId: EntityId,
+    options?: GeneratePaperOptions,
+  ): Promise<PaperSnapshot>;
   getPaper(paperId: EntityId): Promise<PaperSnapshot | null>;
   startSession(ctx: AdaptiveExecutionContext, command: StartAdaptiveExamCommand): Promise<ExamSession>;
   getSession(userId: string, attemptId: EntityId): Promise<ExamSession | null>;
@@ -1016,6 +1031,7 @@ export interface QuestionGenerationService {
     profile: ExamProfile,
     specialists: SubjectSpecialistService,
     ctx: AdaptiveExecutionContext,
+    options?: GenerateQuestionRunOptions,
   ): Promise<{
     candidateQuestions: CandidatePaperQuestion[];
     answerKeyEntries: SecureAnswerKeyEntry[];
@@ -1024,6 +1040,16 @@ export interface QuestionGenerationService {
   /** Bounded; never an unbounded regeneration loop. */
   maxRepairAttempts(): number;
 }
+
+/** Optional resumable-generation controls for `generateWithKeys`. */
+export type GenerateQuestionRunOptions = Readonly<{
+  /** Progress persisted by a previous request. */
+  checkpoint?: GenerationCheckpoint | null;
+  /** Persists plan/progress. Presence enables one-batch-per-request chunking. */
+  saveCheckpoint?: (checkpoint: GenerationCheckpoint) => Promise<void>;
+  /** Stop starting new work after this epoch millis. */
+  deadlineAt?: number;
+}>;
 
 export interface QuestionValidationService {
   validateQuestion(
@@ -1271,11 +1297,66 @@ export type GenerationJob = {
   updatedAt: IsoTimestamp;
 };
 
+/**
+ * The deterministic selection plan for a paper-generation job. Persisted so a
+ * later request resumes the same positions even though re-running selection is
+ * seeded with a snapshot hash that includes the call time.
+ */
+export type GenerationPlanItem = {
+  position: number;
+  sourceType: QuestionSourceType;
+  subjectId: string;
+  topicPath: string;
+  subtopicPath?: string;
+  language: LanguageCode;
+  difficulty: DifficultyBand;
+  /** Historical record id; absent for ORIGINAL (generated) positions. */
+  questionId?: EntityId;
+};
+
+/** A generated question with its independently verified answer. */
+export type GenerationCheckpointQuestion = {
+  position: number;
+  questionText: string;
+  options: QuestionOptions;
+  correctOption: OptionKey;
+  explanation: string;
+  topicPath: string;
+  subtopicPath?: string;
+  difficulty: DifficultyBand;
+  provenance: QuestionProvenance;
+};
+
+/**
+ * Durable progress for a partially completed generation. Server-only: it holds
+ * question text and correct answers for the not-yet-published paper, so it is
+ * never mapped onto the client-facing {@link GenerationJob}.
+ */
+export type GenerationCheckpoint = {
+  version: 1;
+  plan: GenerationPlanItem[];
+  questionCount: number;
+  completedPositions: number[];
+  resolved: GenerationCheckpointQuestion[];
+  telemetry: GenerationTelemetry[];
+};
+
+export interface GenerationCheckpointStore {
+  load(jobId: EntityId): Promise<GenerationCheckpoint | null>;
+  save(jobId: EntityId, checkpoint: GenerationCheckpoint): Promise<void>;
+  clear(jobId: EntityId): Promise<void>;
+}
+
 export interface GenerationJobStore {
   put(job: GenerationJob): Promise<GenerationJob>;
   get(jobId: EntityId): Promise<GenerationJob | null>;
   findByIdempotencyKey(userId: string, key: string): Promise<GenerationJob | null>;
 }
+
+export type GenerationRunOptions = Readonly<{
+  /** Work under a wall-clock deadline so a request returns before maxDuration. */
+  deadlineAt?: number;
+}>;
 
 export interface GenerationJobService {
   enqueue(input: {
@@ -1284,7 +1365,11 @@ export interface GenerationJobService {
     idempotencyKey: string;
   }): Promise<GenerationJob>;
   get(jobId: EntityId, userId: string): Promise<GenerationJob | null>;
-  run(jobId: EntityId, ctx: AdaptiveExecutionContext): Promise<GenerationJob>;
+  run(
+    jobId: EntityId,
+    ctx: AdaptiveExecutionContext,
+    options?: GenerationRunOptions,
+  ): Promise<GenerationJob>;
 }
 
 export type PublicationStatus = "DRAFT" | "UPCOMING" | "PUBLISHED" | "ARCHIVED";

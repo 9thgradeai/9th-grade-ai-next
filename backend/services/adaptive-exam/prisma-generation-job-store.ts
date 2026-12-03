@@ -6,6 +6,8 @@ import "server-only";
 import { Prisma, type PrismaClient } from "@prisma/client";
 import type {
   EntityId,
+  GenerationCheckpoint,
+  GenerationCheckpointStore,
   GenerationJob,
   GenerationJobStage,
   GenerationJobStore,
@@ -91,6 +93,38 @@ export function createPrismaGenerationJobStore(client: PrismaClient): Generation
         where: { userId_idempotencyKey: { userId, idempotencyKey: key } },
       });
       return row ? rowToJob(row) : null;
+    },
+  };
+}
+
+/**
+ * Server-only mid-paper progress. Stored in a dedicated JSON column so the
+ * client-facing job mapper never has to touch question text or answers.
+ */
+export function createPrismaGenerationCheckpointStore(
+  client: PrismaClient,
+): GenerationCheckpointStore {
+  return {
+    async load(jobId) {
+      const row = await client.adaptiveGenerationJob.findUnique({
+        where: { id: jobId },
+        select: { checkpoint: true },
+      });
+      const value = row?.checkpoint;
+      if (!value || typeof value !== "object") return null;
+      return value as unknown as GenerationCheckpoint;
+    },
+    async save(jobId, checkpoint) {
+      await client.adaptiveGenerationJob.update({
+        where: { id: jobId },
+        data: { checkpoint: asJson(checkpoint) },
+      });
+    },
+    async clear(jobId) {
+      await client.adaptiveGenerationJob.update({
+        where: { id: jobId },
+        data: { checkpoint: Prisma.JsonNull },
+      });
     },
   };
 }

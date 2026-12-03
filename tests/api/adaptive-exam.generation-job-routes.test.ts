@@ -49,20 +49,39 @@ describe("generation job routes drive retries", () => {
     getUserIdMock.mockResolvedValue("candidate-1");
   });
 
-  it("runs QUEUED jobs inside the generate request until terminal", async () => {
-    const queued = { ...base, attempts: 1 };
-    const completed = { ...queued, status: "COMPLETED", stage: "done", progress: 7, paperId: "paper-1" };
-    const run = vi.fn().mockResolvedValueOnce(queued).mockResolvedValueOnce(completed);
+  it("drives exactly one generation chunk per generate request", async () => {
+    // Generation is chunked: the POST starts a chunk and returns QUEUED with
+    // real progress; polling resumes from the checkpoint.
+    const afterChunk = { ...base, status: "QUEUED", stage: "generate", progress: 1, total: 5 };
+    const run = vi.fn().mockResolvedValueOnce(afterChunk);
     const enqueue = vi.fn(async () => base);
     servicesMock.mockResolvedValue({
       ports: {},
       generationJobs: { enqueue, run, get: vi.fn() },
-      orchestrator: { getPaper: vi.fn(async () => ({ id: "paper-1" })) },
+      orchestrator: { getPaper: vi.fn() },
     });
 
     const response = await generatePaper(request({ blueprintId: "blueprint-1", idempotencyKey: "fixture-idem-key" }));
     expect(response.status).toBe(200);
-    expect(run).toHaveBeenCalledTimes(2);
+    expect(run).toHaveBeenCalledTimes(1);
+    const body = await response.json();
+    expect(body.job.status).toBe("QUEUED");
+    expect(body.job.progress).toBe(1);
+    expect(body.paper).toBeNull();
+  });
+
+  it("returns the paper when the first chunk completes it", async () => {
+    const completed = { ...base, status: "COMPLETED", stage: "done", progress: 7, paperId: "paper-1" };
+    const run = vi.fn().mockResolvedValueOnce(completed);
+    servicesMock.mockResolvedValue({
+      ports: {},
+      generationJobs: { enqueue: vi.fn(async () => base), run, get: vi.fn() },
+      orchestrator: { getPaper: vi.fn(async () => ({ id: "paper-1" })) },
+    });
+
+    const response = await generatePaper(request({ blueprintId: "blueprint-1", idempotencyKey: "fixture-idem-key-2" }));
+    expect(response.status).toBe(200);
+    expect(run).toHaveBeenCalledTimes(1);
     const body = await response.json();
     expect(body.job.status).toBe("COMPLETED");
     expect(body.paper.id).toBe("paper-1");

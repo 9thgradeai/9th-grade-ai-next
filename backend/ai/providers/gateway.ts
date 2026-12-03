@@ -36,20 +36,20 @@ function isVercelHostedGateway(): boolean {
  * The gateway's Nemotron model is a heavy reasoner: its reasoning tokens are
  * counted against `maxTokens` BEFORE the JSON answer, so the adapter's 3.5k
  * budget was consumed entirely by reasoning and `result.text` came back empty.
- * The gateway accepts `reasoning: { enabled: false }`, which keeps the answer
- * within budget and drops a 5-question batch from ~60–145s to ~14s. The Groq
- * SDK only forwards `reasoningFormat` from provider options, so inject the
- * field at the request seam via the SDK's supported custom `fetch`.
+ * The hosted gateway accepts `reasoning: { enabled: false }`, which keeps the
+ * answer within budget and drops a 5-question batch from ~60–145s to ~14s.
  *
  * Self-hosted OpenAI-compatible servers (Ollama, vLLM, LM Studio) must NOT get
- * the Vercel-only field. They also need the abort signal preserved, otherwise
- * a hung generation ignores `LLMRequest.timeoutMs`.
+ * the Vercel-only field. Ollama thinking models (Qwen3.x and friends) ignore
+ * both `/no_think` and `think:false` over `/v1`, but honor
+ * `reasoning_effort: "none"`; without it a 27B reasoner spent >250s and
+ * thousands of hidden tokens before emitting any JSON. They also need the abort
+ * signal preserved, otherwise a hung generation ignores `LLMRequest.timeoutMs`.
  */
 function createGatewayFetch(): typeof fetch {
-  const patchReasoning = isVercelHostedGateway();
+  const hosted = isVercelHostedGateway();
   return async (input, init) => {
     const request = input instanceof Request ? input : new Request(input, init);
-    if (!patchReasoning) return fetch(request);
     const raw = await request.clone().text();
     if (!raw) return fetch(request);
     let payload: Record<string, unknown>;
@@ -62,7 +62,10 @@ function createGatewayFetch(): typeof fetch {
     }
     const headers = new Headers(request.headers);
     headers.delete("content-length");
-    const body = JSON.stringify({ ...payload, reasoning: { enabled: false } });
+    const reasoning = hosted
+      ? { reasoning: { enabled: false } }
+      : { reasoning_effort: "none" };
+    const body = JSON.stringify({ ...payload, ...reasoning });
     // Some test/polyfill realms hand back a cross-realm AbortSignal, which
     // `new Request` rejects. Keep cancellation where the runtime supports it
     // and fall back to an unsignalled request otherwise.

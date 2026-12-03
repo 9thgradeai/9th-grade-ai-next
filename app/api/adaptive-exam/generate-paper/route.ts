@@ -2,6 +2,7 @@ import { createDefaultAdaptiveServices } from "~backend/services/adaptive-exam/o
 import {
   adaptiveContext,
   assertNoUnknownFields,
+  generationDeadline,
   requireString,
   runAdaptiveRoute,
 } from "../_shared";
@@ -23,13 +24,15 @@ export async function POST(request: Request) {
       const services = await createDefaultAdaptiveServices();
       const ctx = await adaptiveContext(userId, requestId);
       const job = await services.generationJobs.enqueue({ userId, blueprintId, idempotencyKey });
-      // A retryable generation failure leaves the job QUEUED. Drive those retries
-      // inside this request instead of returning a QUEUED job the client polls
-      // forever (the status endpoint is read-only). Bounded to the service's
-      // own attempt budget plus one safety iteration.
+      // Generation is chunked: each run persists verified questions and returns
+      // QUEUED when the request budget is spent. Do exactly one chunk here; the
+      // status poll resumes from the checkpoint so a second multi-minute batch
+      // is never started with too little time left to persist its work.
       let current = job;
-      for (let attempt = 0; attempt < 3 && current.status === "QUEUED"; attempt += 1) {
-        current = await services.generationJobs.run(current.id, ctx);
+      if (current.status === "QUEUED") {
+        current = await services.generationJobs.run(current.id, ctx, {
+          deadlineAt: generationDeadline(),
+        });
       }
       const paper = current.paperId ? await services.orchestrator.getPaper(current.paperId) : null;
       return { job: current, paper };

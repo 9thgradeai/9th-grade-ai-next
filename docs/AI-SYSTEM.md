@@ -245,9 +245,18 @@ take 1–2 minutes. The adapter's per-call ceiling is `ADAPTIVE_AI_TIMEOUT_MS`
 (default 120s) and the provider streams the completion so Cloudflare-proxied
 tunnels do not fail with HTTP 524 on an idle connection. `generate-paper` and
 the job-status poll declare `maxDuration = 300` (Fluid compute's Hobby ceiling).
-Very large papers (100 questions) still exceed a single request's budget because
-each question is independently verified; use a smaller question count for
-self-hosted models until chunked/resumable generation lands.
+
+Generation is **chunked and resumable** so realistic paper sizes fit that
+ceiling. Each request persists a server-only checkpoint on
+`AdaptiveGenerationJob.checkpoint`: the deterministic selection plan, every
+verified question (text, options, correct answer), completed positions and batch
+telemetry. Work stops at a ~180s per-request deadline; the job returns `QUEUED`
+with real question progress and the next poll resumes from the checkpoint. A
+pending chunk is not a failure and does not consume the retry budget. The plan
+must be persisted because selection is seeded by a snapshot hash that includes
+call time — re-running it would pick a different paper. Checkpoints are cleared
+on completion or terminal failure and are never mapped into the client-facing
+job response.
 
 `nvidia/nemotron-3.5-lightning-free` is a reasoning model: its reasoning tokens
 are charged against `maxTokens` *before* the answer, so a 3.5k generation budget

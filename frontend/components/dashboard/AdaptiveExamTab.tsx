@@ -281,7 +281,13 @@ export default function AdaptiveExamTab() {
 
   useEffect(() => {
     if (stage !== "generating" || !job || job.status === "COMPLETED" || job.status === "FAILED") return;
+    // The status poll drives a real generation chunk and can take minutes on a
+    // self-hosted model. Never overlap polls for the same job: concurrent chunks
+    // would duplicate provider work and race on the checkpoint.
+    let inFlight = false;
     const timer = window.setInterval(() => {
+      if (inFlight) return;
+      inFlight = true;
       void adaptiveExam
         .job(job.id)
         .then(async ({ job: latest }) => {
@@ -294,7 +300,10 @@ export default function AdaptiveExamTab() {
             setStage("preview");
           }
         })
-        .catch((pollError) => setError(describeError(pollError)));
+        .catch((pollError) => setError(describeError(pollError)))
+        .finally(() => {
+          inFlight = false;
+        });
     }, 2000);
     return () => window.clearInterval(timer);
   }, [stage, job, startExam]);

@@ -35,7 +35,10 @@ import { createPrismaScoreReportStore } from "./prisma-score-report-store";
 import { createPrismaExamAuditService } from "./prisma-audit-service";
 import { createPrismaQuestionExposureStore } from "./prisma-exposure-store";
 import { createPrismaMockPublicationStore } from "./prisma-publication-store";
-import { createPrismaGenerationJobStore } from "./prisma-generation-job-store";
+import {
+  createPrismaGenerationCheckpointStore,
+  createPrismaGenerationJobStore,
+} from "./prisma-generation-job-store";
 import { createPrismaAdaptiveCatalogStore } from "./prisma-catalog-store";
 import { createAdaptiveCatalogService } from "./adaptive-catalog-service";
 import { createAdaptiveLibraryService } from "./adaptive-library-service";
@@ -164,6 +167,7 @@ async function buildServices(): Promise<AdaptiveServices> {
   });
   const generationJobs = createGenerationJobService({
     store: createPrismaGenerationJobStore(prisma),
+    checkpointStore: createPrismaGenerationCheckpointStore(prisma),
     orchestrator,
     clock,
     newId: () => randomUUID(),

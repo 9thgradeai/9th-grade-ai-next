@@ -2025,6 +2025,9 @@ model AdaptiveGenerationJob {
   error          Json?
   /// Provider/model/prompt/token/cost/rollup derived from paper provenance. No answers.
   telemetry      Json?
+  /// Server-only resumable-generation progress (plan, resolved questions, answers).
+  /// Never mapped into the client-facing job; cleared on completion or terminal failure.
+  checkpoint     Json?
   createdAt      DateTime @default(now())
   updatedAt      DateTime @updatedAt
 

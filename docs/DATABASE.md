@@ -1183,7 +1183,12 @@ generator client {
 - `AdaptiveGenerationJob`: durable staged generation state with progress,
   retry count, failure detail and a `telemetry` rollup (providers, models,
   prompt versions, token counts, estimated cost and wall-clock duration) derived
-  only from immutable paper provenance. No question text or answer is stored.
+  only from immutable paper provenance. A nullable server-only `checkpoint`
+  JSON column holds resumable-generation progress (the selection plan, resolved
+  question texts/options, verified answers and batch telemetry) while a paper is
+  being generated. It is never mapped into the client-facing job response and is
+  cleared on completion or terminal failure; the published paper remains the
+  only durable source of question content.
 
 New indexes: catalog `[family, active]`, `[organizationId]`, `[postId]`;
 exposure `[fingerprint]`, `[exactHash]`, `[nearHash]`, `[templateHash]`, `[profileId]`;

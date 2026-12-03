@@ -21,6 +21,9 @@ import type {
   ExamProfile,
   ExamProfileRegistry,
   ExamSession,
+  GeneratePaperOptions,
+  GenerationCheckpoint,
+  GenerationPlanItem,
   GenerationTelemetry,
   GenerationTelemetrySummary,
   GlobalDuplicateService,
@@ -35,6 +38,7 @@ import type {
   ScoreReport,
   ScoreReportStore,
   SecureAnswerKey,
+  SelectedQuestion,
   SubmitAdaptiveExamCommand,
 } from "./contracts";
 import { adaptiveError } from "./errors";
@@ -102,6 +106,66 @@ const UNAVAILABLE_AI: AiGenerationPort = {
     });
   },
 };
+
+/**
+ * Rebuilds the exact selection a previous request planned. Selection is seeded
+ * with a snapshot hash that includes the call time, so re-running it would pick
+ * a different paper; the persisted plan is the only way to resume consistently.
+ */
+async function rehydrateSelectionPlan(
+  repository: OrchestratorPorts["historicalRepository"],
+  plan: GenerationPlanItem[],
+): Promise<SelectedQuestion[]> {
+  const ids = plan
+    .map((item) => item.questionId)
+    .filter((id): id is EntityId => typeof id === "string" && id.length > 0);
+  const records = ids.length > 0 ? await repository.getByIds(ids) : [];
+  const byId = new Map(records.map((record) => [record.id, record]));
+
+  return plan.map((item) => {
+    const base: SelectedQuestion = {
+      position: item.position,
+      sourceType: item.sourceType,
+      subjectId: item.subjectId,
+      topicPath: item.topicPath,
+      ...(item.subtopicPath ? { subtopicPath: item.subtopicPath } : {}),
+      language: item.language,
+      difficulty: item.difficulty,
+    };
+    if (!item.questionId) {
+      if (item.sourceType === "PYQ") {
+        throw adaptiveError("ADAPTIVE_GENERATION_FAILED", "A planned PYQ position is missing its question id.", {
+          stage: "generation",
+          requestId: "orchestrator",
+          metadata: { position: item.position },
+        });
+      }
+      return base;
+    }
+    const record = byId.get(item.questionId);
+    if (!record) {
+      throw adaptiveError("ADAPTIVE_GENERATION_FAILED", "A planned historical question is no longer available.", {
+        stage: "generation",
+        requestId: "orchestrator",
+        metadata: { position: item.position, questionId: item.questionId },
+      });
+    }
+    return { ...base, record };
+  });
+}
+
+function planItemForSelection(item: SelectedQuestion): GenerationPlanItem {
+  return {
+    position: item.position,
+    sourceType: item.sourceType,
+    subjectId: item.subjectId,
+    topicPath: item.topicPath,
+    ...(item.subtopicPath ? { subtopicPath: item.subtopicPath } : {}),
+    language: item.language,
+    difficulty: item.difficulty,
+    ...(item.record ? { questionId: item.record.id } : {}),
+  };
+}
 
 export function createAdaptiveExamOrchestrator(ports: OrchestratorPorts): AdaptiveExamOrchestrator {
   const {
@@ -279,29 +343,60 @@ export function createAdaptiveExamOrchestrator(ports: OrchestratorPorts): Adapti
       } satisfies PreparedExam;
     },
 
-    async generatePaper(ctx, blueprintId) {
+    async generatePaper(ctx, blueprintId, options) {
       const blueprint = await blueprintService.getById(blueprintId);
       if (!blueprint) {
         fail("ADAPTIVE_BLUEPRINT_NOT_FOUND", "Blueprint not found.", { blueprintId });
       }
       const profile = await resolveProfile(blueprint.profileId, blueprint.profileVersion);
 
-      const candidateSnapshot = await candidateService.snapshot(ctx.userId, blueprint.profileId);
-      const selectedQuestions = await selectionService.select({
-        blueprint,
-        candidate: candidateSnapshot,
-        excludeIds: [...(candidateSnapshot.attemptedQuestionIds ?? [])],
-      });
+      // Resume the exact positions a previous request planned. Re-running the
+      // seeded selection would produce a different paper because its seed
+      // includes the snapshot's call time.
+      const selectedQuestions = options?.checkpoint
+        ? await rehydrateSelectionPlan(historicalRepository, options.checkpoint.plan)
+        : await (async () => {
+            const candidateSnapshot = await candidateService.snapshot(ctx.userId, blueprint.profileId);
+            return selectionService.select({
+              blueprint,
+              candidate: candidateSnapshot,
+              excludeIds: [...(candidateSnapshot.attemptedQuestionIds ?? [])],
+            });
+          })();
 
+      // Persist the plan before the first expensive call so a timeout during
+      // batch one still leaves an exact plan to resume from.
+      let checkpoint: GenerationCheckpoint | null = options?.checkpoint ?? null;
+      if (!checkpoint) {
+        checkpoint = {
+          version: 1,
+          plan: selectedQuestions.map(planItemForSelection),
+          questionCount: selectedQuestions.length,
+          completedPositions: [],
+          resolved: [],
+          telemetry: [],
+        };
+        if (options?.saveCheckpoint) await options.saveCheckpoint(checkpoint);
+      }
+
+      const previouslyRecordedTelemetry = checkpoint.telemetry.length;
       const generation = await generationService.generateWithKeys(
         selectedQuestions,
         profile,
         specialistService,
         { ...ctx, ports: { ...ctx.ports, ai: ports.ai ?? ctx.ports?.ai ?? UNAVAILABLE_AI } },
+        {
+          checkpoint,
+          ...(options?.saveCheckpoint ? { saveCheckpoint: options.saveCheckpoint } : {}),
+          ...(options?.deadlineAt !== undefined ? { deadlineAt: options.deadlineAt } : {}),
+        },
       );
       const telemetry = summarizeTelemetry(generation.telemetry);
-      if (ports.generationTelemetry) {
-        await ports.generationTelemetry(generation.telemetry, ctx);
+      // Validation/persistence is atomic per call, so only record telemetry that
+      // this request actually added. The checkpoint carries prior batches.
+      const newTelemetry = generation.telemetry.slice(previouslyRecordedTelemetry);
+      if (ports.generationTelemetry && newTelemetry.length > 0) {
+        await ports.generationTelemetry(newTelemetry, ctx);
       }
       await audit(ctx, "QUESTIONS_GENERATED", "PaperSnapshot", blueprint.id, { telemetry });
 
