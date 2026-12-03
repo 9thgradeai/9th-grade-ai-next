@@ -1,6 +1,9 @@
 import { createDefaultAdaptiveServices } from "~backend/services/adaptive-exam/orchestrator-factory";
 import { adaptiveContext, runAdaptiveRoute } from "../../_shared";
 
+// This poll can drive a QUEUED job, which performs the full generation work.
+export const maxDuration = 300;
+
 export async function GET(
   request: Request,
   { params }: { params: Promise<{ jobId: string }> },

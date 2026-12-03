@@ -26,6 +26,16 @@ export const ADAPTIVE_GENERATION_PROMPT_VERSION = "adaptive-generation-v1";
 export const ADAPTIVE_GENERATION_BATCH_MIN = 5;
 export const ADAPTIVE_GENERATION_BATCH_MAX = 10;
 
+/**
+ * Per-call ceiling. Self-hosted reasoning models can spend most of the budget
+ * on hidden reasoning before emitting the JSON answer; a 45s ceiling aborted
+ * everything. Override with `ADAPTIVE_AI_TIMEOUT_MS` for slower hardware.
+ */
+function generationTimeoutMs(): number {
+  const raw = Number(process.env.ADAPTIVE_AI_TIMEOUT_MS);
+  return Number.isFinite(raw) && raw >= 15_000 ? raw : 120_000;
+}
+
 const OPTION_KEYS = ["A", "B", "C", "D"] as const;
 
 const questionSchema = z.object({
@@ -96,7 +106,7 @@ export function createAiGenerationAdapter(): AiGenerationPort {
         adaptiveFailure(request, `Batch size must be between ${ADAPTIVE_GENERATION_BATCH_MIN} and ${ADAPTIVE_GENERATION_BATCH_MAX}.`);
       }
 
-      let lastError = "No provider produced a valid batch.";
+      const failures: string[] = [];
       const candidates = resolveCandidatesForModelTask("question_generation");
       for (const candidate of candidates) {
         try {
@@ -110,9 +120,11 @@ export function createAiGenerationAdapter(): AiGenerationPort {
               const generated = await candidate.provider.generate({
                 system: systemPrompt(),
                 messages: [{ role: "user", content: userPrompt(request) }],
-                maxTokens: Math.min(6000, 700 * request.count),
+                // Reasoning tokens are billed against this budget before the
+                // JSON answer, so keep generous headroom per question.
+                maxTokens: Math.min(8192, 1200 * request.count),
                 temperature: 0.7,
-                timeoutMs: 45_000,
+                timeoutMs: generationTimeoutMs(),
               });
               const parsed = responseSchema.safeParse(parseJsonObject(generated.text));
               if (!parsed.success) {
@@ -173,10 +185,16 @@ export function createAiGenerationAdapter(): AiGenerationPort {
           };
         } catch (error) {
           reportProviderOutcome(candidate.name, false);
-          lastError = error instanceof Error ? error.message : String(error);
+          const reason = error instanceof Error ? error.message : String(error);
+          failures.push(`${candidate.name}: ${reason}`);
         }
       }
-      adaptiveFailure(request, lastError);
+      adaptiveFailure(
+        request,
+        failures.length > 0
+          ? `No provider produced a valid batch. ${failures.join(" | ")}`.slice(0, 900)
+          : "No provider produced a valid batch.",
+      );
     },
   };
 }

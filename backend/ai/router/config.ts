@@ -32,6 +32,14 @@ export const AI_CONFIG = {
  *  3. Provider default (open-source Groq / hosted Claude).
  */
 export function resolveModelName(provider: AIProviderName, tier: AITier): string {
+  // The gateway can point at a self-hosted OpenAI-compatible server, whose
+  // model ids are local to that server (e.g. an Ollama HF tag). A generic
+  // `AI_MODEL_PRIMARY` such as "qwen3.8-27b-uncensored" is a *display* name,
+  // not a valid id there, so the gateway-specific env must win. Vercel's
+  // hosted gateway keeps the documented global-override behavior.
+  if (provider === "gateway" && process.env.AI_GATEWAY_MODEL) {
+    return process.env.AI_GATEWAY_MODEL;
+  }
   const global = tier === "primary" ? AI_CONFIG.modelPrimary : AI_CONFIG.modelFast;
   if (global) return global;
   if (provider === "groq") return process.env.AI_GROQ_MODEL ?? "openai/gpt-oss-120b";

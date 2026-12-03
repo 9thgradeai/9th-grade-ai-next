@@ -6,6 +6,11 @@ import {
   runAdaptiveRoute,
 } from "../_shared";
 
+// A paper is generated and independently verified inside this request. With a
+// self-hosted model that is minutes of work, so use Fluid compute's Hobby
+// ceiling instead of the 10s/60s default.
+export const maxDuration = 300;
+
 export async function POST(request: Request) {
   return runAdaptiveRoute(request, {
     bucket: "adaptive-generate",

@@ -24,12 +24,22 @@ Model resolution is task-driven via `resolveModel(task, { image })`:
 
 - **Groq** (`@ai-sdk/groq`) — fast, free-tier, open-source models. Requires `GROQ_API_KEY`.
 - **Vercel AI Gateway** (`gateway`) — OpenAI-compatible gateway at
-  `https://ai-gateway.vercel.sh/v1` (override with `AI_GATEWAY_BASE_URL`). Requires
-  `AI_GATEWAY_API_KEY`. Used for Adaptive Exam generation/verification when the key
-  is present. Vercel requires a valid payment method on the team before the gateway
-  serves requests, even for models priced at zero; a `403 customer_verification_required`
-  response means billing setup is still pending, not a bad model ID. Billing is now
-  configured on this team and the configured models return real HTTP 200 responses.
+  `https://ai-gateway.vercel.sh/v1` (override with `AI_GATEWAY_BASE_URL`). Used for
+  Adaptive Exam generation/verification when either `AI_GATEWAY_API_KEY` **or**
+  `AI_GATEWAY_BASE_URL` is set. The base URL alone is enough so a keyless
+  self-hosted server (Ollama, vLLM, LM Studio) can be the primary provider; the
+  SDK receives a neutral placeholder key. Vercel's hosted gateway requires a
+  valid payment method on the team before it serves requests, even for models
+  priced at zero; a `403 customer_verification_required` response means billing
+  setup is still pending, not a bad model ID.
+- **Self-hosted OpenAI-compatible servers** — set `AI_GATEWAY_BASE_URL` to the
+  server's `/v1` URL and `AI_GATEWAY_MODEL` to the **exact model id the server
+  reports** (for Ollama, the full tag such as
+  `hf.co/org/repo-GGUF:Q4_K_M`; a short display name returns `404 model not
+  found`). `AI_GATEWAY_MODEL` wins over `AI_MODEL_PRIMARY` for this provider
+  because model ids are endpoint-specific. If the server hosts a single model,
+  leave `AI_GATEWAY_SOLVER_MODEL` unset so answer verification uses the same
+  model instead of a Vercel-catalog id that does not exist there.
 - **Anthropic** (`@ai-sdk/anthropic`) — reasoning + vision. Requires `ANTHROPIC_API_KEY`.
 - **Mock** — deterministic, clearly-labelled (`source: "mock"`) fallback when no key is set. Never fakes live data.
 - Model names are env-overridable: `AI_GROQ_MODEL`, `AI_ANTHROPIC_MODEL`,
@@ -220,13 +230,24 @@ difficulty, evidence snippets and forbidden duplicate fingerprints. Output is
 parsed with a strict schema; `provider`, `model`, `promptVersion` and token usage
 are recorded on every question's provenance.
 
-When `AI_GATEWAY_API_KEY` is configured, the `question_generation` and
-`exam_generation` tasks lead with the `gateway` provider (other AI surfaces keep
-their existing provider order). Generation uses `AI_GATEWAY_MODEL` — by default
-`nvidia/nemotron-3.5-lightning-free` — while the independent solver uses the
-different `AI_GATEWAY_SOLVER_MODEL` so the generator's claimed answer is never
-verified by the same model. Both names are recorded verbatim in question
-provenance; no mock fallback can satisfy a verified answer.
+When a gateway is configured (`AI_GATEWAY_API_KEY` or `AI_GATEWAY_BASE_URL`), the
+`question_generation` and `exam_generation` tasks lead with the `gateway`
+provider (other AI surfaces keep their existing provider order). Generation uses
+`AI_GATEWAY_MODEL` — by default `nvidia/nemotron-3.5-lightning-free` — while the
+independent solver uses `AI_GATEWAY_SOLVER_MODEL` when set. On a self-hosted
+single-model endpoint the solver falls back to `AI_GATEWAY_MODEL` (a Vercel
+catalog id would 404); that trades model independence for a working
+verification pass, which is recorded verbatim in provenance. No mock fallback
+can satisfy a verified answer.
+
+Self-hosted endpoints need more time than a hosted API: a 5-question batch can
+take 1–2 minutes. The adapter's per-call ceiling is `ADAPTIVE_AI_TIMEOUT_MS`
+(default 120s) and the provider streams the completion so Cloudflare-proxied
+tunnels do not fail with HTTP 524 on an idle connection. `generate-paper` and
+the job-status poll declare `maxDuration = 300` (Fluid compute's Hobby ceiling).
+Very large papers (100 questions) still exceed a single request's budget because
+each question is independently verified; use a smaller question count for
+self-hosted models until chunked/resumable generation lands.
 
 `nvidia/nemotron-3.5-lightning-free` is a reasoning model: its reasoning tokens
 are charged against `maxTokens` *before* the answer, so a 3.5k generation budget

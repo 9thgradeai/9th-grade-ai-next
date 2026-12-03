@@ -191,6 +191,10 @@ export function createGenerationJobService(
       } catch (error) {
         const code = isAdaptiveExamError(error) ? error.adaptiveCode : "ADAPTIVE_GENERATION_FAILED";
         const attempts = current.attempts;
+        // Persist the underlying cause. Without it the client only ever sees
+        // {"code":"ADAPTIVE_GENERATION_FAILED"}, which hides the actionable
+        // provider error (bad model id, unreachable endpoint, 524, ...).
+        const message = (error instanceof Error ? error.message : String(error)).slice(0, 500);
         if (attempts < maxAttempts) {
           // A retryable failure must not expose stale stage progress, paper id,
           // or telemetry from the failed attempt. Reset to the start so clients
@@ -201,13 +205,13 @@ export function createGenerationJobService(
             progress: 0,
             paperId: undefined,
             telemetry: undefined,
-            error: { code, retryable: true, attempts },
+            error: { code, retryable: true, attempts, message },
           });
         }
         return update(current, {
           status: "FAILED",
           stage: "failed",
-          error: { code, retryable: false },
+          error: { code, retryable: false, message },
         });
       }
     },
