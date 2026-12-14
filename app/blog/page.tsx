@@ -85,7 +85,7 @@ export default function BlogPage() {
           <div className="mt-12 text-center">
             <p className="inline-flex items-center gap-2 text-sm text-zinc-500 font-mono">
               <BookOpen className="w-4 h-4 text-emerald-400" aria-hidden="true" />
-              New guides published weekly. Coming soon, full article pages.
+              New guides published weekly. All article pages are now live.
             </p>
           </div>
         </div>

@@ -59,7 +59,7 @@ export default function AuthExperience({
   const reduced = useReducedMotion() ?? false
   const shake = useAnimationControls()
 
-  const [stage, setStage] = useState<AuthStage>("lamp")
+  const [stage, setStage] = useState<AuthStage>("login")
   const [lit, setLit] = useState(false)
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState<string | null>(initialError ? googleErrorMessage(initialError) : null)

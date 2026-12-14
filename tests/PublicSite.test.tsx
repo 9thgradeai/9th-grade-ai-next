@@ -93,7 +93,7 @@ describe("TerminalHeader", () => {
 
   it("links Features and Syllabus to landing page anchors", () => {
     render(<TerminalHeader />);
-    expect(screen.getByRole("link", { name: "Features" })).toHaveAttribute("href", "/#features");
+    expect(screen.getByRole("link", { name: "Features" })).toHaveAttribute("href", "/#how-it-works");
     expect(screen.getByRole("link", { name: "Syllabus" })).toHaveAttribute("href", "/#syllabus");
   });
 });

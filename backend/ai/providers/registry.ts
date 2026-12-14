@@ -65,9 +65,13 @@ function buildSelections(
   mockTask: string = task,
 ): ModelSelection[] {
   const out: ModelSelection[] = [];
+  // Production NEVER falls back to a mock answer. A failed real provider must
+  // surface as a structured error so the UI can show a degraded-state banner
+  // with Retry. Mocks remain available for local dev/CI only.
+  const allowMock = process.env.NODE_ENV !== "production";
   for (const name of order) {
     if (name === "mock") {
-      out.push({ provider: getProvider("mock", mockTask), name: "mock" });
+      if (allowMock) out.push({ provider: getProvider("mock", mockTask), name: "mock" });
       break;
     }
     const configured =
@@ -77,36 +81,24 @@ function buildSelections(
     if (!isCircuitClosed(name)) continue;
     out.push({ provider: getProvider(name, modelFor(name)), name });
   }
-  // Guarantee a mock fallback even if no real provider was configured.
-  if (out.length === 0 || out[out.length - 1].name !== "mock") {
+  if (allowMock && (out.length === 0 || out[out.length - 1].name !== "mock")) {
     out.push({ provider: getProvider("mock", mockTask), name: "mock" });
   }
-  warnIfMockOnly(out);
+  warnIfNoProvider(out);
   return out;
 }
 
-// One-time, actionable server log when every turn would fall back to mock:
-// names the missing env vars, or points at the circuit breaker when keys ARE
-// set (the per-provider failure lines above carry the real error).
-let mockOnlyWarned = false;
-function warnIfMockOnly(out: ModelSelection[]): void {
-  if (mockOnlyWarned || out.some((s) => s.name !== "mock")) return;
-  mockOnlyWarned = true;
-  const missing = [
-    !isGroqConfigured() ? "GROQ_API_KEY" : null,
-    !isAnthropicConfigured() ? "ANTHROPIC_API_KEY" : null,
-  ].filter((v): v is string => v !== null);
-  if (missing.length > 0) {
-    console.warn(
-      `[ai] No AI provider configured (missing: ${missing.join(", ")}). ` +
-        "Responses will be labelled mocks until a key is set and the server restarted.",
-    );
-  } else {
-    console.warn(
-      "[ai] All configured AI providers were skipped (circuit open after repeated failures) — " +
-        "falling back to labelled mocks. See the earlier [ai:*] provider failure lines for the cause.",
-    );
-  }
+// One-time server-side alert when no real provider can serve a turn. This is
+// logged for operators only — env var names and provider internals never reach
+// API responses or UI (production must render a clean degraded-state banner).
+let noProviderWarned = false;
+function warnIfNoProvider(out: ModelSelection[]): void {
+  if (noProviderWarned || out.some((s) => s.name !== "mock")) return;
+  noProviderWarned = true;
+  console.error(
+    "[ai] No configured AI provider is available. " +
+      "Set a provider key or check circuit-breaker logs. Student-facing AI is degraded.",
+  );
 }
 
 /**
@@ -167,7 +159,9 @@ export function resolveExplainCandidates(): ModelSelection[] {
       name: "anthropic",
     });
   }
-  out.push({ provider: getProvider("mock", "explain"), name: "mock" });
+  if (process.env.NODE_ENV !== "production") {
+    out.push({ provider: getProvider("mock", "explain"), name: "mock" });
+  }
   return out;
 }
 

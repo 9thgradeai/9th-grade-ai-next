@@ -78,7 +78,7 @@ export function AuthShell({
 
         <footer className="flex items-center justify-center gap-1.5 pb-6 text-xs text-[var(--text-muted)]">
           <ShieldCheck className="h-3.5 w-3.5" aria-hidden="true" />
-          Secure session · Your password never leaves this page unhashed
+          Secure session
         </footer>
       </div>
     </AuthEnvironment>

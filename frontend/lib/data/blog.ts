@@ -18,7 +18,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "Aug 18, 2026",
     readTime: "8 min",
     body: [
-      "BCS Preliminary is a 200-mark, 100-question paper with two hours on the clock. The syllabus is vast, but the pattern is extremely predictable, which means a disciplined plan beats raw intelligence every time.",
+      "BCS Preliminary is a 200-mark, 200-question paper with two hours on the clock. The syllabus is vast, but the pattern is extremely predictable, which means a disciplined plan beats raw intelligence every time.",
       "Split your preparation into three phases. Phase one (months 1–2) is syllabus completion: cover all 10 subjects in the BCS syllabus explorer at a steady pace, keeping notes that are revision-ready from day one. Phase two (months 3–4) is practice-heavy: work through the tagged question bank subject by subject and let the analytics highlight your weak topics. Phase three (the final month) is all mock tests, one full-length prelim daily, reviewed with a three-pass system.",
       "The single biggest mistake first-timers make is skipping daily revision. Spaced-repetition flashcards, even 30 minutes a day, convert short-term recall into exam-day confidence.",
       "Track your accuracy per subject weekly. If a subject sits below 70%, it is your bottleneck, pour a few extra hours into it before it compounds.",

@@ -286,16 +286,18 @@ async function finalizeUsage(opts: {
 
 // ── Runtime provider failover ──────────────────────────────
 //
-// Tries each candidate provider in order and only moves to the next on a real
-// provider error. The last candidate is always the clearly-labelled mock, so a
-// total outage of the real providers degrades gracefully instead of erroring.
+// Tries each real candidate provider in order and only moves to the next on a
+// real provider error. Production surfaces a structured AI_UNAVAILABLE error
+// when all real providers fail — never a mock answer.
 async function withFailover<T>(
   task: "tutor" | "assistant" | "solver",
   opts: { image?: boolean; mockTask?: string },
   fn: (p: LLMProvider, name: LLMProviderName) => Promise<T>,
   candidatesOverride?: ModelSelection[],
 ): Promise<{ value: T; provider: LLMProviderName; model: string; isMock: boolean }> {
-  const candidates = candidatesOverride ?? resolveModelCandidates(task, opts);
+  const candidates = (candidatesOverride ?? resolveModelCandidates(task, opts)).filter(
+    (cand) => process.env.NODE_ENV !== "production" || cand.name !== "mock",
+  );
   let lastErr: unknown;
   for (const cand of candidates) {
     try {
@@ -311,7 +313,9 @@ async function withFailover<T>(
       lastErr = err;
     }
   }
-  throw lastErr ?? new InternalServerError("All AI providers failed.");
+  // Structured, operator-only error. No provider names, env vars or mock
+  // answers leak to students; routes map AI_UNAVAILABLE to a clean 503 banner.
+  throw new AppError(503, "AI service is temporarily unavailable. Please try again shortly.", "AI_UNAVAILABLE");
 }
 
 /** Normalize Romanized-Bengali ("Banglish") user input before it reaches the model. */
@@ -430,13 +434,19 @@ export async function createTutorTurn(opts: {
         messages: modelMessages,
         images: hasImage && p.supportsVision ? [{ type: "image", dataUrl: toImageDataUrl(request.imageBase64 as string) }] : undefined,
         maxTokens: 2048,
+        timeoutMs: 20_000,
       }),
     );
     streamResult = fo.value;
     name = fo.provider;
     modelName = fo.model;
   } catch (err) {
-    // All providers (incl. mock) failed — return a clear fallback message.
+    if (process.env.NODE_ENV === "production") {
+      // Structured error -> route returns 503; UI shows a degraded-state banner.
+      console.error("[ai:tutor] all providers failed", err);
+      throw err;
+    }
+    // Local dev/CI only: return a clear fallback message.
     console.error("[ai:tutor] all providers failed", err);
     const fallback =
       "দুঃখিত, এই মুহূর্তে AI টিউটরে সংযোগ করা যাচ্ছে না। অনুগ্রহ করে কিছুক্ষণ পরে আবার চেষ্টা করুন।";
@@ -609,12 +619,17 @@ export async function solveQuestion(opts: {
         messages: [{ role: "user", content: userText }],
         images: hasImage && p.supportsVision ? [{ type: "image", dataUrl: toImageDataUrl(request.imageBase64 as string) }] : undefined,
         maxTokens: 1024,
+        timeoutMs: 20_000,
       }),
     );
     streamResult = fo.value;
     name = fo.provider;
     modelName = fo.model;
   } catch (err) {
+    if (process.env.NODE_ENV === "production") {
+      console.error("[ai:solver] all providers failed", err);
+      throw err;
+    }
     const formatted = JSON.stringify({
       solution: "দুঃখিত, সমাধান তৈরি করা যাচ্ছে না। অনুগ্রহ করে কিছুক্ষণ পরে আবার চেষ্টা করুন।",
       steps: [],
@@ -805,53 +820,20 @@ export async function explainQuestion(opts: {
         system,
         messages: [{ role: "user", content: userText }],
         maxTokens: 1024,
+        timeoutMs: 20_000,
       }),
       resolveExplainCandidates(),
     );
     streamResult = fo.value;
     name = fo.provider;
     modelName = fo.model;
-    // Mock fallback streams solver-shaped prose, which has no
-    // correctAnswerExplanation — synthesize a labelled, explain-shaped
-    // response instead so every subject/section renders structured output
-    // even with no API key configured.
-    if (fo.isMock) {
-      const mockExplain = JSON.stringify({
-        correctAnswerExplanation: `সঠিক উত্তর: ${request.correctAnswer}। (MOCK — real AI unavailable. API key সেট না থাকলে GROQ_API_KEY / ANTHROPIC_API_KEY সেট করে সার্ভার রিস্টার্ট করুন; key থাকা সত্ত্বেও এটা দেখালে provider call failed — server logs দেখুন।)`,
-        whyOthersWrong: request.options
-          .filter((o) => o !== request.correctAnswer)
-          .map((o) => ({
-            option: o,
-            reason: "MOCK — বাস্তব AI সক্রিয় হলে এই অপশনটি কেন ভুল তার ব্যাখ্যা দেখানো হবে।",
-          })),
-        keyDefinitions: [],
-        relatedConcepts: "",
-        examTip: "MOCK response — configure an API key for real exam tips.",
-        source: "mock",
-      });
-      const enc = new TextEncoder();
-      const mockStream = new ReadableStream<Uint8Array>({
-        start(controller) {
-          controller.enqueue(enc.encode(mockExplain));
-          controller.close();
-        },
-      });
-      const mockName = name;
-      const mockModel = modelName;
-      const mockSubjectId = subjectId;
-      const mockConversationId = conversation.id;
-      const mockUserId = userId;
-      const mockQuestion = request.question;
-      const mockSystem = system;
-      const mockUserText = userText;
-      const mockStarted = started;
-      runAfterResponse(async () => {
-        await persistExplainResult(mockUserId, mockConversationId, mockQuestion, mockExplain, mockName, mockModel, mockSubjectId);
-        await finalizeUsage({ userId: mockUserId, task: "solver", provider: mockName, model: mockModel, started: mockStarted, inputText: mockSystem + mockUserText, outputText: mockExplain, success: true, estimatedCostUsd: 0, intent: "explain" });
-      });
-      return { stream: mockStream, conversationId: conversation.id, provider: name, model: modelName };
-    }
+    // Development-only mock output is already a generic placeholder; in
+    // production mock candidates are filtered out before this point.
   } catch (err) {
+    if (process.env.NODE_ENV === "production") {
+      console.error("[ai:explain] all providers failed", err);
+      throw err;
+    }
     const formatted = JSON.stringify({
       correctAnswerExplanation: "দুঃখিত, ব্যাখ্যা তৈরি করা যাচ্ছে না। অনুগ্রহ করে কিছুক্ষণ পরে আবার চেষ্টা করুন।",
       whyOthersWrong: [],
@@ -988,12 +970,16 @@ export async function assistantTurn(opts: {
   let streamResult;
   try {
     const fo = await withFailover("assistant", {}, (p) =>
-      p.stream({ system: system + instructions, messages: modelMessages, maxTokens: 2048 }),
+      p.stream({ system: system + instructions, messages: modelMessages, maxTokens: 2048, timeoutMs: 20_000 }),
     );
     streamResult = fo.value;
     name = fo.provider;
     modelName = fo.model;
   } catch (err) {
+    if (process.env.NODE_ENV === "production") {
+      console.error("[ai:assistant] all providers failed", err);
+      throw err;
+    }
     const formatted = JSON.stringify({ reply: "দুঃখিত, এখন উত্তর তৈরি করা যাচ্ছে না। কিছুক্ষণ পর আবার চেষ্টা করুন।", suggestedActions: [], source: name });
     const enc = new TextEncoder();
     const fbStream = new ReadableStream<Uint8Array>({

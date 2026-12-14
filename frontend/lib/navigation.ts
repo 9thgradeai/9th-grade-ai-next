@@ -3,7 +3,7 @@
 import {
   BookOpen, LightningA, Target, TrendUp, Brain, Calendar, House,
   GraduationCap, FileText, ChartBar, Clock, Bookmark,
-  Question, Info, Shield, FileText as FileCheck, Users, Books, Pen, Trophy, GridFour, Newspaper, Compass,
+  Question, Info, Shield, FileText as FileCheck, Users, Books, Pen, Trophy, GridFour, Newspaper, Compass, SquaresFour,
 } from "@phosphor-icons/react";
 import { createElement, type ComponentType } from "react";
 import AiLogo from "@/components/ui/AiLogo";
@@ -30,7 +30,7 @@ export const NAVIGATION: MegaMenu[] = [
       { label: "Library", labelBn: "লাইব্রেরি", items: [
         { label: "Question Bank", labelBn: "প্রশ্নব্যাংক", href: "/dashboard/question-bank", icon: Books, desc: "10k+ syllabus-aligned questions", descBn: "১০ হাজার+ সিলেবাসভিত্তিক প্রশ্ন", auth: "any" },
         { label: "Flashcards", labelBn: "ফ্ল্যাশকার্ড", href: "/dashboard/flashcards", icon: Brain, desc: "Spaced repetition", descBn: "বিরতিমূলক পুনরাবৃত্তি", auth: "any" },
-        { label: "Subjects", labelBn: "বিষয়সমূহ", href: "/#syllabus", icon: GridFour, desc: "BCS syllabus map", descBn: "বিসিএস সিলেবাস ম্যাপ" },
+        { label: "Subjects", labelBn: "বিষয়সমূহ", href: "/#how-it-works", icon: GridFour, desc: "BCS syllabus map", descBn: "বিসিএস সিলেবাস ম্যাপ" },
         { label: "Archive", labelBn: "আর্কাইভ", href: "/archive", icon: FileText, desc: "Previous year papers (1982–2026)", descBn: "বিগত বছরের প্রশ্ন (১৯৮২–২০২৬)" },
       ]},
       { label: "Resources", labelBn: "রিসোর্স", items: [
@@ -47,7 +47,7 @@ export const NAVIGATION: MegaMenu[] = [
     groups: [
       { label: "Practice", labelBn: "অনুশীলন", items: [
         { label: "Quick Practice", labelBn: "দ্রুত অনুশীলন", href: "/dashboard/practice?mode=quick", icon: LightningA, desc: "Start instantly", descBn: "এখনই শুরু করুন" },
-        { label: "Question Drill", labelBn: "প্রশ্ন ড্রিল", href: "/dashboard/question-bank?view=drill", icon: BookOpen, desc: "Topic-wise drill", descBn: "টপিকভিত্তিক ড্রিল" },
+        { label: "Question Drill", labelBn: "প্রশ্ন ড্রিল", href: "/dashboard/question-bank", icon: BookOpen, desc: "Topic-wise drill", descBn: "টপিকভিত্তিক ড্রিল" },
         { label: "Study Planner", labelBn: "স্টাডি প্ল্যানার", href: "/dashboard/study-planner", icon: Calendar, desc: "Personalized schedule", descBn: "ব্যক্তিগত রুটিন" },
       ]},
       { label: "Review", labelBn: "রিভিউ", items: [
@@ -75,9 +75,10 @@ export const NAVIGATION: MegaMenu[] = [
     id: "ai", label: "AI", labelBn: "এআই", show: "always",
     groups: [
       { label: "AI Tools", labelBn: "এআই টুলস", items: [
-        { label: "AI Tutor", labelBn: "এআই টিউটর", href: "/dashboard/practice?mode=tutor", icon: AiGlyph, desc: "Bilingual doubt solving", descBn: "দ্বিভাষিক সমস্যা সমাধান" },
-        { label: "AI Solver", labelBn: "এআই সলভার", href: "/dashboard/practice?mode=solver", icon: Pen, desc: "Explain any question", descBn: "যেকোনো প্রশ্নের ব্যাখ্যা" },
-        { label: "Voice Tutor", labelBn: "ভয়েস টিউটর", href: "/dashboard/practice?mode=voice", icon: Question, desc: "Speak & learn", descBn: "বলে শিখুন" },
+        { label: "AI Advisor", labelBn: "এআই উপদেষ্টা", href: "/dashboard/advisor", icon: AiGlyph, desc: "Personalized exam guidance", descBn: "ব্যক্তিগত পরীক্ষার গাইডেন্স" },
+        { label: "AI Solver", labelBn: "এআই সলভার", href: "/dashboard/ai-solver", icon: Pen, desc: "Explain any question", descBn: "যেকোনো প্রশ্নের ব্যাখ্যা" },
+        { label: "Voice Tutor", labelBn: "ভয়েস টিউটর", href: "/dashboard/voice-interview", icon: Question, desc: "Speak & learn", descBn: "বলে শিখুন" },
+        { label: "AI Mock Test", labelBn: "এআই মক টেস্ট", href: "/dashboard/ai-mock", icon: Trophy, desc: "Generate practice tests", descBn: "প্র্যাকটিস টেস্ট তৈরি করুন" },
       ]},
       { label: "Workspace", labelBn: "ওয়ার্কস্পেস", items: [
         { label: "Dashboard Home", labelBn: "ড্যাশবোর্ড", href: "/dashboard/home", icon: House, desc: "AI coaching & insights", descBn: "এআই কোচিং ও ইনসাইট" },
@@ -102,9 +103,9 @@ export const NAVIGATION: MegaMenu[] = [
     id: "more", label: "More", labelBn: "আরও", show: "always",
     groups: [
       { label: "Product", labelBn: "পণ্য", items: [
-        { label: "How it works", labelBn: "যেভাবে কাজ করে", href: "/#features", icon: Compass, desc: "Features overview", descBn: "ফিচার পরিচিতি" },
-        { label: "Syllabus", labelBn: "সিলেবাস", href: "/#syllabus", icon: Books, desc: "Coverage map", descBn: "সিলেবাস ম্যাপ" },
-        { label: "Exam Engine", labelBn: "পরীক্ষা ইঞ্জিন", href: "/tracks", icon: Trophy, desc: "Tracks & archives", descBn: "ট্র্যাক ও আর্কাইভ" },
+        { label: "Home", labelBn: "হোম", href: "/", icon: House, desc: "Landing page", descBn: "ল্যান্ডিং পেজ" },
+        { label: "How it works", labelBn: "যেভাবে কাজ করে", href: "/#how-it-works", icon: Compass, desc: "Features overview", descBn: "ফিচার পরিচিতি" },
+        { label: "Syllabus & Tracks", labelBn: "সিলেবাস ও ট্র্যাক", href: "/tracks", icon: Trophy, desc: "Tracks & coverage", descBn: "ট্র্যাক ও সিলেবাস" },
       ]},
       { label: "Company", labelBn: "কোম্পানি", items: [
         { label: "About", labelBn: "আমাদের সম্পর্কে", href: "/about", icon: Info, desc: "Our mission", descBn: "আমাদের লক্ষ্য" },
@@ -113,6 +114,7 @@ export const NAVIGATION: MegaMenu[] = [
         { label: "Partners", labelBn: "পার্টনার", href: "/partners", icon: Users, desc: "Partnerships", descBn: "অংশীদারত্ব" },
       ]},
       { label: "Resources", labelBn: "রিসোর্স", items: [
+        { label: "Dashboard", labelBn: "ড্যাশবোর্ড", href: "/dashboard", icon: SquaresFour, desc: "Your study workspace", descBn: "আপনার স্টাডি ওয়ার্কস্পেস" },
         { label: "Docs / API", labelBn: "ডকস / এপিআই", href: "/docs", icon: FileText, desc: "Developer docs", descBn: "ডেভেলপার ডকস" },
         { label: "Onboarding", labelBn: "শুরু করুন", href: "/onboarding", icon: Question, desc: "Get started", descBn: "শুরু করা" },
       ]},

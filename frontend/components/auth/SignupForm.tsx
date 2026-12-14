@@ -1,6 +1,7 @@
 "use client"
 
 import { useEffect, useMemo, useState, type FormEvent } from "react"
+import Link from "next/link"
 import { Eye, EyeSlash, Rocket } from "@phosphor-icons/react"
 import { SurfaceField } from "./SurfaceField"
 import { AuthSubmitButton } from "./AuthSubmitButton"
@@ -60,6 +61,7 @@ export function SignupForm({
   const [password, setPassword] = useState("")
   const [confirm, setConfirm] = useState("")
   const [showPassword, setShowPassword] = useState(false)
+  const [showConfirm, setShowConfirm] = useState(false)
   const [capsLock, setCapsLock] = useState(false)
   const [fieldErrors, setFieldErrors] = useState<{
     name?: string
@@ -213,7 +215,7 @@ export function SignupForm({
       <SurfaceField
         id="signup-confirm"
         label="Confirm password"
-        type={showPassword ? "text" : "password"}
+        type={showConfirm ? "text" : "password"}
         name="new-password"
         value={confirm}
         onChange={(v) => {
@@ -227,8 +229,33 @@ export function SignupForm({
         error={fieldErrors.confirm}
         autoComplete="off"
         placeholder="Repeat your password"
+        rightSlot={
+          <button
+            type="button"
+            onClick={() => setShowConfirm((s) => !s)}
+            aria-label={showConfirm ? "Hide confirm password" : "Show confirm password"}
+            className="mr-1 flex min-h-[44px] min-w-[44px] items-center justify-center rounded-lg text-[var(--text-muted)] transition-colors hover:text-[var(--foreground)] focus-visible:ring-2 focus-visible:ring-emerald-400/80"
+          >
+            {showConfirm ? (
+              <EyeSlash className="h-4 w-4" aria-hidden="true" />
+            ) : (
+              <Eye className="h-4 w-4" aria-hidden="true" />
+            )}
+          </button>
+        }
       />
 
+      {/* Account already have link */}
+      <div className="mt-4 text-center">
+        <Link href="/login" className="text-sm text-emerald-400 hover:text-emerald-500">
+          Already have an account? Sign in
+        </Link>
+      </div>
+      <div className="mt-6 p-4 rounded-xl border border-zinc-300/20 bg-zinc-50/30">
+        <p className="text-xs text-zinc-600">
+          By signing up, you agree to our <Link href="/terms" className="underline text-emerald-400/80">Terms of Service</Link> and <Link href="/privacy" className="underline text-emerald-400/80">Privacy Policy</Link>. You must be at least 13 years old to register.
+        </p>
+      </div>
       {error && (
         <p
           role="alert"

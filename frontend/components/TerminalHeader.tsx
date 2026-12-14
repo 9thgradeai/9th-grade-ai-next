@@ -7,7 +7,7 @@ import BrandMark from "./ui/BrandMark";
 import LanguageToggle from "./ui/LanguageToggle";
 
 const navLinks = [
-  { href: "/#features", label: "Features", anchor: "#features" },
+  { href: "/#how-it-works", label: "Features", anchor: "#how-it-works" },
   { href: "/#syllabus", label: "Syllabus", anchor: "#syllabus" },
   { href: "/tracks", label: "Tracks" },
 ];

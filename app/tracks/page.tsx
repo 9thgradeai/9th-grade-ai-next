@@ -5,7 +5,7 @@ import { Bank, FileText, GraduationCap, Buildings, Scales, CheckCircle, ArrowUpR
 import PublicShell from "@/components/public/PublicShell";
 import PageHero from "@/components/public/PageHero";
 import SectionHeading from "@/components/ui/SectionHeading";
-import { prisma } from "~backend/db";
+import { getPlatformStats } from "~backend/services/platform-stats";
 
 export const revalidate = 3600;
 
@@ -29,7 +29,7 @@ const tracks = (questionCount: number) => [
     id: "bcs-preliminary",
     icon: Bank,
     title: "BCS Preliminary",
-    badge: "200 MARKS · 100 MCQ · 2 HRS",
+    badge: "200 MARKS · 200 MCQ · 2 HRS",
     description:
       "The first gate to the Bangladesh Civil Service. Master all 10 syllabus subjects, Bangla, English, Bangladesh & International Affairs, Geography, Science, Computer, Math, Mental Ability, and Ethics, with syllabus-aligned practice and full-length mock tests.",
     points: [
@@ -98,12 +98,7 @@ const tracks = (questionCount: number) => [
 ];
 
 export default async function TracksPage() {
-  let questionCount = 0;
-  try {
-    questionCount = await prisma.question.count();
-  } catch (error) {
-    console.error("[tracks] question.count failed, rendering with fallback 0:", error);
-  }
+  const { questionCount } = await getPlatformStats();
   const trackList = tracks(questionCount);
   return (
     <PublicShell>
