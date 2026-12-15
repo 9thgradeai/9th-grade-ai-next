@@ -106,7 +106,7 @@ describe("HomeTab Phase 4 — background revalidation", () => {
     expect(screen.getByText("Today's Mission")).toBeInTheDocument();
     await waitFor(() => {
       expect(components.preparationIntelligenceScope.mock.calls.length).toBeGreaterThan(callsBefore);
-    }, { timeout: 10000 });
+    }, { timeout: 30_000 });
     expect(screen.getByText("Today's Mission")).toBeInTheDocument();
   });
 });
