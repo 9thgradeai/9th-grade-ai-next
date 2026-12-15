@@ -92,22 +92,19 @@ test.describe('Exam Creation & Submission Flow (P0 Critical)', () => {
     expect(['submitted', 'resumed']).toContain(submitData.result.outcome);
   });
 
-  test('P0: AI tutor endpoint with mock fallback', async ({ page }) => {
+  test('P0: AI tutor fails cleanly when no provider is configured', async ({ page }) => {
     await registerViaApi(page, 'ai-tutor-test');
 
     const tutorResponse = await page.request.post('/api/ai/tutor', {
       data: { messages: [{ role: 'user', content: 'Solve: If 2x + 5 = 15, what is x?' }] },
     });
 
-    // Should return either a real provider response or a labelled mock fallback.
-    expect(tutorResponse.status(), 'tutor should not error').toBe(200);
-    const source = tutorResponse.headers()['x-ai-source'];
-    expect(source, 'provider/source must be labelled on the response').toBeTruthy();
-    expect(['mock', 'groq', 'anthropic']).toContain(source);
-
-    // The stream must contain a non-empty answer (mock included).
+    // Production never falls back to a mock answer. With no provider key in
+    // CI, the endpoint must fail loudly with a clean structured error that the
+    // UI can turn into a degraded-state banner (never a fake answer).
+    expect(tutorResponse.status(), 'tutor must not invent a mock answer').toBe(503);
     const body = await tutorResponse.text();
-    expect(body.trim().length).toBeGreaterThan(0);
+    expect(body).toContain('AI_UNAVAILABLE');
     expect(body).not.toMatch(/stack trace/i);
   });
 });
