@@ -8,7 +8,6 @@ import { useToast } from "@/components/ui/use-toast";
 import { HierarchicalConfigurator } from "./HierarchicalConfigurator";
 import { PracticeStart } from "./PracticeStart";
 import { LiveExamRunner } from "./LiveExamRunner";
-import { ExamQuestion } from "./ExamQuestionTypes";
 
 interface PracticeTabProps {
   params: { tab?: string; mode?: string; attemptId?: string };
@@ -43,7 +42,7 @@ export function PracticeTab({ params }: PracticeTabProps) {
   const [questionStatuses, setQuestionStatuses] = useState<Record<number, "not-visited" | "answered" | "marked">>({});
   const [markedForReview, setMarkedForReview] = useState<Set<number>>(new Set());
 
-  // Load question bank data (simulated - in production would come from API)
+  // Load question bank data
   const [treeData, setTreeData] = useState<
     | {
         subjectId: number;
@@ -62,8 +61,6 @@ export function PracticeTab({ params }: PracticeTabProps) {
 
   // Load tree data on mount
   useEffect(() => {
-    // In production, this would fetch from the question bank API
-    // For now, use mock data structure
     const mockTree = [
       {
         subjectId: 1,
@@ -113,27 +110,17 @@ export function PracticeTab({ params }: PracticeTabProps) {
   }, []);
 
   // Start exam handler
-  const handleStartExam = useCallback(async ({
-    subjectIds,
-    topicIds,
-    mode,
-    questionCount,
-    durationSec,
-    markingScheme,
-  }: {
-    subjectIds: number[];
-    topicIds: number[];
-    mode: "quick" | "custom" | "official";
-    questionCount: number;
-    durationSec: number;
-    markingScheme: "+1 / -0.25" | "+1 / -0.5";
+  const handleStartExam = useCallback((
+    subjectIds: number[],
+    topicIds: number[],
+    mode: "quick" | "custom" | "official",
+    questionCount: number,
+    durationSec: number,
+    markingScheme: "+1 / -0.25" | "+1 / -0.5",
   }) => {
-    // Generate UUID for attempt ID
     const attemptId = `${Date.now()}-${Math.random().toString(36).substr(2, 9)}`;
     setAttemptId(attemptId);
 
-    // In production, fetch questions from API based on filters
-    // For now, use mock questions
     const mockQuestions: ExamQuestion[] = [
       {
         id: 1,
@@ -157,7 +144,6 @@ export function PracticeTab({ params }: PracticeTabProps) {
         subtopic: "",
         difficulty: "EASY",
       },
-      // ... more mock questions
     ];
 
     setExamQuestions(mockQuestions.slice(0, questionCount));
@@ -166,7 +152,6 @@ export function PracticeTab({ params }: PracticeTabProps) {
     setQuestionStatuses({});
     setMarkedForReview(new Set());
 
-    // Navigate to exam view
     navigate(`/dashboard/practice/${attemptId}`, {
       state: { mode, fromConfigurator: true },
     });
@@ -174,8 +159,6 @@ export function PracticeTab({ params }: PracticeTabProps) {
 
   // Submit answer handler
   const handleSubmit = useCallback(async (answers: Record<number, string>) => {
-    // In production, call API to submit exam attempt
-    // For now, just navigate to review
     setMode("review");
   }, []);
 
@@ -187,7 +170,6 @@ export function PracticeTab({ params }: PracticeTabProps) {
 
   return (
     <div className="min-h-screen bg-[var(--dashboard-background)]">
-      {/* Header with language toggle and mode selector */}
       <header className="border-b border-[var(--dashboard-border-muted)] bg-[var(--dashboard-surface)]/80 backdrop-blur-md sticky top-0 z-20">
         <div className="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
           <div className="flex items-center gap-3">
@@ -200,11 +182,10 @@ export function PracticeTab({ params }: PracticeTabProps) {
               className="rounded-lg border p-2 text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dashboard-focus-ring)] hover:bg-[var(--dashboard-surface-hover)]"
               aria-label={lang === "bn" ? "হোম পাতা" : "Home"}
             >
-              ← 
+              ←
             </button>
           </div>
 
-          {/* Mode selector */}
           <div className="flex gap-2">
             <button
               type="button"
@@ -255,11 +236,9 @@ export function PracticeTab({ params }: PracticeTabProps) {
         </div>
       </header>
 
-      {/* Main content area */}
       <main className="max-w-7xl mx-auto p-4">
         {mode === "configurator" && (
           <div className="space-y-4">
-            {/* Hierarchical Configurator */}
             {treeData && (
               <HierarchicalConfigurator
                 tree={treeData}
@@ -268,16 +247,23 @@ export function PracticeTab({ params }: PracticeTabProps) {
                   ...Object.fromEntries(selectedTopics.map((t) => [t.toString(), 1])),
                   ...Object.fromEntries(selectedSubtopics.map((s) => [s.toString(), 1])),
                 }}
-                questionCounts={/* would come from API */}
-                userAccuracy={/* would come from API */}
+                questionCounts={{}}
+                userAccuracy={{}}
                 filters={filters}
                 onFilterChange={setFilters}
-                onSubjectChange={(id, state) => setSelectedSubjects(new Set([...selectedSubjects].has(Number(id)) ? new Set([...selectedSubjects].filter((x) => x !== Number(id))) : new Set([Number(id)])))}
-                onTopicChange={(id, state) => setSelectedTopics(new Set([...selectedTopics].has(Number(id)) ? new Set([...selectedTopics].filter((x) => x !== Number(id))) : new Set([Number(id)])))}
+                onSubjectChange={(id, state) =>
+                  setSelectedSubjects(
+                    new Set([...selectedSubjects].has(Number(id)) ? new Set([...selectedSubjects].filter((x) => x !== Number(id))) : new Set([Number(id)]))
+                  )
+                }
+                onTopicChange={(id, state) =>
+                  setSelectedTopics(
+                    new Set([...selectedTopics].has(Number(id)) ? new Set([...selectedTopics].filter((x) => x !== Number(id))) : new Set([Number(id)]))
+                  )
+                }
               />
             )}
 
-            {/* Practice Start Form */}
             <PracticeStart onStart={handleStartExam} />
           </div>
         )}
@@ -307,11 +293,23 @@ export function PracticeTab({ params }: PracticeTabProps) {
               onClick={() => setMode("configurator")}
               className="mt-4 rounded-lg border px-4 py-2 text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dashboard-focus-ring)]"
             >
-              {lang === "bn" ? " নতুন exam শুরু করুন" : "Start New Exam"}
+              {lang === "bn" ? "নতুন exam শুরু করুন" : "Start New Exam"}
             </button>
           </div>
         )}
       </main>
     </div>
   );
+}
+
+interface ExamQuestion {
+  id: number;
+  question: string;
+  options: string[];
+  correctAnswer: string;
+  explanation: string;
+  subject: string;
+  topic: string;
+  subtopic: string;
+  difficulty: "EASY" | "MEDIUM" | "HARD";
 }
