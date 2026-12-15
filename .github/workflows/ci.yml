@@ -17,7 +17,7 @@ concurrency:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
     env:
       NODE_ENV: test
@@ -70,7 +70,7 @@ jobs:
   # regresses against the committed baseline (docs/perf/client-baseline.json).
   # Runs in parallel with `test` so it never slows the regression suite.
   perf:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
     # NOTE: no NODE_ENV: production here — that would make `npm ci` skip the
     # devDependencies (next-pwa, @next/bundle-analyzer, tsx) this build needs.
@@ -124,7 +124,7 @@ jobs:
   # and .gitleaksignore (documented false positives). `--redact` ensures
   # a real finding is never echoed into CI logs in cleartext.
   secret-scan:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
