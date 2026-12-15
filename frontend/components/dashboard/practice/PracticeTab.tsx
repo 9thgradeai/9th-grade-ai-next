@@ -26,13 +26,9 @@ export function PracticeTab({ params }: PracticeTabProps) {
   const [selectedSubtopics, setSelectedSubtopics] = useState<Set<string>>(new Set());
   const [questionCount, setQuestionCount] = useState(10);
   const [durationSec, setDurationSec] = useState(600);
-  const [markingScheme, setMarkingScheme] = useState("+1 / -0.25");
-  const [filters, setFilters] = useState({
-    weakOnly: false,
-    unseenOnly: false,
-    pyqOnly: false,
-    difficulty: "All" as "All" | "Easy" | "Medium" | "Hard",
-  });
+  const markingSchemeOptions = ["+1 / -0.25", "+1 / -0.5"];
+  const [markingSchemeIdx, setMarkingSchemeIdx] = useState(0);
+  const markingScheme = markingSchemeOptions[markingSchemeIdx];
 
   // Exam attempt state
   const [attemptId, setAttemptId] = useState<string | null>(null);
@@ -86,7 +82,6 @@ export function PracticeTab({ params }: PracticeTabProps) {
       {
         subjectId: 2,
         subjectNameEn: "English Language & Literature",
-        subjectNameEn: "English Language & Literature",
         subjectNameBn: "ইংরেজি ভাষা ও সাহিত্য",
         topics: [
           {
@@ -110,63 +105,72 @@ export function PracticeTab({ params }: PracticeTabProps) {
   }, []);
 
   // Start exam handler
-  const handleStartExam = useCallback((
-    subjectIds: number[],
-    topicIds: number[],
-    mode: "quick" | "custom" | "official",
-    questionCount: number,
-    durationSec: number,
-    markingScheme: "+1 / -0.25" | "+1 / -0.5",
-  }) => {
-    const attemptId = `${Date.now()}-${Math.random().toString(36).substr(2, 9)}`;
-    setAttemptId(attemptId);
+  const handleStartExam = useCallback(
+    (
+      subjectIds: number[],
+      topicIds: number[],
+      mode: "quick" | "custom" | "official",
+      questionCount: number,
+      durationSec: number,
+      markingScheme: "+1 / -0.25" | "+1 / -0.5",
+    ) => {
+      const attemptId = `${Date.now()}-${Math.random().toString(36).substr(2, 9)}`;
+      setAttemptId(attemptId);
 
-    const mockQuestions: ExamQuestion[] = [
-      {
-        id: 1,
-        question: "If 2x + 5 = 15, what is x?",
-        options: ["2", "3", "5", "7"],
-        correctAnswer: "5",
-        explanation: "Solving: 2x + 5 = 15 → 2x = 10 → x = 5",
-        subject: "Mathematics",
-        topic: "Algebra",
-        subtopic: "",
-        difficulty: "EASY",
-      },
-      {
-        id: 2,
-        question: "Who is the current Prime Minister of Bangladesh?",
-        options: ["Sheikh Hasina", "Khaleda Zia", "Mujibur Rahman", "Abdul Hamid"],
-        correctAnswer: "Sheikh Hasina",
-        explanation: "Sheikh Hasina has been the Prime Minister of Bangladesh since 2009",
-        subject: "General Knowledge",
-        topic: "Politics",
-        subtopic: "",
-        difficulty: "EASY",
-      },
-    ];
+      const mockQuestions: ExamQuestion[] = [
+        {
+          id: 1,
+          question: "If 2x + 5 = 15, what is x?",
+          options: ["2", "3", "5", "7"],
+          correctAnswer: "5",
+          explanation: "Solving: 2x + 5 = 15 → 2x = 10 → x = 5",
+          subject: "Mathematics",
+          topic: "Algebra",
+          subtopic: "",
+          difficulty: "EASY",
+        },
+        {
+          id: 2,
+          question: "Who is the current Prime Minister of Bangladesh?",
+          options: ["Sheikh Hasina", "Khaleda Zia", "Mujibur Rahman", "Abdul Hamid"],
+          correctAnswer: "Sheikh Hasina",
+          explanation: "Sheikh Hasina has been the Prime Minister of Bangladesh since 2009",
+          subject: "General Knowledge",
+          topic: "Politics",
+          subtopic: "",
+          difficulty: "EASY",
+        },
+      ];
 
-    setExamQuestions(mockQuestions.slice(0, questionCount));
-    setCurrentQuestionIdx(0);
-    setSelectedOptions({});
-    setQuestionStatuses({});
-    setMarkedForReview(new Set());
+      setExamQuestions(mockQuestions.slice(0, questionCount));
+      setCurrentQuestionIdx(0);
+      setSelectedOptions({});
+      setQuestionStatuses({});
+      setMarkedForReview(new Set());
 
-    navigate(`/dashboard/practice/${attemptId}`, {
-      state: { mode, fromConfigurator: true },
-    });
-  }, []);
+      navigate(`/dashboard/practice/${attemptId}`, {
+        state: { mode, fromConfigurator: true },
+      });
+    },
+    []
+  );
 
   // Submit answer handler
-  const handleSubmit = useCallback(async (answers: Record<number, string>) => {
-    setMode("review");
-  }, []);
+  const handleSubmit = useCallback(
+    (answers: Record<number, string>) => {
+      setMode("review");
+    },
+    []
+  );
 
   // Navigate back handler
-  const handleNavigateBack = useCallback(() => {
-    const previousMode = mode === "exam" ? "configurator" : "home";
-    navigate(`/dashboard/${previousMode}`);
-  }, [navigate]);
+  const handleNavigateBack = useCallback(
+    () => {
+      const previousMode = mode === "exam" ? "configurator" : "home";
+      navigate(`/dashboard/${previousMode}`);
+    },
+    [navigate]
+  );
 
   return (
     <div className="min-h-screen bg-[var(--dashboard-background)]">
