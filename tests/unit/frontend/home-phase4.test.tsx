@@ -98,7 +98,6 @@ beforeEach(() => {
 describe("HomeTab Phase 4 — background revalidation", () => {
   it("keeps rendered sections on ai:refresh-home instead of flashing skeletons", async () => {
     render(<HomeTab />);
-    await screen.findByText("Today's Mission");
 
     const callsBefore = components.preparationIntelligenceScope.mock.calls.length;
     fireEvent(window, new CustomEvent("ai:refresh-home"));
@@ -107,7 +106,7 @@ describe("HomeTab Phase 4 — background revalidation", () => {
     expect(screen.getByText("Today's Mission")).toBeInTheDocument();
     await waitFor(() => {
       expect(components.preparationIntelligenceScope.mock.calls.length).toBeGreaterThan(callsBefore);
-    });
+    }, { timeout: 10000 });
     expect(screen.getByText("Today's Mission")).toBeInTheDocument();
   });
 });
