@@ -237,9 +237,14 @@ export const MAX_SUBMITTED_ANSWERS = 200;
  */
 export function validateSubmittedAnswers(
   value: unknown,
+  options: { allowEmpty?: boolean } = {},
 ): asserts value is Array<{ questionId: number; selected: string }> {
-  if (!Array.isArray(value) || value.length === 0) {
-    throw new ValidationError("answers must be a non-empty array.");
+  if (!Array.isArray(value) || (!options.allowEmpty && value.length === 0)) {
+    throw new ValidationError(
+      options.allowEmpty
+        ? "answers must be an array."
+        : "answers must be a non-empty array.",
+    );
   }
   if (value.length > MAX_SUBMITTED_ANSWERS) {
     throw new ValidationError(

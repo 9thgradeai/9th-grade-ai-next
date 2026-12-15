@@ -8,6 +8,7 @@ import {
   validateUpdateProfileInput,
   validateChangePasswordInput,
   validateQuestionSearchParams,
+  validateSubmittedAnswers,
   validatePagination,
   validatePositiveInteger,
   parseAdminListParams,
@@ -28,6 +29,20 @@ describe("shared error contract (Phase 7)", () => {
     for (const fn of bad) {
       await expect(Promise.resolve().then(fn)).rejects.toMatchObject(VALIDATION_ERROR);
     }
+  });
+});
+
+describe("validateSubmittedAnswers", () => {
+  it("rejects an empty array by default (daily quiz / exam contracts stay strict)", () => {
+    expect(() => validateSubmittedAnswers([])).toThrow(/non-empty array/);
+  });
+
+  it("allows an empty array when explicitly permitted (Question Bank practice)", () => {
+    expect(() => validateSubmittedAnswers([], { allowEmpty: true })).not.toThrow();
+    expect(() =>
+      validateSubmittedAnswers([{ questionId: 1, selected: "A" }], { allowEmpty: true }),
+    ).not.toThrow();
+    expect(() => validateSubmittedAnswers("nope", { allowEmpty: true })).toThrow(/must be an array/);
   });
 });
 

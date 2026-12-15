@@ -2,11 +2,12 @@
 
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { CaretRight, GridFour, BookOpen, Clock, ListChecks, Play, Calendar, Shuffle,  } from "@phosphor-icons/react";
+import { CaretRight, GridFour, BookOpen, Clock, ListChecks, Play, Calendar, Shuffle, CheckCircle } from "@phosphor-icons/react";
 import { api } from "@/lib/services/api";
 import { useEcosystem } from "@/lib/ecosystem-ctx";
 import type { ExamCategoryDTO, ExamDTO, ExamPaperDTO, QuestionDTO } from "@/lib/types";
 import RichText from "@/components/ui/RichText";
+import QuestionAnswerKey from "./QuestionAnswerKey";
 import ScrollPractice from "./ScrollPractice";
 
 type PaperSelection = {
@@ -41,6 +42,9 @@ export default function ExamLibraryView() {
   const [visibleCount, setVisibleCount] = useState(INITIAL_QUESTION_SLICE);
   const [loadingQuestions, setLoadingQuestions] = useState(false);
   const [drilling, setDrilling] = useState(false);
+  // Bulk study aid for this paper: reveal answers + explanations for every
+  // loaded question without submitting an attempt.
+  const [showAnswerKey, setShowAnswerKey] = useState(false);
   // Discovery controls, client-side search/filter/sort over real taxonomy.
   const [paperQuery, setPaperQuery] = useState("");
   const [paperSort, setPaperSort] = useState<"recent" | "questions" | "title">("recent");
@@ -78,6 +82,7 @@ export default function ExamLibraryView() {
   const choosePaper = async (paper: ExamPaperDTO, exam: ExamDTO, category: ExamCategoryDTO) => {
     setSelection({ paper, exam, category });
     setDrilling(false);
+    setShowAnswerKey(false);
     setVisibleCount(INITIAL_QUESTION_SLICE);
     setLoadingQuestions(true);
     try {
@@ -96,6 +101,7 @@ export default function ExamLibraryView() {
     setSelection(null);
     setQuestions([]);
     setDrilling(false);
+    setShowAnswerKey(false);
   };
 
   // ── Breadcrumb --------------------------------
@@ -179,13 +185,25 @@ export default function ExamLibraryView() {
                 ) : null}
               </div>
             </div>
-            <button
-              onClick={() => (questions.length ? setDrilling(true) : null)}
-              disabled={questions.length === 0}
-              className="min-h-11 px-4 rounded-full text-xs font-mono border border-[var(--primary)]/30 bg-[var(--dashboard-primary-subtle)] text-[var(--dashboard-primary)] hover:bg-[var(--dashboard-primary-subtle)] disabled:opacity-40 flex items-center gap-1.5 transition-all"
-            >
-              <Play className="w-3.5 h-3.5" aria-hidden="true" /> প্র্যাকটিস ({questions.length})
-            </button>
+            <div className="flex items-center gap-2 flex-wrap">
+              <button
+                onClick={() => (questions.length ? setDrilling(true) : null)}
+                disabled={questions.length === 0}
+                className="min-h-11 px-4 rounded-full text-xs font-mono border border-[var(--primary)]/30 bg-[var(--dashboard-primary-subtle)] text-[var(--dashboard-primary)] hover:bg-[var(--dashboard-primary-subtle)] disabled:opacity-40 flex items-center gap-1.5 transition-all"
+              >
+                <Play className="w-3.5 h-3.5" aria-hidden="true" /> প্র্যাকটিস ({questions.length})
+              </button>
+              <button
+                type="button"
+                onClick={() => setShowAnswerKey((show) => !show)}
+                aria-pressed={showAnswerKey}
+                data-cy="toggle-answer-key"
+                className="min-h-11 px-4 rounded-full text-xs font-mono border border-terminal-border text-[var(--dashboard-text-secondary)] hover:text-[var(--text-primary)] hover:border-[var(--accent)]/40 flex items-center gap-1.5 transition-all"
+              >
+                <CheckCircle className="w-3.5 h-3.5" aria-hidden="true" />
+                {showAnswerKey ? "উত্তর লুকান" : "সব উত্তর ও ব্যাখ্যা"}
+              </button>
+            </div>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-4 text-center">
@@ -209,6 +227,13 @@ export default function ExamLibraryView() {
             </div>
           </div>
         </div>
+
+        {showAnswerKey && (
+          <QuestionAnswerKey
+            questions={questions}
+            title={`${paper.titleBn} — সব উত্তর ও ব্যাখ্যা`}
+          />
+        )}
 
         <div className="text-[11px] text-[var(--dashboard-text-muted)] font-mono flex items-center justify-between">
           <span>নিচের প্রশ্নগুলো এই পেপার থেকে</span>

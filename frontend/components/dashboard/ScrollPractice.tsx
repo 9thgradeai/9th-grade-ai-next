@@ -17,14 +17,13 @@ export type DrillAnswered = {
 
 /**
  * Scrollable practice view: every question in the set is rendered at once in a
- * single scrollable column and can be answered independently. The user picks an
- * option for each question, then submits all answers in one go
- * (/api/practice/submit). After submission, correctness feedback and the
- * explanation are revealed inline per question.
+ * single scrollable column and can be answered independently. Submit is always
+ * available — any subset (including none) is accepted — and after submission
+ * correctness feedback and explanations are revealed inline for every question.
  *
  * Unlike the one-at-a-time QuestionDrill, this is optimized for reviewing a
- * large question set by scrolling rather than stepping. It is scoped to the
- * MISTAKES tab practice flow.
+ * large question set by scrolling rather than stepping. It is shared by the
+ * MISTAKES tab and both Question Bank browse sections.
  */
 
 export default function ScrollPractice({
@@ -70,14 +69,12 @@ export default function ScrollPractice({
     [questions, answers, feedback],
   );
 
-  const enoughAnswered = questions.every((q) => answers[q.id] != null);
-
   const toggleExpand = (id: number) => {
     setExpanded((prev) => ({ ...prev, [id]: !prev[id] }));
   };
 
   const handleSubmit = async () => {
-    if (submitting || submitInFlightRef.current || !enoughAnswered) return;
+    if (submitting || submitInFlightRef.current) return;
     submitInFlightRef.current = true;
     setSubmitting(true);
     const payload = questions
@@ -154,11 +151,15 @@ export default function ScrollPractice({
       </div>
 
       {!submitted && (
-        <div className="flex items-center gap-2 text-xs text-[var(--dashboard-text-muted)] font-mono">
+        <div className="flex flex-wrap items-center gap-2 text-xs text-[var(--dashboard-text-muted)] font-mono">
           <span className="px-2 py-1 rounded bg-[var(--dashboard-primary-subtle)] border border-[var(--primary)]/20 text-[var(--dashboard-primary)]">
-            {answeredCount === total ? "সব প্রশ্নের উত্তর দেওয়া হয়েছে" : `${total - answeredCount}টি উত্তর বাকি`}
+            {answeredCount === 0
+              ? "এখনো কোনো উত্তর দেওয়া হয়নি"
+              : answeredCount === total
+                ? "সব প্রশ্নের উত্তর দেওয়া হয়েছে"
+                : `${answeredCount}/${total} উত্তর দেওয়া হয়েছে`}
           </span>
-          <span>প্রতিটি প্রশ্নের নিচে উত্তর দিয়ে একবারে জমা দিন।</span>
+          <span>যেকোনো সংখ্যক উত্তর দিয়ে জমা দিন; বাকি প্রশ্নের উত্তর ও ব্যাখ্যা জমার পর দেখা যাবে।</span>
         </div>
       )}
 
@@ -178,13 +179,13 @@ export default function ScrollPractice({
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: Math.min(qi * 0.03, 0.4) }}
               className={`glass-card rounded-2xl border p-4 ${
-                submitted
-                  ? qFb?.justMastered
+                !submitted || selected == null
+                  ? "border-terminal-border"
+                  : qFb?.justMastered
                     ? "border-[var(--primary)]/40"
                     : isCorrect
                       ? "border-[var(--primary)]/20"
                       : "border-[var(--danger)]/30"
-                  : "border-terminal-border"
               }`}
             >
               <div className="text-[11px] text-[var(--dashboard-text-muted)] font-mono uppercase tracking-wider mb-2">
@@ -232,7 +233,11 @@ export default function ScrollPractice({
 
               {submitted && (
                 <div className="mt-3 flex items-center gap-2 text-xs font-mono flex-wrap">
-                  {qFb?.justMastered ? (
+                  {selected == null ? (
+                    <span className="px-2 py-0.5 rounded bg-[var(--surface-overlay)] text-[var(--dashboard-text-muted)] border border-terminal-border">
+                      উত্তর দেওয়া হয়নি — সঠিক উত্তর সবুজে চিহ্নিত।
+                    </span>
+                  ) : qFb?.justMastered ? (
                     <span className="px-2 py-0.5 rounded bg-[var(--dashboard-primary-subtle)] text-[var(--dashboard-primary)] border border-[var(--primary)]/40">
                       এই প্রশ্নটি এখন আয়ত্ত, চমৎকার!
                     </span>
@@ -288,10 +293,10 @@ export default function ScrollPractice({
             </span>
             <button
               onClick={() => void handleSubmit()}
-              disabled={!enoughAnswered || submitting}
+              disabled={submitting}
               className="px-6 py-2.5 min-h-11 bg-[var(--accent)] text-[var(--dashboard-text-inverse)] font-mono text-sm rounded-lg hover:bg-[var(--accent-hover)] transition-colors disabled:opacity-40 flex items-center gap-2"
             >
-              <ArrowUp className="w-4 h-4" /> {submitting ? "সংরক্ষণ হচ্ছে…" : "সব উত্তর জমা দিন"}
+              <ArrowUp className="w-4 h-4" /> {submitting ? "সংরক্ষণ হচ্ছে…" : "উত্তর জমা দিন"}
             </button>
           </>
         ) : (

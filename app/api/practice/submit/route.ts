@@ -26,7 +26,10 @@ export async function POST(request: Request) {
     await assertSubmitAllowed(userId);
 
     const body = (await request.json().catch(() => ({}))) as { answers?: SubmittedAnswer[]; ecosystem?: string };
-    validateSubmittedAnswers(body.answers);
+    // Question Bank practice lets learners submit any subset — including none —
+    // so they can review the answer key without answering first. Daily quiz and
+    // exam submissions keep the strict non-empty contract.
+    validateSubmittedAnswers(body.answers, { allowEmpty: true });
 
     const summary = await submitPracticeAnswers(userId, body.answers, body.ecosystem ?? null);
     // Fresh attempts change every aggregate the intelligence endpoint serves.

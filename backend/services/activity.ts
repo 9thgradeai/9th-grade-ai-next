@@ -152,6 +152,23 @@ export async function submitPracticeAnswers(
   answers: SubmittedAnswer[],
   ecosystemCode?: string | null,
 ): Promise<SubmissionSummary> {
+  // An empty practice submission is a deliberate answer-key reveal: the
+  // learner chose to submit without selecting anything. Return a zeroed
+  // summary without recording attempts, awarding points, or emitting events.
+  if (answers.length === 0) {
+    return {
+      correct: 0,
+      total: 0,
+      score: 0,
+      pointsEarned: 0,
+      wrong: 0,
+      negativeMarks: 0,
+      finalScore: 0,
+      penaltyPerWrong: ecosystemCode === "BANGLADESH_BANK" ? 0.25 : 0.5,
+      feedback: {},
+    };
+  }
+
   try {
     // Unanswered questions are sent as "" (or []) — skip them so they are
     // neither scored as wrong nor recorded as an attempt (deflating accuracy

@@ -129,10 +129,14 @@ Simplified zone layout, mobile-first and fluid from 320px up:
 2. **Category strip** — horizontally scrollable chip row (`overflow-x-auto`,
    scrollbar hidden, keyboard-reachable `role="group"`).
 3. **Control row** — `সব প্রশ্ন` / `সংরক্ষিত (n)` view segmented control, a
-   `ফিল্টার` toggle with an active-count badge, and a `প্র্যাকটিস (n)` launcher.
+   `ফিল্টার` toggle with an active-count badge, a `প্র্যাকটিস (n)` launcher, and
+   a `সব উত্তর ও ব্যাখ্যা` toggle (bulk answer key for the *current* list).
 4. **Filters** — collapsible panel (PYQ year, sources, BCS terms) with groups
    and clear-all; collapses to applied-filter chips when closed.
-5. **List** — accordion question cards (one open at a time; `aria-expanded` /
+5. **Answer key** — when toggled, `QuestionAnswerKey` lists every currently
+   displayed question with its correct answer and explanation. Study-only:
+   it never submits an attempt or changes progress.
+6. **List** — accordion question cards (one open at a time; `aria-expanded` /
    `aria-controls`; option letters ক/খ/গ/ঘ, correct option highlighted,
    "সঠিক উত্তর" + explanation blocks, 44px bookmark button outside the expand
    hit target) → `আরও দেখুন` pagination (50 per page).
@@ -140,9 +144,14 @@ Simplified zone layout, mobile-first and fluid from 320px up:
 Saved view (deep-linked from `?view=bookmarks` via the `__saved__` sentinel)
 loads only bookmarked questions; load failures render an error + retry state.
 Practice runs an inline `ScrollPractice` drill over the current filtered set.
+`ScrollPractice` accepts **any** subset of answers — including zero — so the
+submit button is never gated on answering every question; after submission it
+reveals correct answers and explanations for all questions, marking unanswered
+ones as "উত্তর দেওয়া হয়নি" rather than wrong.
 
 Exam mode → `ExamLibraryView` (Category → Exam → Paper hierarchy, progressive
-rendering, paper stats, provenance badge, Practice button).
+rendering, paper stats, provenance badge, Practice button, and the same bulk
+answer-key toggle scoped to the selected paper).
 
 ### Mistakes — `WrongAnswerNotebookTab.tsx`
 

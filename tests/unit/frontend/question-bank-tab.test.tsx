@@ -228,12 +228,27 @@ describe("QuestionBankTab (simplified redesign)", () => {
     expect(within(card).getByText("ব্যাখ্যা 1")).toBeVisible();
   });
 
+  it("shows a bulk answer key for every question in the selected subject", async () => {
+    renderTab();
+    await screen.findByText("প্রশ্ন নং 1?");
+    expect(screen.queryByTestId("answer-key")).not.toBeInTheDocument();
+
+    fireEvent.click(screen.getByRole("button", { name: "সব উত্তর ও ব্যাখ্যা" }));
+    const key = await screen.findByTestId("answer-key");
+    expect(within(key).getAllByText(/সঠিক উত্তর/)).toHaveLength(2);
+    expect(within(key).getByText("ব্যাখ্যা 1")).toBeInTheDocument();
+    expect(within(key).getByText("ব্যাখ্যা 2")).toBeInTheDocument();
+
+    fireEvent.click(screen.getByRole("button", { name: "উত্তর লুকান" }));
+    expect(screen.queryByTestId("answer-key")).not.toBeInTheDocument();
+  });
+
   it("enters and exits scroll practice from the control row", async () => {
     renderTab();
     fireEvent.click(await screen.findByRole("button", { name: "প্র্যাকটিস (2)" }));
     // Practice replaces the tab with the full-height ScrollPractice view.
     expect(await screen.findByText(/স্ক্রল প্র্যাকটিস/)).toBeInTheDocument();
-    expect(screen.getByRole("button", { name: "সব উত্তর জমা দিন" })).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "উত্তর জমা দিন" })).toBeInTheDocument();
     // The header "বাতিল" exits back to the list (single back path).
     fireEvent.click(screen.getByRole("button", { name: "বাতিল" }));
     expect(await screen.findByText("প্রশ্ন ব্যাংক")).toBeInTheDocument();

@@ -44,6 +44,7 @@ import RichText from "@/components/ui/RichText";
 import { SkeletonTable } from "@/components/ui/Skeleton";
 import ExamLibraryView from "@/components/dashboard/ExamLibraryView";
 import MediaAttachmentView from "@/components/dashboard/practice/MediaAttachmentView";
+import QuestionAnswerKey from "@/components/dashboard/QuestionAnswerKey";
 import ScrollPractice from "@/components/dashboard/ScrollPractice";
 import { useToastSafe } from "@/lib/toast-ctx";
 import { useEcosystem } from "@/lib/ecosystem-ctx";
@@ -344,6 +345,9 @@ export default function QuestionBankTab() {
 
   // Expandable card: at most one question open at a time.
   const [expandedId, setExpandedId] = useState<number | null>(null);
+
+  // Bulk study aid: reveal correct answers + explanations for the whole list.
+  const [showAnswerKey, setShowAnswerKey] = useState(false);
 
   // Unified practice state: entering practice replaces the whole tab with a
   // full-height ScrollPractice view (one back path, no nested back buttons).
@@ -761,7 +765,24 @@ export default function QuestionBankTab() {
           <Sparkle className="w-4 h-4" aria-hidden="true" />
           প্র্যাকটিস ({practicePool.length})
         </Button>
+        <Button
+          variant="secondary"
+          size="sm"
+          onClick={() => setShowAnswerKey((show) => !show)}
+          aria-pressed={showAnswerKey}
+          data-cy="toggle-answer-key"
+        >
+          <CheckCircle className="w-4 h-4" aria-hidden="true" />
+          {showAnswerKey ? "উত্তর লুকান" : "সব উত্তর ও ব্যাখ্যা"}
+        </Button>
       </div>
+
+      {showAnswerKey && (
+        <QuestionAnswerKey
+          questions={displayQuestions}
+          title={`${view === "saved" ? "সংরক্ষিত" : category} — সব উত্তর ও ব্যাখ্যা`}
+        />
+      )}
 
       {/* ── Zone 4: filters (panel when open, chips when collapsed) ─────── */}
       {filtersOpen ? (

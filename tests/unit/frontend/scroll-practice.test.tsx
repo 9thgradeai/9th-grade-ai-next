@@ -67,7 +67,8 @@ describe("ScrollPractice (MISTAKES tab scrollable drill)", () => {
     // Two independent answer rows of A-D options.
     expect(screen.getAllByText("A.")).toHaveLength(2);
     expect(screen.getAllByText("D.")).toHaveLength(2);
-    expect(screen.getByText(/0\/2 উত্তর দেওয়া হয়েছে/)).toBeTruthy();
+    expect(screen.getByText("এখনো কোনো উত্তর দেওয়া হয়নি")).toBeTruthy();
+    expect(screen.getByText("কোনো উত্তর বাছাই হয়নি")).toBeTruthy();
   });
 
   it("allows answering questions independently and submits all at once", async () => {
@@ -87,7 +88,7 @@ describe("ScrollPractice (MISTAKES tab scrollable drill)", () => {
     fireEvent.click(screen.getAllByText("A.")[0]);
     // Answer Q2 wrongly (correct answer is C) so only Q1 shows correct feedback.
     fireEvent.click(screen.getAllByText("B.")[1]);
-    fireEvent.click(screen.getByText("সব উত্তর জমা দিন"));
+    fireEvent.click(screen.getByText("উত্তর জমা দিন"));
 
     await waitFor(() => {
       expect(api.submitPractice).toHaveBeenCalledWith([
@@ -103,17 +104,55 @@ describe("ScrollPractice (MISTAKES tab scrollable drill)", () => {
     expect(screen.getByText("1/2 ঠিক")).toBeTruthy();
   });
 
-  it("keeps the submit button disabled until every question is answered", async () => {
+  it("accepts a partial submission without requiring every question", async () => {
+    vi.mocked(api.submitPractice).mockResolvedValue({
+      correct: 1,
+      total: 1,
+      score: 100,
+      pointsEarned: 10,
+      feedback: {},
+    } as never);
+
     render(<ScrollPractice questions={makeQuestions()} />);
 
-    const submit = screen.getByText("সব উত্তর জমা দিন").closest("button");
-    expect(submit?.hasAttribute("disabled")).toBe(true);
-
-    fireEvent.click(screen.getAllByText("B.")[0]);
-    fireEvent.click(screen.getAllByText("C.")[1]);
+    fireEvent.click(screen.getAllByText("A.")[0]);
+    fireEvent.click(screen.getByText("উত্তর জমা দিন"));
 
     await waitFor(() => {
-      expect(screen.getByText("সব উত্তর জমা দিন").closest("button")?.hasAttribute("disabled")).toBe(false);
+      expect(api.submitPractice).toHaveBeenCalledWith([{ questionId: 1, selected: "A" }]);
+    });
+    // The unanswered question still reveals its answer key after submission.
+    expect(screen.getAllByText("ব্যাখ্যা")).toHaveLength(2);
+  });
+
+  it("submits with no answers selected and reveals every answer and explanation", async () => {
+    vi.mocked(api.submitPractice).mockResolvedValue({
+      correct: 0,
+      total: 0,
+      score: 0,
+      pointsEarned: 0,
+      feedback: {},
+    } as never);
+
+    render(<ScrollPractice questions={makeQuestions()} />);
+
+    const submit = screen.getByText("উত্তর জমা দিন").closest("button");
+    expect(submit?.hasAttribute("disabled")).toBe(false);
+    fireEvent.click(submit!);
+
+    await waitFor(() => {
+      expect(api.submitPractice).toHaveBeenCalledWith([]);
+    });
+    expect(screen.getByText("0/2 ঠিক")).toBeTruthy();
+    expect(screen.getAllByText(/উত্তর দেওয়া হয়নি/)).toHaveLength(2);
+
+    const revealButtons = screen.getAllByText("ব্যাখ্যা");
+    expect(revealButtons).toHaveLength(2);
+    fireEvent.click(revealButtons[0]);
+    fireEvent.click(revealButtons[1]);
+    await waitFor(() => {
+      expect(screen.getByText(/Two plus two equals four/)).toBeTruthy();
+      expect(screen.getByText(/Three plus three equals six/)).toBeTruthy();
     });
   });
 
@@ -133,7 +172,7 @@ describe("ScrollPractice (MISTAKES tab scrollable drill)", () => {
 
     fireEvent.click(screen.getAllByText("A.")[0]);
     fireEvent.click(screen.getAllByText("C.")[1]);
-    fireEvent.click(screen.getByText("সব উত্তর জমা দিন"));
+    fireEvent.click(screen.getByText("উত্তর জমা দিন"));
 
     await waitFor(() => {
       expect(screen.queryAllByText("ব্যাখ্যা").length).toBeGreaterThanOrEqual(2);
@@ -165,7 +204,7 @@ describe("ScrollPractice (MISTAKES tab scrollable drill)", () => {
 
     fireEvent.click(screen.getAllByText("A.")[0]);
     fireEvent.click(screen.getAllByText("C.")[1]);
-    fireEvent.click(screen.getByText("সব উত্তর জমা দিন"));
+    fireEvent.click(screen.getByText("উত্তর জমা দিন"));
 
     await waitFor(() => {
       expect(screen.getByText("রেজাল্ট দেখুন")).toBeTruthy();
