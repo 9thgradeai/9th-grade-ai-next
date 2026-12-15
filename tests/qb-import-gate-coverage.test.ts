@@ -69,6 +69,12 @@ const ALLOWLIST: Record<
     reason: "bcsTerm metadata only (no text writes)",
     allowedTextFields: [],
   },
+  "scripts/fix-canonical-taxonomy.ts": {
+    reason:
+      "canonical taxonomy repair: dry-run by default (--apply required); re-points question/topic subjectId and rewrites only Subject display names (nameBn/nameEn), never question text",
+    allowedTextFields: [],
+    markers: [/DRY RUN/, /--apply/],
+  },
   "scripts/qb-forensics/migrate.ts": {
     reason:
       "generic field-migration engine; writes only classified AUTO fixes after invariant() passes, dry-run by default",

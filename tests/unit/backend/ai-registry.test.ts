@@ -8,20 +8,25 @@ afterEach(() => {
 });
 
 describe("provider registry mock-only warning", () => {
-  it("warns once naming the missing keys when nothing is configured", () => {
+  it("logs one operator-only alert (no env keys) when nothing is configured", () => {
     vi.stubEnv("GROQ_API_KEY", "");
     vi.stubEnv("ANTHROPIC_API_KEY", "");
+    const error = vi.spyOn(console, "error").mockImplementation(() => {});
     const warn = vi.spyOn(console, "warn").mockImplementation(() => {});
     try {
       const first = resolveModelCandidates("tutor");
       expect(first.map((s) => s.name)).toEqual(["mock"]);
       const second = resolveModelCandidates("assistant");
       expect(second.map((s) => s.name)).toEqual(["mock"]);
-      expect(warn).toHaveBeenCalledTimes(1);
-      expect(warn.mock.calls[0][0]).toContain("GROQ_API_KEY");
-      expect(warn.mock.calls[0][0]).toContain("ANTHROPIC_API_KEY");
+      expect(error).toHaveBeenCalledTimes(1);
+      expect(error.mock.calls[0][0]).toContain("[ai] No configured AI provider");
+      // Provider/env internals are for operators only — never in student DTOs.
+      expect(error.mock.calls[0][0]).not.toContain("GROQ_API_KEY");
+      expect(error.mock.calls[0][0]).not.toContain("ANTHROPIC_API_KEY");
+      expect(warn).not.toHaveBeenCalled();
     } finally {
       warn.mockRestore();
+      error.mockRestore();
     }
   });
 

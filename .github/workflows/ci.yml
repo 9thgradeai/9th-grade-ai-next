@@ -71,7 +71,9 @@ jobs:
   # runtime throws uncaught pageerrors the audit fixtures fail on), with a
   # seeded Postgres. Runs in parallel with `test`.
   e2e:
-    runs-on: ubuntu-latest
+    # Pin: ubuntu-latest now points at 26.04, whose Microsoft apt repo returns
+    # 403 during `playwright install --with-deps`, killing the job before tests.
+    runs-on: ubuntu-24.04
     # Budget: npm ci + Playwright install + DB seed (~3min), then the
     # webServer runs `next build` before `next start` (~3-4min on a runner)
     # and the full suite against the prod server (~5-8min). 20min was not
