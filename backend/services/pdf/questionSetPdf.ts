@@ -335,34 +335,58 @@ async function launchBrowser() {
 }
 
 async function renderOnce(html: string, scale: number): Promise<Buffer> {
-  const browser = await launchBrowser();
+  let browser;
+  try {
+    browser = await launchBrowser();
+  } catch (launchErr) {
+    console.error("[question-bank-export] Chromium launch failed:", launchErr instanceof Error ? launchErr.stack : String(launchErr));
+    throw new PdfExportError(500, "Chromium launch failed", "PDF_EXPORT_RENDER_ERROR", "render", randomUUID());
+  }
   try {
     const context = await browser.newContext({
       viewport: { width: 1240, height: 1754 },
-      deviceScaleFactor: 2,
     });
     const page = await context.newPage();
-    await page.setContent(html, { waitUntil: "load", timeout: 60_000 });
-    // Wait for fonts (including bundled Bengali) to be fully ready.
-    await page.evaluate(async () => {
-      // Await bundled @font-face loading before printing (FontFaceSet.ready).
-      const fonts = (document as unknown as { fonts?: { ready: Promise<unknown> } }).fonts;
-      if (fonts) await fonts.ready;
-    });
-    // Small settle time for layout after fonts
+    try {
+      await page.setContent(html, { waitUntil: "load", timeout: 60_000 });
+    } catch (setContentErr) {
+      await context.close().catch(() => {});
+      await browser.close().catch(() => {});
+      console.error("[question-bank-export] HTML content load failed:", setContentErr instanceof Error ? setContentErr.stack : String(setContentErr));
+      throw new PdfExportError(500, "HTML content load failed", "PDF_EXPORT_RENDER_ERROR", "render", randomUUID());
+    }
+    try {
+      // Wait for fonts (including bundled Bengali) to be fully ready.
+      await page.evaluate(async () => {
+        const fonts = (document as unknown as { fonts?: { ready: Promise<unknown> } }).fonts;
+        if (fonts) await fonts.ready;
+      });
+    } catch (_fontsErr) {
+      // Non-fatal: fonts may still render via fallback; continue to print.
+    }
     await page.waitForTimeout(150);
     await page.emulateMedia({ media: "print" });
-    const pdf = await page.pdf({
-      format: "A4",
-      printBackground: true,
-      preferCSSPageSize: true,
-      scale,
-      margin: { top: "0", right: "0", bottom: "0", left: "0" },
-    });
+    let pdf: Buffer;
+    try {
+      pdf = await page.pdf({
+        format: "A4",
+        printBackground: true,
+        preferCSSPageSize: true,
+        scale,
+        margin: { top: "0", right: "0", bottom: "0", left: "0" },
+      });
+    } catch (pdfErr) {
+      await context.close().catch(() => {});
+      await browser.close().catch(() => {});
+      console.error("[question-bank-export] PDF generation failed:", pdfErr instanceof Error ? pdfErr.stack : String(pdfErr));
+      throw new PdfExportError(500, "PDF generation failed", "PDF_EXPORT_RENDER_ERROR", "render", randomUUID());
+    }
     await context.close();
     return Buffer.from(pdf);
   } finally {
-    await browser.close().catch(() => {});
+    if (browser) {
+      await browser.close().catch(() => {});
+    }
   }
 }
 
@@ -395,6 +419,7 @@ export async function renderQuestionSetPdf(doc: QuestionSetPdfDocument): Promise
     try {
       buffer = await renderOnce(html, 1);
     } catch (renderErr) {
+      console.error(`[question-bank-export] [${requestId}] render stage 1 failed:`, renderErr instanceof Error ? renderErr.stack : String(renderErr));
       if (renderErr instanceof PdfExportError) throw renderErr;
       throw new PdfExportError(500, "PDF rendering failed", "PDF_EXPORT_RENDER_ERROR", "render", requestId);
     }
@@ -410,6 +435,7 @@ export async function renderQuestionSetPdf(doc: QuestionSetPdfDocument): Promise
           try {
             buffer = await renderOnce(html, 0.94);
           } catch (renderErr) {
+            console.error(`[question-bank-export] [${requestId}] render stage 2 (scale 0.94) failed:`, renderErr instanceof Error ? renderErr.stack : String(renderErr));
             if (renderErr instanceof PdfExportError) throw renderErr;
             throw new PdfExportError(500, "PDF rendering failed", "PDF_EXPORT_RENDER_ERROR", "render", requestId);
           }
@@ -421,6 +447,7 @@ export async function renderQuestionSetPdf(doc: QuestionSetPdfDocument): Promise
           try {
             buffer = await renderOnce(tighter, 0.92);
           } catch (renderErr) {
+            console.error(`[question-bank-export] [${requestId}] render stage 3 (tighter) failed:`, renderErr instanceof Error ? renderErr.stack : String(renderErr));
             if (renderErr instanceof PdfExportError) throw renderErr;
             throw new PdfExportError(500, "PDF rendering failed", "PDF_EXPORT_RENDER_ERROR", "render", requestId);
           }
