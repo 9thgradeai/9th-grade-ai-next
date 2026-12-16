@@ -197,7 +197,16 @@ async function run(request: Request, requestId: string, getTime: () => number, m
   };
 
   mark("render");
-  const result = await renderQuestionSetPdf(doc);
+  let result;
+  try {
+    result = await renderQuestionSetPdf(doc);
+  } catch (renderErr) {
+    // PdfExportError (e.g. PDF_EXPORT_FONT_ERROR raised inside the renderer)
+    // is already classified with its own code/stage — re-throw as-is so the
+    // client sees the specific failure instead of a generic render error.
+    if (renderErr instanceof PdfExportError) throw renderErr;
+    throw new PdfExportError(500, "PDF rendering failed", "PDF_EXPORT_RENDER_ERROR", "render", requestId);
+  }
 
   mark("respond");
   const durationMs = getTime();

@@ -5,9 +5,11 @@
  * - A4, strict concise mode for 100Q<=2p / 200Q<=4p
  */
 import "server-only";
+import { randomUUID } from "crypto";
 import fs from "fs";
 import path from "path";
 import type { QuestionSetPdfDocument, QuestionSetPdfResult, PdfLayoutMode, PdfContentMode } from "./questionSetPdfTypes";
+import { PdfExportError } from "./examPdfErrors";
 import { renderMathHtml, katexInlineCss } from "./mathHtml";
 import { normalizePdfText } from "./questionSetNormalize";
 
@@ -21,7 +23,7 @@ function loadFontB64(file: string): string {
     path.join(process.cwd(), "fonts", file),
   ];
   const p = candidates.find((c) => fs.existsSync(c));
-  if (!p) throw new Error(`PDF_FONT_MISSING:${file}`);
+  if (!p) throw new PdfExportError(500, `Font missing: ${file}`, "PDF_EXPORT_FONT_ERROR", "render", randomUUID());
   const b64 = fs.readFileSync(p).toString("base64");
   if (!_fontCache) _fontCache = {};
   _fontCache[file] = b64;
@@ -365,59 +367,81 @@ async function renderOnce(html: string, scale: number): Promise<Buffer> {
 }
 
 export async function renderQuestionSetPdf(doc: QuestionSetPdfDocument): Promise<QuestionSetPdfResult> {
+  const requestId = randomUUID();
   if (!doc.questions || doc.questions.length === 0) {
-    throw new Error("PDF_EXPORT_NO_QUESTIONS");
+    throw new PdfExportError(400, "No questions for export", "PDF_EXPORT_DATA_ERROR", "render", requestId);
   }
-  // normalize all questions defensively (server-side guarantee)
-  const normalized: QuestionSetPdfDocument = {
-    ...doc,
-    title: clean(doc.title) || "Question Paper",
-    subtitle: clean(doc.subtitle),
-    ecosystem: clean(doc.ecosystem),
-    questions: doc.questions.map((q, i) => ({
-      number: q.number || i + 1,
-      question: clean(q.question),
-      options: (q.options || []).map((o) => clean(o)).filter(Boolean),
-      correctAnswer: clean(q.correctAnswer),
-      explanation: clean(q.explanation),
-      subject: clean(q.subject),
-      sourceExam: clean(q.sourceExam),
-      year: q.year ?? null,
-    })),
-  };
+  try {
+    // normalize all questions defensively (server-side guarantee)
+    const normalized: QuestionSetPdfDocument = {
+      ...doc,
+      title: clean(doc.title) || "Question Paper",
+      subtitle: clean(doc.subtitle),
+      ecosystem: clean(doc.ecosystem),
+      questions: doc.questions.map((q, i) => ({
+        number: q.number || i + 1,
+        question: clean(q.question),
+        options: (q.options || []).map((o) => clean(o)).filter(Boolean),
+        correctAnswer: clean(q.correctAnswer),
+        explanation: clean(q.explanation),
+        subject: clean(q.subject),
+        sourceExam: clean(q.sourceExam),
+        year: q.year ?? null,
+      })),
+    };
 
-  const html = buildHtml(normalized);
-  let buffer = await renderOnce(html, 1);
+    const html = buildHtml(normalized);
+    let buffer: Buffer;
+    try {
+      buffer = await renderOnce(html, 1);
+    } catch (renderErr) {
+      if (renderErr instanceof PdfExportError) throw renderErr;
+      throw new PdfExportError(500, "PDF rendering failed", "PDF_EXPORT_RENDER_ERROR", "render", requestId);
+    }
 
-  // Enforce page budget for concise questions-only mode by tightening slightly if needed.
-  // We estimate pages via PDF page count heuristic: count "/Type /Page" markers.
-  if (normalized.layoutMode === "concise" && normalized.contentMode === "questions_only") {
-    const targetMax = normalized.questions.length <= 100 ? 2 : normalized.questions.length <= 200 ? 4 : Infinity;
-    if (targetMax !== Infinity) {
-      let pages = countPdfPages(buffer);
-      if (pages > targetMax) {
-        // Retry with slightly tighter scale (keeps legibility, shrinks layout)
-        buffer = await renderOnce(html, 0.94);
-        pages = countPdfPages(buffer);
-      }
-      if (pages > targetMax) {
-        // Tighter line-height via a small CSS override injection
-        const tighter = html.replace("line-height: 1.16;", "line-height: 1.1;").replace("font-size: 7.8pt;", "font-size: 7.4pt;");
-        buffer = await renderOnce(tighter, 0.92);
+    // Enforce page budget for concise questions-only mode by tightening slightly if needed.
+    // We estimate pages via PDF page count heuristic: count "/Type /Page" markers.
+    if (normalized.layoutMode === "concise" && normalized.contentMode === "questions_only") {
+      const targetMax = normalized.questions.length <= 100 ? 2 : normalized.questions.length <= 200 ? 4 : Infinity;
+      if (targetMax !== Infinity) {
+        let pages = countPdfPages(buffer);
+        if (pages > targetMax) {
+          // Retry with slightly tighter scale (keeps legibility, shrinks layout)
+          try {
+            buffer = await renderOnce(html, 0.94);
+          } catch (renderErr) {
+            if (renderErr instanceof PdfExportError) throw renderErr;
+            throw new PdfExportError(500, "PDF rendering failed", "PDF_EXPORT_RENDER_ERROR", "render", requestId);
+          }
+          pages = countPdfPages(buffer);
+        }
+        if (pages > targetMax) {
+          // Tighter line-height via a small CSS override injection
+          const tighter = html.replace("line-height: 1.16;", "line-height: 1.1;").replace("font-size: 7.8pt;", "font-size: 7.4pt;");
+          try {
+            buffer = await renderOnce(tighter, 0.92);
+          } catch (renderErr) {
+            if (renderErr instanceof PdfExportError) throw renderErr;
+            throw new PdfExportError(500, "PDF rendering failed", "PDF_EXPORT_RENDER_ERROR", "render", requestId);
+          }
+        }
       }
     }
-  }
 
-  if (buffer.length === 0 || !buffer.subarray(0, 5).equals(Buffer.from("%PDF-"))) {
-    throw new Error("PDF_EXPORT_RENDER_ERROR");
-  }
+    if (buffer.length === 0 || !buffer.subarray(0, 5).equals(Buffer.from("%PDF-"))) {
+      throw new PdfExportError(500, "Generated PDF has invalid header", "PDF_EXPORT_RENDER_ERROR", "render", requestId);
+    }
 
-  return {
-    buffer,
-    byteSize: buffer.length,
-    questionCount: normalized.questions.length,
-    filename: buildFilename(normalized),
-  };
+    return {
+      buffer,
+      byteSize: buffer.length,
+      questionCount: normalized.questions.length,
+      filename: buildFilename(normalized),
+    };
+  } catch (err) {
+    if (err instanceof PdfExportError) throw err;
+    throw new PdfExportError(500, err instanceof Error ? err.message : String(err), "PDF_EXPORT_RENDER_ERROR", "render", requestId);
+  }
 }
 
 function countPdfPages(buf: Buffer): number {
