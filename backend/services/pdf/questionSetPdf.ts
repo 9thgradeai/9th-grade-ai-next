@@ -311,58 +311,21 @@ function buildFilename(doc: QuestionSetPdfDocument): string {
 }
 
 async function launchBrowser() {
-  const { default: playwright } = await import("playwright-core");
-  const baseArgs = [
-    "--no-sandbox",
-    "--disable-setuid-sandbox",
-    "--disable-dev-shm-usage",
-    "--disable-gpu",
-    "--no-zygote",
-    "--single-process",
-    "--headless=new",
-    "--disable-web-security",
-    "--disable-features=IsolateOrigins,site-per-process",
-    "--font-render-hinting=none",
-  ];
-
-  // ── Linux / Vercel: @sparticuz/chromium bundles a Linux x64 binary ──
+  // Proven pattern from renderExamPdf.ts (real-exam export works on Vercel).
+  // On Linux/Vercel: @sparticuz/chromium bundles a Linux x64 binary — use its
+  // executablePath() and args() directly, no overrides. On macOS/local dev:
+  // no executablePath → Playwright resolves its bundled Chrome automatically.
+  let executablePath: string | undefined;
+  let browserArgs: string[] | undefined;
   if (process.platform === "linux") {
-    try {
-      const { default: chromium } = await import("@sparticuz/chromium");
-      const executablePath = await chromium.executablePath();
-      // sparticuz args include "--headless='shell'" which can fail on some
-      // builds; override with our own safe args while keeping the sparticuz
-      // binary path.
-      return playwright.chromium.launch({
-        executablePath,
-        args: baseArgs,
-        headless: true,
-      });
-    } catch (sparticuzErr) {
-      console.error("[question-bank-export] sparticuz launch failed, falling back to Playwright default:",
-        sparticuzErr instanceof Error ? sparticuzErr.stack : String(sparticuzErr));
-    }
+    const { default: chromium } = await import("@sparticuz/chromium");
+    executablePath = await chromium.executablePath();
+    browserArgs = chromium.args;
   }
-
-  // ── macOS / local dev: use installed Chrome or Chromium ──
-  if (process.platform === "darwin") {
-    const candidates = [
-      "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
-      "/Applications/Chromium.app/Contents/MacOS/Chromium",
-    ];
-    const executablePath = candidates.find((p) => fs.existsSync(p));
-    if (executablePath) {
-      return playwright.chromium.launch({
-        executablePath,
-        args: baseArgs,
-        headless: true,
-      });
-    }
-  }
-
-  // ── Final fallback: Playwright resolves its bundled Chrome automatically ──
+  const { default: playwright } = await import("playwright-core");
   return playwright.chromium.launch({
-    args: baseArgs,
+    executablePath,
+    args: browserArgs,
     headless: true,
   });
 }
