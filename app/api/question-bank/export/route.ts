@@ -1,13 +1,15 @@
-// POST /api/question-bank/export — Unicode-safe question-set PDF export.
-// Server/API route uses Playwright (Chromium) page.pdf() with bundled local Bengali fonts.
-// Shared payload supports QuestionBank PYQs, practice sets, and mock exams.
+// POST /api/question-bank/export — Question Bank print-ready HTML export.
+// No Chromium / Puppeteer / Playwright. The server fetches PYQ questions from
+// Prisma, pre-renders KaTeX math server-side, builds a pure-CSS print HTML
+// document via renderQuestionBankPrintHtml, and returns JSON with the HTML
+// string. The client prints it through a hidden iframe (see PdfExportButton).
 
 import { NextResponse } from "next/server";
 import { getUserIdFromRequest } from "~backend/services/user";
 import { prisma } from "~backend/db";
 import { PdfExportError, type PdfExportStage } from "~backend/services/pdf/examPdfErrors";
-import { renderQuestionSetPdf } from "~backend/services/pdf/questionSetPdf";
-import type { PdfLayoutMode, PdfContentMode, QuestionSetPdfDocument } from "~backend/services/pdf/questionSetPdfTypes";
+import { renderMathHtml } from "~backend/services/pdf/mathHtml";
+import { renderQuestionBankPrintHtml, type PrintDocument, PrintLayout, PrintContentMode } from "@/lib/pdf/renderQuestionBankPrintHtml";
 import { assertSameOrigin, getRequestId, startTiming, applySecurityHeaders } from "../../_middleware";
 import { log } from "~backend/infrastructure/observability/logger";
 
@@ -20,9 +22,8 @@ type ExportBody = {
   title?: string;
   subtitle?: string;
   ecosystem?: string;
-  layoutMode?: PdfLayoutMode;
-  contentMode?: PdfContentMode;
-  // either provide questions directly OR a paperId to load server-side
+  layoutMode?: PrintLayout;
+  contentMode?: PrintContentMode;
   paperId?: number | null;
   questionIds?: number[] | null;
   questions?: Array<{
@@ -83,14 +84,14 @@ async function run(request: Request, requestId: string, getTime: () => number, m
     throw bad("parse", requestId, "Invalid request body");
   }
 
-  const layoutMode: PdfLayoutMode = body.layoutMode === "single" || body.layoutMode === "double" || body.layoutMode === "concise" ? body.layoutMode : "concise";
-  const contentMode: PdfContentMode =
+  const layoutMode: PrintLayout = body.layoutMode === "single" || body.layoutMode === "double" || body.layoutMode === "concise" ? body.layoutMode : "concise";
+  const contentMode: PrintContentMode =
     body.contentMode === "questions_only" || body.contentMode === "questions_answers" || body.contentMode === "questions_answers_explanations"
       ? body.contentMode
       : "questions_only";
 
   mark("load-paper");
-  let questions: QuestionSetPdfDocument["questions"] = [];
+  let questions: PrintDocument["questions"] = [];
   let title = (body.title || "").trim();
   let subtitle = (body.subtitle || "").trim();
   let year: number | null = body.meta?.year ?? null;
@@ -176,7 +177,7 @@ async function run(request: Request, requestId: string, getTime: () => number, m
         sourceExam: q.sourceExam ?? "",
         year: q.year ?? null,
       };
-    }).filter(Boolean) as QuestionSetPdfDocument["questions"];
+    }).filter(Boolean) as PrintDocument["questions"];
   } else {
     throw bad("validate", requestId, "Provide paperId, questionIds, or questions");
   }
@@ -185,39 +186,44 @@ async function run(request: Request, requestId: string, getTime: () => number, m
     throw new PdfExportError(404, "No questions found for export", "PDF_EXPORT_EXAM_NOT_FOUND", "load-paper", requestId);
   }
 
+  // Pre-render KaTeX math server-side so the print HTML is self-contained.
+  mark("render");
+  const renderedQuestions: PrintDocument["questions"] = questions.map((q) => ({
+    ...q,
+    question: renderMathHtml(q.question),
+    options: q.options.map((o) => renderMathHtml(o)),
+    correctAnswer: renderMathHtml(q.correctAnswer),
+    explanation: renderMathHtml(q.explanation),
+  }));
+
   mark("build-document");
-  const doc: QuestionSetPdfDocument = {
+  const doc: PrintDocument = {
     title: title || "Question Paper",
     subtitle: subtitle || undefined,
     ecosystem: body.ecosystem || undefined,
-    layoutMode,
+    questions: renderedQuestions,
+    layout: layoutMode,
     contentMode,
-    meta: { year, totalQuestions: questions.length, durationMin: body.meta?.durationMin ?? null },
-    questions,
+    meta: { year, totalQuestions: renderedQuestions.length, durationMin: body.meta?.durationMin ?? null },
   };
 
-  mark("render");
-  let result;
-  try {
-    result = await renderQuestionSetPdf(doc);
-  } catch (renderErr) {
-    // PdfExportError (e.g. PDF_EXPORT_FONT_ERROR raised inside the renderer)
-    // is already classified with its own code/stage — re-throw as-is so the
-    // client sees the specific failure instead of a generic render error.
-    if (renderErr instanceof PdfExportError) throw renderErr;
-    throw new PdfExportError(500, "PDF rendering failed", "PDF_EXPORT_RENDER_ERROR", "render", requestId);
-  }
+  const { html, filename } = renderQuestionBankPrintHtml(doc);
 
   mark("respond");
   const durationMs = getTime();
-  log.info("question-bank-export.success", { requestId, userId, count: result.questionCount, bytes: result.byteSize, layoutMode, contentMode, durationMs });
+  log.info("question-bank-export.success", { requestId, userId, count: renderedQuestions.length, layoutMode, contentMode, durationMs });
 
-  const res = new NextResponse(new Uint8Array(result.buffer), {
+  const res = NextResponse.json({
+    title: doc.title,
+    subtitle: doc.subtitle,
+    layout: layoutMode,
+    contentMode,
+    questions: renderedQuestions,
+    html,
+    filename,
+  }, {
     status: 200,
     headers: {
-      "Content-Type": "application/pdf",
-      "Content-Disposition": `attachment; filename="${result.filename}"`,
-      "Content-Length": String(result.byteSize),
       "Cache-Control": "private, no-store",
       "X-Request-Id": requestId,
       "X-Response-Time": `${durationMs}ms`,

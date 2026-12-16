@@ -1,14 +1,11 @@
-/* Unicode-100% question-set PDF renderer (Playwright/Chromium page.pdf()).
- * Shared by Question Bank (BCS/Bank), practice sets, and mock exams.
- * - Bundled local Noto Sans Bengali fonts via @font-face (no CDN)
- * - document.fonts.ready awaited before print
- * - A4, strict concise mode for 100Q<=2p / 200Q<=4p
+/* HTML building utilities for question-set print output.
+ * Pure string builders — no Chromium, no Puppeteer, no Playwright.
+ * Kept for reuse by other server-side PDF/print surfaces.
  */
 import "server-only";
-import { randomUUID } from "crypto";
 import fs from "fs";
 import path from "path";
-import type { QuestionSetPdfDocument, QuestionSetPdfResult, PdfLayoutMode, PdfContentMode } from "./questionSetPdfTypes";
+import type { QuestionSetPdfDocument, PdfLayoutMode, PdfContentMode } from "./questionSetPdfTypes";
 import { PdfExportError } from "./examPdfErrors";
 import { renderMathHtml, katexInlineCss } from "./mathHtml";
 import { normalizePdfText } from "./questionSetNormalize";
@@ -17,13 +14,12 @@ import { normalizePdfText } from "./questionSetNormalize";
 let _fontCache: Record<string, string> | null = null;
 function loadFontB64(file: string): string {
   if (_fontCache && _fontCache[file]) return _fontCache[file];
-  // Prefer public/fonts (bundled for web + pdf), fallback to /fonts
   const candidates = [
     path.join(process.cwd(), "public", "fonts", file),
     path.join(process.cwd(), "fonts", file),
   ];
   const p = candidates.find((c) => fs.existsSync(c));
-  if (!p) throw new PdfExportError(500, `Font missing: ${file}`, "PDF_EXPORT_FONT_ERROR", "render", randomUUID());
+  if (!p) throw new PdfExportError(500, `Font missing: ${file}`, "PDF_EXPORT_FONT_ERROR", "render", "unknown");
   const b64 = fs.readFileSync(p).toString("base64");
   if (!_fontCache) _fontCache = {};
   _fontCache[file] = b64;
@@ -33,7 +29,6 @@ function loadFontB64(file: string): string {
 function fontFacesCss(): string {
   const reg = loadFontB64("NotoSansBengali-Regular.ttf");
   const bold = loadFontB64("NotoSansBengali-Bold.ttf");
-  // Latin fonts from /fonts
   const latinReg = loadFontB64Fallback("NotoSans-Regular.ttf");
   const latinBold = loadFontB64Fallback("NotoSans-Bold.ttf");
   const math = loadFontB64Fallback("NotoSansMath.ttf");
@@ -48,13 +43,9 @@ function fontFacesCss(): string {
 `;
 }
 function loadFontB64Fallback(file: string): string {
-  // latin/math/symbols live in /fonts (not required in public/fonts)
   if (_fontCache && _fontCache[file]) return _fontCache[file];
   const p = path.join(process.cwd(), "fonts", file);
-  if (!fs.existsSync(p)) {
-    // return empty but don't break; Bengali is the critical one
-    return "";
-  }
+  if (!fs.existsSync(p)) return "";
   const b64 = fs.readFileSync(p).toString("base64");
   if (!_fontCache) _fontCache = {};
   _fontCache[file] = b64;
@@ -72,7 +63,6 @@ function escapeHtml(text: string): string {
 
 const OPTION_LABELS = ["A", "B", "C", "D", "E", "F", "G", "H"];
 
-// Bengali option labels for display nicety? We'll keep A-D for compactness & universal.
 function optionLabel(i: number): string {
   return OPTION_LABELS[i] ?? String(i + 1);
 }
@@ -92,7 +82,6 @@ function buildQuestionHtml(q: QuestionSetPdfDocument["questions"][number], idx: 
   const optFont = isConcise ? "7.6pt" : "9pt";
   const qFont = isConcise ? "8pt" : "10.5pt";
 
-  // Render options: inline when short (concise) else 2-per-line grid-like
   const totalOptLen = opts.reduce((a, o) => a + o.length, 0);
   const inline = isConcise && opts.length <= 4 && totalOptLen <= 120;
   let optionsHtml = "";
@@ -122,7 +111,6 @@ function buildQuestionHtml(q: QuestionSetPdfDocument["questions"][number], idx: 
     explHtml = `<div class="expl"><span class="expl-label">ব্যাখ্যা:</span> ${renderMathHtml(expl)}</div>`;
   }
 
-  // Avoid orphaned question number: keep number+first line together
   return `<section class="q">
   <div class="q-head" style="font-size:${qFont}">
     <span class="q-num">${num}.</span>
@@ -137,11 +125,9 @@ function buildQuestionHtml(q: QuestionSetPdfDocument["questions"][number], idx: 
 function buildAnswerKeyHtml(doc: QuestionSetPdfDocument): string {
   const qs = doc.questions;
   if (qs.length === 0) return "";
-  // 10 columns grid
   const cells = qs.map((q, i) => {
     const num = q.number || i + 1;
     const ans = clean(q.correctAnswer);
-    // Show just the letter if answer matches an option, else short text
     let display = ans;
     const opts = (q.options || []).map((o) => clean(o));
     const idx = opts.findIndex((o) => o.trim() === ans.trim());
@@ -175,11 +161,9 @@ function buildHtml(doc: QuestionSetPdfDocument): string {
     .map((q, i) => buildQuestionHtml(q, i, doc.contentMode, layout))
     .join("\n");
 
-  const showAnswerKey = doc.contentMode === "questions_answers"; // compact key grid
-  // For explanations mode we inline; for answers-only we add a compact key grid at end
+  const showAnswerKey = doc.contentMode === "questions_answers";
   const answerKeyHtml = showAnswerKey ? buildAnswerKeyHtml(doc) : "";
 
-  // Page/column CSS by mode
   const pageMargin = isConcise ? "8mm 9mm 8mm 9mm" : "14mm 14mm 14mm 14mm";
   const colCount = isDouble ? 2 : 1;
   const colGap = isConcise ? "5mm" : "10mm";
@@ -204,7 +188,6 @@ ${katexInlineCss()}
 * { box-sizing: border-box; }
 html, body { margin: 0; padding: 0; }
 body {
-  /* Latin -> Inter/Calibri; Bengali -> bundled Noto Sans Bengali fallback per glyph. */
   font-family: 'Inter', 'Calibri', 'Noto Sans Bengali', 'Noto Sans', 'Noto Sans Math', 'Noto Sans Symbols 2', sans-serif;
   font-size: ${bodyFont};
   line-height: ${lineHeight};
@@ -229,11 +212,7 @@ body {
 }
 .subtitle { font-size: ${isConcise ? "7.2pt" : "9.5pt"}; color: #334155; margin-top: 1px; }
 .meta { font-size: ${isConcise ? "6.8pt" : "9pt"}; color: #475569; margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.content {
-  column-count: ${colCount};
-  column-gap: ${colGap};
-  column-rule: ${colRule};
-}
+.content { column-count: ${colCount}; column-gap: ${colGap}; column-rule: ${colRule}; }
 .q {
   break-inside: avoid;
   page-break-inside: avoid;
@@ -258,7 +237,6 @@ body {
 .expl { margin-top: ${isConcise ? "1px" : "4px"}; padding-left: ${isConcise ? "17px" : "28px"}; font-size: ${isConcise ? "6.8pt" : "8.8pt"}; color: #334155; }
 .expl-label { font-weight: 700; color: #1e293b; }
 
-/* Answer key grid */
 .answer-key { break-before: page; margin-top: 6px; }
 .ak-title { font-size: 11pt; margin: 0 0 6px 0; font-weight: 700; }
 .ak-grid { display: grid; grid-template-columns: repeat(10, 1fr); gap: 2px 4px; font-size: 8pt; }
@@ -266,7 +244,6 @@ body {
 .ak-num { color: #64748b; min-width: 14px; text-align: right; font-variant-numeric: tabular-nums; }
 .ak-ans { font-weight: 700; color: #0f172a; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
-/* KaTeX tweaks for print */
 .katex { font-size: 1em; }
 .katex-display { margin: 0.2em 0; }
 
@@ -290,7 +267,6 @@ body {
 }
 
 function sanitizeFilename(name: string): string {
-  // Keep Bengali (U+0980–U+09FF) + ASCII word chars; NFKD would decompose conjuncts.
   const base = name
     .normalize("NFC")
     .replace(/[^\w\u0980-\u09FF\s.-]+/g, "")
@@ -308,170 +284,6 @@ function buildFilename(doc: QuestionSetPdfDocument): string {
     doc.layoutMode === "concise" ? "Concise" : doc.layoutMode === "double" ? "DoubleCol" : "SingleCol",
   ].filter(Boolean);
   return sanitizeFilename(parts.join("_")) + ".pdf";
-}
-
-async function launchBrowser() {
-  // Proven pattern from renderExamPdf.ts (real-exam export works on Vercel).
-  // On Linux/Vercel: @sparticuz/chromium bundles a Linux x64 binary — use its
-  // executablePath() and args() directly, no overrides. On macOS/local dev:
-  // no executablePath → Playwright resolves its bundled Chrome automatically.
-  let executablePath: string | undefined;
-  let browserArgs: string[] | undefined;
-  if (process.platform === "linux") {
-    const { default: chromium } = await import("@sparticuz/chromium");
-    executablePath = await chromium.executablePath();
-    browserArgs = chromium.args;
-  }
-  const { default: playwright } = await import("playwright-core");
-  return playwright.chromium.launch({
-    executablePath,
-    args: browserArgs,
-    headless: true,
-  });
-}
-
-async function renderOnce(html: string, scale: number): Promise<Buffer> {
-  let browser;
-  try {
-    browser = await launchBrowser();
-  } catch (launchErr) {
-    console.error("[question-bank-export] Chromium launch failed:", launchErr instanceof Error ? launchErr.stack : String(launchErr));
-    throw new PdfExportError(500, "Chromium launch failed", "PDF_EXPORT_RENDER_ERROR", "render", randomUUID());
-  }
-  try {
-    const context = await browser.newContext({
-      viewport: { width: 1240, height: 1754 },
-    });
-    const page = await context.newPage();
-    try {
-      await page.setContent(html, { waitUntil: "load", timeout: 60_000 });
-    } catch (setContentErr) {
-      await context.close().catch(() => {});
-      await browser.close().catch(() => {});
-      console.error("[question-bank-export] HTML content load failed:", setContentErr instanceof Error ? setContentErr.stack : String(setContentErr));
-      throw new PdfExportError(500, "HTML content load failed", "PDF_EXPORT_RENDER_ERROR", "render", randomUUID());
-    }
-    try {
-      // Wait for fonts (including bundled Bengali) to be fully ready.
-      await page.evaluate(async () => {
-        const fonts = (document as unknown as { fonts?: { ready: Promise<unknown> } }).fonts;
-        if (fonts) await fonts.ready;
-      });
-    } catch (_fontsErr) {
-      // Non-fatal: fonts may still render via fallback; continue to print.
-    }
-    await page.waitForTimeout(150);
-    await page.emulateMedia({ media: "print" });
-    let pdf: Buffer;
-    try {
-      pdf = await page.pdf({
-        format: "A4",
-        printBackground: true,
-        preferCSSPageSize: true,
-        scale,
-        margin: { top: "0", right: "0", bottom: "0", left: "0" },
-      });
-    } catch (pdfErr) {
-      await context.close().catch(() => {});
-      await browser.close().catch(() => {});
-      console.error("[question-bank-export] PDF generation failed:", pdfErr instanceof Error ? pdfErr.stack : String(pdfErr));
-      throw new PdfExportError(500, "PDF generation failed", "PDF_EXPORT_RENDER_ERROR", "render", randomUUID());
-    }
-    await context.close();
-    return Buffer.from(pdf);
-  } finally {
-    if (browser) {
-      await browser.close().catch(() => {});
-    }
-  }
-}
-
-export async function renderQuestionSetPdf(doc: QuestionSetPdfDocument): Promise<QuestionSetPdfResult> {
-  const requestId = randomUUID();
-  if (!doc.questions || doc.questions.length === 0) {
-    throw new PdfExportError(400, "No questions for export", "PDF_EXPORT_DATA_ERROR", "render", requestId);
-  }
-  try {
-    // normalize all questions defensively (server-side guarantee)
-    const normalized: QuestionSetPdfDocument = {
-      ...doc,
-      title: clean(doc.title) || "Question Paper",
-      subtitle: clean(doc.subtitle),
-      ecosystem: clean(doc.ecosystem),
-      questions: doc.questions.map((q, i) => ({
-        number: q.number || i + 1,
-        question: clean(q.question),
-        options: (q.options || []).map((o) => clean(o)).filter(Boolean),
-        correctAnswer: clean(q.correctAnswer),
-        explanation: clean(q.explanation),
-        subject: clean(q.subject),
-        sourceExam: clean(q.sourceExam),
-        year: q.year ?? null,
-      })),
-    };
-
-    const html = buildHtml(normalized);
-    let buffer: Buffer;
-    try {
-      buffer = await renderOnce(html, 1);
-    } catch (renderErr) {
-      console.error(`[question-bank-export] [${requestId}] render stage 1 failed:`, renderErr instanceof Error ? renderErr.stack : String(renderErr));
-      if (renderErr instanceof PdfExportError) throw renderErr;
-      throw new PdfExportError(500, "PDF rendering failed", "PDF_EXPORT_RENDER_ERROR", "render", requestId);
-    }
-
-    // Enforce page budget for concise questions-only mode by tightening slightly if needed.
-    // We estimate pages via PDF page count heuristic: count "/Type /Page" markers.
-    if (normalized.layoutMode === "concise" && normalized.contentMode === "questions_only") {
-      const targetMax = normalized.questions.length <= 100 ? 2 : normalized.questions.length <= 200 ? 4 : Infinity;
-      if (targetMax !== Infinity) {
-        let pages = countPdfPages(buffer);
-        if (pages > targetMax) {
-          // Retry with slightly tighter scale (keeps legibility, shrinks layout)
-          try {
-            buffer = await renderOnce(html, 0.94);
-          } catch (renderErr) {
-            console.error(`[question-bank-export] [${requestId}] render stage 2 (scale 0.94) failed:`, renderErr instanceof Error ? renderErr.stack : String(renderErr));
-            if (renderErr instanceof PdfExportError) throw renderErr;
-            throw new PdfExportError(500, "PDF rendering failed", "PDF_EXPORT_RENDER_ERROR", "render", requestId);
-          }
-          pages = countPdfPages(buffer);
-        }
-        if (pages > targetMax) {
-          // Tighter line-height via a small CSS override injection
-          const tighter = html.replace("line-height: 1.16;", "line-height: 1.1;").replace("font-size: 7.8pt;", "font-size: 7.4pt;");
-          try {
-            buffer = await renderOnce(tighter, 0.92);
-          } catch (renderErr) {
-            console.error(`[question-bank-export] [${requestId}] render stage 3 (tighter) failed:`, renderErr instanceof Error ? renderErr.stack : String(renderErr));
-            if (renderErr instanceof PdfExportError) throw renderErr;
-            throw new PdfExportError(500, "PDF rendering failed", "PDF_EXPORT_RENDER_ERROR", "render", requestId);
-          }
-        }
-      }
-    }
-
-    if (buffer.length === 0 || !buffer.subarray(0, 5).equals(Buffer.from("%PDF-"))) {
-      throw new PdfExportError(500, "Generated PDF has invalid header", "PDF_EXPORT_RENDER_ERROR", "render", requestId);
-    }
-
-    return {
-      buffer,
-      byteSize: buffer.length,
-      questionCount: normalized.questions.length,
-      filename: buildFilename(normalized),
-    };
-  } catch (err) {
-    if (err instanceof PdfExportError) throw err;
-    throw new PdfExportError(500, err instanceof Error ? err.message : String(err), "PDF_EXPORT_RENDER_ERROR", "render", requestId);
-  }
-}
-
-function countPdfPages(buf: Buffer): number {
-  // Simple heuristic: count "/Type /Page" occurrences (excluding /Pages)
-  const str = buf.toString("latin1");
-  const matches = str.match(/\/Type\s*\/Page[^s]/g);
-  return matches ? matches.length : 1;
 }
 
 export function getQuestionSetFontStatus() {

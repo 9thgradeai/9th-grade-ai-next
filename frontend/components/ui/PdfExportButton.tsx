@@ -7,11 +7,13 @@
  * question lists) and can be reused for any practice/mock question set: pass
  * either `paperId`, `questionIds`, or inline `questions`.
  *
- * The export itself is rendered server-side by Playwright/Chromium page.pdf()
- * with bundled local Bengali fonts (see /api/question-bank/export).
+ * The export itself is rendered server-side as print-ready HTML
+ * (see /api/question-bank/export). The client injects the HTML into a hidden
+ * iframe, waits for fonts to be ready, and triggers window.print(). No
+ * Chromium / Puppeteer / Playwright is involved on either side.
  */
 
-import { useCallback, useState } from "react";
+import { useCallback, useState, useRef, useEffect } from "react";
 import { DownloadSimple, FilePdf, Spinner, X } from "@phosphor-icons/react";
 
 import { Modal } from "@/components/dashboard/ui/Modal";
@@ -129,12 +131,27 @@ export default function PdfExportButton({
   const [layoutMode, setLayoutMode] = useState<PdfLayoutChoice>("concise");
   const [contentMode, setContentMode] = useState<PdfContentChoice>("questions_only");
   const [exporting, setExporting] = useState(false);
+  const iframeRef = useRef<HTMLIFrameElement | null>(null);
+
+  // Clean up any leftover iframe on unmount
+  useEffect(() => {
+    return () => {
+      if (iframeRef.current) {
+        try {
+          iframeRef.current.remove();
+        } catch {
+          // ignore
+        }
+        iframeRef.current = null;
+      }
+    };
+  }, []);
 
   const doExport = useCallback(async () => {
     if (exporting) return;
     setExporting(true);
     try {
-      const blob = await api.exportQuestionSetPdf({
+      const result = await api.exportQuestionSetPdf({
         title,
         subtitle,
         ecosystem,
@@ -145,22 +162,78 @@ export default function PdfExportButton({
         ...(questions && questions.length > 0 && !paperId && !questionIds?.length ? { questions } : {}),
         ...(meta ? { meta } : {}),
       });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement("a");
-      a.href = url;
-      a.download = `${title.replace(/[^\w\u0980-\u09FF]+/g, "_").slice(0, 80) || "question-paper"}.pdf`;
-      document.body.appendChild(a);
-      a.click();
-      a.remove();
-      setTimeout(() => URL.revokeObjectURL(url), 2000);
-      toast.success("PDF ডাউনলোড শুরু হয়েছে।");
+
+      const html = result.html;
+      const filename = result.filename || `${title.replace(/[^\w\u0980-\u09FF]+/g, "_").slice(0, 80) || "question-paper"}.pdf`;
+
+      // Create a hidden iframe, inject the print HTML, wait for fonts, then print.
+      const iframe = document.createElement("iframe");
+      iframe.style.position = "fixed";
+      iframe.style.width = "0";
+      iframe.style.height = "0";
+      iframe.style.border = "0";
+      iframe.style.left = "-9999px";
+      iframeRef.current = iframe;
+      document.body.appendChild(iframe);
+
+      const iframeDoc = iframe.contentDocument || iframe.contentWindow?.document;
+      if (!iframeDoc) {
+        throw new Error("Unable to create print iframe");
+      }
+
+      iframeDoc.open();
+      iframeDoc.write(html);
+      iframeDoc.close();
+
+      // Wait for web fonts (Noto Sans Bengali, Inter) to be ready before printing.
+      await new Promise<void>((resolve, reject) => {
+        const timer = setTimeout(() => reject(new Error("Print font load timed out")), 15_000);
+        const check = () => {
+          try {
+            const fonts = (iframeDoc as unknown as { fonts?: { ready: Promise<unknown> } }).fonts;
+            if (fonts && fonts.ready) {
+              fonts.ready.then(() => {
+                clearTimeout(timer);
+                resolve();
+              }, () => {
+                clearTimeout(timer);
+                resolve(); // fonts.ready may reject in some browsers — print anyway
+              });
+            } else {
+              clearTimeout(timer);
+              resolve();
+            }
+          } catch {
+            clearTimeout(timer);
+            resolve();
+          }
+        };
+        // Give the document a moment to parse the <style> block
+        iframe.contentWindow?.focus();
+        check();
+      });
+
+      // Trigger print
+      iframe.contentWindow?.focus();
+      iframe.contentWindow?.print();
+
+      toast.success("PDF প্রিন্ট করুন / সংগ্রহ করুন।");
       setOpen(false);
     } catch (err) {
-      const message = err instanceof Error ? err.message : "PDF export failed";
+      const message = err instanceof Error ? err.message : "Print export failed";
       console.error("[PdfExportButton] export failed:", err);
       toast.error(`PDF তৈরি করা যায়নি: ${message}`);
     } finally {
       setExporting(false);
+      // Clean up the iframe
+      if (iframeRef.current) {
+        try {
+          iframeRef.current.remove();
+        } catch {
+          // ignore
+        }
+        iframeRef.current = null;
+      }
     }
   }, [contentMode, ecosystem, exporting, layoutMode, meta, paperId, questionIds, questions, subtitle, title, toast]);
 

@@ -803,9 +803,9 @@ export const api = {
   },
 
   /**
-   * Unicode-safe question-set PDF export. Shared by Question Bank (BCS/Bank),
-   * practice sets, and mock exams. Server renders with Chromium page.pdf().
-   * Accepts either `paperId`, `questionIds`, or inline `questions`.
+   * Question-set print HTML export. Shared by Question Bank (BCS/Bank),
+   * practice sets, and mock exams. Server returns print-ready HTML (no
+   * Chromium). Accepts either `paperId`, `questionIds`, or inline `questions`.
    */
   exportQuestionSetPdf: async (params: {
     title: string;
@@ -826,8 +826,8 @@ export const api = {
       questionNumber?: number | null;
     }>;
     meta?: { year?: number | null; totalQuestions?: number; durationMin?: number | null };
-  }): Promise<Blob> =>
-    downloadFile("/api/question-bank/export", {
+  }): Promise<{ html: string; filename: string; title: string; subtitle?: string; layout: string; contentMode: string; questions: unknown[] }> =>
+    request("/api/question-bank/export", {
       method: "POST",
       ...AUTH_FETCH_INIT,
       body: JSON.stringify(params),
