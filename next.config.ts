@@ -91,6 +91,18 @@ const baseConfig: NextConfig = {
       // 500 "PDF rendering failed" inside the Vercel lambda.
       "./node_modules/katex/dist/**/*",
     ],
+    "/api/question-bank/export": [
+      // @sparticuz/chromium bundles a Linux x64 binary for Vercel/Lambda.
+      // Next's file tracer must include the extracted bin directory; otherwise
+      // the lambda lacks /var/task/node_modules/@sparticuz/chromium/bin → ENOEXEC.
+      "./node_modules/@sparticuz/chromium/bin/**/*",
+      // The renderer module and its helpers are under backend/services/pdf.
+      "./backend/services/pdf/**/*",
+      // Bundled Bengali TTFs are read from public/fonts at render time.
+      "./public/fonts/**/*",
+      // KaTeX CSS + woff2 inlined by mathHtml.ts from katex dist.
+      "./node_modules/katex/dist/**/*",
+    ],
   },
 } satisfies NextConfig;
 
