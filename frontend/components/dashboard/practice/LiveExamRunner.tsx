@@ -1,486 +1,1478 @@
 "use client";
 
-import { useState, useEffect, useCallback } from "react";
-import { useNavigate, useLocation } from "react-router-dom";
-import { useSearchParams } from "next/navigation";
-import { t } from "@/lib/lang-ctx";
-import { useLanguage } from "@/lib/lang-ctx";
-import { useToast } from "@/components/ui/use-toast";
-import { Language } from "@/lib/lang-ctx";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import {
+  ArrowLeft,
+  ArrowRight,
+  Check,
+  CheckCircle,
+  Clock,
+  CloudCheck,
+  CloudSlash,
+  Eraser,
+  Flag,
+  Pause,
+  Play,
+  SquaresFour,
+  Warning,
+  X,
+  XCircle,
+} from "@phosphor-icons/react";
+import ModalPortal from "@/components/ui/ModalPortal";
+import RichText from "@/components/ui/RichText";
+import { api } from "@/lib/services/api";
+import { useLanguageSafe } from "@/lib/lang-ctx";
+import { useDialogA11y } from "@/lib/use-dialog-a11y";
+import { useScrollLock } from "@/lib/use-scroll-lock";
+import { setExamFocusMode } from "@/lib/exam-focus";
+import {
+  clearLocalAttemptState,
+  flushResponsesBeacon,
+  loadLocalAttemptState,
+  mintIdempotencyKey,
+  saveLocalAttemptState,
+} from "@/lib/exam-attempt-storage";
+import {
+  PRACTICE_COPY,
+  formatNumberLocale,
+  formatTimerClock,
+  pickText,
+} from "@/lib/practice-i18n";
+import type {
+  ActiveAttemptPayloadDTO,
+  ActiveExamQuestionDTO,
+  SubmittedAttemptPayloadDTO,
+} from "~backend/services/exam-attempt";
 
-interface ExamQuestion {
-  id: number;
-  question: string;
-  options: string[];
-  correctAnswer: string;
+type InstantCheckResult = {
+  isCorrect: boolean;
+  correctOption: string;
   explanation: string;
-  subject: string;
-  topic: string;
-  subtopic: string;
-  difficulty: "EASY" | "MEDIUM" | "HARD";
-}
+};
 
-interface LiveExamRunnerProps {
-  attemptId: string;
-  questions: ExamQuestion[];
-  durationSec: number;
-  onSubmit: (answers: Record<number, string>) => Promise<void>;
-  onNavigateBack: () => void;
-}
+type OmrState = "notVisited" | "answered" | "unanswered" | "marked" | "answeredMarked";
 
-export function LiveExamRunner({
-  attemptId,
-  questions,
-  durationSec,
-  onSubmit,
-  onNavigateBack,
-}: LiveExamRunnerProps) {
-  const { lang } = useLanguage();
-  const navigate = useNavigate();
-  const { toast } = useToast();
+type Props = {
+  attempt: ActiveAttemptPayloadDTO;
+  onSubmitted: (result: SubmittedAttemptPayloadDTO) => void;
+  onExit: () => void;
+};
 
-  const [remainingSec, setRemainingSec] = useState(durationSec);
-  const [isPaused, setIsPaused] = useState(false);
-  const timerRef = useRef<number | null>(null);
-  const pageHideRef = useRef<boolean>(false);
+export default function LiveExamRunner({ attempt, onSubmitted, onExit }: Props) {
+  const { lang } = useLanguageSafe();
+  const questions = attempt.questions;
+  const total = questions.length;
+  const isOfficial = attempt.mode === "official";
+  const isTimed = attempt.expiresAt !== null && attempt.examDurationSec > 0;
 
-  const [currentQuestionIdx, setCurrentQuestionIdx] = useState(0);
-  const [selectedOptions, setSelectedOptions] = useState<Record<number, string>>({});
-  const [questionStatuses, setQuestionStatuses] = useState<Record<number, string>>({});
-  const [markedForReview, setMarkedForReview] = useState<Set<number>>(new Set());
-
-  // Initialize question statuses
+  // Enable distraction-free dashboard mode while mounted in IN_PROGRESS
   useEffect(() => {
-    questions.forEach((q) => {
-      questionStatuses[q.id] = "not-visited";
-    });
-  }, [questions]);
+    setExamFocusMode(true);
+    return () => setExamFocusMode(false);
+  }, []);
 
-  // Timer logic
-  useEffect(() => {
-    if (isPaused || remainingSec <= 0) {
-      if (timerRef.current !== null) {
-        clearInterval(timerRef.current);
-        timerRef.current = null;
-      }
-      return;
-    }
-    timerRef.current = window.setInterval(() => {
-      setRemainingSec((prev: number) => {
-        const newRemaining = prev - 1;
-        if (newRemaining <= 0) {
-          window.clearInterval(timerRef.current!);
-          timerRef.current = null;
-          onSubmit(selectedOptions).then(() => {
-            toast({
-              title: lang === "bn" ? "সমাপ্তি" : "Exam Complete",
-              description:
-                lang === "bn"
-                  ? "টাইমার শেষ। স্কোর রিপোর্ট দেখতে চাইহে?"
-                  : "Timer expired. View score report?",
-            });
-          });
-        }
-        return newRemaining;
-      });
-    }, 1000);
-    return () => {
-      if (timerRef.current !== null) {
-        window.clearInterval(timerRef.current);
-      }
+  // Merge local storage state with server responses on initial load
+  const initialMerged = useMemo(() => {
+    const local = loadLocalAttemptState(attempt.attemptId);
+    const serverUpdatedMs = Date.parse(attempt.responses.updatedAt || "") || 0;
+    const localUpdatedMs = local ? Date.parse(local.updatedAt || "") || 0 : 0;
+    const useLocalPrimary = local !== null && localUpdatedMs >= serverUpdatedMs;
+
+    const answers: Record<string, string> = {
+      ...attempt.responses.answers,
+      ...(local?.answers ?? {}),
     };
-  }, [isPaused, onSubmit, selectedOptions, toast]);
+    const flaggedSet = new Set<number>([
+      ...attempt.responses.flaggedIds,
+      ...(local?.flaggedIds ?? []),
+    ]);
+    const timeSpentMs: Record<string, number> = { ...attempt.responses.timeSpentMs };
+    if (local?.timeSpentMs) {
+      for (const [k, v] of Object.entries(local.timeSpentMs)) {
+        timeSpentMs[k] = Math.max(timeSpentMs[k] ?? 0, v);
+      }
+    }
+    const rawIdx = useLocalPrimary ? local.currentIndex : attempt.responses.currentIndex;
+    const currentIndex = Math.max(0, Math.min(Math.max(0, total - 1), rawIdx || 0));
+    const visited = new Set<number>(local?.visitedIds ?? []);
+    if (questions[currentIndex]) visited.add(questions[currentIndex].id);
+    for (const qidStr of Object.keys(answers)) {
+      const n = Number(qidStr);
+      if (Number.isInteger(n)) visited.add(n);
+    }
 
-  // Page hide / save persistence
+    return {
+      answers,
+      flaggedIds: [...flaggedSet],
+      visitedIds: [...visited],
+      timeSpentMs,
+      currentIndex,
+      submissionKey: local?.submissionKey ?? mintIdempotencyKey(),
+    };
+  }, [attempt, questions, total]);
+
+  const [currentIndex, setCurrentIndex] = useState<number>(initialMerged.currentIndex);
+  const [answers, setAnswers] = useState<Record<string, string>>(initialMerged.answers);
+  const [flaggedIds, setFlaggedIds] = useState<number[]>(initialMerged.flaggedIds);
+  const [visitedIds, setVisitedIds] = useState<number[]>(() => {
+    const first = questions[initialMerged.currentIndex]?.id;
+    return first !== undefined && !initialMerged.visitedIds.includes(first)
+      ? [...initialMerged.visitedIds, first]
+      : initialMerged.visitedIds;
+  });
+  const [timeSpentMs, setTimeSpentMs] = useState<Record<string, number>>(
+    initialMerged.timeSpentMs,
+  );
+  const [submissionKey] = useState<string>(initialMerged.submissionKey);
+
+  const [isPaused, setIsPaused] = useState(false);
+  const [paletteOpen, setPaletteOpen] = useState(false);
+  const [activeSubjectTab, setActiveSubjectTab] = useState<string>("__ALL__");
+  const [submitModalOpen, setSubmitModalOpen] = useState(false);
+  const [exitModalOpen, setExitModalOpen] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+  const [submitError, setSubmitError] = useState<string | null>(null);
+  const [syncStatus, setSyncStatus] = useState<"saved" | "syncing" | "offline">("saved");
+  const [instantFeedbackMap, setInstantFeedbackMap] = useState<
+    Record<number, InstantCheckResult>
+  >({});
+
+  // Server clock offset for accurate countdown despite client clock drift.
+  // Captured once in a state initializer (refs/Date.now during render are impure).
+  const [clockInit] = useState(() => {
+    const now = Date.now();
+    const offset = Date.parse(attempt.serverTime) - now || 0;
+    const startedMs = Date.parse(attempt.startedAt) || now;
+    const expiresMs = attempt.expiresAt ? Date.parse(attempt.expiresAt) : null;
+    return { offset, startedMs, expiresMs, now };
+  });
+  const clockOffsetMsRef = useRef<number>(clockInit.offset);
+  const startedAtMsRef = useRef<number>(clockInit.startedMs);
+  const expiresAtMsRef = useRef<number | null>(clockInit.expiresMs);
+
+  const [remainingSec, setRemainingSec] = useState<number>(() =>
+    clockInit.expiresMs === null
+      ? 0
+      : Math.max(0, Math.floor((clockInit.expiresMs - (clockInit.now + clockInit.offset)) / 1000)),
+  );
+  const [elapsedSec, setElapsedSec] = useState<number>(() =>
+    Math.max(0, Math.floor((clockInit.now + clockInit.offset - clockInit.startedMs) / 1000)),
+  );
+
+  const currentQuestion = questions[currentIndex] as ActiveExamQuestionDTO | undefined;
+  const currentQid = currentQuestion?.id ?? 0;
+
+  // Live refs for zero-stale closures (timers, sendBeacon, keyboard, submit)
+  const stateRef = useRef({
+    currentIndex,
+    answers,
+    flaggedIds,
+    visitedIds,
+    timeSpentMs,
+    isPaused,
+    submitting,
+  });
+  useEffect(() => {
+    stateRef.current = {
+      currentIndex,
+      answers,
+      flaggedIds,
+      visitedIds,
+      timeSpentMs,
+      isPaused,
+      submitting,
+    };
+  }, [currentIndex, answers, flaggedIds, visitedIds, timeSpentMs, isPaused, submitting]);
+
+  const dirtyRef = useRef(false);
+  const submitInFlightRef = useRef<Promise<void> | null>(null);
+  const autoSubmittedRef = useRef(false);
+
+  // Visited tracking happens in jumpToIndex (navigation handler), not an effect.
+
+  // Persist immediately to localStorage / IndexedDB whenever state changes
+  useEffect(() => {
+    saveLocalAttemptState({
+      attemptId: attempt.attemptId,
+      currentIndex,
+      answers,
+      visitedIds,
+      flaggedIds,
+      timeSpentMs,
+      submissionKey,
+      updatedAt: new Date().toISOString(),
+    });
+  }, [
+    attempt.attemptId,
+    currentIndex,
+    answers,
+    visitedIds,
+    flaggedIds,
+    timeSpentMs,
+    submissionKey,
+  ]);
+
+  // Debounced server sync (1.2s)
+  const syncTimerRef = useRef<number | null>(null);
+  const scheduleSync = useCallback(() => {
+    dirtyRef.current = true;
+    if (syncTimerRef.current !== null) window.clearTimeout(syncTimerRef.current);
+    syncTimerRef.current = window.setTimeout(() => {
+      void (async () => {
+      const s = stateRef.current;
+      setSyncStatus("syncing");
+      try {
+        await api.syncExamResponses(attempt.attemptId, {
+          answers: s.answers,
+          flaggedIds: s.flaggedIds,
+          timeSpentMs: s.timeSpentMs,
+          currentIndex: s.currentIndex,
+        });
+        dirtyRef.current = false;
+        setSyncStatus("saved");
+      } catch {
+        setSyncStatus("offline");
+      }
+      })();
+    }, 1200);
+  }, [attempt.attemptId]);
+
+  useEffect(() => {
+    return () => {
+      if (syncTimerRef.current !== null) window.clearTimeout(syncTimerRef.current);
+    };
+  }, []);
+
+  // Idempotent submission core (dedupes concurrent clicks + auto-submit)
+  const executeSubmit = useCallback(async () => {
+    if (submitInFlightRef.current) return submitInFlightRef.current;
+    setSubmitting(true);
+    setSubmitError(null);
+
+    const p = (async () => {
+      const s = stateRef.current;
+      const elapsed = Math.max(
+        1,
+        Math.floor((Date.now() + clockOffsetMsRef.current - startedAtMsRef.current) / 1000),
+      );
+      const payloadAnswers = questions.map((q) => ({
+        questionId: q.id,
+        selected: s.answers[String(q.id)] ?? "",
+      }));
+      const numericTimeSpent: Record<number, number> = {};
+      for (const [k, v] of Object.entries(s.timeSpentMs)) {
+        const n = Number(k);
+        if (Number.isInteger(n)) numericTimeSpent[n] = v;
+      }
+
+      try {
+        const res = await api.submitPracticeAttempt(attempt.attemptId, {
+          idempotencyKey: submissionKey,
+          questionIds: questions.map((q) => q.id),
+          durationSec: elapsed,
+          answers: payloadAnswers,
+          timeSpentMs: numericTimeSpent,
+          flaggedIds: s.flaggedIds,
+        });
+        dirtyRef.current = false;
+        clearLocalAttemptState(attempt.attemptId);
+        setSubmitModalOpen(false);
+        setExamFocusMode(false);
+        onSubmitted(res);
+      } catch (err) {
+        setSubmitError(
+          err instanceof Error
+            ? err.message
+            : lang === "bn"
+              ? "জমা দেওয়া যায়নি। নেটওয়ার্ক যাচাই করে আবার চেষ্টা করুন।"
+              : "Submission failed. Check your connection and retry.",
+        );
+      } finally {
+        setSubmitting(false);
+        submitInFlightRef.current = null;
+      }
+    })();
+
+    submitInFlightRef.current = p;
+    return p;
+  }, [attempt.attemptId, lang, onSubmitted, questions, submissionKey]);
+
+  // Timer + per-question timeSpentMs tick
+  useEffect(() => {
+    const id = window.setInterval(() => {
+      const nowAdjusted = Date.now() + clockOffsetMsRef.current;
+      setElapsedSec(Math.max(0, Math.floor((nowAdjusted - startedAtMsRef.current) / 1000)));
+
+      if (!stateRef.current.isPaused) {
+        const q = questions[stateRef.current.currentIndex];
+        if (q) {
+          const key = String(q.id);
+          setTimeSpentMs((prev) => ({
+            ...prev,
+            [key]: (prev[key] ?? 0) + 1000,
+          }));
+        }
+      }
+
+      if (expiresAtMsRef.current !== null) {
+        const rem = Math.max(0, Math.floor((expiresAtMsRef.current - nowAdjusted) / 1000));
+        setRemainingSec(rem);
+        if (rem <= 0 && !autoSubmittedRef.current) {
+          autoSubmittedRef.current = true;
+          void executeSubmit();
+        }
+      }
+    }, 1000);
+    return () => window.clearInterval(id);
+  }, [executeSubmit, questions]);
+
+  // pagehide sendBeacon + beforeunload guard
   useEffect(() => {
     const handlePageHide = () => {
-      pageHideRef.current = true;
-      const state = {
-        currentIdx: currentQuestionIdx,
-        selections: selectedOptions,
-        statuses: questionStatuses,
-        marked: Array.from(markedForReview),
-      };
-      try {
-        localStorage.setItem("exam-state-" + attemptId, JSON.stringify(state));
-      } catch (e) {
-        console.error("Failed to save exam state", e);
+      const s = stateRef.current;
+      saveLocalAttemptState({
+        attemptId: attempt.attemptId,
+        currentIndex: s.currentIndex,
+        answers: s.answers,
+        visitedIds: s.visitedIds,
+        flaggedIds: s.flaggedIds,
+        timeSpentMs: s.timeSpentMs,
+        submissionKey,
+        updatedAt: new Date().toISOString(),
+      });
+      if (dirtyRef.current) {
+        flushResponsesBeacon(attempt.attemptId, {
+          answers: s.answers,
+          flaggedIds: s.flaggedIds,
+          timeSpentMs: s.timeSpentMs,
+          currentIndex: s.currentIndex,
+        });
       }
     };
 
     const handleBeforeUnload = (e: BeforeUnloadEvent) => {
-      pageHideRef.current = true;
-      const state = {
-        currentIdx: currentQuestionIdx,
-        selections: selectedOptions,
-        statuses: questionStatuses,
-        marked: Array.from(markedForReview),
-      };
-      try {
-        localStorage.setItem("exam-state-" + attemptId, JSON.stringify(state));
-        e.preventDefault();
-        e.returnValue = "";
-      } catch (e) {
-        console.error("Failed to save exam state", e);
-      }
+      handlePageHide();
+      e.preventDefault();
+      e.returnValue = "";
     };
 
     window.addEventListener("pagehide", handlePageHide);
     window.addEventListener("beforeunload", handleBeforeUnload);
-
     return () => {
       window.removeEventListener("pagehide", handlePageHide);
       window.removeEventListener("beforeunload", handleBeforeUnload);
     };
-  }, [attemptId, currentQuestionIdx, selectedOptions, questionStatuses, markedForReview]);
+  }, [attempt.attemptId, submissionKey]);
 
-  // Sync from localStorage on mount
-  useEffect(() => {
-    try {
-      const saved = localStorage.getItem("exam-state-" + attemptId);
-      if (saved) {
-        const state = JSON.parse(saved);
-        if (state.selections) setSelectedOptions(state.selections);
-        if (state.statuses) {
-          Object.assign(questionStatuses, state.statuses);
-        }
-        if (state.marked) setMarkedForReview(new Set(state.marked));
-        if (state.currentIdx !== undefined) setCurrentQuestionIdx(state.currentIdx);
-      }
-    } catch (e) {
-      console.error("Failed to restore exam state", e);
-    }
-  }, [attemptId]);
+  const selectOption = useCallback(
+    (questionId: number, option: string) => {
+      if (stateRef.current.isPaused || stateRef.current.submitting) return;
+      setAnswers((prev) => ({ ...prev, [String(questionId)]: option }));
+      scheduleSync();
 
-  // Update question status when answering or changing question
-  useEffect(() => {
-    questions.forEach((q) => {
-      if (currentQuestionIdx === 0 || q.id === questions[currentQuestionIdx - 1]?.id) {
-        // Logic to update status based on current question
+      if (attempt.instantFeedback && attempt.mode === "quick") {
+        void api
+          .checkInstantAnswer(attempt.attemptId, questionId, option)
+          .then((res) => {
+            setInstantFeedbackMap((prev) => ({
+              ...prev,
+              [questionId]: {
+                isCorrect: res.isCorrect,
+                correctOption: res.correctOption,
+                explanation: res.explanation,
+              },
+            }));
+          })
+          .catch(() => {
+            /* non-fatal if offline */
+          });
       }
-    });
-    // Set current question as "current"
-    questionStatuses[currentQuestionIdx] = "current";
-    // Set answered questions
-    Object.keys(selectedOptions).forEach((key) => {
-      const id = Number(key);
-      if (questionStatuses[id] !== "current") {
-        questionStatuses[id] = "answered";
-      }
-    });
-    // Set marked questions
-    markedForReview.forEach((id) => {
-      if (questionStatuses[id] !== "current" && questionStatuses[id] !== "answered") {
-        questionStatuses[id] = "marked";
-      }
-    });
-  }, [currentQuestionIdx, selectedOptions, markedForReview, questionStatuses]);
+    },
+    [attempt.attemptId, attempt.instantFeedback, attempt.mode, scheduleSync],
+  );
 
-  // Keyboard shortcuts
+  const clearSelection = useCallback(
+    (questionId: number) => {
+      if (stateRef.current.isPaused || stateRef.current.submitting) return;
+      setAnswers((prev) => {
+        if (!(String(questionId) in prev)) return prev;
+        const next = { ...prev };
+        delete next[String(questionId)];
+        return next;
+      });
+      scheduleSync();
+    },
+    [scheduleSync],
+  );
+
+  const toggleFlag = useCallback(
+    (questionId: number) => {
+      setFlaggedIds((prev) =>
+        prev.includes(questionId) ? prev.filter((id) => id !== questionId) : [...prev, questionId],
+      );
+      scheduleSync();
+    },
+    [scheduleSync],
+  );
+
+  const jumpToIndex = useCallback(
+    (idx: number) => {
+      const clamped = Math.max(0, Math.min(total - 1, idx));
+      setCurrentIndex(clamped);
+      const targetQid = questions[clamped]?.id;
+      if (targetQid !== undefined) {
+        setVisitedIds((prev) => (prev.includes(targetQid) ? prev : [...prev, targetQid]));
+      }
+      setPaletteOpen(false);
+      scheduleSync();
+    },
+    [scheduleSync, total, questions],
+  );
+
+  // Desktop keyboard shortcuts: 1-4 / A-D, N/ArrowRight, P/ArrowLeft, F
   useEffect(() => {
-    const handleKeyDown = (e: KeyboardEvent) => {
-      const q = questions[currentQuestionIdx];
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.metaKey || e.ctrlKey || e.altKey) return;
+      const target = e.target as HTMLElement | null;
+      if (
+        target &&
+        (target.tagName === "INPUT" ||
+          target.tagName === "TEXTAREA" ||
+          target.tagName === "SELECT" ||
+          target.isContentEditable ||
+          target.closest('[role="dialog"]'))
+      ) {
+        return;
+      }
+      if (stateRef.current.isPaused || stateRef.current.submitting) return;
+
+      const idx = stateRef.current.currentIndex;
+      const q = questions[idx];
       if (!q) return;
 
-      if (e.key >= "1" && e.key <= "4") {
+      const key = e.key;
+      const lower = key.toLowerCase();
+
+      if (key === "ArrowRight" || lower === "n") {
         e.preventDefault();
-        const optionIdx = parseInt(e.key) - 1;
-        if (optionIdx >= 0 && optionIdx < q.options.length) {
-          const optionId = q.options[optionIdx];
-          setSelectedOptions((prev) => ({
-            ...prev,
-            [q.id]: optionId,
-          }));
-        }
-      } else if (e.key >= "A" && e.key <= "D") {
+        if (idx < questions.length - 1) jumpToIndex(idx + 1);
+        return;
+      }
+      if (key === "ArrowLeft" || lower === "p") {
         e.preventDefault();
-        const optionIdx = e.key.charCodeAt(0) - 65;
-        if (optionIdx >= 0 && optionIdx < q.options.length) {
-          const optionId = q.options[optionIdx];
-          setSelectedOptions((prev) => ({
-            ...prev,
-            [q.id]: optionId,
-          }));
-        }
-      } else if (e.key === "n" || e.key === "ArrowRight") {
+        if (idx > 0) jumpToIndex(idx - 1);
+        return;
+      }
+      if (lower === "f") {
         e.preventDefault();
-        if (currentQuestionIdx < questions.length - 1) {
-          setCurrentQuestionIdx((curr) => curr + 1);
-        }
-      } else if (e.key === "p" || e.key === "ArrowLeft") {
+        toggleFlag(q.id);
+        return;
+      }
+
+      const numIdx = ["1", "2", "3", "4"].indexOf(key);
+      const alphaIdx = ["a", "b", "c", "d"].indexOf(lower);
+      const optIdx = numIdx >= 0 ? numIdx : alphaIdx;
+      if (optIdx >= 0 && q.options[optIdx] !== undefined) {
         e.preventDefault();
-        if (currentQuestionIdx > 0) {
-          setCurrentQuestionIdx((curr) => curr - 1);
-        }
-      } else if (e.key === "f" || e.key === "m") {
-        e.preventDefault();
-        setMarkedForReview((prev) => {
-          const newSet = new Set(prev);
-          newSet.toggle(currentQuestionIdx);
-          return newSet;
-        });
+        selectOption(q.id, q.options[optIdx]);
       }
     };
-    window.addEventListener("keydown", handleKeyDown);
-    return () => window.removeEventListener("keydown", handleKeyDown);
-  }, [currentQuestionIdx, questions, selectedOptions, markedForReview]);
 
-  // Format remaining time
-  const getRemainingLabel = (sec: number): string => {
-    const m = Math.floor(sec / 60);
-    const r = sec % 60;
-    if (lang === "bn") {
-      return m + " মিনিট " + r + " সেকেন্ড";
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [jumpToIndex, questions, selectOption, toggleFlag]);
+
+  // OMR state helpers & counts
+  const visitedSet = useMemo(() => new Set(visitedIds), [visitedIds]);
+  const flaggedSet = useMemo(() => new Set(flaggedIds), [flaggedIds]);
+
+  const getOmrState = useCallback(
+    (qId: number): OmrState => {
+      const hasAns = Boolean(answers[String(qId)]?.trim());
+      const isFlagged = flaggedSet.has(qId);
+      if (hasAns && isFlagged) return "answeredMarked";
+      if (isFlagged) return "marked";
+      if (hasAns) return "answered";
+      if (visitedSet.has(qId)) return "unanswered";
+      return "notVisited";
+    },
+    [answers, flaggedSet, visitedSet],
+  );
+
+  const summaryCounts = useMemo(() => {
+    let answered = 0;
+    for (const q of questions) {
+      if (answers[String(q.id)]?.trim()) answered += 1;
     }
-    const mStr = m.toString().padStart(2, "0");
-    const rStr = r.toString().padStart(2, "0");
-    return mStr + ":" + rStr + "s remaining";
+    return {
+      answered,
+      unanswered: Math.max(0, total - answered),
+      marked: flaggedIds.length,
+    };
+  }, [questions, answers, total, flaggedIds.length]);
+
+  const subjectGroups = useMemo(() => {
+    const groups: Array<{ key: string; label: string; indices: number[] }> = [];
+    const byKey = new Map<string, { label: string; indices: number[] }>();
+    questions.forEach((q, i) => {
+      const label = lang === "bn" ? q.subjectBn : q.subjectEn;
+      const key = String(q.subjectId);
+      let grp = byKey.get(key);
+      if (!grp) {
+        grp = { label, indices: [] };
+        byKey.set(key, grp);
+        groups.push({ key, ...grp });
+      }
+      grp.indices.push(i);
+    });
+    return groups;
+  }, [questions, lang]);
+
+  const visiblePaletteIndices = useMemo(() => {
+    if (activeSubjectTab === "__ALL__" || subjectGroups.length <= 1) {
+      return questions.map((_, i) => i);
+    }
+    return subjectGroups.find((g) => g.key === activeSubjectTab)?.indices ?? questions.map((_, i) => i);
+  }, [activeSubjectTab, subjectGroups, questions]);
+
+  const timerSeverity = useMemo(() => {
+    if (!isTimed) return "normal";
+    if (remainingSec < 120) return "critical"; // < 2m red
+    if (remainingSec < 600) return "warning"; // < 10m amber
+    return "normal";
+  }, [isTimed, remainingSec]);
+
+  const closeSubmitModal = useCallback(() => {
+    if (!submitting) setSubmitModalOpen(false);
+  }, [submitting]);
+  const submitDialogRef = useDialogA11y<HTMLDivElement>(submitModalOpen, closeSubmitModal);
+
+  const closeExitModal = useCallback(() => setExitModalOpen(false), []);
+  const exitDialogRef = useDialogA11y<HTMLDivElement>(exitModalOpen, closeExitModal);
+
+  const closePalette = useCallback(() => setPaletteOpen(false), []);
+  const paletteDialogRef = useDialogA11y<HTMLDivElement>(paletteOpen, closePalette);
+  useScrollLock(submitModalOpen || exitModalOpen || paletteOpen);
+
+  const omrStyle = (state: OmrState, isCurrent: boolean): React.CSSProperties => {
+    const baseRing = isCurrent ? "2px solid var(--dashboard-primary)" : undefined;
+    if (state === "answeredMarked") {
+      return {
+        background: "var(--dashboard-primary-subtle)",
+        borderColor: "var(--dashboard-primary)",
+        color: "var(--dashboard-primary)",
+        outline: baseRing,
+      };
+    }
+    if (state === "answered") {
+      return {
+        background: "var(--dashboard-success-subtle)",
+        borderColor: "var(--dashboard-success)",
+        color: "var(--dashboard-success)",
+        outline: baseRing,
+      };
+    }
+    if (state === "marked") {
+      return {
+        background: "var(--dashboard-warning-subtle)",
+        borderColor: "var(--dashboard-warning)",
+        color: "var(--dashboard-warning)",
+        outline: baseRing,
+      };
+    }
+    if (state === "unanswered") {
+      return {
+        background: "var(--dashboard-surface)",
+        borderColor: "var(--dashboard-border-strong)",
+        color: "var(--dashboard-text-primary)",
+        outline: baseRing,
+      };
+    }
+    return {
+      background: "var(--dashboard-surface-muted)",
+      borderColor: "var(--dashboard-border-muted)",
+      color: "var(--dashboard-text-muted)",
+      outline: baseRing,
+    };
   };
 
-  const remainingLabel = getRemainingLabel(remainingSec);
+  const OmrPalettePanel = (
+    <div className="flex flex-col h-full min-h-0">
+      <div className="flex items-center justify-between gap-2 pb-3 border-b" style={{ borderColor: "var(--dashboard-border-muted)" }}>
+        <h2 className="text-sm font-bold" style={{ color: "var(--dashboard-text-primary)" }}>
+          {pickText(lang, PRACTICE_COPY.runner.paletteTitle)}
+        </h2>
+        <span className="text-xs font-mono" style={{ color: "var(--dashboard-text-secondary)" }}>
+          {formatNumberLocale(summaryCounts.answered, lang)}/{formatNumberLocale(total, lang)}
+        </span>
+      </div>
 
-  // Handle submit
-  const handleSubmit = useCallback(async () => {
-    const answers: Record<number, string> = {};
-    questions.forEach((q) => {
-      answers[q.id] = selectedOptions[q.id] || "";
-    });
-    await onSubmit(answers);
-  }, [onSubmit, selectedOptions, questions]);
+      {/* Multi-subject tabs for 1-tap section jumping */}
+      {subjectGroups.length > 1 && (
+        <div className="flex gap-1.5 overflow-x-auto py-2.5 border-b" style={{ borderColor: "var(--dashboard-border-muted)" }}>
+          <button
+            type="button"
+            onClick={() => setActiveSubjectTab("__ALL__")}
+            className="min-h-[36px] shrink-0 rounded-lg border px-2.5 text-xs font-semibold"
+            style={
+              activeSubjectTab === "__ALL__"
+                ? {
+                    background: "var(--dashboard-primary)",
+                    borderColor: "var(--dashboard-primary)",
+                    color: "var(--dashboard-text-inverse)",
+                  }
+                : {
+                    background: "var(--dashboard-surface)",
+                    borderColor: "var(--dashboard-border-muted)",
+                    color: "var(--dashboard-text-secondary)",
+                  }
+            }
+          >
+            {pickText(lang, PRACTICE_COPY.runner.allSubjects)}
+          </button>
+          {subjectGroups.map((g) => (
+            <button
+              key={g.key}
+              type="button"
+              onClick={() => {
+                setActiveSubjectTab(g.key);
+                if (g.indices.length > 0) jumpToIndex(g.indices[0]);
+              }}
+              className="min-h-[36px] shrink-0 rounded-lg border px-2.5 text-xs font-semibold max-w-[160px] truncate"
+              style={
+                activeSubjectTab === g.key
+                  ? {
+                      background: "var(--dashboard-primary)",
+                      borderColor: "var(--dashboard-primary)",
+                      color: "var(--dashboard-text-inverse)",
+                    }
+                  : {
+                      background: "var(--dashboard-surface)",
+                      borderColor: "var(--dashboard-border-muted)",
+                      color: "var(--dashboard-text-secondary)",
+                    }
+              }
+            >
+              {g.label}
+            </button>
+          ))}
+        </div>
+      )}
 
-  // Toggle pause
-  const togglePause = useCallback(() => {
-    setIsPaused((prev) => !prev);
-  }, []);
+      {/* OMR Grid */}
+      <div className="flex-1 min-h-0 overflow-y-auto py-3">
+        <nav
+          aria-label={pickText(lang, PRACTICE_COPY.runner.paletteTitle)}
+          className="flex flex-wrap gap-2"
+        >
+          {visiblePaletteIndices.map((idx) => {
+            const q = questions[idx];
+            if (!q) return null;
+            const st = getOmrState(q.id);
+            const isCurrent = idx === currentIndex;
+            return (
+              <button
+                key={q.id}
+                type="button"
+                onClick={() => jumpToIndex(idx)}
+                aria-current={isCurrent ? "true" : undefined}
+                aria-label={`${lang === "bn" ? "প্রশ্ন" : "Question"} ${idx + 1} (${pickText(lang, PRACTICE_COPY.runner.states[st])})`}
+                className="relative h-11 w-11 min-h-[44px] min-w-[44px] rounded-xl border font-mono text-xs font-bold flex items-center justify-center transition-colors [touch-action:manipulation] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dashboard-focus-ring)]"
+                style={omrStyle(st, isCurrent)}
+              >
+                {formatNumberLocale(idx + 1, lang)}
+                {st === "answeredMarked" && (
+                  <span
+                    className="absolute -top-1 -right-1 w-3 h-3 rounded-full"
+                    style={{ background: "var(--dashboard-warning)" }}
+                    aria-hidden="true"
+                  />
+                )}
+              </button>
+            );
+          })}
+        </nav>
+      </div>
 
-  const q = questions[currentQuestionIdx];
+      {/* Legend */}
+      <div
+        className="pt-3 border-t grid grid-cols-2 gap-1.5 text-[11px]"
+        style={{ borderColor: "var(--dashboard-border-muted)", color: "var(--dashboard-text-secondary)" }}
+      >
+        {(
+          [
+            { key: "notVisited" as const, bg: "var(--dashboard-surface-muted)", border: "var(--dashboard-border-muted)" },
+            { key: "answered" as const, bg: "var(--dashboard-success-subtle)", border: "var(--dashboard-success)" },
+            { key: "unanswered" as const, bg: "var(--dashboard-surface)", border: "var(--dashboard-border-strong)" },
+            { key: "marked" as const, bg: "var(--dashboard-warning-subtle)", border: "var(--dashboard-warning)" },
+            { key: "answeredMarked" as const, bg: "var(--dashboard-primary-subtle)", border: "var(--dashboard-primary)" },
+          ] as const
+        ).map((item) => (
+          <div key={item.key} className="flex items-center gap-1.5 min-w-0">
+            <span
+              className="w-3 h-3 rounded border shrink-0"
+              style={{ background: item.bg, borderColor: item.border }}
+              aria-hidden="true"
+            />
+            <span className="truncate">{pickText(lang, PRACTICE_COPY.runner.states[item.key])}</span>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+
+  const selectedAnswer = currentQid ? answers[String(currentQid)] ?? "" : "";
+  const isCurrentFlagged = currentQid ? flaggedSet.has(currentQid) : false;
+  const instantFb = currentQid ? instantFeedbackMap[currentQid] : undefined;
 
   return (
-    <div className="min-h-screen bg-[var(--dashboard-background)]">
-      <div
-        className="sticky top-0 z-10 backdrop-blur-md bg-[var(--dashboard-surface)]/80 border-b border-[var(--dashboard-border-muted)]"
+    <div
+      data-exam-session="true"
+      className="h-dvh flex flex-col overflow-x-hidden"
+      style={{ background: "var(--dashboard-background)" }}
+    >
+      {/* Sticky Top Bar */}
+      <header
+        className="shrink-0 z-[var(--z-sticky)] border-b px-3 sm:px-5 py-2.5 backdrop-blur-md"
+        style={{
+          background: "var(--dashboard-surface-solid)",
+          borderColor: "var(--dashboard-border-muted)",
+        }}
       >
-        <div className="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
-          <div className="flex items-center gap-3">
-            <span className="text-[14px] font-medium text-[var(--dashboard-text-primary)]">
-              {lang === "bn" ? "মock test" : "Exam"}
-            </span>
-            <span className="text-[12px] text-[var(--dashboard-text-secondary)]">
-              {remainingLabel}
-            </span>
-          </div>
-          <div className="text-sm">
-            {lang === "bn" ? `${currentQuestionIdx + 1} / ${questions.length}` : `${currentQuestionIdx + 1} / ${questions.length}`}
-            {" "}
-            {lang === "bn" ? "উত্তর জমা দিন" : "Answered"}
-          </div>
-        </div>
-      </div>
-
-      <main className="max-w-7xl mx-auto p-4 pb-24">
-        <div className="rounded-2xl border p-6 mb-4 min-w-0 bg-[var(--dashboard-surface)]">
-          {q && (
-            <div className="mb-5 min-w-0">
-              <RichText
-                text={q?.question}
-                className="text-[16px] leading-relaxed break-words [overflow-wrap:anywhere] [color:var(--dashboard-text-primary)]"
-              />
-            </div>
-          )}
-          {q && (
-            <div className="space-y-3">
-              {q?.options.map((option, i) => (
-                <div key={i} className="relative">
-                  <button
-                    type="button"
-                    onClick={() => {
-                      setSelectedOptions((prev) => ({
-                        ...prev,
-                        [q!.id]: option,
-                      }));
-                      setQuestionStatuses((prev) => {
-                        const updated: Record<number, string> = { ...prev };
-                        Object.keys(updated).forEach((k) => {
-                          if (parseInt(k) === q!.id) {
-                            updated[k] = "answered";
-                          }
-                        });
-                        return updated;
-                      });
-                    }}
-                    className={`
-                      w-full rounded-xl border p-4 transition-all hover:bg-[var(--dashboard-surface-hover)]
-                      focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dashboard-focus-ring)]
-                      ${selectedOptions[q!.id] === option && "bg-[var(--dashboard-primary-subtle)] border-[var(--dashboard-primary)]"}
-                      cursor-pointer
-                    `
-                    }
-                    aria-label={option}
-                    style={{ minHeight: "unset" }}
-                  >
-                    <div className="flex items-start gap-3">
-                      <span
-                        className={`w-6 h-6 flex-shrink-0 flex items-center justify-center text-xs font-mono rounded ${selectedOptions[q!.id] === option ? "bg-[var(--dashboard-primary)] text-[var(--dashboard-text-inverse)]" : "border-2 border-[var(--dashboard-border-strong)] text-[var(--dashboard-text-primary)]"}`}
-                        aria-hidden="true"
-                      >
-                        {String.fromCharCode(65 + i)}.${lang === "bn" ? "" : " "}
-                      </span>
-                      <span className="flex-1 min-w-0 text-sm font-medium">
-                        <RichText text={option} className="break-words" />
-                      </span>
-                    </div>
-                  </button>
-                </div>
-              ))}
-            </div>
-          )}
-
-          {q?.options.length > 0 && (
+        <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+          <div className="flex items-center gap-2 min-w-0">
             <button
               type="button"
-              onClick={() =>
-                setSelectedOptions((prev) => ({
-                  ...prev,
-                  [q!.id]: "",
-                }))
-              }
-              className="mt-1 w-full rounded-xl border p-2.5 text-sm text-[var(--dashboard-danger)] hover:underline"
+              onClick={() => setExitModalOpen(true)}
+              className="min-h-[44px] min-w-[44px] inline-flex items-center justify-center rounded-xl border px-2.5 text-xs font-semibold gap-1.5 transition-colors hover:bg-[var(--dashboard-surface-hover)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dashboard-focus-ring)]"
+              style={{
+                borderColor: "var(--dashboard-border-muted)",
+                color: "var(--dashboard-text-primary)",
+              }}
+              aria-label={pickText(lang, PRACTICE_COPY.runner.exit)}
             >
-              {lang === "bn" ? "সব চয়ন বাদ করুন" : "Clear Selection"}
+              <ArrowLeft className="w-4 h-4 shrink-0" aria-hidden="true" />
+              <span className="hidden sm:inline">{pickText(lang, PRACTICE_COPY.runner.exit)}</span>
             </button>
-          )}
-        </div>
 
-        <div className="mt-4">
-          <div className="hidden sm:block sm:w-80">
-            {questions.map((q, i) => {
-              const status = questionStatuses[q.id] || "not-visited";
-              const isCurrent = q.id === questions[currentQuestionIdx].id;
-              const isAnswered = selectedOptions[q.id] && selectedOptions[q.id].length > 0;
-              const isMarked = markedForReview.has(q.id);
-              const colorClass = isMarked
-                ? "bg-[var(--dashboard-warning-subtle)] text-[var(--dashboard-warning)]"
-                : isAnswered
-                  ? "bg-[var(--dashboard-success-subtle)] text-[var(--dashboard-success)]"
-                  : "bg-[var(--dashboard-surface-muted)] text-[var(--dashboard-text-muted)]";
-              return (
-                <button
-                  key={q.id}
-                  type="button"
-                  onClick={() => setCurrentQuestionIdx(i)}
-                  className={`rounded-lg border p-1.5 text-xs font-mono ${colorClass} transition-colors hover:opacity-90`}
-                  aria-label={`Question ${i + 1}${status === "current" ? ", current" : status === "answered" ? ", answered" : ", unseen"} ${isMarked ? ", marked for review" : ""}`}
-                  aria-current={isCurrent ? "true" : undefined}
-                >
-                  {i + 1}
-                </button>
-              );
-            })}
+            <div
+              role="timer"
+              aria-live="off"
+              data-testid="exam-timer"
+              data-severity={timerSeverity}
+              className={`min-h-[44px] inline-flex items-center gap-2 rounded-xl border px-3 py-1.5 font-mono text-sm font-bold tabular-nums ${
+                timerSeverity === "critical" ? "animate-pulse motion-reduce:animate-none" : ""
+              }`}
+              style={
+                timerSeverity === "critical"
+                  ? {
+                      background: "var(--dashboard-danger-subtle)",
+                      borderColor: "var(--dashboard-danger)",
+                      color: "var(--dashboard-danger)",
+                    }
+                  : timerSeverity === "warning"
+                    ? {
+                        background: "var(--dashboard-warning-subtle)",
+                        borderColor: "var(--dashboard-warning)",
+                        color: "var(--dashboard-warning)",
+                      }
+                    : {
+                        background: "var(--dashboard-surface-muted)",
+                        borderColor: "var(--dashboard-border-muted)",
+                        color: "var(--dashboard-text-primary)",
+                      }
+              }
+            >
+              <Clock className="w-4 h-4 shrink-0" aria-hidden="true" />
+              <span>
+                {isTimed
+                  ? formatTimerClock(remainingSec, lang)
+                  : formatTimerClock(elapsedSec, lang)}
+              </span>
+            </div>
+
+            <span
+              className="text-xs sm:text-sm font-mono font-bold tabular-nums px-2"
+              style={{ color: "var(--dashboard-text-primary)" }}
+            >
+              {formatNumberLocale(currentIndex + 1, lang)} / {formatNumberLocale(total, lang)}
+            </span>
+
+            <span
+              className="hidden md:inline-flex items-center gap-1 text-[11px] font-mono px-2 py-1 rounded-lg"
+              style={{
+                color:
+                  syncStatus === "offline"
+                    ? "var(--dashboard-warning)"
+                    : "var(--dashboard-text-muted)",
+              }}
+            >
+              {syncStatus === "offline" ? (
+                <CloudSlash className="w-3.5 h-3.5" aria-hidden="true" />
+              ) : (
+                <CloudCheck className="w-3.5 h-3.5" aria-hidden="true" />
+              )}
+              {pickText(lang, PRACTICE_COPY.runner.sync[syncStatus])}
+            </span>
           </div>
 
-          <button
-            type="button"
-            onClick={() =>
-              navigate("/dashboard/practice/" + attemptId, {
-                state: { fromDrawer: true },
-              })
-            }
-            className="sm:hidden w-full rounded-lg border p-3 mb-2 flex items-center justify-between text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dashboard-focus-ring)]"
-            style={{ background: "var(--dashboard-surface)" }}
-          >
-            {lang === "bn" ? "সর্বশ্রেণী" : "Questions"}
-            <svg
-              className="w-4 h-4"
-              viewBox="0 0 24 24"
-              fill="currentColor"
-              aria-hidden="true"
+          <div className="flex items-center gap-2">
+            {!isOfficial && (
+              <button
+                type="button"
+                onClick={() => setIsPaused((p) => !p)}
+                className="min-h-[44px] inline-flex items-center gap-1.5 rounded-xl border px-3 text-xs font-semibold transition-colors hover:bg-[var(--dashboard-surface-hover)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dashboard-focus-ring)]"
+                style={{
+                  borderColor: "var(--dashboard-border-muted)",
+                  color: "var(--dashboard-text-primary)",
+                }}
+              >
+                {isPaused ? (
+                  <Play className="w-4 h-4" weight="fill" aria-hidden="true" />
+                ) : (
+                  <Pause className="w-4 h-4" aria-hidden="true" />
+                )}
+                <span className="hidden sm:inline">
+                  {isPaused
+                    ? pickText(lang, PRACTICE_COPY.runner.resume)
+                    : pickText(lang, PRACTICE_COPY.runner.pause)}
+                </span>
+              </button>
+            )}
+
+            <button
+              type="button"
+              onClick={() => setPaletteOpen(true)}
+              className="lg:hidden min-h-[44px] min-w-[44px] inline-flex items-center justify-center gap-1.5 rounded-xl border px-3 text-xs font-semibold"
+              style={{
+                borderColor: "var(--dashboard-border-muted)",
+                color: "var(--dashboard-text-primary)",
+                background: "var(--dashboard-surface-muted)",
+              }}
+              aria-label={pickText(lang, PRACTICE_COPY.runner.paletteTitle)}
             >
-              <path d="M7 10l5 5 5-5M7 14l5-5 5-5" />
-            </svg>
-          </button>
+              <SquaresFour className="w-4 h-4" aria-hidden="true" />
+              <span className="hidden sm:inline">OMR</span>
+            </button>
+
+            <button
+              type="button"
+              onClick={() => setSubmitModalOpen(true)}
+              disabled={submitting}
+              data-testid="runner-submit-btn"
+              className="min-h-[44px] rounded-xl px-4 py-2 text-xs sm:text-sm font-bold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dashboard-focus-ring)] disabled:opacity-50"
+              style={{
+                background: "var(--dashboard-primary)",
+                color: "var(--dashboard-text-inverse)",
+              }}
+            >
+              {pickText(lang, PRACTICE_COPY.runner.submit)}
+            </button>
+          </div>
         </div>
-      </main>
+      </header>
 
-      <div className="fixed bottom-0 left-0 right-0 p-4 sm:pt-6 pointer-events-auto">
-        <div className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-3 gap-2">
-          <button
-            type="button"
-            onClick={() => {
-              if (currentQuestionIdx > 0) {
-                setCurrentQuestionIdx((curr) => curr - 1);
-              }
-            }}
-            className={`
-              flex-1 rounded-lg border p-2.5 text-sm transition-colors focus-visible:outline-none
-              focus-visible:ring-2 focus-visible:ring-[var(--dashboard-focus-ring)] ${
-                currentQuestionIdx === 0
-                  ? "opacity-50 cursor-not-allowed"
-                  : "bg-[var(--dashboard-primary)] text-[var(--dashboard-primary-subtle)]"
-              }`}
-            disabled={currentQuestionIdx === 0}
-            aria-label={lang === "bn" ? "Previous" : "Previous"}
-          >
-            {lang === "bn" ? "Previous" : "Prev"}
-          </button>
+      {/* Main Content Area: Question Canvas Left + OMR Rail Right */}
+      <div className="flex-1 min-h-0 overflow-hidden max-w-7xl w-full mx-auto lg:grid lg:grid-cols-[minmax(0,1fr)_340px] lg:gap-6 lg:px-5 lg:py-5">
+        <main className="h-full overflow-y-auto overscroll-contain p-4 sm:p-6 lg:p-0 space-y-4">
+          {currentQuestion && (
+            <div
+              className="rounded-2xl border p-4 sm:p-6 space-y-5 min-w-0"
+              style={{
+                background: "var(--dashboard-surface-solid)",
+                borderColor: "var(--dashboard-border-muted)",
+              }}
+            >
+              {/* Metadata Header */}
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <div className="flex flex-wrap items-center gap-2 min-w-0">
+                  <span
+                    className="rounded-full px-3 py-1 text-xs font-semibold"
+                    style={{
+                      background: "var(--dashboard-primary-subtle)",
+                      color: "var(--dashboard-primary)",
+                    }}
+                  >
+                    {lang === "bn" ? currentQuestion.subjectBn : currentQuestion.subjectEn}
+                  </span>
+                  {currentQuestion.topicEn && (
+                    <span
+                      className="rounded-full px-2.5 py-1 text-xs border break-words"
+                      style={{
+                        borderColor: "var(--dashboard-border-muted)",
+                        color: "var(--dashboard-text-secondary)",
+                      }}
+                    >
+                      {lang === "bn" ? currentQuestion.topicBn : currentQuestion.topicEn}
+                      {currentQuestion.subtopicEn
+                        ? ` · ${lang === "bn" ? currentQuestion.subtopicBn : currentQuestion.subtopicEn}`
+                        : ""}
+                    </span>
+                  )}
+                </div>
 
-          <button
-            type="button"
-            onClick={() =>
-              setMarkedForReview((prev) => {
-                const newSet = new Set(prev);
-                newSet.toggle(questions[currentQuestionIdx].id);
-                return newSet;
-              })
-            }
-            className={`
-              flex-1 rounded-lg border p-2.5 text-sm transition-colors focus-visible:outline-none
-              focus-visible:ring-2 focus-visible:ring-[var(--dashboard-focus-ring)] ${
-                markedForReview.has(questions[currentQuestionIdx].id)
-                  ? "bg-[var(--dashboard-warning)] text-[var(--dashboard-text-inverse)]"
-                  : "bg-[var(--dashboard-surface)] text-[var(--dashboard-text-primary)]"
-              }`}
-            aria-label={
-              markedForReview.has(questions[currentQuestionIdx].id)
-                ? "Remove from Review"
-                : "Mark for Review"
-            }
-          >
-            {markedForReview.has(questions[currentQuestionIdx].id) ? "Remove" : "Mark"}
-          </button>
+                {currentQuestion.sourceExam && (
+                  <span
+                    className="text-xs font-mono"
+                    style={{ color: "var(--dashboard-text-muted)" }}
+                  >
+                    {currentQuestion.sourceExam}
+                    {currentQuestion.year ? ` (${currentQuestion.year})` : ""}
+                  </span>
+                )}
+              </div>
 
-          <button
-            type="button"
-            onClick={() => {
-              if (currentQuestionIdx < questions.length - 1) {
-                setCurrentQuestionIdx((curr) => curr + 1);
-              }
-            }}
-            className={`
-              flex-1 rounded-lg border p-2.5 text-sm transition-colors focus-visible:outline-none
-              focus-visible:ring-2 focus-visible:ring-[var(--dashboard-focus-ring)] ${
-                currentQuestionIdx === questions.length - 1
-                  ? "opacity-50 cursor-not-allowed"
-                  : "bg-[var(--dashboard-primary)] text-[var(--dashboard-primary-subtle)]"
-              }`}
-            disabled={currentQuestionIdx === questions.length - 1}
-            aria-label={lang === "bn" ? "Next" : "Next"}
-          >
-            {lang === "bn" ? "Next" : "Next"}
-          </button>
+              {/* Question Stem */}
+              <div className="min-w-0">
+                <div
+                  className="text-base sm:text-[17px] font-semibold leading-relaxed break-words [overflow-wrap:anywhere]"
+                  style={{ color: "var(--dashboard-text-primary)", lineHeight: "1.75" }}
+                >
+                  <RichText text={currentQuestion.question} />
+                </div>
+                {currentQuestion.statements && currentQuestion.statements.length > 0 && (
+                  <ul className="mt-3 space-y-1.5 pl-4 list-disc text-sm" style={{ color: "var(--dashboard-text-secondary)" }}>
+                    {currentQuestion.statements.map((st, idx) => (
+                      <li key={idx} className="break-words [overflow-wrap:anywhere]">
+                        <RichText text={st} />
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </div>
 
-          <button
-            type="button"
-            onClick={handleSubmit}
-            className={`
-              flex-1 rounded-xl bg-[var(--dashboard-primary)] text-[var(--dashboard-text-inverse)] p-2.5 text-sm font-medium transition-colors focus-visible:outline-none
-              focus-visible:ring-2 focus-visible:ring-[var(--dashboard-focus-ring)] hover:bg-[var(--dashboard-primary-dark)]`}
-            disabled={Object.keys(selectedOptions).length === 0}
-            aria-label={lang === "bn" ? "Submit" : "Submit"}
-          >
-            {lang === "bn" ? "Submit" : "Submit"}
-          </button>
-        </div>
+              {/* Options A/B/C/D */}
+              <div role="radiogroup" aria-label={currentQuestion.question} className="space-y-2.5">
+                {currentQuestion.options.map((opt, idx) => {
+                  const selected = selectedAnswer === opt;
+                  const letter = String.fromCharCode(65 + idx);
+                  const isInstantRevealed = Boolean(instantFb);
+                  const isInstantRight = instantFb && instantFb.correctOption === opt;
+                  const isInstantWrongPick =
+                    instantFb && selected && !instantFb.isCorrect;
+
+                  let borderColor = "var(--dashboard-border-strong)";
+                  let background = "var(--dashboard-surface)";
+                  let textColor = "var(--dashboard-text-primary)";
+
+                  if (isInstantRight) {
+                    borderColor = "var(--dashboard-success)";
+                    background = "var(--dashboard-success-subtle)";
+                  } else if (isInstantWrongPick) {
+                    borderColor = "var(--dashboard-danger)";
+                    background = "var(--dashboard-danger-subtle)";
+                  } else if (selected) {
+                    borderColor = "var(--dashboard-primary)";
+                    background = "var(--dashboard-primary-subtle)";
+                    textColor = "var(--dashboard-primary)";
+                  }
+
+                  return (
+                    <button
+                      key={`${currentQuestion.id}-opt-${idx}`}
+                      type="button"
+                      role="radio"
+                      aria-checked={selected}
+                      disabled={isPaused || isInstantRevealed}
+                      onClick={() => selectOption(currentQuestion.id, opt)}
+                      className="w-full min-h-[52px] rounded-xl border p-3.5 text-left transition-colors flex items-start gap-3 [touch-action:manipulation] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dashboard-focus-ring)] disabled:cursor-default"
+                      style={{ borderColor, background, color: textColor }}
+                    >
+                      <span
+                        className="w-7 h-7 rounded-lg border flex items-center justify-center font-mono text-xs font-bold shrink-0 mt-0.5"
+                        style={
+                          selected
+                            ? {
+                                background: "var(--dashboard-primary)",
+                                borderColor: "var(--dashboard-primary)",
+                                color: "var(--dashboard-text-inverse)",
+                              }
+                            : {
+                                background: "var(--dashboard-surface-muted)",
+                                borderColor: "var(--dashboard-border-strong)",
+                                color: "var(--dashboard-text-secondary)",
+                              }
+                        }
+                        aria-hidden="true"
+                      >
+                        {letter}
+                      </span>
+                      <span className="flex-1 min-w-0 text-sm sm:text-[15px] font-medium break-words [overflow-wrap:anywhere]">
+                        <RichText text={opt} />
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
+
+              {/* Quick Drill Instant Feedback Reveal */}
+              {instantFb && (
+                <div
+                  role="status"
+                  className="rounded-xl border p-4 space-y-2"
+                  style={{
+                    background: instantFb.isCorrect
+                      ? "var(--dashboard-success-subtle)"
+                      : "var(--dashboard-danger-subtle)",
+                    borderColor: instantFb.isCorrect
+                      ? "var(--dashboard-success)"
+                      : "var(--dashboard-danger)",
+                  }}
+                >
+                  <p
+                    className="text-sm font-bold flex items-center gap-2"
+                    style={{
+                      color: instantFb.isCorrect
+                        ? "var(--dashboard-success)"
+                        : "var(--dashboard-danger)",
+                    }}
+                  >
+                    {instantFb.isCorrect ? (
+                      <CheckCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
+                    ) : (
+                      <XCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
+                    )}
+                    {instantFb.isCorrect
+                      ? pickText(lang, PRACTICE_COPY.runner.instantCheck.correct)
+                      : pickText(lang, PRACTICE_COPY.runner.instantCheck.wrong)}
+                  </p>
+                  <p className="text-xs font-semibold" style={{ color: "var(--dashboard-text-primary)" }}>
+                    {pickText(lang, PRACTICE_COPY.runner.instantCheck.correctOptionIs)}{" "}
+                    <RichText text={instantFb.correctOption} />
+                  </p>
+                  {instantFb.explanation && (
+                    <div className="text-xs leading-relaxed break-words" style={{ color: "var(--dashboard-text-secondary)" }}>
+                      <RichText text={instantFb.explanation} />
+                    </div>
+                  )}
+                </div>
+              )}
+
+              {/* Action Row: Clear Selection, Mark for Review, Desktop Prev/Next */}
+              <div
+                className="pt-3 border-t flex flex-wrap items-center justify-between gap-2"
+                style={{ borderColor: "var(--dashboard-border-muted)" }}
+              >
+                <div className="flex flex-wrap items-center gap-2">
+                  <button
+                    type="button"
+                    disabled={!selectedAnswer || Boolean(instantFb)}
+                    onClick={() => clearSelection(currentQuestion.id)}
+                    className="min-h-[44px] inline-flex items-center gap-1.5 rounded-xl border px-3.5 text-xs font-semibold transition-colors hover:bg-[var(--dashboard-surface-hover)] disabled:opacity-40 disabled:cursor-not-allowed [touch-action:manipulation]"
+                    style={{
+                      borderColor: "var(--dashboard-border-muted)",
+                      color: "var(--dashboard-danger)",
+                    }}
+                  >
+                    <Eraser className="w-4 h-4 shrink-0" aria-hidden="true" />
+                    <span>{pickText(lang, PRACTICE_COPY.runner.clearSelection)}</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    aria-pressed={isCurrentFlagged}
+                    onClick={() => toggleFlag(currentQuestion.id)}
+                    className="hidden lg:inline-flex min-h-[44px] items-center gap-1.5 rounded-xl border px-3.5 text-xs font-semibold transition-colors [touch-action:manipulation]"
+                    style={
+                      isCurrentFlagged
+                        ? {
+                            background: "var(--dashboard-warning-subtle)",
+                            borderColor: "var(--dashboard-warning)",
+                            color: "var(--dashboard-warning)",
+                          }
+                        : {
+                            borderColor: "var(--dashboard-border-muted)",
+                            color: "var(--dashboard-text-primary)",
+                          }
+                    }
+                  >
+                    <Flag className="w-4 h-4 shrink-0" weight={isCurrentFlagged ? "fill" : "regular"} aria-hidden="true" />
+                    <span>
+                      {isCurrentFlagged
+                        ? pickText(lang, PRACTICE_COPY.runner.markedReview)
+                        : pickText(lang, PRACTICE_COPY.runner.markReview)}
+                    </span>
+                  </button>
+                </div>
+
+                {/* Desktop Prev / Next */}
+                <div className="hidden lg:flex items-center gap-2">
+                  <button
+                    type="button"
+                    disabled={currentIndex === 0}
+                    onClick={() => jumpToIndex(currentIndex - 1)}
+                    className="min-h-[44px] inline-flex items-center gap-1.5 rounded-xl border px-4 text-xs font-semibold disabled:opacity-40 disabled:cursor-not-allowed"
+                    style={{
+                      borderColor: "var(--dashboard-border-muted)",
+                      color: "var(--dashboard-text-primary)",
+                    }}
+                  >
+                    <ArrowLeft className="w-4 h-4" aria-hidden="true" />
+                    <span>{pickText(lang, PRACTICE_COPY.runner.previous)}</span>
+                  </button>
+                  <button
+                    type="button"
+                    disabled={currentIndex >= total - 1}
+                    onClick={() => jumpToIndex(currentIndex + 1)}
+                    className="min-h-[44px] inline-flex items-center gap-1.5 rounded-xl px-4 text-xs font-bold disabled:opacity-40 disabled:cursor-not-allowed"
+                    style={{
+                      background: "var(--dashboard-primary)",
+                      color: "var(--dashboard-text-inverse)",
+                    }}
+                  >
+                    <span>{pickText(lang, PRACTICE_COPY.runner.next)}</span>
+                    <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                  </button>
+                </div>
+              </div>
+            </div>
+          )}
+        </main>
+
+        {/* Desktop Right Rail OMR Palette */}
+        <aside
+          aria-label={pickText(lang, PRACTICE_COPY.runner.paletteTitle)}
+          className="hidden lg:flex flex-col h-full min-h-0 rounded-2xl border p-4"
+          style={{
+            background: "var(--dashboard-surface-solid)",
+            borderColor: "var(--dashboard-border-muted)",
+          }}
+        >
+          {OmrPalettePanel}
+        </aside>
       </div>
+
+      {/* Mobile & Tablet Thumb-Reachable Bottom Action Bar */}
+      <footer
+        className="lg:hidden shrink-0 border-t px-3 pt-2.5 pb-[calc(0.625rem+env(safe-area-inset-bottom,0px))]"
+        style={{
+          background: "var(--dashboard-surface-solid)",
+          borderColor: "var(--dashboard-border-muted)",
+        }}
+      >
+        <div className="max-w-3xl mx-auto flex items-center gap-2">
+          <button
+            type="button"
+            disabled={currentIndex === 0}
+            onClick={() => jumpToIndex(currentIndex - 1)}
+            className="min-h-[44px] flex-1 inline-flex items-center justify-center gap-1.5 rounded-xl border px-3 text-xs font-semibold disabled:opacity-40 [touch-action:manipulation]"
+            style={{
+              borderColor: "var(--dashboard-border-muted)",
+              color: "var(--dashboard-text-primary)",
+            }}
+          >
+            <ArrowLeft className="w-4 h-4 shrink-0" aria-hidden="true" />
+            <span>{pickText(lang, PRACTICE_COPY.runner.previous)}</span>
+          </button>
+
+          <button
+            type="button"
+            aria-pressed={isCurrentFlagged}
+            onClick={() => currentQid && toggleFlag(currentQid)}
+            className="min-h-[44px] flex-1 inline-flex items-center justify-center gap-1.5 rounded-xl border px-3 text-xs font-semibold [touch-action:manipulation]"
+            style={
+              isCurrentFlagged
+                ? {
+                    background: "var(--dashboard-warning-subtle)",
+                    borderColor: "var(--dashboard-warning)",
+                    color: "var(--dashboard-warning)",
+                  }
+                : {
+                    borderColor: "var(--dashboard-border-muted)",
+                    color: "var(--dashboard-text-primary)",
+                  }
+            }
+          >
+            <Flag className="w-4 h-4 shrink-0" weight={isCurrentFlagged ? "fill" : "regular"} aria-hidden="true" />
+            <span className="truncate">
+              {isCurrentFlagged
+                ? pickText(lang, PRACTICE_COPY.runner.markedReview)
+                : pickText(lang, PRACTICE_COPY.runner.markReview)}
+            </span>
+          </button>
+
+          <button
+            type="button"
+            disabled={currentIndex >= total - 1}
+            onClick={() => jumpToIndex(currentIndex + 1)}
+            className="min-h-[44px] flex-1 inline-flex items-center justify-center gap-1.5 rounded-xl px-3 text-xs font-bold disabled:opacity-40 [touch-action:manipulation]"
+            style={{
+              background: "var(--dashboard-primary)",
+              color: "var(--dashboard-text-inverse)",
+            }}
+          >
+            <span>{pickText(lang, PRACTICE_COPY.runner.next)}</span>
+            <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
+          </button>
+        </div>
+      </footer>
+
+      {/* Pause Overlay */}
+      {isPaused && !isOfficial && (
+        <ModalPortal>
+          <div
+            role="dialog"
+            aria-modal="true"
+            aria-label={pickText(lang, PRACTICE_COPY.runner.pausedTitle)}
+            className="fixed inset-0 z-[var(--z-modal)] flex items-center justify-center p-4 backdrop-blur-md"
+            style={{ background: "var(--dashboard-overlay)" }}
+          >
+            <div
+              className="w-full max-w-sm rounded-2xl border p-6 text-center space-y-4 shadow-2xl"
+              style={{
+                background: "var(--dashboard-surface-solid)",
+                borderColor: "var(--dashboard-border-muted)",
+              }}
+            >
+              <Pause className="w-10 h-10 mx-auto text-[var(--dashboard-primary)]" aria-hidden="true" />
+              <h2 className="text-lg font-bold" style={{ color: "var(--dashboard-text-primary)" }}>
+                {pickText(lang, PRACTICE_COPY.runner.pausedTitle)}
+              </h2>
+              <p className="text-xs" style={{ color: "var(--dashboard-text-secondary)" }}>
+                {pickText(lang, PRACTICE_COPY.runner.pausedDesc)}
+              </p>
+              <button
+                type="button"
+                onClick={() => setIsPaused(false)}
+                className="w-full min-h-[44px] rounded-xl px-4 py-2.5 text-sm font-bold inline-flex items-center justify-center gap-2"
+                style={{
+                  background: "var(--dashboard-primary)",
+                  color: "var(--dashboard-text-inverse)",
+                }}
+              >
+                <Play className="w-4 h-4" weight="fill" aria-hidden="true" />
+                <span>{pickText(lang, PRACTICE_COPY.runner.resume)}</span>
+              </button>
+            </div>
+          </div>
+        </ModalPortal>
+      )}
+
+      {/* Mobile/Tablet OMR Drawer */}
+      {paletteOpen && (
+        <ModalPortal>
+          <div
+            role="dialog"
+            aria-modal="true"
+            aria-label={pickText(lang, PRACTICE_COPY.runner.paletteTitle)}
+            className="fixed inset-0 z-[var(--z-modal)] lg:hidden flex items-end md:items-stretch md:justify-end"
+          >
+            <div
+              className="absolute inset-0 backdrop-blur-sm"
+              style={{ background: "var(--dashboard-overlay)" }}
+              onClick={closePalette}
+            />
+            <div
+              ref={paletteDialogRef}
+              tabIndex={-1}
+              className="relative w-full md:w-[360px] h-[80dvh] md:h-full rounded-t-3xl md:rounded-none md:rounded-l-2xl border p-4 flex flex-col pb-[calc(1rem+env(safe-area-inset-bottom,0px))]"
+              style={{
+                background: "var(--dashboard-surface-solid)",
+                borderColor: "var(--dashboard-border-muted)",
+              }}
+            >
+              <div className="flex justify-end mb-1">
+                <button
+                  type="button"
+                  onClick={closePalette}
+                  className="min-h-[44px] min-w-[44px] inline-flex items-center justify-center rounded-xl border"
+                  style={{ borderColor: "var(--dashboard-border-muted)" }}
+                  aria-label="Close"
+                >
+                  <X className="w-4 h-4" />
+                </button>
+              </div>
+              <div className="flex-1 min-h-0">{OmrPalettePanel}</div>
+            </div>
+          </div>
+        </ModalPortal>
+      )}
+
+      {/* Submission Summary Modal */}
+      {submitModalOpen && (
+        <ModalPortal>
+          <div
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="submit-summary-title"
+            className="fixed inset-0 z-[var(--z-modal)] flex items-end sm:items-center justify-center p-0 sm:p-4"
+          >
+            <div
+              className="absolute inset-0 backdrop-blur-sm"
+              style={{ background: "var(--dashboard-overlay)" }}
+              onClick={closeSubmitModal}
+            />
+            <div
+              ref={submitDialogRef}
+              tabIndex={-1}
+              className="relative w-full sm:max-w-md rounded-t-3xl sm:rounded-2xl border p-5 sm:p-6 space-y-4 shadow-2xl pb-[calc(1.25rem+env(safe-area-inset-bottom,0px))]"
+              style={{
+                background: "var(--dashboard-surface-solid)",
+                borderColor: "var(--dashboard-border-muted)",
+              }}
+            >
+              <div>
+                <h2
+                  id="submit-summary-title"
+                  className="text-lg font-bold"
+                  style={{ color: "var(--dashboard-text-primary)" }}
+                >
+                  {pickText(lang, PRACTICE_COPY.runner.submitModal.title)}
+                </h2>
+                <p className="text-xs mt-1" style={{ color: "var(--dashboard-text-secondary)" }}>
+                  {pickText(lang, PRACTICE_COPY.runner.submitModal.subtitle)}
+                </p>
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                <div className="rounded-xl border p-3 text-center" style={{ borderColor: "var(--dashboard-border-muted)", background: "var(--dashboard-success-subtle)" }}>
+                  <p className="text-lg font-bold font-mono tabular-nums" style={{ color: "var(--dashboard-success)" }}>
+                    {formatNumberLocale(summaryCounts.answered, lang)}
+                  </p>
+                  <p className="text-xs font-medium" style={{ color: "var(--dashboard-text-primary)" }}>
+                    {pickText(lang, PRACTICE_COPY.runner.submitModal.answered)}
+                  </p>
+                </div>
+                <div className="rounded-xl border p-3 text-center" style={{ borderColor: "var(--dashboard-border-muted)", background: "var(--dashboard-surface-muted)" }}>
+                  <p className="text-lg font-bold font-mono tabular-nums" style={{ color: "var(--dashboard-text-primary)" }}>
+                    {formatNumberLocale(summaryCounts.unanswered, lang)}
+                  </p>
+                  <p className="text-xs font-medium" style={{ color: "var(--dashboard-text-secondary)" }}>
+                    {pickText(lang, PRACTICE_COPY.runner.submitModal.unanswered)}
+                  </p>
+                </div>
+                <div className="rounded-xl border p-3 text-center" style={{ borderColor: "var(--dashboard-border-muted)", background: "var(--dashboard-warning-subtle)" }}>
+                  <p className="text-lg font-bold font-mono tabular-nums" style={{ color: "var(--dashboard-warning)" }}>
+                    {formatNumberLocale(summaryCounts.marked, lang)}
+                  </p>
+                  <p className="text-xs font-medium" style={{ color: "var(--dashboard-text-primary)" }}>
+                    {pickText(lang, PRACTICE_COPY.runner.submitModal.marked)}
+                  </p>
+                </div>
+              </div>
+
+              {submitError && (
+                <div
+                  role="alert"
+                  className="rounded-xl border p-3 text-xs flex items-center gap-2"
+                  style={{
+                    background: "var(--dashboard-danger-subtle)",
+                    borderColor: "var(--dashboard-danger)",
+                    color: "var(--dashboard-danger)",
+                  }}
+                >
+                  <Warning className="w-4 h-4 shrink-0" aria-hidden="true" />
+                  <span>{submitError}</span>
+                </div>
+              )}
+
+              <div className="flex flex-col-reverse sm:flex-row gap-2.5">
+                <button
+                  type="button"
+                  disabled={submitting}
+                  onClick={closeSubmitModal}
+                  className="min-h-[44px] flex-1 rounded-xl border px-4 py-2.5 text-sm font-semibold disabled:opacity-50"
+                  style={{
+                    borderColor: "var(--dashboard-border-strong)",
+                    color: "var(--dashboard-text-primary)",
+                  }}
+                >
+                  {pickText(lang, PRACTICE_COPY.runner.submitModal.cancel)}
+                </button>
+                <button
+                  type="button"
+                  disabled={submitting}
+                  onClick={() => void executeSubmit()}
+                  data-testid="confirm-submit-btn"
+                  className="min-h-[44px] flex-1 rounded-xl px-4 py-2.5 text-sm font-bold inline-flex items-center justify-center gap-2 disabled:opacity-60"
+                  style={{
+                    background: "var(--dashboard-primary)",
+                    color: "var(--dashboard-text-inverse)",
+                  }}
+                >
+                  <Check className="w-4 h-4" weight="bold" aria-hidden="true" />
+                  <span>
+                    {submitting
+                      ? pickText(lang, PRACTICE_COPY.runner.submitModal.submitting)
+                      : pickText(lang, PRACTICE_COPY.runner.submitModal.confirm)}
+                  </span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </ModalPortal>
+      )}
+
+      {/* Exit Guard Confirmation Modal */}
+      {exitModalOpen && (
+        <ModalPortal>
+          <div
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="exit-guard-title"
+            className="fixed inset-0 z-[var(--z-modal)] flex items-end sm:items-center justify-center p-0 sm:p-4"
+          >
+            <div
+              className="absolute inset-0 backdrop-blur-sm"
+              style={{ background: "var(--dashboard-overlay)" }}
+              onClick={closeExitModal}
+            />
+            <div
+              ref={exitDialogRef}
+              tabIndex={-1}
+              className="relative w-full sm:max-w-md rounded-t-3xl sm:rounded-2xl border p-5 sm:p-6 space-y-4 shadow-2xl pb-[calc(1.25rem+env(safe-area-inset-bottom,0px))]"
+              style={{
+                background: "var(--dashboard-surface-solid)",
+                borderColor: "var(--dashboard-border-muted)",
+              }}
+            >
+              <h2
+                id="exit-guard-title"
+                className="text-lg font-bold"
+                style={{ color: "var(--dashboard-text-primary)" }}
+              >
+                {pickText(lang, PRACTICE_COPY.runner.exitModal.title)}
+              </h2>
+              <p className="text-xs leading-relaxed" style={{ color: "var(--dashboard-text-secondary)" }}>
+                {pickText(lang, PRACTICE_COPY.runner.exitModal.subtitle)}
+              </p>
+              <div className="flex flex-col-reverse sm:flex-row gap-2.5">
+                <button
+                  type="button"
+                  onClick={closeExitModal}
+                  className="min-h-[44px] flex-1 rounded-xl border px-4 py-2.5 text-sm font-semibold"
+                  style={{
+                    borderColor: "var(--dashboard-border-strong)",
+                    color: "var(--dashboard-text-primary)",
+                  }}
+                >
+                  {pickText(lang, PRACTICE_COPY.runner.exitModal.stay)}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => {
+                    flushResponsesBeacon(attempt.attemptId, {
+                      answers,
+                      flaggedIds,
+                      timeSpentMs,
+                      currentIndex,
+                    });
+                    setExamFocusMode(false);
+                    onExit();
+                  }}
+                  className="min-h-[44px] flex-1 rounded-xl px-4 py-2.5 text-sm font-bold"
+                  style={{
+                    background: "var(--dashboard-danger)",
+                    color: "var(--dashboard-text-inverse)",
+                  }}
+                >
+                  {pickText(lang, PRACTICE_COPY.runner.exitModal.leave)}
+                </button>
+              </div>
+            </div>
+          </div>
+        </ModalPortal>
+      )}
     </div>
   );
 }

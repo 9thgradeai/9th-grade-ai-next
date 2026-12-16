@@ -34,6 +34,7 @@ import GlobalBootLoader from "@/components/ui/GlobalBootLoader";
 import WorldMapBackdrop from "@/components/dashboard/WorldMapBackdrop";
 import { useT } from "@/lib/i18n";
 import { useLanguage, t as pickLang } from "@/lib/lang-ctx";
+import { useExamFocusMode } from "@/lib/exam-focus";
 
 // The voice tutor (speech-recognition stack) is only needed when launched —
 // keep it out of the critical dashboard bundle.
@@ -165,6 +166,7 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
   const t = useT();
   const router = useRouter();
   const { activeTab, setActiveTab } = useDashboardStore();
+  const examFocusMode = useExamFocusMode();
   const [navDrawerOpen, setNavDrawerOpen] = useState(false);
   const [shortcutsOpen, setShortcutsOpen] = useState(false);
   const closeNavDrawer = useCallback(() => setNavDrawerOpen(false), []);
@@ -268,11 +270,11 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
               {t("dashboard.skipToContent")}
             </a>
 
-            {/* Desktop Side Navigation (>=1024px), locked column, never scrolls away */}
-            <SideNav activeTab={activeTab} onChange={handleTabChange} />
+            {/* Desktop Side Navigation (>=1024px), hidden in distraction-free exam mode */}
+            {!examFocusMode && <SideNav activeTab={activeTab} onChange={handleTabChange} />}
 
             {/* Tablet/Mobile Drawer, makes left tab sections fully visible on <lg */}
-            {navDrawerOpen && (
+            {!examFocusMode && navDrawerOpen && (
               <div
                 className="fixed inset-0 z-[var(--z-modal)] lg:hidden"
                 role="dialog"
@@ -307,7 +309,8 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
 
             {/* Main Column */}
             <div className="flex-1 min-w-0 flex flex-col h-full">
-              {/* Fixed Top Header, Phase 2: breadcrumb left, search center, actions right */}
+              {/* Fixed Top Header, hidden during active distraction-free live exams */}
+              {!examFocusMode && (
               <header className="shrink-0 z-[var(--z-sticky)] border-b pt-safe backdrop-blur-md" style={{ background: "var(--dashboard-surface)", borderColor: "var(--dashboard-border-muted)" }}>
                 <div className="flex items-center gap-1.5 sm:gap-3 px-2 sm:px-4 lg:px-6 h-16 min-w-0">
                   {/* Hamburger, visible on tablet + mobile (<lg) to expose left tabs */}
@@ -370,25 +373,32 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
                   </div>
                 </div>
               </header>
+              )}
 
-              {/* Scrollable Content, isolated dashboard canvas. Transparent so
-                  the ambient world map shows through the gutters; the shell
-                  behind it keeps the base background color. */}
-              <main id="dashboard-content" className="relative z-[1] flex-1 min-h-0 overflow-y-auto overscroll-contain pb-[calc(var(--bottom-nav-h)+env(safe-area-inset-bottom,0px)+8px)] lg:pb-8" style={{ background: "transparent" }}>
-                <div className="max-w-[1360px] mx-auto p-4 sm:p-6 lg:p-8 min-w-0">
+              {/* Scrollable Content, isolated dashboard canvas. */}
+              <main
+                id="dashboard-content"
+                className={
+                  examFocusMode
+                    ? "relative z-[1] flex-1 min-h-0 overflow-hidden"
+                    : "relative z-[1] flex-1 min-h-0 overflow-y-auto overscroll-contain pb-[calc(var(--bottom-nav-h)+env(safe-area-inset-bottom,0px)+8px)] lg:pb-8"
+                }
+                style={{ background: "transparent" }}
+              >
+                <div className={examFocusMode ? "h-full w-full min-w-0" : "max-w-[1360px] mx-auto p-4 sm:p-6 lg:p-8 min-w-0"}>
                   {children}
                 </div>
               </main>
             </div>
 
             {/* Mobile Bottom Navigation (<1024px) */}
-            <BottomNav activeTab={activeTab} onChange={handleTabChange} />
+            {!examFocusMode && <BottomNav activeTab={activeTab} onChange={handleTabChange} />}
 
             {/* Global Components */}
             <GlobalBootLoader />
-            <VoiceAITutor />
+            {!examFocusMode && <VoiceAITutor />}
             <PracticeDrillOverlay />
-            <CommandBar />
+            {!examFocusMode && <CommandBar />}
             <ShortcutsSheet open={shortcutsOpen} onClose={() => setShortcutsOpen(false)} />
             </div>
         </EmailVerificationGate>

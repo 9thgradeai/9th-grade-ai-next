@@ -67,6 +67,9 @@ export const LIMITS = {
   get submitPerMin() {
     return envInt("RL_SUBMIT_PER_MIN", 30);
   },
+  get attemptCreatePerMin() {
+    return envInt("RL_ATTEMPT_CREATE_PER_MIN", 15);
+  },
   get publicPerMin() {
     return envInt("RL_PUBLIC_PER_MIN", 120);
   },
@@ -257,6 +260,21 @@ export async function assertSubmitAllowed(userId: string): Promise<void> {
   );
   if (!ok) {
     throw new RateLimitError("Too many submissions. Please slow down.");
+  }
+}
+
+/**
+ * Exam attempt creation guard. Rate-limits per-user attempt creation
+ * (`POST /api/exams/attempts`) to prevent DB/pool exhaustion.
+ */
+export async function assertExamAttemptCreateAllowed(userId: string): Promise<void> {
+  const ok = await checkRateLimit(
+    `exam-attempt-create:user:${userId}`,
+    LIMITS.attemptCreatePerMin,
+    MINUTE_MS,
+  );
+  if (!ok) {
+    throw new RateLimitError("Too many exam attempts created. Please wait a moment.");
   }
 }
 

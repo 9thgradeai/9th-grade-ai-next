@@ -1,5 +1,5 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from "vitest";
-import { render, screen, fireEvent, waitFor, within } from "@testing-library/react";
+import { render, screen, fireEvent, waitFor } from "@testing-library/react";
 import SessionTimer from "@/components/dashboard/practice/SessionTimer";
 import {
   queuePracticeSubmit,
@@ -8,69 +8,48 @@ import {
   isNetworkFailure,
 } from "@/lib/practice-submit-queue";
 
-function stubFetch(routes: Record<string, unknown>) {
-  vi.stubGlobal(
-    "fetch",
-    vi.fn(async (input: RequestInfo | URL) => {
-      const url = typeof input === "string" ? input : input.toString();
-      const match = Object.keys(routes).find((r) => url.startsWith(r));
-      if (!match) {
-        return { ok: false, status: 404, statusText: "Not Found", json: async () => ({}) } as Response;
-      }
-      return { ok: true, status: 200, json: async () => routes[match] } as Response;
-    }),
-  );
-}
+const mockApi = vi.hoisted(() => ({
+  practiceEngineConfig: vi.fn(),
+  createExamAttempt: vi.fn(),
+}));
+const mockPush = vi.hoisted(() => vi.fn());
 
-const quickSubjects = [
-  {
-    id: 1,
-    nameBn: "বাংলা ভাষা ও সাহিত্য",
-    nameEn: "Bangla",
-    icon: "📖",
-    color: "text-emerald-400",
-    bg: "bg-emerald-500/10",
-    questionCount: 5,
-    nodes: [
-      {
-        id: 1,
-        name: "ভাষা",
-        path: "ভাষা",
-        depth: 1,
-        questionCount: 5,
-        children: [],
-      },
-    ],
-  },
-];
+vi.mock("@/lib/services/api", () => ({ api: mockApi }));
+vi.mock("next/navigation", () => ({ useRouter: () => ({ push: mockPush }) }));
 
-const quickQuestions = [
-  {
-    id: 101,
-    subjectId: 1,
-    subject: "বাংলা ভাষা ও সাহিত্য",
-    topic: "ভাষা",
-    subtopic: "",
-    question: "দ্রুত প্রশ্ন ১",
-    options: ["ক", "খ", "গ", "ঘ"],
-    correctAnswer: "ক",
-    explanation: "ব্যাখ্যা",
-    difficulty: "EASY",
-    year: null,
-    sourceExam: "BCS",
-    bcsTerm: null,
-    questionType: "SINGLE_CHOICE",
-    correctAnswers: ["ক"],
-    statements: [],
-    media: [],
-  },
-];
-
-const quickSummary = {
-  summary: { correct: 1, total: 1, score: 100, pointsEarned: 10, wrong: 0, negativeMarks: 0, finalScore: 1 },
+const subjectFixture = {
+  id: 1,
+  canonicalId: "bangla",
+  nameEn: "Bangla",
+  nameBn: "বাংলা ভাষা ও সাহিত্য",
+  icon: "📖",
+  color: "text-emerald-400",
+  bg: "bg-emerald-500/10",
+  questionCount: 5,
+  totalCount: 5,
+  attempted: 10,
+  correct: 4,
+  accuracyPct: 40,
+  isWeak: true,
+  children: [
+    {
+      id: 11,
+      path: "Bangla/Language",
+      nameEn: "Language",
+      nameBn: "ভাষা",
+      depth: 1,
+      questionCount: 5,
+      totalCount: 5,
+      attempted: 10,
+      correct: 4,
+      accuracyPct: 40,
+      isWeak: true,
+      children: [],
+    },
+  ],
 };
 
-async function openQuickAndSelectSubject() {
+async function renderPracticeTab() {
   const { default: PracticeTab } = await import("@/components/dashboard/PracticeTab");
   const { EcosystemProvider } = await import("@/lib/ecosystem-ctx");
   render(
@@ -78,107 +57,90 @@ async function openQuickAndSelectSubject() {
       <PracticeTab />
     </EcosystemProvider>,
   );
-  fireEvent.click(await screen.findByRole("button", { name: /কুইক প্র্যাকটিস/ }));
-  const subjectElements = await screen.findAllByText("বাংলা ভাষা ও সাহিত্য");
-  fireEvent.click(subjectElements[0]);
+  return screen.findByRole("checkbox", { name: /Bangla/ });
 }
 
-describe("quick-practice confirm → start → submit", () => {
+describe("practice engine configurator -> briefing -> attempt creation", () => {
   beforeEach(() => {
     localStorage.clear();
-    stubFetch({
-      "/api/exam/config": { subjects: quickSubjects },
-      "/api/questions": { questions: quickQuestions },
-      "/api/practice/submit": quickSummary,
+    vi.clearAllMocks();
+    mockApi.practiceEngineConfig.mockResolvedValue({
+      subjects: [subjectFixture],
+      totalAvailable: 5,
+      totalUnfiltered: 5,
+      officialBlueprints: [],
+      filters: {
+        ecosystem: null,
+        difficulty: "ALL",
+        pyqOnly: false,
+        unseenOnly: false,
+        weakOnly: false,
+      },
+    });
+    mockApi.createExamAttempt.mockResolvedValue({
+      attemptId: "11111111-1111-4111-8111-111111111111",
+      status: "IN_PROGRESS",
     });
   });
   afterEach(() => {
     vi.unstubAllGlobals();
-    vi.useRealTimers();
   });
 
-  it("pre-exam confirm shows count/time/scoring, then starts the session", async () => {
-    await openQuickAndSelectSubject();
-    // Start dock opens the confirmation — it must NOT fetch questions yet.
-    fireEvent.click(await screen.findByTestId("dock-start"));
-    const dialog = await screen.findByRole("dialog", { name: "প্র্যাকটিস শুরু করুন" });
-    expect(within(dialog).getByText(/সঠিক \+১/)).toBeInTheDocument();
+  it("subject starts unchecked with zero pool; selecting it enables Start and updates the blueprint count", async () => {
+    const subjectCheckbox = await renderPracticeTab();
+    expect(subjectCheckbox).toHaveAttribute("aria-checked", "false");
+    // Historical accuracy badge from progress (40%).
+    expect(screen.getByText("40%")).toBeInTheDocument();
+    expect(screen.getByTestId("dock-start")).toBeDisabled();
+    expect(screen.getByTestId("blueprint-available-count")).toHaveTextContent("0");
 
-    fireEvent.click(screen.getByRole("button", { name: /শুরু করুন/ }));
-    // Session workspace: stem, wall-clock timer, single-question counter.
-    expect(await screen.findByText("দ্রুত প্রশ্ন ১")).toBeInTheDocument();
-    expect(screen.getByRole("timer")).toBeInTheDocument();
-  });
-
-  it("answer → submit grades and shows results exactly once", async () => {
-    await openQuickAndSelectSubject();
-    fireEvent.click(await screen.findByTestId("dock-start"));
-    fireEvent.click(await screen.findByRole("button", { name: /শুরু করুন/ }));
-    await screen.findByText("দ্রুত প্রশ্ন ১");
-
-    fireEvent.click(screen.getByRole("radio", { name: /ক/ }));
-    fireEvent.click(screen.getByRole("button", { name: "ফলাফল জমা দিন" }));
-
-    expect(await screen.findByText("প্র্যাকটিস সম্পন্ন!")).toBeInTheDocument();
-    const calls = (fetch as unknown as ReturnType<typeof vi.fn>).mock.calls.filter(([u]) =>
-      String(u).startsWith("/api/practice/submit"),
+    fireEvent.click(subjectCheckbox);
+    expect(subjectCheckbox).toHaveAttribute("aria-checked", "true");
+    await waitFor(() =>
+      expect(screen.getByTestId("blueprint-available-count")).toHaveTextContent("5"),
     );
-    expect(calls).toHaveLength(1);
-    // Double-tap joins the in-flight request — never a duplicate submit.
-    expect(loadQueuedPracticeSubmit()).toBeNull();
+    expect(screen.getByTestId("dock-start")).not.toBeDisabled();
   });
 
-  it("unanswered submit warns first, then finalizes on confirmation", async () => {
-    await openQuickAndSelectSubject();
-    fireEvent.click(await screen.findByTestId("dock-start"));
-    fireEvent.click(await screen.findByRole("button", { name: /শুরু করুন/ }));
-    await screen.findByText("দ্রুত প্রশ্ন ১");
+  it("Start opens the briefing gate without creating an attempt; Begin creates it and navigates to the runner", async () => {
+    const subjectCheckbox = await renderPracticeTab();
+    fireEvent.click(subjectCheckbox);
 
-    fireEvent.click(screen.getByRole("button", { name: "ফলাফল জমা দিন" }));
-    const dialog = await screen.findByRole("dialog", { name: "উত্তর দেওয়া বাকি আছে" });
-    fireEvent.click(within(dialog).getByRole("button", { name: "জমা দিন" }));
+    fireEvent.click(screen.getByTestId("dock-start"));
+    expect(await screen.findByTestId("briefing-begin")).toBeInTheDocument();
+    expect(mockApi.createExamAttempt).not.toHaveBeenCalled();
 
-    expect(await screen.findByText("প্র্যাকটিস সম্পন্ন!")).toBeInTheDocument();
+    fireEvent.click(screen.getByTestId("briefing-begin"));
+    await waitFor(() => expect(mockApi.createExamAttempt).toHaveBeenCalledTimes(1));
+    const input = mockApi.createExamAttempt.mock.calls[0][0] as {
+      mode: string;
+      questionCount: number;
+      markingScheme: { positiveMarks: number; negativeMarks: number };
+      subjects: Array<{ subjectId: number; paths: string[] }>;
+    };
+    expect(input.mode).toBe("quick");
+    expect(input.questionCount).toBe(5);
+    expect(input.markingScheme).toEqual({ positiveMarks: 1, negativeMarks: 0.25 });
+    expect(input.subjects).toEqual([{ subjectId: 1, paths: [] }]);
+
+    await waitFor(() =>
+      expect(mockPush).toHaveBeenCalledWith(
+        "/dashboard/practice/11111111-1111-4111-8111-111111111111",
+      ),
+    );
   });
 
-  it("session wall-clock expiry auto-submits the whole attempt", async () => {
-    // Fake timers must engage BEFORE mount: SessionTimer's 1s interval is
-    // created on mount, and only fake-scheduled ticks can advance it.
-    vi.useFakeTimers();
-    try {
-      const { default: PracticeTab } = await import("@/components/dashboard/PracticeTab");
-      const { EcosystemProvider } = await import("@/lib/ecosystem-ctx");
-      render(
-        <EcosystemProvider>
-          <PracticeTab />
-        </EcosystemProvider>,
-      );
-      await vi.advanceTimersByTimeAsync(200); // config load
-      fireEvent.click(screen.getByRole("button", { name: /কুইক প্র্যাকটিস/ }));
-      await vi.advanceTimersByTimeAsync(200);
-      fireEvent.click(screen.getAllByText("বাংলা ভাষা ও সাহিত্য")[0]);
-      fireEvent.click(screen.getByTestId("dock-start"));
-      await vi.advanceTimersByTimeAsync(200);
-      fireEvent.click(screen.getByRole("button", { name: /শুরু করুন/ }));
-      await vi.advanceTimersByTimeAsync(200); // questions load → session starts
-      expect(screen.getByText("দ্রুত প্রশ্ন ১")).toBeInTheDocument();
-
-      // Jump past the persisted session deadline; the wall-clock tick must
-      // auto-submit the whole attempt (blanks included) exactly once.
-      const snap = JSON.parse(
-        localStorage.getItem("ninth-grade-ai:practice:quick") as string,
-      ) as { durationSec: number };
-      expect(snap.durationSec).toBeGreaterThan(0);
-      await vi.advanceTimersByTimeAsync((snap.durationSec + 2) * 1000);
-      await vi.advanceTimersByTimeAsync(200); // submit round-trip
-      const calls = (fetch as unknown as ReturnType<typeof vi.fn>).mock.calls.filter(([u]) =>
-        String(u).startsWith("/api/practice/submit"),
-      );
-      expect(calls).toHaveLength(1);
-      expect(screen.getByText("প্র্যাকটিস সম্পন্ন!")).toBeInTheDocument();
-    } finally {
-      vi.useRealTimers();
-    }
+  it("difficulty filter chip refetches the tree with the difficulty applied", async () => {
+    await renderPracticeTab();
+    const callsBefore = mockApi.practiceEngineConfig.mock.calls.length;
+    fireEvent.click(screen.getByRole("button", { name: /^Easy$/ }));
+    await waitFor(() =>
+      expect(mockApi.practiceEngineConfig.mock.calls.length).toBeGreaterThan(callsBefore),
+    );
+    const lastCall = mockApi.practiceEngineConfig.mock.calls.at(-1)?.[0] as {
+      difficulty: string;
+    };
+    expect(lastCall.difficulty).toBe("EASY");
   });
 });
 
@@ -253,54 +215,5 @@ describe("SessionTimer wall-clock expiry", () => {
     expect(timer?.getAttribute("aria-label")).toMatch(/বাকি সময়/);
     // Outer is aria-live=off; only the sr-only node is polite.
     expect(timer?.getAttribute("aria-live")).toBe("off");
-  });
-});
-
-describe("quick-practice offline banner + retry", () => {
-  beforeEach(() => {
-    localStorage.clear();
-    vi.resetModules();
-  });
-  afterEach(() => {
-    vi.unstubAllGlobals();
-    vi.restoreAllMocks();
-  });
-
-  it("shows the queued banner and recovers via retry", async () => {
-    queuePracticeSubmit({
-      answers: [{ questionId: 7, selected: "খ" }],
-      ecosystem: "BCS",
-      queuedAt: Date.now(),
-    });
-    const submitPractice = vi.fn(async () => ({
-      correct: 1,
-      total: 1,
-      score: 100,
-      pointsEarned: 10,
-    }));
-    vi.doMock("@/lib/services/api", () => ({
-      api: {
-        examConfig: async () => [],
-        questions: async () => [],
-        submitPractice,
-        recordRecCompleted: () => {},
-      },
-    }));
-    const { default: PracticeTab } = await import("@/components/dashboard/PracticeTab");
-    const { EcosystemProvider } = await import("@/lib/ecosystem-ctx");
-    render(
-      <EcosystemProvider>
-        <PracticeTab />
-      </EcosystemProvider>,
-    );
-    // Quick mode is not default (custom is) — flip to quick via the mode card.
-    const quickCard = await screen.findByRole("button", { name: /quick practice|কুইক প্র্যাকটিস/i });
-    fireEvent.click(quickCard);
-    const retry = await screen.findByRole("button", { name: /আবার জমা দিন/i });
-    expect(retry).toBeTruthy();
-    fireEvent.click(retry);
-    await waitFor(() => expect(submitPractice).toHaveBeenCalledTimes(1));
-    expect(loadQueuedPracticeSubmit()).toBeNull();
-    await screen.findByText(/প্র্যাকটিস সম্পন্ন/i);
   });
 });

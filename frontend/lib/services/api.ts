@@ -1,4 +1,13 @@
 import type { AdaptiveExam, Server } from "@/lib/types";
+import type {
+  PracticeConfigResponseDTO,
+  PracticeDifficultyFilter,
+} from "~backend/services/practice-engine";
+import type {
+  ActiveAttemptPayloadDTO,
+  CreateExamAttemptInput,
+  SubmittedAttemptPayloadDTO,
+} from "~backend/services/exam-attempt";
 
 // ── Constants ──────────────────────────────────────────────
 
@@ -842,6 +851,101 @@ export const api = {
       ...AUTH_FETCH_INIT,
       body: JSON.stringify(params),
       headers: { "Content-Type": "application/json" },
+    }),
+
+  // ── Enterprise Practice & Exam Engine (/api/exams/*) ─────────
+  practiceEngineConfig: (filters: {
+    ecosystem?: string | null;
+    difficulty?: PracticeDifficultyFilter;
+    pyqOnly?: boolean;
+    unseenOnly?: boolean;
+    weakOnly?: boolean;
+  }): Promise<PracticeConfigResponseDTO> => {
+    const qs = new URLSearchParams();
+    if (filters.ecosystem) qs.set("ecosystem", filters.ecosystem);
+    if (filters.difficulty && filters.difficulty !== "ALL") qs.set("difficulty", filters.difficulty);
+    if (filters.pyqOnly) qs.set("pyqOnly", "true");
+    if (filters.unseenOnly) qs.set("unseenOnly", "true");
+    if (filters.weakOnly) qs.set("weakOnly", "true");
+    const suffix = qs.toString() ? `?${qs.toString()}` : "";
+    return request<PracticeConfigResponseDTO>(`/api/exams/config${suffix}`, {
+      method: "GET",
+      ...AUTH_FETCH_INIT,
+    });
+  },
+
+  createExamAttempt: (input: CreateExamAttemptInput): Promise<ActiveAttemptPayloadDTO> =>
+    request<ActiveAttemptPayloadDTO>("/api/exams/attempts", {
+      method: "POST",
+      ...AUTH_FETCH_INIT,
+      body: JSON.stringify(input),
+      headers: { "Content-Type": "application/json" },
+      timeoutMs: 30_000,
+    }),
+
+  getExamAttempt: (
+    attemptId: string,
+  ): Promise<ActiveAttemptPayloadDTO | SubmittedAttemptPayloadDTO> =>
+    request<ActiveAttemptPayloadDTO | SubmittedAttemptPayloadDTO>(`/api/exams/${attemptId}`, {
+      method: "GET",
+      ...AUTH_FETCH_INIT,
+    }),
+
+  syncExamResponses: (
+    attemptId: string,
+    patch: {
+      answers?: Record<string, string>;
+      flaggedIds?: number[];
+      timeSpentMs?: Record<string, number>;
+      currentIndex?: number;
+    },
+  ): Promise<{ ok: true; savedAt: string }> =>
+    request<{ ok: true; savedAt: string }>(`/api/exams/${attemptId}/responses`, {
+      method: "PATCH",
+      ...AUTH_FETCH_INIT,
+      body: JSON.stringify(patch),
+      headers: { "Content-Type": "application/json" },
+      retries: 1,
+    }),
+
+  checkInstantAnswer: (
+    attemptId: string,
+    questionId: number,
+    selected: string,
+  ): Promise<{
+    questionId: number;
+    isCorrect: boolean;
+    correctOption: string;
+    explanation: string;
+  }> =>
+    request(`/api/exams/${attemptId}/check`, {
+      method: "POST",
+      ...AUTH_FETCH_INIT,
+      body: JSON.stringify({ questionId, selected }),
+      headers: { "Content-Type": "application/json" },
+    }),
+
+  submitPracticeAttempt: (
+    attemptId: string,
+    payload: {
+      idempotencyKey: string;
+      questionIds: number[];
+      durationSec: number;
+      answers: { questionId: number; selected: string }[];
+      timeSpentMs?: Record<number, number>;
+      flaggedIds?: number[];
+    },
+  ): Promise<SubmittedAttemptPayloadDTO> =>
+    request<SubmittedAttemptPayloadDTO>(`/api/exams/${attemptId}/submit`, {
+      method: "POST",
+      ...AUTH_FETCH_INIT,
+      body: JSON.stringify(payload),
+      headers: {
+        "Content-Type": "application/json",
+        "Idempotency-Key": payload.idempotencyKey,
+      },
+      retries: 2,
+      timeoutMs: 45_000,
     }),
 
   submitDailyQuiz: async (

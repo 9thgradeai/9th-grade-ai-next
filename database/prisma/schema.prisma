@@ -940,6 +940,15 @@ model ExamAttempt {
   // The server enforces the timer deadline against this + grace, so the client
   // can never extend a timed exam by delaying the submit call.
   examDurationSec Int               @default(0)
+  // Server-authoritative expiry timestamp (startedAt + examDurationSec; null = untimed).
+  expiresAt       DateTime?
+  // Practice & Exam Engine fields (additive, nullable/defaulted for backwards compat).
+  mode            String? // "quick" | "custom" | "official"
+  title           String?
+  instantFeedback Boolean           @default(false)
+  markingScheme   Json? // { positiveMarks: number, negativeMarks: number }
+  questionIds     Json? // ordered number[] of Question.id for active attempt resume
+  responsesJson   Json? // { answers, flaggedIds, timeSpentMs, currentIndex, updatedAt }
   // Snapshot of the graded summary (matches ExamResultDTO.summary).
   summaryJson     Json?
   // FK to the MockTestResult row that represents this attempt, set at submit

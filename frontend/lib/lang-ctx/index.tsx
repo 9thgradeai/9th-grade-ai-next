@@ -97,6 +97,22 @@ export function useLanguage() {
   return context;
 }
 
+/**
+ * Safe language hook that falls back to English when rendered outside a
+ * LanguageProvider (e.g., isolated unit tests).
+ */
+export function useLanguageSafe(): LanguageContextType {
+  const context = useContext(LanguageContext);
+  if (context === undefined) {
+    return {
+      lang: DEFAULT_LANG,
+      setLang: writeLang,
+      toggleLang: () => writeLang(readLang() === "bn" ? "en" : "bn"),
+    };
+  }
+  return context;
+}
+
 /** Picks the Bangla or English variant of a bilingual pair. */
 export function t(lang: Language, bn: string | undefined, en: string | undefined): string {
   const preferred = lang === "bn" ? bn : en;
