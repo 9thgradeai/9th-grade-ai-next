@@ -235,7 +235,11 @@ describe("QuestionBankTab (simplified redesign)", () => {
 
     fireEvent.click(screen.getByRole("button", { name: "সব উত্তর ও ব্যাখ্যা" }));
     const key = await screen.findByTestId("answer-key");
-    expect(within(key).getAllByText(/সঠিক উত্তর/)).toHaveLength(2);
+    // All options are listed with the correct one highlighted for every PYQ,
+    // instead of only the correct-answer string.
+    const options = within(key).getAllByTestId("answer-key-option");
+    expect(options).toHaveLength(8);
+    expect(options.filter((o) => o.getAttribute("data-correct") === "true")).toHaveLength(2);
     expect(within(key).getByText("ব্যাখ্যা 1")).toBeInTheDocument();
     expect(within(key).getByText("ব্যাখ্যা 2")).toBeInTheDocument();
 

@@ -106,7 +106,11 @@ describe("ExamLibraryView (exam-wise Question Bank section)", () => {
 
     fireEvent.click(screen.getByRole("button", { name: "সব উত্তর ও ব্যাখ্যা" }));
     const key = await screen.findByTestId("answer-key");
-    expect(within(key).getAllByText(/সঠিক উত্তর/)).toHaveLength(2);
+    // Every option is shown with the correct one marked — not just the
+    // correct-answer text — for each PYQ in the selected paper.
+    const options = within(key).getAllByTestId("answer-key-option");
+    expect(options).toHaveLength(8);
+    expect(options.filter((o) => o.getAttribute("data-correct") === "true")).toHaveLength(2);
     expect(within(key).getByText("পেপার ব্যাখ্যা 1")).toBeInTheDocument();
     expect(within(key).getByText("পেপার ব্যাখ্যা 2")).toBeInTheDocument();
 
