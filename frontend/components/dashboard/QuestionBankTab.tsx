@@ -781,7 +781,7 @@ export default function QuestionBankTab() {
           subtitle={view === "saved" ? "Saved questions" : `${ecosystem === "BANGLADESH_BANK" ? "Bangladesh Bank" : "BCS"} · PYQ`}
           ecosystem={ecosystem}
           questionIds={displayQuestions.map((q) => q.id)}
-          meta={{ totalQuestions: displayQuestions.length }}
+          meta={{ totalQuestions: displayQuestions.length, year: yearFilter }}
           disabled={displayQuestions.length === 0}
           compact
           dataCy="question-bank-export-pdf"

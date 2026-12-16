@@ -71,6 +71,8 @@ function buildFilename(doc: PrintDocument): string {
   const parts = [
     doc.ecosystem || "",
     doc.title,
+    // The exam year is what distinguishes e.g. two papers of the same exam.
+    doc.meta?.year ? String(doc.meta.year) : "",
     doc.layout === "concise" ? "Concise" : doc.layout === "double" ? "DoubleCol" : "SingleCol",
   ].filter(Boolean);
   return sanitizeFilename(parts.join("_")) + ".pdf";
@@ -149,6 +151,10 @@ export function renderQuestionBankPrintHtml(doc: PrintDocument): PrintResult {
   const title = escapeHtml(doc.title);
   const subtitle = doc.subtitle ? escapeHtml(doc.subtitle) : "";
   const ecosystem = doc.ecosystem ? escapeHtml(doc.ecosystem) : "";
+  // Browsers use the document <title> as the default "Save as PDF" filename.
+  // Keep it in sync with the server-computed, exam-specific filename.
+  const filename = buildFilename(doc);
+  const printTitle = escapeHtml(filename.replace(/\.pdf$/i, ""));
   const total = doc.questions.length;
   const year = doc.meta?.year ?? null;
   const duration = doc.meta?.durationMin ?? null;
@@ -186,7 +192,7 @@ export function renderQuestionBankPrintHtml(doc: PrintDocument): PrintResult {
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>${title}</title>
+<title>${printTitle}</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Noto+Sans+Bengali:wght@400;700&display=swap');
 @page { size: A4; margin: ${pageMargin}; }
@@ -261,5 +267,5 @@ body {
 </body>
 </html>`;
 
-  return { html, filename: buildFilename(doc) };
+  return { html, filename };
 }

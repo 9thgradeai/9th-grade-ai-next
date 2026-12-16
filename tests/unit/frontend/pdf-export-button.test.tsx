@@ -20,19 +20,21 @@ vi.mock("@/lib/toast-ctx", () => ({
 
 const exportPdfMock = api.exportQuestionSetPdf as ReturnType<typeof vi.fn>;
 
+const EXAM_FILENAME = "BCS_50th_BCS_Preliminary_2026_Concise.pdf";
+const EXPORT_RESULT = {
+  html: "<!DOCTYPE html><html><head><title>BCS_50th_BCS_Preliminary_2026_Concise</title></head><body><p>Question</p></body></html>",
+  filename: EXAM_FILENAME,
+  title: "50th BCS Preliminary",
+  subtitle: "BCS · PYQ",
+  layout: "concise",
+  contentMode: "questions_only",
+  questions: [],
+};
+
 describe("PdfExportButton", () => {
   beforeEach(() => {
     vi.clearAllMocks();
-    // jsdom has no object-URL support; the download path calls these.
-    Object.defineProperty(URL, "createObjectURL", {
-      configurable: true,
-      value: vi.fn(() => "blob:mock"),
-    });
-    Object.defineProperty(URL, "revokeObjectURL", {
-      configurable: true,
-      value: vi.fn(),
-    });
-    exportPdfMock.mockResolvedValue(new Blob(["%PDF-1.4"], { type: "application/pdf" }));
+    exportPdfMock.mockResolvedValue(EXPORT_RESULT);
   });
 
   it("opens the export modal and exposes all layout/content options", async () => {
@@ -102,6 +104,26 @@ describe("PdfExportButton", () => {
         contentMode: "questions_only",
       }),
     );
+  });
+
+  it("uses the exam-specific server filename as the default PDF name", async () => {
+    render(
+      <PdfExportButton
+        title="50th BCS Preliminary"
+        subtitle="BCS · PYQ"
+        ecosystem="BCS"
+        paperId={7}
+        meta={{ year: 2026 }}
+      />,
+    );
+
+    fireEvent.click(screen.getByTestId("export-pdf-button"));
+    await screen.findByText("Export PDF", { selector: "h2" });
+    fireEvent.click(screen.getByTestId("confirm-export-pdf"));
+
+    await waitFor(() => expect(toastSuccess).toHaveBeenCalled());
+    // The saved PDF's name comes from the server-computed, exam-specific filename.
+    expect(toastSuccess.mock.calls[0][0]).toContain(EXAM_FILENAME);
   });
 
   it("shows a toast error when the server export fails", async () => {

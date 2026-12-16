@@ -184,6 +184,12 @@ export default function PdfExportButton({
       iframeDoc.write(html);
       iframeDoc.close();
 
+      // Browsers derive the default "Save as PDF" filename from the printed
+      // document's title. Apply the server-computed, exam-specific name so the
+      // saved file is named after the exam/paper actually being exported.
+      const pdfName = (result.filename || `${title}.pdf`).replace(/\.pdf$/i, "");
+      iframeDoc.title = pdfName;
+
       // Wait for web fonts (Noto Sans Bengali, Inter) to be ready before printing.
       await new Promise<void>((resolve, reject) => {
         const timer = setTimeout(() => reject(new Error("Print font load timed out")), 15_000);
@@ -212,11 +218,18 @@ export default function PdfExportButton({
         check();
       });
 
-      // Trigger print
-      iframe.contentWindow?.focus();
-      iframe.contentWindow?.print();
+      // Trigger print. Some browsers read the parent document's title rather
+      // than the iframe's when naming the PDF, so set it temporarily too.
+      const previousTitle = document.title;
+      document.title = pdfName;
+      try {
+        iframe.contentWindow?.focus();
+        iframe.contentWindow?.print();
+      } finally {
+        document.title = previousTitle;
+      }
 
-      toast.success("PDF প্রিন্ট করুন / সংগ্রহ করুন।");
+      toast.success(`PDF প্রিন্ট করুন / "${pdfName}.pdf" নামে সংরক্ষণ করুন।`);
       setOpen(false);
     } catch (err) {
       const message = err instanceof Error ? err.message : "Print export failed";
