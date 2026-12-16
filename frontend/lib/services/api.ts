@@ -802,6 +802,38 @@ export const api = {
     });
   },
 
+  /**
+   * Unicode-safe question-set PDF export. Shared by Question Bank (BCS/Bank),
+   * practice sets, and mock exams. Server renders with Chromium page.pdf().
+   * Accepts either `paperId`, `questionIds`, or inline `questions`.
+   */
+  exportQuestionSetPdf: async (params: {
+    title: string;
+    subtitle?: string;
+    ecosystem?: string;
+    layoutMode: "single" | "double" | "concise";
+    contentMode: "questions_only" | "questions_answers" | "questions_answers_explanations";
+    paperId?: number;
+    questionIds?: number[];
+    questions?: Array<{
+      question?: string;
+      options?: string[];
+      correctAnswer?: string;
+      explanation?: string;
+      subject?: string;
+      sourceExam?: string;
+      year?: number | null;
+      questionNumber?: number | null;
+    }>;
+    meta?: { year?: number | null; totalQuestions?: number; durationMin?: number | null };
+  }): Promise<Blob> =>
+    downloadFile("/api/question-bank/export", {
+      method: "POST",
+      ...AUTH_FETCH_INIT,
+      body: JSON.stringify(params),
+      headers: { "Content-Type": "application/json" },
+    }),
+
   buildExam: async (config: Server.ExamSelectionRequest): Promise<Server.ExamBuildResultDTO> => {
     const data = await request<{ exam: Server.ExamBuildResultDTO }>("/api/exam/build", {
       method: "POST",

@@ -40,6 +40,7 @@ import {
 
 import Button from "@/components/ui/Button";
 import EmptyState from "@/components/ui/EmptyState";
+import PdfExportButton from "@/components/ui/PdfExportButton";
 import RichText from "@/components/ui/RichText";
 import { SkeletonTable } from "@/components/ui/Skeleton";
 import ExamLibraryView from "@/components/dashboard/ExamLibraryView";
@@ -775,6 +776,16 @@ export default function QuestionBankTab() {
           <CheckCircle className="w-4 h-4" aria-hidden="true" />
           {showAnswerKey ? "উত্তর লুকান" : "সব উত্তর ও ব্যাখ্যা"}
         </Button>
+        <PdfExportButton
+          title={`${view === "saved" ? "সংরক্ষিত প্রশ্ন" : category} — Question Bank`}
+          subtitle={view === "saved" ? "Saved questions" : `${ecosystem === "BANGLADESH_BANK" ? "Bangladesh Bank" : "BCS"} · PYQ`}
+          ecosystem={ecosystem}
+          questionIds={displayQuestions.map((q) => q.id)}
+          meta={{ totalQuestions: displayQuestions.length }}
+          disabled={displayQuestions.length === 0}
+          compact
+          dataCy="question-bank-export-pdf"
+        />
       </div>
 
       {showAnswerKey && (

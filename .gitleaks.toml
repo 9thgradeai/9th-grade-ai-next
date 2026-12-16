@@ -84,6 +84,12 @@ paths = [
     # literal field name "correctAnswer" (matched by a LinkedIn rule). These
     # are checksum-manifested, never deployed and never used for auth.
     '''(?:^|/)reports/question-bank-forensic-audit/''',
+    # 9th-grade-ai project allowlist ---- curated Bangladesh Bank 3-post PYQ
+    # import payload (committed source of truth for scripts/reconcile-3posts-pyqs.ts).
+    # Every finding is the `sourceKey` field: an md5 of question source text used
+    # for idempotent upserts via @@unique([subjectId, sourceKey]). These are NOT
+    # credentials and never touch auth. Scoped to this exact file only.
+    '''database/data/question_bank/Bank/import/9th_grade_ai_3posts_reconcile\.json''',
 ]
 regexes = [
     '''(?i)^true|false|null$''',

@@ -93,8 +93,8 @@ const PAPERS = [
 
 // ── BB subject names (must match the BANGLADESH_BANK Subject rows) ──────────
 // Names are EXACT taxonomy node names (see BB_SUBJECT_META in taxonomy.ts).
-// GK is archive-only (BB_ARCHIVE_SUBJECT_META): out-of-syllabus PYQs land
-// there instead of being dropped as unclassified.
+// GK now has a full taxonomy tree (`07_General_Knowledge`) but keeps its
+// Subject row name `সাধারণ জ্ঞান` so existing PYQs stay linked.
 const BB_BANGLA = "01_বাংলা_ভাষা_ও_সাহিত্য";
 const BB_ENGLISH = "02_English_Language_and_Literature";
 const BB_MATH = "03_Mathematics";

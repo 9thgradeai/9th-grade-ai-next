@@ -100,6 +100,12 @@ const ALLOWLIST: Record<
       "verbatim bank-math updated-II importer (.docx → Question, OMML linearized to book-Unicode by scripts/docx-math-to-text.py). Sets rawMath=true on every row so the read path bypasses the LaTeX normalizer; dry-run by default (--apply required to write); never guesses broken items — incomplete records, doc-declared-unanswerable items and stemless fragments are skipped, and post-write verification asserts rawMath + answer∈options + numbering + per-leaf counts before reporting.",
     markers: [/rawMath: true/, /answer not among options/, /DRY RUN/],
   },
+  "database/data/question_bank/Bank/import/reconcile_3posts_pyqs.ts": {
+    reason:
+      "idempotent SmartSohay/Bank 3-post PYQ reconcile: dry-run by default (--dry-run); imports verbatim Unicode text from a curated JSON snapshot and only rewrites a pre-existing row when isQuestionDefective() flags it (raw LaTeX, \\_ escapes, mojibake, <4 options, empty answer or NEEDS_HUMAN_REVIEW/INVALID). Never canonicalizes math — defective text is repaired from the curated source or skipped, not normalized in place.",
+    allowedTextFields: ["question", "options", "correctAnswer", "correctAnswers", "explanation"],
+    markers: [/isQuestionDefective\(/, /DRY_RUN/, /NEEDS_HUMAN_REVIEW/],
+  },
 };
 
 function tsFiles(dir: string): string[] {

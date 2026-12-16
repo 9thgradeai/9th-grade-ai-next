@@ -1,0 +1,199 @@
+{
+  "schemaVersion": "1.0",
+  "ecosystem": {
+    "code": "BANGLADESH_BANK",
+    "slug": "bangladesh-bank",
+    "nameEn": "Bangladesh Bank",
+    "nameBn": "বangladesh ব্যাংক"
+  },
+  "examCategory": {
+    "slug": "bb-ad-general",
+    "nameEn": "Bangladesh Bank Assistant Director",
+    "nameBn": "বাংলাদেশ ব্যাংক সহকারী পরিচালক"
+  },
+  "subjects": [
+    {
+      "nameBn": "01_বাংলা_ভাষা_ও_সাহিত্য",
+      "nameEn": "Bangla Language & Literature",
+      "defaultPath": "01_বাংলা_ভাষা_ও_সাহিত্য/সাধারণ"
+    },
+    {
+      "nameBn": "02_English_Language_and_Literature",
+      "nameEn": "English Language & Literature",
+      "defaultPath": "02_English_Language_and_Literature/General"
+    },
+    {
+      "nameBn": "03_General_Mathematics",
+      "nameEn": "Mathematics & Analytical Ability",
+      "defaultPath": "03_General_Mathematics/Quantitative_and_Analytical"
+    },
+    {
+      "nameBn": "04_General_Knowledge",
+      "nameEn": "General Knowledge (Bangladesh & International)",
+      "defaultPath": "04_General_Knowledge/Bangladesh_and_International"
+    },
+    {
+      "nameBn": "05_Computer_and_ICT",
+      "nameEn": "Computer & Information Technology",
+      "defaultPath": "05_Computer_and_ICT/Fundamentals"
+    }
+  ],
+  "exams": [
+    {
+      "slug": "senior-officer-general-2025",
+      "nameEn": "Senior Officer (General) — 2025",
+      "nameBn": "সিনিয়র অফিসার (জেনারেল) — 2025",
+      "type": "PRELIMINARY",
+      "year": 2025
+    },
+    {
+      "slug": "senior-officer-general-2023",
+      "nameEn": "Senior Officer (General) — 2023",
+      "nameBn": "সিনিয়র অফিসার (জেনারেল) — 2023",
+      "type": "PRELIMINARY",
+      "year": 2023
+    },
+    {
+      "slug": "senior-officer-general-2022",
+      "nameEn": "Senior Officer (General) — 2022",
+      "nameBn": "সিনিয়র অফিসার (জেনারেল) — 2022",
+      "type": "PRELIMINARY",
+      "year": 2022
+    },
+    {
+      "slug": "senior-officer-general-2021",
+      "nameEn": "Senior Officer (General) — 2021",
+      "nameBn": "সিনিয়র অফিসার (জেনারেল) — 2021",
+      "type": "PRELIMINARY",
+      "year": 2021
+    },
+    {
+      "slug": "senior-officer-general-2019",
+      "nameEn": "Senior Officer (General) — 2019",
+      "nameBn": "সিনিয়র অফিসার (জেনারেল) — 2019",
+      "type": "PRELIMINARY",
+      "year": 2019
+    },
+    {
+      "slug": "officer-general-2024",
+      "nameEn": "Officer (General) — 2024",
+      "nameBn": "অফিসার (জেনারেল) — 2024",
+      "type": "PRELIMINARY",
+      "year": 2024
+    },
+    {
+      "slug": "officer-general-2022",
+      "nameEn": "Officer (General) — 2022",
+      "nameBn": "অফিসার (জেনারেল) — 2022",
+      "type": "PRELIMINARY",
+      "year": 2022
+    },
+    {
+      "slug": "officer-cash-2023",
+      "nameEn": "Officer (Cash) — 2023",
+      "nameBn": "অফিসার (ক্যাশ) — 2023",
+      "type": "PRELIMINARY",
+      "year": 2023
+    },
+    {
+      "slug": "officer-cash-2026",
+      "nameEn": "Officer (Cash) — 2026",
+      "nameBn": "অফিসার (ক্যাশ) — 2026",
+      "type": "PRELIMINARY",
+      "year": 2026
+    }
+  ],
+  "examPapers": [
+    {
+      "examSlug": "senior-officer-general-2025",
+      "slug": "bb-bsc-so-gen-2025-set-b-paper",
+      "titleEn": "Senior Officer (General) — 2025 — Paper Set B",
+      "titleBn": "সিনিয়র অফিসার (জেনারেল) — 2025 —_SET B",
+      "year": 2025,
+      "provenance": "SmartSohay Question Bank",
+      "verified": true,
+      "availableQuestions": 100
+    },
+    {
+      "examSlug": "senior-officer-general-2023",
+      "slug": "bb-bsc-so-gen-2023-i-paper",
+      "titleEn": "Senior Officer (General) — 2023 — Set I",
+      "titleBn": "সিনিয়র অফিসার (জেনারেল) — 2023 —_Set I",
+      "year": 2023,
+      "provenance": "SmartSohay Question Bank",
+      "verified": true,
+      "availableQuestions": 100
+    },
+    {
+      "examSlug": "senior-officer-general-2022",
+      "slug": "bb-bsc-so-gen-2022-paper",
+      "titleEn": "Senior Officer (General) — 2022",
+      "titleBn": "সিনিয়র অফিসার (জেনারেল) — 2022",
+      "year": 2022,
+      "provenance": "SmartSohay Question Bank",
+      "verified": true,
+      "availableQuestions": 100
+    },
+    {
+      "examSlug": "senior-officer-general-2021",
+      "slug": "bb-bsc-so-gen-2021-paper",
+      "titleEn": "Senior Officer (General) — 2021",
+      "titleBn": "সিনিয়র অফিসার (জেনারেল) — 2021",
+      "year": 2021,
+      "provenance": "SmartSohay Question Bank",
+      "verified": true,
+      "availableQuestions": 80
+    },
+    {
+      "examSlug": "senior-officer-general-2019",
+      "slug": "bb-bsc-so-gen-2019-paper",
+      "titleEn": "Senior Officer (General) — 2019",
+      "titleBn": "সিনিয়র অফিসার (জেনারেল) — 2019",
+      "year": 2019,
+      "provenance": "SmartSohay Question Bank",
+      "verified": true,
+      "availableQuestions": 80
+    },
+    {
+      "examSlug": "officer-general-2024",
+      "slug": "bb-bsc-og-2024-drive-paper",
+      "titleEn": "Officer (General) — 2024 — Complete Set with Explanations",
+      "titleBn": "অফিসার (জেনারেল) — 2024 — সম্পূর্ণ সেট_with_Explanations",
+      "year": 2024,
+      "provenance": "SmartSohay Question Bank",
+      "verified": true,
+      "availableQuestions": 100
+    },
+    {
+      "examSlug": "officer-general-2022",
+      "slug": "bb-bb-og-2022-12-paper",
+      "titleEn": "Bangladesh Bank Officer (General) — 2022",
+      "titleBn": "বাংলাদেশ ব্যাংক অফিসার (জেনারেল) — 2022",
+      "year": 2022,
+      "provenance": "SmartSohay Question Bank",
+      "verified": true,
+      "availableQuestions": 92
+    },
+    {
+      "examSlug": "officer-cash-2023",
+      "slug": "bb-bb-oc-2023-07-paper",
+      "titleEn": "Bangladesh Bank Officer (Cash) — 2023",
+      "titleBn": "বাংলাদেশ ব্যাংক অফিসার (ক্যাশ) — 2023",
+      "year": 2023,
+      "provenance": "SmartSohay Question Bank",
+      "verified": true,
+      "availableQuestions": 90
+    },
+    {
+      "examSlug": "officer-cash-2026",
+      "slug": "bb-bsc-oc-2026-07-paper",
+      "titleEn": "Combined 7 Banks Officer (Cash) — 2026",
+      "titleBn": "স bounced 7 ব্যাংক অফিসার (ক্যাশ) — 2026",
+      "year": 2026,
+      "provenance": "SmartSohay Question Bank",
+      "verified": true,
+      "availableQuestions": 100
+    }
+  ],
+  "questions": []
+}

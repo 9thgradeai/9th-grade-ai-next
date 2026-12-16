@@ -30,9 +30,16 @@ Bank_Grade9_Question_Bank_Detailed/
 │   │   │   ├── পরিভাষা/
 │   │   │   ├── শব্দের_অর্থবিচার_ও_বাক্যের_অর্থবিচার/
 │   │   │   └── অর্থের_প্রকারভেদ_মুখ্যার্থ_ও_গৌণার্থ/
-│   │   └── অন্যান্য_আলোচ্য_বিষয়/
+│   │   ├── অন্যান্য_আলোচ্য_বিষয়/
 │   │       ├── অভিধান/
 │   │       └── ছন্দ_ও_অলংকার/
+│   │   ├── ণত্ব-ষত্ব_বিধান/
+│   │   ├── বাগধারা_ও_প্রবাদ/
+│   │   ├── এক_কথায়_প্রকাশ/
+│   │   ├── যতিচিহ্ন/
+│   │   ├── বাচ্য_ও_উক্তি/
+│   │   ├── কারক_ও_বিভক্তি/
+│   │   └── উপসর্গ/
 │   └── সাহিত্য/
 │       ├── প্রাচীন_যুগ/
 │       │   ├── চর্যাপদ/
@@ -61,6 +68,8 @@ Bank_Grade9_Question_Bank_Detailed/
 │           ├── বাংলা_গদ্যের_উৎপত্তি_ও_বিকাশ/
 │           ├── বাংলা_কথা-সাহিত্য/
 │           ├── বাংলা_নাটক/
+│           ├── সাহিত্যিকদের_উপাধি/
+│           ├── লেখকের_ছদ্মনাম/
 │           ├── Tier_01_মাস্টার_হট_স্পট/
 │           │   ├── 01_রবীন্দ্রনাথ_ঠাকুর/
 │           │   └── 02_কাজী_নজরুল_ইসলাম/
@@ -100,7 +109,8 @@ Bank_Grade9_Question_Bank_Detailed/
 │   │   ├── Corrections_and_Agreement/
 │   │   │   ├── Subject-Verb_Agreement/
 │   │   │   ├── Tense_and_Structure_Errors/
-│   │   │   └── Parallelism_and_Modifiers/
+│   │   │   ├── Parallelism_and_Modifiers/
+│   │   │   └── Conditionals_Subjunctive_and_Inversion/
 │   │   ├── Sentences_and_Transformations/
 │   │   │   ├── Active_and_Passive_Voice/
 │   │   │   ├── Direct_and_Indirect_Narration/
@@ -108,11 +118,15 @@ Bank_Grade9_Question_Bank_Detailed/
 │   │   ├── Words_Vocabulary/
 │   │   │   ├── Synonyms_and_Antonyms/
 │   │   │   ├── Spellings/
-│   │   │   └── One-Word_Substitutions/
-│   │   └── Right_Form_of_Verbs/
+│   │   │   ├── One-Word_Substitutions/
+│   │   │   └── Analogy/
+│   │   ├── Right_Form_of_Verbs/
+│   │   └── Comprehension_and_Usage/
+│   │       └── Reading_Comprehension_and_Cloze_Test/
 │   └── PART-II_Literature/
 │       ├── Major_Shakespearean_and_Romantic_Quotes/
-│       └── Literary_Terms_and_Movements/
+│       ├── Literary_Terms_and_Movements/
+│       └── Figures_of_Speech_Simile_Metaphor_Irony/
 │
 ├── 03_Mathematics/
 │   ├── Part_01_Arithmetic/
@@ -121,7 +135,11 @@ Bank_Grade9_Question_Bank_Detailed/
 │   │   ├── Percentages/
 │   │   ├── Simple_and_Compound_Interest/
 │   │   ├── Ratios_Proportions_and_Mixtures/
-│   │   └── Profit_Loss_and_Discount/
+│   │   ├── Profit_Loss_and_Discount/
+│   │   ├── Averages_and_Age_Problems/
+│   │   ├── Partnership/
+│   │   ├── Time_Work_Pipes_and_Cisterns/
+│   │   └── Speed_Distance_Trains_Boats_Streams/
 │   ├── Part_02_Algebra/
 │   │   ├── Algebraic_Identities_and_Factorization/
 │   │   ├── Equations_and_Inequalities/
@@ -133,7 +151,9 @@ Bank_Grade9_Question_Bank_Detailed/
 │   │   ├── Lines_Angles_Triangles_Quadrilaterals_Circles/
 │   │   ├── Pythagorean_Theorem/
 │   │   ├── 2D_Mensuration_Area_Perimeter/
-│   │   └── 3D_Mensuration_Volume_Surface_Area/
+│   │   ├── 3D_Mensuration_Volume_Surface_Area/
+│   │   ├── Trigonometry_and_Heights/
+│   │   └── Coordinate_Geometry_and_Matrices/
 │   └── Part_05_Statistics_and_Probability/
 │       ├── Set_Theory_and_Venn_Diagrams/
 │       ├── Permutations_and_Combinations/
@@ -147,13 +167,15 @@ Bank_Grade9_Question_Bank_Detailed/
 │   ├── 02_Problem_Solving/
 │   │   ├── Blood_Relations/
 │   │   ├── Ranking_and_Seating_Arrangements/
-│   │   └── Age_and_Calendar_Logic/
+│   │   ├── Age_and_Calendar_Logic/
+│   │   └── Coding_Decoding_and_Cryptarithmetic/
 │   ├── 03_Space_Relation/
 │   │   ├── Direction_and_Distance_Vectors/
 │   │   └── Mirror_and_Water_Images/
 │   └── 04_Numerical_and_Series_Ability/
 │       ├── Number_and_Alphabet_Series/
-│       └── Data_Sufficiency_Logic/
+│       ├── Data_Sufficiency_Logic/
+│       └── Data_Interpretation_Charts_and_Tables/
 │
 ├── 05_ICT/
 │   ├── 01_Computer_Hardware_and_Architecture/
@@ -173,15 +195,20 @@ Bank_Grade9_Question_Bank_Detailed/
 │   │   ├── Protocols_SMTP_POP3_FTP_TCP_IP/
 │   │   ├── World_Wide_Web_and_Cloud_Computing/
 │   │   └── Internet_Security_Firewalls_Dark_Web/
-│   └── 05_Emerging_Tech_and_Number_Systems/
-│       ├── Binary_Decimal_Hexadecimal_Conversions/
-│       └── Artificial_Intelligence_Chatbots_Prolog/
+│   ├── 05_Emerging_Tech_and_Number_Systems/
+│   │   ├── Binary_Decimal_Hexadecimal_Conversions/
+│   │   ├── Artificial_Intelligence_Chatbots_Prolog/
+│   │   └── Logic_Gates_and_Boolean_Algebra/
+│   └── 06_Database_and_Programming/
+│       ├── SQL_and_Relational_Databases/
+│       └── Programming_SDLC_Flowcharts_and_Data_Structures/
 │
-└── 06_Financial_Knowledge/
+├── 06_Financial_Knowledge/
     ├── 01_Bangladesh_Bank_Framework/
     │   ├── Core_Functions_and_Monetary_Policy/
     │   ├── Banking_Regulations_and_Paid-up_Capital_Guidelines/
-    │   └── Financial_Inclusion_and_Digital_Banking/
+    │   ├── Financial_Inclusion_and_Digital_Banking/
+    │   └── Basel_III_CAMELS_and_NPL_Provisioning/
     ├── 02_Payment_and_Settlement_Systems/
     │   ├── RTGS_Real_Time_Gross_Settlement/
     │   ├── BEFTN_and_NPSB/
@@ -190,7 +217,27 @@ Bank_Grade9_Question_Bank_Detailed/
     │   ├── Inflation_GDP_Targets_and_Five_Year_Plans/
     │   ├── Interest_Rate_Benchmarks_SOFR/
     │   └── Exchange_Rates_and_Remittance_Flows/
-    └── 04_Banking_Commerce_and_Taxation/
-        ├── Commercial_Banking_Operations/
-        ├── Capital_Markets_BSEC_and_CMSF/
-        └── International_Trade_Finance_LCs_and_Brent_Index/
+    ├── 04_Banking_Commerce_and_Taxation/
+    │   ├── Commercial_Banking_Operations/
+    │   ├── Capital_Markets_BSEC_and_CMSF/
+    │   ├── International_Trade_Finance_LCs_and_Brent_Index/
+    │   ├── AML_CFT_BFIU_and_Banking_Laws/
+    │   └── Islamic_Banking_and_Sukuk/
+└── 07_General_Knowledge/
+    ├── 01_Bangladesh_Affairs/
+    │   ├── History_of_Bengal_and_Liberation_War/
+    │   ├── Constitution_Governance_and_Administration/
+    │   ├── Geography_Rivers_Borders_and_Mega-Projects/
+    │   └── GI_Products_Culture_Heritage_and_National_Awards/
+    ├── 02_International_Affairs/
+    │   ├── International_Organizations_HQ_and_Summits/
+    │   ├── World_Geography_Capitals_Currencies_and_Straits/
+    │   └── Treaties_Conflicts_and_Geopolitics/
+    ├── 03_Awards_Sports_and_Current_Affairs/
+    │   ├── Nobel_Booker_and_International_Awards/
+    │   ├── Sports_World_Cups_and_Olympics/
+    │   └── Important_Days_Books_and_Authors/
+    └── 04_General_Science_and_Environment/
+        ├── Human_Body_Vitamins_Blood_and_Diseases/
+        ├── Climate_Ozone_Greenhouse_and_Space/
+        └── Physics_Chemistry_Units_and_Inventions/

@@ -223,6 +223,55 @@
               ],
               "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/অন্যান্য_আলোচ্য_বিষয়",
               "depth": 3
+            },
+            {
+              "name": "ণত্ব-ষত্ব_বিধান",
+              "children": [],
+              "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/ণত্ব-ষত্ব_বিধান",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "বাগধারা_ও_প্রবাদ",
+              "children": [],
+              "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/বাগধারা_ও_প্রবাদ",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "এক_কথায়_প্রকাশ",
+              "children": [],
+              "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/এক_কথায়_প্রকাশ",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "যতিচিহ্ন",
+              "children": [],
+              "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/যতিচিহ্ন",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "বাচ্য_ও_উক্তি",
+              "children": [],
+              "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/বাচ্য_ও_উক্তি",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "কারক_ও_বিভক্তি",
+              "children": [],
+              "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/কারক_ও_বিভক্তি",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "উপসর্গ",
+              "children": [],
+              "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/উপসর্গ",
+              "depth": 3,
+              "leaf": true
             }
           ],
           "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা",
@@ -856,6 +905,13 @@
                   "path": "/BCS_Question_Bank_Detailed/02_English_Language_and_Literature/PART-I_Language/Corrections/Right_Form_of_Verbs",
                   "depth": 4,
                   "leaf": true
+                },
+                {
+                  "name": "Conditionals_and_Subjunctive",
+                  "children": [],
+                  "path": "/BCS_Question_Bank_Detailed/02_English_Language_and_Literature/PART-I_Language/Corrections/Conditionals_and_Subjunctive",
+                  "depth": 4,
+                  "leaf": true
                 }
               ],
               "path": "/BCS_Question_Bank_Detailed/02_English_Language_and_Literature/PART-I_Language/Corrections",
@@ -919,6 +975,13 @@
                   "path": "/BCS_Question_Bank_Detailed/02_English_Language_and_Literature/PART-I_Language/Sentences_and_Transformations/Superlative_Degree",
                   "depth": 4,
                   "leaf": true
+                },
+                {
+                  "name": "Narration_Direct_and_Indirect",
+                  "children": [],
+                  "path": "/BCS_Question_Bank_Detailed/02_English_Language_and_Literature/PART-I_Language/Sentences_and_Transformations/Narration_Direct_and_Indirect",
+                  "depth": 4,
+                  "leaf": true
                 }
               ],
               "path": "/BCS_Question_Bank_Detailed/02_English_Language_and_Literature/PART-I_Language/Sentences_and_Transformations",
@@ -975,6 +1038,20 @@
                   "path": "/BCS_Question_Bank_Detailed/02_English_Language_and_Literature/PART-I_Language/Words/Suffixes",
                   "depth": 4,
                   "leaf": true
+                },
+                {
+                  "name": "Analogy",
+                  "children": [],
+                  "path": "/BCS_Question_Bank_Detailed/02_English_Language_and_Literature/PART-I_Language/Words/Analogy",
+                  "depth": 4,
+                  "leaf": true
+                },
+                {
+                  "name": "One-Word_Substitution",
+                  "children": [],
+                  "path": "/BCS_Question_Bank_Detailed/02_English_Language_and_Literature/PART-I_Language/Words/One-Word_Substitution",
+                  "depth": 4,
+                  "leaf": true
                 }
               ],
               "path": "/BCS_Question_Bank_Detailed/02_English_Language_and_Literature/PART-I_Language/Words",
@@ -1026,6 +1103,13 @@
               "name": "Quotations_from_Drama_and_Poetry",
               "children": [],
               "path": "/BCS_Question_Bank_Detailed/02_English_Language_and_Literature/PART-II_Literature/Quotations_from_Drama_and_Poetry",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "Figures_of_Speech",
+              "children": [],
+              "path": "/BCS_Question_Bank_Detailed/02_English_Language_and_Literature/PART-II_Literature/Figures_of_Speech",
               "depth": 3,
               "leaf": true
             }
@@ -1117,6 +1201,20 @@
               "name": "বাংলাদেশের_অভ্যুদয়",
               "children": [],
               "path": "/BCS_Question_Bank_Detailed/03_বাংলাদেশ_বিষয়াবলি/০১_জাতীয়_বিষয়াবলি/বাংলাদেশের_অভ্যুদয়",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "৬_দফা_আন্দোলন_১৯৬৬",
+              "children": [],
+              "path": "/BCS_Question_Bank_Detailed/03_বাংলাদেশ_বিষয়াবলি/০১_জাতীয়_বিষয়াবলি/৬_দফা_আন্দোলন_১৯৬৬",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "১৯৭০_সালের_নির্বাচন",
+              "children": [],
+              "path": "/BCS_Question_Bank_Detailed/03_বাংলাদেশ_বিষয়াবলি/০১_জাতীয়_বিষয়াবলি/১৯৭০_সালের_নির্বাচন",
               "depth": 3,
               "leaf": true
             }
@@ -1453,6 +1551,20 @@
               "name": "গণমাধ্যম",
               "children": [],
               "path": "/BCS_Question_Bank_Detailed/03_বাংলাদেশ_বিষয়াবলি/০৯_জাতীয়_বিষয়াদি/গণমাধ্যম",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "ভৌগোলিক_নির্দেশক_GI_পণ্য",
+              "children": [],
+              "path": "/BCS_Question_Bank_Detailed/03_বাংলাদেশ_বিষয়াবলি/০৯_জাতীয়_বিষয়াদি/ভৌগোলিক_নির্দেশক_GI_পণ্য",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "মেগা_প্রকল্প_ও_যোগাযোগ",
+              "children": [],
+              "path": "/BCS_Question_Bank_Detailed/03_বাংলাদেশ_বিষয়াবলি/০৯_জাতীয়_বিষয়াদি/মেগা_প্রকল্প_ও_যোগাযোগ",
               "depth": 3,
               "leaf": true
             }
@@ -2395,6 +2507,13 @@
               "leaf": true
             },
             {
+              "name": "লজিক_গেট_ও_বুলিয়ান_অ্যালজেবরা",
+              "children": [],
+              "path": "/BCS_Question_Bank_Detailed/07_কম্পিউটার_ও_তথ্য_প্রযুক্তি/কম্পিউটার/লজিক_গেট_ও_বুলিয়ান_অ্যালজেবরা",
+              "depth": 3,
+              "leaf": true
+            },
+            {
               "name": "অপারেটিং_সিস্টেমস",
               "children": [],
               "path": "/BCS_Question_Bank_Detailed/07_কম্পিউটার_ও_তথ্য_প্রযুক্তি/কম্পিউটার/অপারেটিং_সিস্টেমস",
@@ -2426,6 +2545,13 @@
               "name": "কম্পিউটার_প্রোগ্রাম",
               "children": [
                 {
+                  "name": "প্রোগ্রামিং_ও_ফ্লোচার্ট",
+                  "children": [],
+                  "path": "/BCS_Question_Bank_Detailed/07_কম্পিউটার_ও_তথ্য_প্রযুক্তি/কম্পিউটার/কম্পিউটার_প্রোগ্রাম/প্রোগ্রামিং_ও_ফ্লোচার্ট",
+                  "depth": 4,
+                  "leaf": true
+                },
+                {
                   "name": "ভাইরাস",
                   "children": [],
                   "path": "/BCS_Question_Bank_Detailed/07_কম্পিউটার_ও_তথ্য_প্রযুক্তি/কম্পিউটার/কম্পিউটার_প্রোগ্রাম/ভাইরাস",
@@ -2445,10 +2571,17 @@
             },
             {
               "name": "ডেটাবেইস_সিস্টেম",
-              "children": [],
+              "children": [
+                {
+                  "name": "SQL_ও_রিলেশনাল_ডেটাবেস",
+                  "children": [],
+                  "path": "/BCS_Question_Bank_Detailed/07_কম্পিউটার_ও_তথ্য_প্রযুক্তি/কম্পিউটার/ডেটাবেইস_সিস্টেম/SQL_ও_রিলেশনাল_ডেটাবেস",
+                  "depth": 4,
+                  "leaf": true
+                }
+              ],
               "path": "/BCS_Question_Bank_Detailed/07_কম্পিউটার_ও_তথ্য_প্রযুক্তি/কম্পিউটার/ডেটাবেইস_সিস্টেম",
-              "depth": 3,
-              "leaf": true
+              "depth": 3
             }
           ],
           "path": "/BCS_Question_Bank_Detailed/07_কম্পিউটার_ও_তথ্য_প্রযুক্তি/কম্পিউটার",
@@ -2729,6 +2862,34 @@
               "path": "/BCS_Question_Bank_Detailed/08_গাণিতিক_যুক্তি/Part_01_পাটিগণিত/লাভ_ও_ক্ষতি",
               "depth": 3,
               "leaf": true
+            },
+            {
+              "name": "গড়_ও_বয়স",
+              "children": [],
+              "path": "/BCS_Question_Bank_Detailed/08_গাণিতিক_যুক্তি/Part_01_পাটিগণিত/গড়_ও_বয়স",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "কাজ_ও_সময়",
+              "children": [],
+              "path": "/BCS_Question_Bank_Detailed/08_গাণিতিক_যুক্তি/Part_01_পাটিগণিত/কাজ_ও_সময়",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "নল_ও_চৌবাচ্চা",
+              "children": [],
+              "path": "/BCS_Question_Bank_Detailed/08_গাণিতিক_যুক্তি/Part_01_পাটিগণিত/নল_ও_চৌবাচ্চা",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "গতিবেগ_নৌকা_ও_ট্রেন",
+              "children": [],
+              "path": "/BCS_Question_Bank_Detailed/08_গাণিতিক_যুক্তি/Part_01_পাটিগণিত/গতিবেগ_নৌকা_ও_ট্রেন",
+              "depth": 3,
+              "leaf": true
             }
           ],
           "path": "/BCS_Question_Bank_Detailed/08_গাণিতিক_যুক্তি/Part_01_পাটিগণিত",
@@ -2860,6 +3021,20 @@
               "name": "পরিমিতি_ঘনবস্তু",
               "children": [],
               "path": "/BCS_Question_Bank_Detailed/08_গাণিতিক_যুক্তি/Part_04_জ্যামিতি/পরিমিতি_ঘনবস্তু",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "ত্রিকোণমিতি",
+              "children": [],
+              "path": "/BCS_Question_Bank_Detailed/08_গাণিতিক_যুক্তি/Part_04_জ্যামিতি/ত্রিকোণমিতি",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "স্থানাঙ্ক_জ্যামিতি",
+              "children": [],
+              "path": "/BCS_Question_Bank_Detailed/08_গাণিতিক_যুক্তি/Part_04_জ্যামিতি/স্থানাঙ্ক_জ্যামিতি",
               "depth": 3,
               "leaf": true
             }

@@ -7,6 +7,7 @@ import { api } from "@/lib/services/api";
 import { useEcosystem } from "@/lib/ecosystem-ctx";
 import type { ExamCategoryDTO, ExamDTO, ExamPaperDTO, QuestionDTO } from "@/lib/types";
 import RichText from "@/components/ui/RichText";
+import PdfExportButton from "@/components/ui/PdfExportButton";
 import QuestionAnswerKey from "./QuestionAnswerKey";
 import ScrollPractice from "./ScrollPractice";
 
@@ -203,6 +204,15 @@ export default function ExamLibraryView() {
                 <CheckCircle className="w-3.5 h-3.5" aria-hidden="true" />
                 {showAnswerKey ? "উত্তর লুকান" : "সব উত্তর ও ব্যাখ্যা"}
               </button>
+              <PdfExportButton
+                title={paper.titleEn || paper.titleBn}
+                subtitle={`${exam.nameEn} · ${ecosystem === "BANGLADESH_BANK" ? "Bangladesh Bank" : "BCS"}`}
+                ecosystem={ecosystem}
+                paperId={paper.id}
+                meta={{ year: paper.year, totalQuestions: paper.availableQuestions, durationMin: paper.durationMin ?? null }}
+                compact
+                dataCy="paper-export-pdf"
+              />
             </div>
           </div>
 
@@ -434,32 +444,49 @@ export default function ExamLibraryView() {
               ) : (
                 <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
                   {filteredPapers.map((paper, i) => (
-                    <motion.button
+                    <motion.div
                       key={paper.id}
                       initial={{ opacity: 0, y: 12 }}
                       animate={{ opacity: 1, y: 0 }}
                       transition={{ delay: Math.min(i * 0.04, 0.4) }}
-                      onClick={() => void choosePaper(paper, activeExam, activeCategory!)}
-                      className="glass-card rounded-2xl border border-terminal-border p-4 text-left hover:border-[var(--accent)]/40 transition-all group"
+                      className="glass-card rounded-2xl border border-terminal-border p-4 transition-all group"
                     >
-                      <div className="flex items-center justify-between mb-2">
-                        <div className="flex items-center gap-2">
-                          <BookOpen className="w-4 h-4 text-[var(--dashboard-primary)]" />
-                          <span className="font-semibold text-[var(--text-primary)] font-mono text-sm">{paper.titleBn}</span>
+                      <button
+                        type="button"
+                        onClick={() => void choosePaper(paper, activeExam, activeCategory!)}
+                        className="w-full text-left"
+                      >
+                        <div className="flex items-center justify-between mb-2 gap-2">
+                          <div className="flex items-center gap-2 min-w-0">
+                            <BookOpen className="w-4 h-4 text-[var(--dashboard-primary)] shrink-0" />
+                            <span className="font-semibold text-[var(--text-primary)] font-mono text-sm truncate">{paper.titleBn}</span>
+                          </div>
+                          <CaretRight className="w-4 h-4 text-[var(--dashboard-text-secondary)] group-hover:text-[var(--dashboard-primary)] transition-colors shrink-0" />
                         </div>
-                        <CaretRight className="w-4 h-4 text-[var(--dashboard-text-secondary)] group-hover:text-[var(--dashboard-primary)] transition-colors" />
-                      </div>
-                      <div className="flex items-center gap-3 text-[11px] text-[var(--dashboard-text-muted)] font-mono">
-                        <span className="flex items-center gap-1">
-                          <ListChecks className="w-3 h-3" /> {paper.availableQuestions} প্রশ্ন
-                        </span>
-                        {paper.bcsTerm ? (
-                          <span className="px-1.5 py-0.5 rounded bg-[var(--info)]/10 text-[var(--info)] border border-[var(--info)]/20">
-                            {paper.termLabel} BCS
+                        <div className="flex items-center gap-3 text-[11px] text-[var(--dashboard-text-muted)] font-mono">
+                          <span className="flex items-center gap-1">
+                            <ListChecks className="w-3 h-3" /> {paper.availableQuestions} প্রশ্ন
                           </span>
-                        ) : null}
+                          {paper.bcsTerm ? (
+                            <span className="px-1.5 py-0.5 rounded bg-[var(--info)]/10 text-[var(--info)] border border-[var(--info)]/20">
+                              {paper.termLabel} BCS
+                            </span>
+                          ) : null}
+                        </div>
+                      </button>
+                      <div className="mt-3">
+                        <PdfExportButton
+                          title={paper.titleEn || paper.titleBn}
+                          subtitle={activeExam?.nameEn}
+                          ecosystem={ecosystem}
+                          paperId={paper.id}
+                          meta={{ year: paper.year, totalQuestions: paper.availableQuestions, durationMin: paper.durationMin ?? null }}
+                          compact
+                          label="PDF"
+                          dataCy="paper-card-export-pdf"
+                        />
                       </div>
-                    </motion.button>
+                    </motion.div>
                   ))}
                 </div>
               )}

@@ -81,7 +81,7 @@ export function subjectMetaByNameBn(nameBn: string): SubjectMeta | undefined {
   return SUBJECT_META.find((m) => m.nameBn.normalize("NFC") === nameBn.normalize("NFC"));
 }
 
-// ── Bangladesh Bank ecosystem subjects (6) ──────────────────
+// ── Bangladesh Bank ecosystem subjects (7) ──────────────────
 // architectureName segments must match database/data/bb-taxonomy.json
 // (generated from database/data/Bank/Taxonomy/Bank_Grade9_Question_Bank_Detailed.txt).
 // Display names (nameBn) are intentionally IDENTICAL to the architecture
@@ -97,6 +97,12 @@ export function subjectMetaByNameBn(nameBn: string): SubjectMeta | undefined {
 // *input* alias in mapBankQuestionPath. `seed-bb-subjects.ts` upserts the
 // Subject row on `nameBn`, so this value MUST equal the live Subject nameBn —
 // otherwise a seed run creates a second Bangla subject (ADR-070).
+//
+// `07_General_Knowledge` graduated from an archive-only Subject to a full topic
+// tree (2026-12-16). Its `nameBn` mirrors the architecture segment so the
+// lockstep test in bank-taxonomy-mapping.test.ts stays green; `displayNameBn`
+// keeps the live Subject row (`সাধারণ জ্ঞান`) so existing GK questions stay
+// linked and no new Subject ID is minted on re-seed.
 export const BB_SUBJECT_META: SubjectMeta[] = [
   { nameBn: "01_বাংলা_ভাষা_ও_সাহিত্য", nameEn: "Bangla Language & Literature", architectureName: "01_বাংলা_ভাষা_ও_সাহিত্য", icon: "📖", color: "text-emerald-400", bg: "bg-emerald-500/10" },
   { nameBn: "02_English_Language_and_Literature", nameEn: "English Language and Literature", architectureName: "02_English_Language_and_Literature", icon: "📚", color: "text-sky-400", bg: "bg-sky-500/10" },
@@ -104,18 +110,18 @@ export const BB_SUBJECT_META: SubjectMeta[] = [
   { nameBn: "04_Analytical_Skills", nameEn: "Analytical Skills", architectureName: "04_Analytical_Skills", icon: "🧠", color: "text-rose-400", bg: "bg-rose-500/10" },
   { nameBn: "05_ICT", nameEn: "ICT", architectureName: "05_ICT", icon: "💻", color: "text-purple-400", bg: "bg-purple-500/10" },
   { nameBn: "06_Financial_Knowledge", nameEn: "Financial Knowledge", architectureName: "06_Financial_Knowledge", icon: "🏦", color: "text-green-400", bg: "bg-green-500/10", displayNameBn: "06_Financial & Banking Knowledge", displayNameEn: "Financial & Banking Knowledge" },
+  { nameBn: "07_General_Knowledge", nameEn: "General Knowledge", architectureName: "07_General_Knowledge", icon: "🌐", color: "text-cyan-400", bg: "bg-cyan-500/10", displayNameBn: "সাধারণ জ্ঞান", displayNameEn: "General Knowledge" },
 ];
 
 export function bbSubjectMetaByNameBn(nameBn: string): SubjectMeta | undefined {
   return BB_SUBJECT_META.find((m) => m.nameBn.normalize("NFC") === nameBn.normalize("NFC"));
 }
 
-// Archive-only Bank subjects: created as Subject rows (import targets for
-// out-of-syllabus PYQs such as General Knowledge) but intentionally absent
-// from bb-taxonomy.json, so they carry no topic tree.
-export const BB_ARCHIVE_SUBJECT_META: { nameBn: string; nameEn: string }[] = [
-  { nameBn: "সাধারণ জ্ঞান", nameEn: "General Knowledge" },
-];
+// Archive-only Bank subjects: Subject rows with no topic tree, used as import
+// targets for out-of-syllabus PYQs. General Knowledge was promoted into
+// BB_SUBJECT_META with a full `07_General_Knowledge` tree on 2026-12-16, so the
+// archive is now empty. The export remains for scripts that enumerate it.
+export const BB_ARCHIVE_SUBJECT_META: { nameBn: string; nameEn: string }[] = [];
 
 /** Every `Subject.nameBn` the Bangla subject has carried in either ecosystem.
  * Content importers address the row by name and throw when it misses, so they

@@ -223,6 +223,55 @@
               ],
               "path": "/Bank_Grade9_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/অন্যান্য_আলোচ্য_বিষয়",
               "depth": 3
+            },
+            {
+              "name": "ণত্ব-ষত্ব_বিধান",
+              "children": [],
+              "path": "/Bank_Grade9_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/ণত্ব-ষত্ব_বিধান",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "বাগধারা_ও_প্রবাদ",
+              "children": [],
+              "path": "/Bank_Grade9_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/বাগধারা_ও_প্রবাদ",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "এক_কথায়_প্রকাশ",
+              "children": [],
+              "path": "/Bank_Grade9_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/এক_কথায়_প্রকাশ",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "যতিচিহ্ন",
+              "children": [],
+              "path": "/Bank_Grade9_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/যতিচিহ্ন",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "বাচ্য_ও_উক্তি",
+              "children": [],
+              "path": "/Bank_Grade9_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/বাচ্য_ও_উক্তি",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "কারক_ও_বিভক্তি",
+              "children": [],
+              "path": "/Bank_Grade9_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/কারক_ও_বিভক্তি",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "উপসর্গ",
+              "children": [],
+              "path": "/Bank_Grade9_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/উপসর্গ",
+              "depth": 3,
+              "leaf": true
             }
           ],
           "path": "/Bank_Grade9_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা",
@@ -702,6 +751,13 @@
                   "path": "/Bank_Grade9_Question_Bank_Detailed/02_English_Language_and_Literature/PART-I_Language/Corrections_and_Agreement/Parallelism_and_Modifiers",
                   "depth": 4,
                   "leaf": true
+                },
+                {
+                  "name": "Conditionals_Subjunctive_and_Inversion",
+                  "children": [],
+                  "path": "/Bank_Grade9_Question_Bank_Detailed/02_English_Language_and_Literature/PART-I_Language/Corrections_and_Agreement/Conditionals_Subjunctive_and_Inversion",
+                  "depth": 4,
+                  "leaf": true
                 }
               ],
               "path": "/Bank_Grade9_Question_Bank_Detailed/02_English_Language_and_Literature/PART-I_Language/Corrections_and_Agreement",
@@ -758,6 +814,13 @@
                   "path": "/Bank_Grade9_Question_Bank_Detailed/02_English_Language_and_Literature/PART-I_Language/Words_Vocabulary/One-Word_Substitutions",
                   "depth": 4,
                   "leaf": true
+                },
+                {
+                  "name": "Analogy",
+                  "children": [],
+                  "path": "/Bank_Grade9_Question_Bank_Detailed/02_English_Language_and_Literature/PART-I_Language/Words_Vocabulary/Analogy",
+                  "depth": 4,
+                  "leaf": true
                 }
               ],
               "path": "/Bank_Grade9_Question_Bank_Detailed/02_English_Language_and_Literature/PART-I_Language/Words_Vocabulary",
@@ -769,6 +832,20 @@
               "path": "/Bank_Grade9_Question_Bank_Detailed/02_English_Language_and_Literature/PART-I_Language/Right_Form_of_Verbs",
               "depth": 3,
               "leaf": true
+            },
+            {
+              "name": "Comprehension_and_Usage",
+              "children": [
+                {
+                  "name": "Reading_Comprehension_and_Cloze_Test",
+                  "children": [],
+                  "path": "/Bank_Grade9_Question_Bank_Detailed/02_English_Language_and_Literature/PART-I_Language/Comprehension_and_Usage/Reading_Comprehension_and_Cloze_Test",
+                  "depth": 4,
+                  "leaf": true
+                }
+              ],
+              "path": "/Bank_Grade9_Question_Bank_Detailed/02_English_Language_and_Literature/PART-I_Language/Comprehension_and_Usage",
+              "depth": 3
             }
           ],
           "path": "/Bank_Grade9_Question_Bank_Detailed/02_English_Language_and_Literature/PART-I_Language",
@@ -788,6 +865,13 @@
               "name": "Literary_Terms_and_Movements",
               "children": [],
               "path": "/Bank_Grade9_Question_Bank_Detailed/02_English_Language_and_Literature/PART-II_Literature/Literary_Terms_and_Movements",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "Figures_of_Speech_Simile_Metaphor_Irony",
+              "children": [],
+              "path": "/Bank_Grade9_Question_Bank_Detailed/02_English_Language_and_Literature/PART-II_Literature/Figures_of_Speech_Simile_Metaphor_Irony",
               "depth": 3,
               "leaf": true
             }
@@ -844,6 +928,34 @@
               "name": "Profit_Loss_and_Discount",
               "children": [],
               "path": "/Bank_Grade9_Question_Bank_Detailed/03_Mathematics/Part_01_Arithmetic/Profit_Loss_and_Discount",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "Averages_and_Age_Problems",
+              "children": [],
+              "path": "/Bank_Grade9_Question_Bank_Detailed/03_Mathematics/Part_01_Arithmetic/Averages_and_Age_Problems",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "Partnership",
+              "children": [],
+              "path": "/Bank_Grade9_Question_Bank_Detailed/03_Mathematics/Part_01_Arithmetic/Partnership",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "Time_Work_Pipes_and_Cisterns",
+              "children": [],
+              "path": "/Bank_Grade9_Question_Bank_Detailed/03_Mathematics/Part_01_Arithmetic/Time_Work_Pipes_and_Cisterns",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "Speed_Distance_Trains_Boats_Streams",
+              "children": [],
+              "path": "/Bank_Grade9_Question_Bank_Detailed/03_Mathematics/Part_01_Arithmetic/Speed_Distance_Trains_Boats_Streams",
               "depth": 3,
               "leaf": true
             }
@@ -928,6 +1040,20 @@
               "name": "3D_Mensuration_Volume_Surface_Area",
               "children": [],
               "path": "/Bank_Grade9_Question_Bank_Detailed/03_Mathematics/Part_04_Geometry_and_Mensuration/3D_Mensuration_Volume_Surface_Area",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "Trigonometry_and_Heights",
+              "children": [],
+              "path": "/Bank_Grade9_Question_Bank_Detailed/03_Mathematics/Part_04_Geometry_and_Mensuration/Trigonometry_and_Heights",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "Coordinate_Geometry_and_Matrices",
+              "children": [],
+              "path": "/Bank_Grade9_Question_Bank_Detailed/03_Mathematics/Part_04_Geometry_and_Mensuration/Coordinate_Geometry_and_Matrices",
               "depth": 3,
               "leaf": true
             }
@@ -1021,6 +1147,13 @@
               "path": "/Bank_Grade9_Question_Bank_Detailed/04_Analytical_Skills/02_Problem_Solving/Age_and_Calendar_Logic",
               "depth": 3,
               "leaf": true
+            },
+            {
+              "name": "Coding_Decoding_and_Cryptarithmetic",
+              "children": [],
+              "path": "/Bank_Grade9_Question_Bank_Detailed/04_Analytical_Skills/02_Problem_Solving/Coding_Decoding_and_Cryptarithmetic",
+              "depth": 3,
+              "leaf": true
             }
           ],
           "path": "/Bank_Grade9_Question_Bank_Detailed/04_Analytical_Skills/02_Problem_Solving",
@@ -1061,6 +1194,13 @@
               "name": "Data_Sufficiency_Logic",
               "children": [],
               "path": "/Bank_Grade9_Question_Bank_Detailed/04_Analytical_Skills/04_Numerical_and_Series_Ability/Data_Sufficiency_Logic",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "Data_Interpretation_Charts_and_Tables",
+              "children": [],
+              "path": "/Bank_Grade9_Question_Bank_Detailed/04_Analytical_Skills/04_Numerical_and_Series_Ability/Data_Interpretation_Charts_and_Tables",
               "depth": 3,
               "leaf": true
             }
@@ -1210,9 +1350,37 @@
               "path": "/Bank_Grade9_Question_Bank_Detailed/05_ICT/05_Emerging_Tech_and_Number_Systems/Artificial_Intelligence_Chatbots_Prolog",
               "depth": 3,
               "leaf": true
+            },
+            {
+              "name": "Logic_Gates_and_Boolean_Algebra",
+              "children": [],
+              "path": "/Bank_Grade9_Question_Bank_Detailed/05_ICT/05_Emerging_Tech_and_Number_Systems/Logic_Gates_and_Boolean_Algebra",
+              "depth": 3,
+              "leaf": true
             }
           ],
           "path": "/Bank_Grade9_Question_Bank_Detailed/05_ICT/05_Emerging_Tech_and_Number_Systems",
+          "depth": 2
+        },
+        {
+          "name": "06_Database_and_Programming",
+          "children": [
+            {
+              "name": "SQL_and_Relational_Databases",
+              "children": [],
+              "path": "/Bank_Grade9_Question_Bank_Detailed/05_ICT/06_Database_and_Programming/SQL_and_Relational_Databases",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "Programming_SDLC_Flowcharts_and_Data_Structures",
+              "children": [],
+              "path": "/Bank_Grade9_Question_Bank_Detailed/05_ICT/06_Database_and_Programming/Programming_SDLC_Flowcharts_and_Data_Structures",
+              "depth": 3,
+              "leaf": true
+            }
+          ],
+          "path": "/Bank_Grade9_Question_Bank_Detailed/05_ICT/06_Database_and_Programming",
           "depth": 2
         }
       ],
@@ -1243,6 +1411,13 @@
               "name": "Financial_Inclusion_and_Digital_Banking",
               "children": [],
               "path": "/Bank_Grade9_Question_Bank_Detailed/06_Financial_Knowledge/01_Bangladesh_Bank_Framework/Financial_Inclusion_and_Digital_Banking",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "Basel_III_CAMELS_and_NPL_Provisioning",
+              "children": [],
+              "path": "/Bank_Grade9_Question_Bank_Detailed/06_Financial_Knowledge/01_Bangladesh_Bank_Framework/Basel_III_CAMELS_and_NPL_Provisioning",
               "depth": 3,
               "leaf": true
             }
@@ -1329,6 +1504,20 @@
               "path": "/Bank_Grade9_Question_Bank_Detailed/06_Financial_Knowledge/04_Banking_Commerce_and_Taxation/International_Trade_Finance_LCs_and_Brent_Index",
               "depth": 3,
               "leaf": true
+            },
+            {
+              "name": "AML_CFT_BFIU_and_Banking_Laws",
+              "children": [],
+              "path": "/Bank_Grade9_Question_Bank_Detailed/06_Financial_Knowledge/04_Banking_Commerce_and_Taxation/AML_CFT_BFIU_and_Banking_Laws",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "Islamic_Banking_and_Sukuk",
+              "children": [],
+              "path": "/Bank_Grade9_Question_Bank_Detailed/06_Financial_Knowledge/04_Banking_Commerce_and_Taxation/Islamic_Banking_and_Sukuk",
+              "depth": 3,
+              "leaf": true
             }
           ],
           "path": "/Bank_Grade9_Question_Bank_Detailed/06_Financial_Knowledge/04_Banking_Commerce_and_Taxation",
@@ -1336,6 +1525,132 @@
         }
       ],
       "path": "/Bank_Grade9_Question_Bank_Detailed/06_Financial_Knowledge",
+      "depth": 1
+    },
+    {
+      "name": "07_General_Knowledge",
+      "children": [
+        {
+          "name": "01_Bangladesh_Affairs",
+          "children": [
+            {
+              "name": "History_of_Bengal_and_Liberation_War",
+              "children": [],
+              "path": "/Bank_Grade9_Question_Bank_Detailed/07_General_Knowledge/01_Bangladesh_Affairs/History_of_Bengal_and_Liberation_War",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "Constitution_Governance_and_Administration",
+              "children": [],
+              "path": "/Bank_Grade9_Question_Bank_Detailed/07_General_Knowledge/01_Bangladesh_Affairs/Constitution_Governance_and_Administration",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "Geography_Rivers_Borders_and_Mega-Projects",
+              "children": [],
+              "path": "/Bank_Grade9_Question_Bank_Detailed/07_General_Knowledge/01_Bangladesh_Affairs/Geography_Rivers_Borders_and_Mega-Projects",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "GI_Products_Culture_Heritage_and_National_Awards",
+              "children": [],
+              "path": "/Bank_Grade9_Question_Bank_Detailed/07_General_Knowledge/01_Bangladesh_Affairs/GI_Products_Culture_Heritage_and_National_Awards",
+              "depth": 3,
+              "leaf": true
+            }
+          ],
+          "path": "/Bank_Grade9_Question_Bank_Detailed/07_General_Knowledge/01_Bangladesh_Affairs",
+          "depth": 2
+        },
+        {
+          "name": "02_International_Affairs",
+          "children": [
+            {
+              "name": "International_Organizations_HQ_and_Summits",
+              "children": [],
+              "path": "/Bank_Grade9_Question_Bank_Detailed/07_General_Knowledge/02_International_Affairs/International_Organizations_HQ_and_Summits",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "World_Geography_Capitals_Currencies_and_Straits",
+              "children": [],
+              "path": "/Bank_Grade9_Question_Bank_Detailed/07_General_Knowledge/02_International_Affairs/World_Geography_Capitals_Currencies_and_Straits",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "Treaties_Conflicts_and_Geopolitics",
+              "children": [],
+              "path": "/Bank_Grade9_Question_Bank_Detailed/07_General_Knowledge/02_International_Affairs/Treaties_Conflicts_and_Geopolitics",
+              "depth": 3,
+              "leaf": true
+            }
+          ],
+          "path": "/Bank_Grade9_Question_Bank_Detailed/07_General_Knowledge/02_International_Affairs",
+          "depth": 2
+        },
+        {
+          "name": "03_Awards_Sports_and_Current_Affairs",
+          "children": [
+            {
+              "name": "Nobel_Booker_and_International_Awards",
+              "children": [],
+              "path": "/Bank_Grade9_Question_Bank_Detailed/07_General_Knowledge/03_Awards_Sports_and_Current_Affairs/Nobel_Booker_and_International_Awards",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "Sports_World_Cups_and_Olympics",
+              "children": [],
+              "path": "/Bank_Grade9_Question_Bank_Detailed/07_General_Knowledge/03_Awards_Sports_and_Current_Affairs/Sports_World_Cups_and_Olympics",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "Important_Days_Books_and_Authors",
+              "children": [],
+              "path": "/Bank_Grade9_Question_Bank_Detailed/07_General_Knowledge/03_Awards_Sports_and_Current_Affairs/Important_Days_Books_and_Authors",
+              "depth": 3,
+              "leaf": true
+            }
+          ],
+          "path": "/Bank_Grade9_Question_Bank_Detailed/07_General_Knowledge/03_Awards_Sports_and_Current_Affairs",
+          "depth": 2
+        },
+        {
+          "name": "04_General_Science_and_Environment",
+          "children": [
+            {
+              "name": "Human_Body_Vitamins_Blood_and_Diseases",
+              "children": [],
+              "path": "/Bank_Grade9_Question_Bank_Detailed/07_General_Knowledge/04_General_Science_and_Environment/Human_Body_Vitamins_Blood_and_Diseases",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "Climate_Ozone_Greenhouse_and_Space",
+              "children": [],
+              "path": "/Bank_Grade9_Question_Bank_Detailed/07_General_Knowledge/04_General_Science_and_Environment/Climate_Ozone_Greenhouse_and_Space",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "Physics_Chemistry_Units_and_Inventions",
+              "children": [],
+              "path": "/Bank_Grade9_Question_Bank_Detailed/07_General_Knowledge/04_General_Science_and_Environment/Physics_Chemistry_Units_and_Inventions",
+              "depth": 3,
+              "leaf": true
+            }
+          ],
+          "path": "/Bank_Grade9_Question_Bank_Detailed/07_General_Knowledge/04_General_Science_and_Environment",
+          "depth": 2
+        }
+      ],
+      "path": "/Bank_Grade9_Question_Bank_Detailed/07_General_Knowledge",
       "depth": 1
     }
   ],

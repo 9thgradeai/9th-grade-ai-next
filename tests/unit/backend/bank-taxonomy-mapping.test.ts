@@ -47,6 +47,7 @@ describe("bb-taxonomy.json", () => {
       "04_Analytical_Skills",
       "05_ICT",
       "06_Financial_Knowledge",
+      "07_General_Knowledge",
     ]);
     expect(NODE_PATHS.has(`${BB_BANGLA_ROOT}/ভাষা/শব্দতত্ত্ব/সমাস`)).toBe(true);
     expect(NODE_PATHS.has(`${BB_BANGLA_ROOT}/ভাষা/ধ্বনিতত্ত্ব/সন্ধি_বা_ধ্বনিসংযোগ`)).toBe(true);
@@ -69,6 +70,14 @@ describe("bb-taxonomy.json", () => {
     expect(financial?.displayNameBn).toBe("06_Financial & Banking Knowledge");
     expect(financial?.displayNameEn).toBe("Financial & Banking Knowledge");
     expect(financial?.nameBn).toBe("06_Financial_Knowledge");
+  });
+
+  it("keeps General Knowledge's live Subject name while adding its topic tree", () => {
+    const gk = BB_SUBJECT_META.find((m) => m.architectureName === "07_General_Knowledge");
+    expect(gk?.nameBn).toBe("07_General_Knowledge");
+    expect(gk?.displayNameBn).toBe("সাধারণ জ্ঞান");
+    expect(NODE_PATHS.has("07_General_Knowledge/01_Bangladesh_Affairs/History_of_Bengal_and_Liberation_War")).toBe(true);
+    expect(NODE_PATHS.has("07_General_Knowledge/04_General_Science_and_Environment/Physics_Chemistry_Units_and_Inventions")).toBe(true);
   });
 
   it("still maps rows written under the superseded latin root", () => {
