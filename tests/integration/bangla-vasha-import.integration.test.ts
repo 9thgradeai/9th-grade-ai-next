@@ -91,6 +91,28 @@ describe("import-bangla-vasha rows (real PostgreSQL read path)", () => {
       if (subject) subjectsByEco.set(eco.id, subject);
     }
 
+    // Skip when the Bangla-grammar import hasn't been run in this environment
+    // (CI without a seeded database). Consistent with the DATABASE_URL /
+    // reachability skip above — the test's precondition is seeded rows for
+    // every label in every ecosystem.
+    let allSeedData = true;
+    for (const label of NEW_LABELS) {
+      const sourceExam = `Bangla Grammar · ${label}`;
+      for (const eco of ecosystems) {
+        const subject = subjectsByEco.get(eco.id);
+        if (!subject) { allSeedData = false; break; }
+        const count = await prisma.question.count({
+          where: { subjectId: subject.id, sourceExam },
+        });
+        if (count === 0) { allSeedData = false; break; }
+      }
+      if (!allSeedData) break;
+    }
+    if (!allSeedData) {
+      ctx.skip();
+      return;
+    }
+
     // Absolute taxonomy root per Bangla subject (first path segment of any of
     // its rows) — the union matches sibling leaves by relative suffix, and the
     // own-side filter needs the own-side ABSOLUTE path, exactly as the client
