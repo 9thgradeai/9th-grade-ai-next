@@ -227,7 +227,6 @@ export async function getPracticeConfigTree(
       const directProg = progressByLeaf.get(leafKey);
 
       const totalCount = directTotal + kids.reduce((sum, c) => sum + c.totalCount, 0);
-      if (totalCount === 0) return null;
 
       const attempted =
         (directProg?.attempted ?? 0) + kids.reduce((sum, c) => sum + c.attempted, 0);
@@ -320,8 +319,7 @@ export async function getPracticeConfigTree(
           isWeak: accuracyPct !== null && accuracyPct < 60,
           children: normalizedChildren,
         };
-      })
-      .filter((s) => s.totalCount > 0);
+      });
 
     const ecoTotalMap = new Map(allEcoCounts.map((r) => [r.ecosystemId, r._count._all]));
     const bcsPool = ecoTotalMap.get(1) ?? subjectTrees.reduce((sum, s) => sum + s.totalCount, 0);

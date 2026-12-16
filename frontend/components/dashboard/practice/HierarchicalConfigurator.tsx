@@ -1170,7 +1170,7 @@ export default function HierarchicalConfigurator({
                     {filteredTree.map((subject) => {
                       const subState = getSubjectTriState(subject, selection[subject.id]);
                       const subExpanded = Boolean(expandedSubjects[subject.id] || searchQuery.trim());
-                      const subName = lang === "bn" ? subject.nameBn : subject.nameEn;
+                      const subName = subject.nameEn;
 
                       return (
                         <div
@@ -1249,7 +1249,7 @@ export default function HierarchicalConfigurator({
                                 const topicExpanded = Boolean(
                                   expandedTopics[topicKey] || searchQuery.trim(),
                                 );
-                                const topicName = lang === "bn" ? topic.nameBn : topic.nameEn;
+                                const topicName = topic.nameEn;
 
                                 return (
                                   <div key={topic.path} className="space-y-1">
@@ -1323,8 +1323,7 @@ export default function HierarchicalConfigurator({
                                             subtopic,
                                             selection[subject.id],
                                           );
-                                          const subtopicName =
-                                            lang === "bn" ? subtopic.nameBn : subtopic.nameEn;
+                                          const subtopicName = subtopic.nameEn;
 
                                           return (
                                             <div

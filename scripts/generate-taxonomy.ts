@@ -3,14 +3,13 @@
  * ----------------------------------------------------------------------------
  * Regenerates taxonomy.json (BCS) or bb-taxonomy.json (Bank) from the
  * canonical architecture tree file:
- *   BCS  : database/data/bcs_syllabus/BCS_Question_Bank_Detailed_*.txt
- *          → database/data/taxonomy.json
- *   Bank : database/data/Bank/Taxonomy/Bank_Grade9_Question_Bank_Detailed.txt
- *          → database/data/bb-taxonomy.json
+ *   BCS  : database/data/Taxonomy/BCS.txt  → database/data/taxonomy.json
+ *   Bank : database/data/Taxonomy/Bank.txt → database/data/bb-taxonomy.json
  *
  * The .txt is a standard `tree` listing: connector prefixes ("├── ", "└── ")
- * under 4-char indent groups ("│   " / "    "). Folder names carry a trailing
- * "/" which is stripped. Node depth = number of segments below the root.
+ * under 4-char indent groups ("│   " / "    "). Folder names may carry a
+ * trailing "/" which is stripped. Node depth = number of segments below the
+ * root.
  *
  * Output node shape (matches scripts/taxonomy.ts TaxonomyNode):
  *   { name, children, path: "/<ROOT>/<segments>",
@@ -24,24 +23,26 @@ import { readFileSync, readdirSync, writeFileSync } from "fs";
 import { join } from "path";
 
 const BCS_ROOT = "BCS_Question_Bank_Detailed";
-const BANK_ROOT = "Bank_Grade9_Question_Bank_Detailed";
+const BANK_ROOT = "Bank_Question_Taxonomy_Detailed";
 
 type Ecosystem = "bcs" | "bank";
 
 const ECOSYSTEMS: Record<Ecosystem, { root: string; archDir: string; outFile: string; prefix: string | null; exactFile: string | null }> = {
   bcs: {
+    // Source of truth (user-maintained): database/data/Taxonomy/BCS.txt
     root: BCS_ROOT,
-    archDir: join(process.cwd(), "database", "data", "bcs_syllabus"),
+    archDir: join(process.cwd(), "database", "data", "Taxonomy"),
     outFile: join(process.cwd(), "database", "data", "taxonomy.json"),
-    prefix: `${BCS_ROOT}_`,
-    exactFile: null,
+    prefix: null,
+    exactFile: "BCS.txt",
   },
   bank: {
+    // Source of truth (user-maintained): database/data/Taxonomy/Bank.txt
     root: BANK_ROOT,
-    archDir: join(process.cwd(), "database", "data", "Bank", "Taxonomy"),
+    archDir: join(process.cwd(), "database", "data", "Taxonomy"),
     outFile: join(process.cwd(), "database", "data", "bb-taxonomy.json"),
     prefix: null,
-    exactFile: "Bank_Grade9_Question_Bank_Detailed.txt",
+    exactFile: "Bank.txt",
   },
 };
 
