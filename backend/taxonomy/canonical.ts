@@ -203,6 +203,7 @@ const TOPIC_ALIASES: Array<{ aliases: string[]; displayName: LocalizedName }> = 
   { aliases: ["Parts_of_Speech", "Parts of Speech"], displayName: { en: "Parts of Speech", bn: "পার্টস অব স্পিচ" } },
   { aliases: ["Idioms_and_Phrases", "Idioms and Phrases"], displayName: { en: "Idioms & Phrases", bn: "ইডিয়মস ও ফ্রেজ" } },
   { aliases: ["Corrections"], displayName: { en: "Corrections & Agreement", bn: "সংশোধন ও ব্যবহার" } },
+  { aliases: ["Conditionals_and_Subjunctive", "Conditionals and Subjunctive"], displayName: { en: "Conditionals and Subjunctive", bn: "শর্তবিশেষ ওsubjunctive" } },
   { aliases: ["Sentences_and_Transformations", "Sentences and Transformations"], displayName: { en: "Sentences & Transformations", bn: "বাক্য ও রূপান্তর" } },
   { aliases: ["Words", "Words and Vocabulary"], displayName: { en: "Words & Vocabulary", bn: "শব্দভান্ডার" } },
   { aliases: ["Clauses"], displayName: { en: "Clauses", bn: "ক্লজ" } },
@@ -229,6 +230,90 @@ const TOPIC_ALIASES: Array<{ aliases: string[]; displayName: LocalizedName }> = 
   { aliases: ["02_Payment_and_Settlement_Systems"], displayName: { en: "Payment & Settlement Systems", bn: "পেমেন্ট ও সেটেলমেন্ট সিস্টেম" } },
   { aliases: ["03_Macroeconomics_and_Indicators"], displayName: { en: "Macroeconomics & Indicators", bn: "সামষ্টিক অর্থনীতি" } },
   { aliases: ["04_Banking_Commerce_and_Taxation"], displayName: { en: "Banking, Commerce & Taxation", bn: "ব্যাংকিং, বাণিজ্য ও কর" } },
+
+  // ── BCS Bangla grammar (new) ─────────────────────────────────────────────
+  { aliases: ["ণCriterion-ষট्ठ_bিধan"], displayName: { en: "Noun-ness Rule", bn: "ণCriterion-ষট्ठ_bিধan" } },
+  { aliases: ["বাগধারা_ও_প্রবাদ"], displayName: { en: "Proverb", bn: "বাগধারা_ও_প্রবাদ" } },
+  { aliases: ["এক_কথায়_প্রকাশ"], displayName: { en: "In One Word", bn: "এক_কথায়_প্রকাশ" } },
+  { aliases: ["যদি_চিহ্ন"], displayName: { en: "Interjection", bn: "যদি_চিহ্ন" } },
+  { aliases: ["বাচ্য_ও_উক্তি"], displayName: { en: "Voice & Utterance", bn: "বাচ্য_ও_উক্তি" } },
+  { aliases: ["কারক_ও_বিভক্তি"], displayName: { en: "Karak & Vibhakti", bn: "কারক_ও_বিভক্তি" } },
+  { aliases: ["উপসর্গ"], displayName: { en: "Prefix", bn: "উপসর্গ" } },
+
+  // ── BCS English (new) ───────────────────────────────────────────────────
+  { aliases: ["Conditionals_and_Subjunctive", "Conditionals and Subjunctive"], displayName: { en: "Conditionals and Subjunctive", bn: "শর্তবিশেষ ওsubjunctive" } },
+  { aliases: ["Narration_Direct_and_Indirect"], displayName: { en: "Narration: Direct and Indirect", bn: "গবেষণা_দirect_এবং_অিমল" } },
+  { aliases: ["Words_Analogy"], displayName: { en: "Analogy", bn: "Analogy" } },
+  { aliases: ["Words_One-Word_Substitution"], displayName: { en: "One-Word Substitution", bn: "One-Word Substitution" } },
+  { aliases: ["Figures_of_Speech"], displayName: { en: "Figures of Speech", bn: "Figures of Speech" } },
+
+  // ── BCS Bangladesh (new) ────────────────────────────────────────────────
+  { aliases: ["৬_দফা_আন্দোলন_১৯৬৬"], displayName: { en: "Six-Point Movement 1966", bn: "৬_দফা_আন্দোলন_১৯৬৬" } },
+  { aliases: ["১৯৭০_সালের_নির্বাচন"], displayName: { en: "1970 Election", bn: "১৯৭০_সালের_নির্বাচন" } },
+  { aliases: ["ভৌগোলিক_নির্দেশক_GI_পণ্য"], displayName: { en: "Geographic Indicator Products", bn: "ভৌগোলিক_নির্দেশক_GI_পণ্য" } },
+  { aliases: ["মেগা_প্রকল্প_ও_যোগাযোগ"], displayName: { en: "Mega Project & Communication", bn: "মেগা_প্রকল্প_ও_যোগাযোগ" } },
+
+  // ── BCS ICT (new) ───────────────────────────────────────────────────────
+  { aliases: ["লজিক_গেট_ও_বুলিয়ান_অ্যালজেবরা"], displayName: { en: "Logic Gates and Boolean Algebra", bn: "লজিক_গেট_ও_বুলিয়ান_অ্যালজেবরা" } },
+  { aliases: ["কম্পিউটার_প্রোগ্রাম_প্রোগ্রামিং_ও_ফ্লোচার্ট"], displayName: { en: "Computer Program & Flowchart", bn: "কম্পিউটার_প্রোগ্রাম_প্রোগ্রামিং_ও_ফ্লোচার্ট" } },
+  { aliases: ["ডেটাবেইস_সিস্টেম_SQL_ও_রিলেশনাল_ডেটাবেস"], displayName: { en: "Database System & Relational Database", bn: "ডেটাবেইস_সিস্টেম_SQL_ও_রিলেশনাল_ডেটাবেস" } },
+
+  // ── BCS Math (new) ─────────────────────────────────────────────────────
+  { aliases: ["গড়_ও_বয়স"], displayName: { en: "Average and Age", bn: "গড়_ও_বয়স" } },
+  { aliases: ["কাজ_ও_সময়"], displayName: { en: "Work and Time", bn: "কাজ_ও_সময়" } },
+  { aliases: ["নল_ও_চৌবাচ্চা"], displayName: { en: "Pipe and Cistern", bn: "নল_ও_চৌবাচ্চা" } },
+  { aliases: ["গতিবেগ_নৌকা_ও_ট্রেন"], displayName: { en: "Speed of Boat and Train", bn: "গতি_গদা_ও_ট্রেন" } },
+  { aliases: ["ত্রিকোণমিতি"], displayName: { en: "Trigonometry", bn: "ত্রিকোণমিতি" } },
+  { aliases: ["স্থানাঙ্ক_জ্যামিতি"], displayName: { en: "Coordinate Geometry", bn: "স্থানাঙ্ক_জ্যামিতি" } },
+
+  // ── Bank English (new) ─────────────────────────────────────────────────
+  { aliases: ["Conditionals_Subjunctive_and_Inversion"], displayName: { en: "Conditionals, Subjunctive and Inversion", bn: "Conditionals_Subjunctive_and_Inversion" } },
+  { aliases: ["Words_Vocabulary_Analogy"], displayName: { en: "Analogy", bn: "Analogy" } },
+  { aliases: ["PART-I_Language_Comprehension_and_Usage"], displayName: { en: "Comprehension and Usage", bn: "PART-I_Language_Comprehension_and_Usage" } },
+  { aliases: ["Reading_Comprehension_and_Cloze_Test"], displayName: { en: "Reading Comprehension and Cloze Test", bn: "Reading_Comprehension_and_Cloze_Test" } },
+  { aliases: ["Figures_of_Speech_Simile_Metaphor_Irony"], displayName: { en: "Figures of Speech: Simile, Metaphor, Irony", bn: "Figures_of_Speech_Simile_Metaphor_Irony" } },
+
+  // ── Bank Math (new) ─────────────────────────────────────────────────────
+  { aliases: ["Averages_and_Age_Problems"], displayName: { en: "Averages and Age Problems", bn: "Averages_and_Age_Problems" } },
+  { aliases: ["Partnership"], displayName: { en: "Partnership", bn: "Partnership" } },
+  { aliases: ["Time_Work_Pipes_and_Cisterns"], displayName: { en: "Time, Work, Pipes and Cisterns", bn: "Time_Work_Pipes_and_Cisterns" } },
+  { aliases: ["Speed_Distance_Trains_Boats_Streams"], displayName: { en: "Speed, Distance, Trains, Boats and Streams", bn: "Speed_Distance_Trains_Boats_Streams" } },
+  { aliases: ["Trigonometry_and_Heights"], displayName: { en: "Trigonometry and Heights", bn: "Trigonometry_and_Heights" } },
+  { aliases: ["Coordinate_Geometry_and_Matrices"], displayName: { en: "Coordinate Geometry and Matrices", bn: "Coordinate_Geometry_and_Matrices" } },
+
+  // ── Bank Analytical (new) ───────────────────────────────────────────────
+  { aliases: ["Coding_Decoding_and_Cryptarithmetic"], displayName: { en: "Coding, Decoding and Cryptarithmetic", bn: "Coding_Decoding_and_Cryptarithmetic" } },
+  { aliases: ["Data_Interpretation_Charts_and_Tables"], displayName: { en: "Data Interpretation Charts and Tables", bn: "Data_Interpretation_Charts_and_Tables" } },
+
+  // ── Bank ICT (new) ─────────────────────────────────────────────────────
+  { aliases: ["Logic_Gates_and_Boolean_Algebra"], displayName: { en: "Logic Gates and Boolean Algebra", bn: "Logic_Gates_and_Boolean_Algebra" } },
+  { aliases: ["06_Database_and_Programming_SQL_and_Relational_Databases"], displayName: { en: "SQL and Relational Databases", bn: "06_Database_and_Programming_SQL_and_Relational_Databases" } },
+  { aliases: ["06_Database_and_Programming_Programming_SDLC_Flowcharts_and_Data_Structures"], displayName: { en: "Programming SDLC Flowcharts and Data Structures", bn: "06_Database_and_Programming_Programming_SDLC_Flowcharts_and_Data_Structures" } },
+
+  // ── Bank Financial (new) ────────────────────────────────────────────────
+  { aliases: ["Basel_III_CAMELS_and_NPL_Provisioning"], displayName: { en: "Basel III CAMELS and NPL Provisioning", bn: "Basel_III_CAMELS_and_NPL_Provisioning" } },
+  { aliases: ["AML_CFT_BFIU_and_Banking_Laws"], displayName: { en: "AML CFT BFIU and Banking Laws", bn: "AML_CFT_BFIU_and_Banking_Laws" } },
+  { aliases: ["Islamic_Banking_and_Sukuk"], displayName: { en: "Islamic Banking and Sukuk", bn: "Islamic_Banking_and_Sukuk" } },
+
+  // ── Bank General Knowledge (new 07_General_Knowledge tree) ─────────────
+  { aliases: ["07_General_Knowledge"], displayName: { en: "General Knowledge", bn: "07_General_Knowledge" } },
+  { aliases: ["01_Bangladesh_Affairs"], displayName: { en: "Bangladesh Affairs", bn: "01_Bangladesh_Affairs" } },
+  { aliases: ["History_of_Bengal_and_Liberation_War"], displayName: { en: "History of Bengal and Liberation War", bn: "History_of_Bengal_and_Liberation_War" } },
+  { aliases: ["Constitution_Governance_and_Administration"], displayName: { en: "Constitution, Governance and Administration", bn: "Constitution_Governance_and_Administration" } },
+  { aliases: ["Geography_Rivers_Borders_and_Mega-Projects"], displayName: { en: "Geography, Rivers, Borders and Mega-Projects", bn: "Geography_Rivers_Borders_and_Mega-Projects" } },
+  { aliases: ["GI_Products_Culture_Heritage_and_National_Awards"], displayName: { en: "GI Products, Culture, Heritage and National Awards", bn: "GI_Products_Culture_Heritage_and_National_Awards" } },
+  { aliases: ["02_International_Affairs"], displayName: { en: "International Affairs", bn: "02_International_Affairs" } },
+  { aliases: ["International_Organizations_HQ_and_Summits"], displayName: { en: "International Organizations HQ and Summits", bn: "International_Organizations_HQ_and_Summits" } },
+  { aliases: ["World_Geography_Capitals_Currencies_and_Straits"], displayName: { en: "World Geography: Capitals, Currencies and Straits", bn: "World_Geography_Capitals_Currencies_and_Straits" } },
+  { aliases: ["Treaties_Conflicts_and_Geopolitics"], displayName: { en: "Treaties, Conflicts and Geopolitics", bn: "Treaties_Conflicts_and_Geopolitics" } },
+  { aliases: ["03_Awards_Sports_and_Current_Affairs"], displayName: { en: "Awards, Sports and Current Affairs", bn: "03_Awards_Sports_and_Current_Affairs" } },
+  { aliases: ["Nobel_Booker_and_International_Awards"], displayName: { en: "Nobel, Booker and International Awards", bn: "Nobel_Booker_and_International_Awards" } },
+  { aliases: ["Sports_World_Cups_and_Olympics"], displayName: { en: "Sports, World Cups and Olympics", bn: "Sports_World_Cups_and_Olympics" } },
+  { aliases: ["Important_Days_Books_and_Authors"], displayName: { en: "Important Days, Books and Authors", bn: "Important_Days_Books_and_Authors" } },
+  { aliases: ["04_General_Science_and_Environment"], displayName: { en: "General Science and Environment", bn: "04_General_Science_and_Environment" } },
+  { aliases: ["Human_Body_Vitamins_Blood_and_Diseases"], displayName: { en: "Human Body, Vitamins, Blood and Diseases", bn: "Human_Body_Vitamins_Blood_and_Diseases" } },
+  { aliases: ["Climate_Ozone_Greenhouse_and_Space"], displayName: { en: "Climate, Ozone, Greenhouse and Space", bn: "Climate_Ozone_Greenhouse_and_Space" } },
+  { aliases: ["Physics_Chemistry_Units_and_Inventions"], displayName: { en: "Physics, Chemistry, Units and Inventions", bn: "Physics_Chemistry_Units_and_Inventions" } },
 ];
 
 const ALIAS_TO_CANONICAL = new Map<string, SubjectAlias>();
