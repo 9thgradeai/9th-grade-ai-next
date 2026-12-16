@@ -794,7 +794,7 @@ export default function HierarchicalConfigurator({
             >
               <span className="block">{pickText(lang, opt.label)}</span>
               <span
-                className="block text-[10px] font-normal mt-0.5"
+                className="block text-[11px] font-normal mt-0.5"
                 style={{ opacity: 0.8 }}
               >
                 {pickText(lang, opt.hint)}
