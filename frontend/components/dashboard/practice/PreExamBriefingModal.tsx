@@ -12,7 +12,7 @@ import {
   formatScoreLocale,
   pickText,
 } from "@/lib/practice-i18n";
-import type { NegativeMarkOption, PracticeExamMode } from "~backend/services/exam-attempt";
+import type { ExamViewMode, NegativeMarkOption, PracticeExamMode } from "~backend/services/exam-attempt";
 
 export type ExamBriefingSummary = {
   mode: PracticeExamMode;
@@ -22,6 +22,7 @@ export type ExamBriefingSummary = {
   durationSec: number;
   negativeMarks: NegativeMarkOption;
   instantFeedback: boolean;
+  viewMode: ExamViewMode;
   scopeSummaryEn: string;
   scopeSummaryBn: string;
 };
@@ -166,6 +167,26 @@ export default function PreExamBriefingModal({
                 {pickText(lang, PRACTICE_COPY.briefing.correctMark)} · {negText}
               </p>
             </div>
+          </div>
+
+          <div
+            className="rounded-xl border p-3.5 mb-4 flex items-center justify-between gap-3"
+            style={{
+              background: "var(--dashboard-surface)",
+              borderColor: "var(--dashboard-border-muted)",
+            }}
+          >
+            <p className="text-xs font-semibold" style={{ color: "var(--dashboard-text-primary)" }}>
+              {pickText(lang, PRACTICE_COPY.blueprint.viewMode)}
+            </p>
+            <p className="text-xs font-bold" style={{ color: "var(--dashboard-primary)" }}>
+              {pickText(
+                lang,
+                briefing.viewMode === "scroll"
+                  ? PRACTICE_COPY.blueprint.viewScroll
+                  : PRACTICE_COPY.blueprint.viewStepped,
+              )}
+            </p>
           </div>
 
           <div

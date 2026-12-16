@@ -45,7 +45,7 @@ import type {
   PracticeSubjectTreeDTO,
   PracticeTreeNodeDTO,
 } from "~backend/services/practice-engine";
-import type { NegativeMarkOption, PracticeExamMode } from "~backend/services/exam-attempt";
+import type { ExamViewMode, NegativeMarkOption, PracticeExamMode } from "~backend/services/exam-attempt";
 
 export type ConfiguratorFilters = {
   weakOnly: boolean;
@@ -62,6 +62,7 @@ export type ExamConfigSnapshot = {
   untimed: boolean;
   negativeMarks: NegativeMarkOption;
   instantFeedback: boolean;
+  viewMode: ExamViewMode;
 };
 
 type Props = {
@@ -758,6 +759,50 @@ export default function HierarchicalConfigurator({
           </div>
         </div>
       )}
+
+      <div>
+        <p className="text-xs font-semibold mb-1.5" style={{ color: "var(--dashboard-text-secondary)" }}>
+          {pickText(lang, PRACTICE_COPY.blueprint.viewMode)}
+        </p>
+        <div className="grid grid-cols-2 gap-2" role="group" aria-label={pickText(lang, PRACTICE_COPY.blueprint.viewMode)}>
+          {(
+            [
+              { value: "stepped" as const, label: PRACTICE_COPY.blueprint.viewStepped, hint: PRACTICE_COPY.blueprint.viewSteppedHint, testId: "view-mode-stepped" },
+              { value: "scroll" as const, label: PRACTICE_COPY.blueprint.viewScroll, hint: PRACTICE_COPY.blueprint.viewScrollHint, testId: "view-mode-scroll" },
+            ]
+          ).map((opt) => (
+            <button
+              key={opt.value}
+              type="button"
+              data-testid={opt.testId}
+              onClick={() => onConfigChange({ ...config, viewMode: opt.value })}
+              aria-pressed={config.viewMode === opt.value}
+              className="min-h-[44px] rounded-xl border px-2.5 py-2 text-xs font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dashboard-focus-ring)]"
+              style={
+                config.viewMode === opt.value
+                  ? {
+                      background: "var(--dashboard-primary)",
+                      borderColor: "var(--dashboard-primary)",
+                      color: "var(--dashboard-text-inverse)",
+                    }
+                  : {
+                      background: "var(--dashboard-surface)",
+                      borderColor: "var(--dashboard-border-muted)",
+                      color: "var(--dashboard-text-primary)",
+                    }
+              }
+            >
+              <span className="block">{pickText(lang, opt.label)}</span>
+              <span
+                className="block text-[10px] font-normal mt-0.5"
+                style={{ opacity: 0.8 }}
+              >
+                {pickText(lang, opt.hint)}
+              </span>
+            </button>
+          ))}
+        </div>
+      </div>
 
       <button
         type="button"

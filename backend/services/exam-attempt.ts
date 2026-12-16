@@ -26,6 +26,8 @@ const SUBMIT_DEADLINE_GRACE_MS = 15_000;
 const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
 export type PracticeExamMode = "quick" | "custom" | "official";
+/** Presentation mode chosen at creation: one-by-one ("stepped") or scroll-through ("scroll"). */
+export type ExamViewMode = "stepped" | "scroll";
 export type NegativeMarkOption = 0 | 0.25 | 0.5;
 
 export type MarkingScheme = {
@@ -73,6 +75,7 @@ export type ActiveAttemptPayloadDTO = {
   serverTime: string;
   examDurationSec: number;
   instantFeedback: boolean;
+  viewMode: ExamViewMode;
   markingScheme: MarkingScheme;
   questions: ActiveExamQuestionDTO[];
   responses: AttemptDraftResponses;
@@ -173,6 +176,7 @@ export type CreateExamAttemptInput = {
   unseenOnly?: boolean;
   weakOnly?: boolean;
   instantFeedback?: boolean;
+  viewMode?: ExamViewMode | null;
   idempotencyKey?: string;
 };
 
@@ -332,6 +336,11 @@ export function computeExamScore(input: {
     percentage,
     pointsEarned: correct * POINTS_PER_CORRECT,
   };
+}
+
+/** Only an explicit "scroll" opts in; anything else (incl. legacy rows) is one-by-one. */
+export function normalizeViewMode(raw: unknown): ExamViewMode {
+  return raw === "scroll" ? "scroll" : "stepped";
 }
 
 function normalizeMarkingScheme(
@@ -599,6 +608,7 @@ export async function createExamAttempt(
       expiresAt,
       examDurationSec: durationSec,
       mode: input.mode,
+      viewMode: normalizeViewMode(input.viewMode),
       title,
       instantFeedback: input.mode === "quick" && Boolean(input.instantFeedback),
       markingScheme: markingScheme as unknown as Prisma.InputJsonValue,
@@ -642,6 +652,7 @@ export async function createExamAttempt(
     serverTime: new Date().toISOString(),
     examDurationSec: durationSec,
     instantFeedback: input.mode === "quick" && Boolean(input.instantFeedback),
+    viewMode: normalizeViewMode(input.viewMode),
     markingScheme,
     questions: sanitizeActiveQuestions(orderedRows),
     responses: initialResponses,
@@ -802,6 +813,7 @@ export async function getExamAttemptState(
     serverTime: new Date().toISOString(),
     examDurationSec: attempt.examDurationSec,
     instantFeedback: attempt.instantFeedback,
+    viewMode: normalizeViewMode(attempt.viewMode),
     markingScheme,
     questions: sanitizeActiveQuestions(ordered),
     responses: normalizeResponses(attempt.responsesJson),

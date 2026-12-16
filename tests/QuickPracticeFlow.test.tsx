@@ -106,6 +106,11 @@ describe("practice engine configurator -> briefing -> attempt creation", () => {
     const subjectCheckbox = await renderPracticeTab();
     fireEvent.click(subjectCheckbox);
 
+    // Default presentation is one-by-one; user can opt into scroll view.
+    expect(screen.getByTestId("view-mode-stepped")).toHaveAttribute("aria-pressed", "true");
+    fireEvent.click(screen.getByTestId("view-mode-scroll"));
+    expect(screen.getByTestId("view-mode-scroll")).toHaveAttribute("aria-pressed", "true");
+
     fireEvent.click(screen.getByTestId("dock-start"));
     expect(await screen.findByTestId("briefing-begin")).toBeInTheDocument();
     expect(mockApi.createExamAttempt).not.toHaveBeenCalled();
@@ -115,10 +120,12 @@ describe("practice engine configurator -> briefing -> attempt creation", () => {
     const input = mockApi.createExamAttempt.mock.calls[0][0] as {
       mode: string;
       questionCount: number;
+      viewMode: string;
       markingScheme: { positiveMarks: number; negativeMarks: number };
       subjects: Array<{ subjectId: number; paths: string[] }>;
     };
     expect(input.mode).toBe("quick");
+    expect(input.viewMode).toBe("scroll");
     expect(input.questionCount).toBe(5);
     expect(input.markingScheme).toEqual({ positiveMarks: 1, negativeMarks: 0.25 });
     expect(input.subjects).toEqual([{ subjectId: 1, paths: [] }]);

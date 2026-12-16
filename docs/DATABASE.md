@@ -39,7 +39,7 @@ ever rebuilt outside migrations:
 | AIUsage | nonnegative | tokens, latencyMs, estimatedCostUsd ≥ 0 |
 | QuestionAttempt | source enum | `source` ∈ practice/daily/exam/mock |
 | ExamAttempt | uniqueness / idempotency | `(userId, idempotencyKey)` unique; `status` ∈ IN_PROGRESS/SUBMITTING/SUBMITTED; `durationSec ≥ 0` |
-| ExamAttempt (Practice Engine) | additive fields | `mode` (`quick\|custom\|official`), `title`, `instantFeedback`, `markingScheme` Json `{positiveMarks, negativeMarks}`, `questionIds` Json (ordered `Question.id[]`), `responsesJson` Json (draft `{answers, flaggedIds, timeSpentMs, currentIndex, updatedAt}`), `expiresAt` (server deadline; null = untimed), `examDurationSec` (authoritative length). `idempotencyKey` doubles as the client-facing `attemptId` UUID. |
+| ExamAttempt (Practice Engine) | additive fields | `mode` (`quick\|custom\|official`), `viewMode` (`stepped` one-by-one \| `scroll` all-stacked; null on legacy rows = stepped), `title`, `instantFeedback`, `markingScheme` Json `{positiveMarks, negativeMarks}`, `questionIds` Json (ordered `Question.id[]`), `responsesJson` Json (draft `{answers, flaggedIds, timeSpentMs, currentIndex, updatedAt}`), `expiresAt` (server deadline; null = untimed), `examDurationSec` (authoritative length). `idempotencyKey` doubles as the client-facing `attemptId` UUID. |
 
 **Documented decisions (Phase 3):**
 - *Date-label columns stay String* (`DailyQuiz.date`, `FlashNews.date`, `StudyPlanDay.date`,

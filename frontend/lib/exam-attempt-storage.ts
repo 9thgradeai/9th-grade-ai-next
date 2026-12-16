@@ -17,6 +17,8 @@ export type LocalAttemptState = {
   flaggedIds: number[];
   timeSpentMs: Record<string, number>;
   submissionKey: string;
+  /** Runner presentation chosen by the user ("stepped" one-by-one | "scroll" all stacked). */
+  viewMode?: "stepped" | "scroll";
   updatedAt: string;
 };
 
@@ -97,6 +99,7 @@ export function loadLocalAttemptState(attemptId: string): LocalAttemptState | nu
         typeof parsed.submissionKey === "string" && parsed.submissionKey.length > 0
           ? parsed.submissionKey
           : mintIdempotencyKey(),
+      viewMode: parsed.viewMode === "scroll" ? "scroll" : parsed.viewMode === "stepped" ? "stepped" : undefined,
       updatedAt: typeof parsed.updatedAt === "string" ? parsed.updatedAt : new Date(0).toISOString(),
     };
   } catch {

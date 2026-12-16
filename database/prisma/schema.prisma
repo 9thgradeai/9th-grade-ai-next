@@ -944,6 +944,7 @@ model ExamAttempt {
   expiresAt       DateTime?
   // Practice & Exam Engine fields (additive, nullable/defaulted for backwards compat).
   mode            String? // "quick" | "custom" | "official"
+  viewMode        String? // "stepped" (one-by-one) | "scroll" (all questions stacked)
   title           String?
   instantFeedback Boolean           @default(false)
   markingScheme   Json? // { positiveMarks: number, negativeMarks: number }

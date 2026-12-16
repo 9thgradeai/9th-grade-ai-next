@@ -11,6 +11,7 @@ import {
   CloudSlash,
   Eraser,
   Flag,
+  ListBullets,
   Pause,
   Play,
   SquaresFour,
@@ -41,6 +42,7 @@ import {
 import type {
   ActiveAttemptPayloadDTO,
   ActiveExamQuestionDTO,
+  ExamViewMode,
   SubmittedAttemptPayloadDTO,
 } from "~backend/services/exam-attempt";
 
@@ -108,6 +110,11 @@ export default function LiveExamRunner({ attempt, onSubmitted, onExit }: Props) 
       timeSpentMs,
       currentIndex,
       submissionKey: local?.submissionKey ?? mintIdempotencyKey(),
+      // A live in-runner toggle persisted locally wins; otherwise the
+      // view chosen at exam creation (server-side) applies.
+      viewMode: ((local?.viewMode ?? attempt.viewMode) === "scroll"
+        ? "scroll"
+        : "stepped") as ExamViewMode,
     };
   }, [attempt, questions, total]);
 
@@ -124,6 +131,7 @@ export default function LiveExamRunner({ attempt, onSubmitted, onExit }: Props) 
     initialMerged.timeSpentMs,
   );
   const [submissionKey] = useState<string>(initialMerged.submissionKey);
+  const [viewMode, setViewMode] = useState<ExamViewMode>(initialMerged.viewMode);
 
   const [isPaused, setIsPaused] = useState(false);
   const [paletteOpen, setPaletteOpen] = useState(false);
@@ -171,6 +179,7 @@ export default function LiveExamRunner({ attempt, onSubmitted, onExit }: Props) 
     timeSpentMs,
     isPaused,
     submitting,
+    viewMode,
   });
   useEffect(() => {
     stateRef.current = {
@@ -181,8 +190,9 @@ export default function LiveExamRunner({ attempt, onSubmitted, onExit }: Props) 
       timeSpentMs,
       isPaused,
       submitting,
+      viewMode,
     };
-  }, [currentIndex, answers, flaggedIds, visitedIds, timeSpentMs, isPaused, submitting]);
+  }, [currentIndex, answers, flaggedIds, visitedIds, timeSpentMs, isPaused, submitting, viewMode]);
 
   const dirtyRef = useRef(false);
   const submitInFlightRef = useRef<Promise<void> | null>(null);
@@ -200,6 +210,7 @@ export default function LiveExamRunner({ attempt, onSubmitted, onExit }: Props) 
       flaggedIds,
       timeSpentMs,
       submissionKey,
+      viewMode,
       updatedAt: new Date().toISOString(),
     });
   }, [
@@ -210,6 +221,7 @@ export default function LiveExamRunner({ attempt, onSubmitted, onExit }: Props) 
     flaggedIds,
     timeSpentMs,
     submissionKey,
+    viewMode,
   ]);
 
   // Debounced server sync (1.2s)
@@ -415,6 +427,68 @@ export default function LiveExamRunner({ attempt, onSubmitted, onExit }: Props) 
     [scheduleSync],
   );
 
+  // --- Scroll view plumbing -------------------------------------------------
+  // Cards are located via `data-question-index` inside the scroll container
+  // (no per-card ref callbacks during render).
+  const scrollMainRef = useRef<HTMLElement | null>(null);
+  const scrollQuestionIntoView = useCallback((idx: number, smooth: boolean) => {
+    const el = scrollMainRef.current?.querySelector<HTMLElement>(
+      `[data-question-index="${idx}"]`,
+    );
+    if (!el || typeof el.scrollIntoView !== "function") return;
+    el.scrollIntoView({ behavior: smooth ? "smooth" : "auto", block: "start" });
+  }, []);
+
+  const switchViewMode = useCallback(
+    (next: ExamViewMode) => {
+      setViewMode(next);
+      if (next === "scroll") {
+        requestAnimationFrame(() =>
+          scrollQuestionIntoView(stateRef.current.currentIndex, false),
+        );
+      }
+    },
+    [scrollQuestionIntoView],
+  );
+
+  // On first entering scroll mode (creation choice or resume), restore the
+  // exact question the user left off on.
+  const didInitialScrollRef = useRef(false);
+  useEffect(() => {
+    if (viewMode !== "scroll" || didInitialScrollRef.current) return;
+    didInitialScrollRef.current = true;
+    const raf = requestAnimationFrame(() =>
+      scrollQuestionIntoView(stateRef.current.currentIndex, false),
+    );
+    return () => cancelAnimationFrame(raf);
+  }, [viewMode, scrollQuestionIntoView]);
+
+  // Track the question at the reading position while scrolling: drives
+  // progress, visited/OMR state, per-question time and letter shortcuts.
+  useEffect(() => {
+    if (viewMode !== "scroll") return;
+    if (typeof IntersectionObserver === "undefined") return;
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (!entry.isIntersecting) continue;
+          const idx = Number((entry.target as HTMLElement).dataset.questionIndex);
+          if (!Number.isInteger(idx)) continue;
+          if (stateRef.current.currentIndex !== idx) setCurrentIndex(idx);
+          const qid = questions[idx]?.id;
+          if (qid !== undefined) {
+            setVisitedIds((prev) => (prev.includes(qid) ? prev : [...prev, qid]));
+          }
+        }
+      },
+      { root: scrollMainRef.current, threshold: 0, rootMargin: "-35% 0px -55% 0px" },
+    );
+    scrollMainRef.current
+      ?.querySelectorAll<HTMLElement>("[data-question-index]")
+      .forEach((el) => observer.observe(el));
+    return () => observer.disconnect();
+  }, [viewMode, questions]);
+
   const jumpToIndex = useCallback(
     (idx: number) => {
       const clamped = Math.max(0, Math.min(total - 1, idx));
@@ -423,10 +497,13 @@ export default function LiveExamRunner({ attempt, onSubmitted, onExit }: Props) 
       if (targetQid !== undefined) {
         setVisitedIds((prev) => (prev.includes(targetQid) ? prev : [...prev, targetQid]));
       }
+      if (stateRef.current.viewMode === "scroll") {
+        scrollQuestionIntoView(clamped, true);
+      }
       setPaletteOpen(false);
       scheduleSync();
     },
-    [scheduleSync, total, questions],
+    [scheduleSync, total, questions, scrollQuestionIntoView],
   );
 
   // Desktop keyboard shortcuts: 1-4 / A-D, N/ArrowRight, P/ArrowLeft, F
@@ -721,9 +798,292 @@ export default function LiveExamRunner({ attempt, onSubmitted, onExit }: Props) 
     </div>
   );
 
-  const selectedAnswer = currentQid ? answers[String(currentQid)] ?? "" : "";
   const isCurrentFlagged = currentQid ? flaggedSet.has(currentQid) : false;
-  const instantFb = currentQid ? instantFeedbackMap[currentQid] : undefined;
+
+  /**
+   * One question card, shared by both presentations:
+   * - stepped: only the current question is rendered (classic OMR flow);
+   * - scroll: every question is rendered stacked, and answers/flags/clear
+   *   act per-question on the card the user is interacting with.
+   */
+  const renderQuestionCard = (q: ActiveExamQuestionDTO, idx: number) => {
+    const qSelected = answers[String(q.id)] ?? "";
+    const qFlagged = flaggedSet.has(q.id);
+    const qInstantFb = instantFeedbackMap[q.id];
+    const inScrollList = viewMode === "scroll";
+    const isCurrent = idx === currentIndex;
+    return (
+      <div
+        key={q.id}
+        data-question-index={inScrollList ? idx : undefined}
+        id={inScrollList ? `exam-q-${q.id}` : undefined}
+        className="rounded-2xl border p-4 sm:p-6 space-y-5 min-w-0 scroll-mt-2"
+        style={{
+          background: "var(--dashboard-surface-solid)",
+          borderColor:
+            inScrollList && isCurrent
+              ? "var(--dashboard-primary)"
+              : "var(--dashboard-border-muted)",
+        }}
+      >
+        {/* Metadata Header */}
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="flex flex-wrap items-center gap-2 min-w-0">
+            {inScrollList && (
+              <span
+                className="rounded-full px-2.5 py-1 text-xs font-mono font-bold shrink-0"
+                style={{
+                  background: "var(--dashboard-primary)",
+                  color: "var(--dashboard-text-inverse)",
+                }}
+              >
+                Q{formatNumberLocale(idx + 1, lang)}
+              </span>
+            )}
+            <span
+              className="rounded-full px-3 py-1 text-xs font-semibold"
+              style={{
+                background: "var(--dashboard-primary-subtle)",
+                color: "var(--dashboard-primary)",
+              }}
+            >
+              {lang === "bn" ? q.subjectBn : q.subjectEn}
+            </span>
+            {q.topicEn && (
+              <span
+                className="rounded-full px-2.5 py-1 text-xs border break-words"
+                style={{
+                  borderColor: "var(--dashboard-border-muted)",
+                  color: "var(--dashboard-text-secondary)",
+                }}
+              >
+                {lang === "bn" ? q.topicBn : q.topicEn}
+                {q.subtopicEn ? ` · ${lang === "bn" ? q.subtopicBn : q.subtopicEn}` : ""}
+              </span>
+            )}
+          </div>
+
+          {q.sourceExam && (
+            <span className="text-xs font-mono" style={{ color: "var(--dashboard-text-muted)" }}>
+              {q.sourceExam}
+              {q.year ? ` (${q.year})` : ""}
+            </span>
+          )}
+        </div>
+
+        {/* Question Stem */}
+        <div className="min-w-0">
+          <div
+            className="text-base sm:text-[17px] font-semibold leading-relaxed break-words [overflow-wrap:anywhere]"
+            style={{ color: "var(--dashboard-text-primary)", lineHeight: "1.75" }}
+          >
+            <RichText text={q.question} />
+          </div>
+          {q.statements && q.statements.length > 0 && (
+            <ul
+              className="mt-3 space-y-1.5 pl-4 list-disc text-sm"
+              style={{ color: "var(--dashboard-text-secondary)" }}
+            >
+              {q.statements.map((st, sIdx) => (
+                <li key={sIdx} className="break-words [overflow-wrap:anywhere]">
+                  <RichText text={st} />
+                </li>
+              ))}
+            </ul>
+          )}
+        </div>
+
+        {/* Options A/B/C/D */}
+        <div role="radiogroup" aria-label={q.question} className="space-y-2.5">
+          {q.options.map((opt, optIdx) => {
+            const selected = qSelected === opt;
+            const letter = String.fromCharCode(65 + optIdx);
+            const isInstantRevealed = Boolean(qInstantFb);
+            const isInstantRight = qInstantFb && qInstantFb.correctOption === opt;
+            const isInstantWrongPick = qInstantFb && selected && !qInstantFb.isCorrect;
+
+            let borderColor = "var(--dashboard-border-strong)";
+            let background = "var(--dashboard-surface)";
+            let textColor = "var(--dashboard-text-primary)";
+
+            if (isInstantRight) {
+              borderColor = "var(--dashboard-success)";
+              background = "var(--dashboard-success-subtle)";
+            } else if (isInstantWrongPick) {
+              borderColor = "var(--dashboard-danger)";
+              background = "var(--dashboard-danger-subtle)";
+            } else if (selected) {
+              borderColor = "var(--dashboard-primary)";
+              background = "var(--dashboard-primary-subtle)";
+              textColor = "var(--dashboard-primary)";
+            }
+
+            return (
+              <button
+                key={`${q.id}-opt-${optIdx}`}
+                type="button"
+                role="radio"
+                aria-checked={selected}
+                disabled={isPaused || isInstantRevealed}
+                onClick={() => selectOption(q.id, opt)}
+                className="w-full min-h-[52px] rounded-xl border p-3.5 text-left transition-colors flex items-start gap-3 [touch-action:manipulation] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dashboard-focus-ring)] disabled:cursor-default"
+                style={{ borderColor, background, color: textColor }}
+              >
+                <span
+                  className="w-7 h-7 rounded-lg border flex items-center justify-center font-mono text-xs font-bold shrink-0 mt-0.5"
+                  style={
+                    selected
+                      ? {
+                          background: "var(--dashboard-primary)",
+                          borderColor: "var(--dashboard-primary)",
+                          color: "var(--dashboard-text-inverse)",
+                        }
+                      : {
+                          background: "var(--dashboard-surface-muted)",
+                          borderColor: "var(--dashboard-border-strong)",
+                          color: "var(--dashboard-text-secondary)",
+                        }
+                  }
+                  aria-hidden="true"
+                >
+                  {letter}
+                </span>
+                <span className="flex-1 min-w-0 text-sm sm:text-[15px] font-medium break-words [overflow-wrap:anywhere]">
+                  <RichText text={opt} />
+                </span>
+              </button>
+            );
+          })}
+        </div>
+
+        {/* Quick Drill Instant Feedback Reveal */}
+        {qInstantFb && (
+          <div
+            role="status"
+            className="rounded-xl border p-4 space-y-2"
+            style={{
+              background: qInstantFb.isCorrect
+                ? "var(--dashboard-success-subtle)"
+                : "var(--dashboard-danger-subtle)",
+              borderColor: qInstantFb.isCorrect
+                ? "var(--dashboard-success)"
+                : "var(--dashboard-danger)",
+            }}
+          >
+            <p
+              className="text-sm font-bold flex items-center gap-2"
+              style={{
+                color: qInstantFb.isCorrect
+                  ? "var(--dashboard-success)"
+                  : "var(--dashboard-danger)",
+              }}
+            >
+              {qInstantFb.isCorrect ? (
+                <CheckCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
+              ) : (
+                <XCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
+              )}
+              {qInstantFb.isCorrect
+                ? pickText(lang, PRACTICE_COPY.runner.instantCheck.correct)
+                : pickText(lang, PRACTICE_COPY.runner.instantCheck.wrong)}
+            </p>
+            <p className="text-xs font-semibold" style={{ color: "var(--dashboard-text-primary)" }}>
+              {pickText(lang, PRACTICE_COPY.runner.instantCheck.correctOptionIs)}{" "}
+              <RichText text={qInstantFb.correctOption} />
+            </p>
+            {qInstantFb.explanation && (
+              <div
+                className="text-xs leading-relaxed break-words"
+                style={{ color: "var(--dashboard-text-secondary)" }}
+              >
+                <RichText text={qInstantFb.explanation} />
+              </div>
+            )}
+          </div>
+        )}
+
+        {/* Action Row: Clear Selection, Mark for Review, (stepped only) Desktop Prev/Next */}
+        <div
+          className="pt-3 border-t flex flex-wrap items-center justify-between gap-2"
+          style={{ borderColor: "var(--dashboard-border-muted)" }}
+        >
+          <div className="flex flex-wrap items-center gap-2">
+            <button
+              type="button"
+              disabled={!qSelected || Boolean(qInstantFb)}
+              onClick={() => clearSelection(q.id)}
+              className="min-h-[44px] inline-flex items-center gap-1.5 rounded-xl border px-3.5 text-xs font-semibold transition-colors hover:bg-[var(--dashboard-surface-hover)] disabled:opacity-40 disabled:cursor-not-allowed [touch-action:manipulation]"
+              style={{
+                borderColor: "var(--dashboard-border-muted)",
+                color: "var(--dashboard-danger)",
+              }}
+            >
+              <Eraser className="w-4 h-4 shrink-0" aria-hidden="true" />
+              <span>{pickText(lang, PRACTICE_COPY.runner.clearSelection)}</span>
+            </button>
+
+            <button
+              type="button"
+              aria-pressed={qFlagged}
+              onClick={() => toggleFlag(q.id)}
+              className={`${inScrollList ? "inline-flex" : "hidden lg:inline-flex"} min-h-[44px] items-center gap-1.5 rounded-xl border px-3.5 text-xs font-semibold transition-colors [touch-action:manipulation]`}
+              style={
+                qFlagged
+                  ? {
+                      background: "var(--dashboard-warning-subtle)",
+                      borderColor: "var(--dashboard-warning)",
+                      color: "var(--dashboard-warning)",
+                    }
+                  : {
+                      background: "var(--dashboard-surface)",
+                      borderColor: "var(--dashboard-border-muted)",
+                      color: "var(--dashboard-text-primary)",
+                    }
+              }
+            >
+              <Flag className="w-4 h-4 shrink-0" weight={qFlagged ? "fill" : "regular"} aria-hidden="true" />
+              <span>
+                {qFlagged
+                  ? pickText(lang, PRACTICE_COPY.runner.markedReview)
+                  : pickText(lang, PRACTICE_COPY.runner.markReview)}
+              </span>
+            </button>
+          </div>
+
+          {!inScrollList && (
+            <div className="hidden lg:flex items-center gap-2">
+              <button
+                type="button"
+                disabled={currentIndex === 0}
+                onClick={() => jumpToIndex(currentIndex - 1)}
+                className="min-h-[44px] inline-flex items-center gap-1.5 rounded-xl border px-4 text-xs font-semibold disabled:opacity-40 disabled:cursor-not-allowed"
+                style={{
+                  borderColor: "var(--dashboard-border-muted)",
+                  color: "var(--dashboard-text-primary)",
+                }}
+              >
+                <ArrowLeft className="w-4 h-4" aria-hidden="true" />
+                <span>{pickText(lang, PRACTICE_COPY.runner.previous)}</span>
+              </button>
+              <button
+                type="button"
+                disabled={currentIndex >= total - 1}
+                onClick={() => jumpToIndex(currentIndex + 1)}
+                className="min-h-[44px] inline-flex items-center gap-1.5 rounded-xl px-4 text-xs font-bold disabled:opacity-40 disabled:cursor-not-allowed"
+                style={{
+                  background: "var(--dashboard-primary)",
+                  color: "var(--dashboard-text-inverse)",
+                }}
+              >
+                <span>{pickText(lang, PRACTICE_COPY.runner.next)}</span>
+                <ArrowRight className="w-4 h-4" aria-hidden="true" />
+              </button>
+            </div>
+          )}
+        </div>
+      </div>
+    );
+  };
 
   return (
     <div
@@ -842,6 +1202,44 @@ export default function LiveExamRunner({ attempt, onSubmitted, onExit }: Props) 
 
             <button
               type="button"
+              data-testid="view-mode-toggle"
+              aria-pressed={viewMode === "scroll"}
+              onClick={() => switchViewMode(viewMode === "scroll" ? "stepped" : "scroll")}
+              className="min-h-[44px] inline-flex items-center justify-center gap-1.5 rounded-xl border px-3 text-xs font-semibold transition-colors hover:bg-[var(--dashboard-surface-hover)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dashboard-focus-ring)] [touch-action:manipulation]"
+              style={{
+                borderColor:
+                  viewMode === "scroll"
+                    ? "var(--dashboard-primary)"
+                    : "var(--dashboard-border-muted)",
+                color:
+                  viewMode === "scroll"
+                    ? "var(--dashboard-primary)"
+                    : "var(--dashboard-text-primary)",
+                background:
+                  viewMode === "scroll"
+                    ? "var(--dashboard-primary-subtle)"
+                    : "var(--dashboard-surface)",
+              }}
+              aria-label={pickText(
+                lang,
+                viewMode === "scroll"
+                  ? PRACTICE_COPY.runner.switchToStepped
+                  : PRACTICE_COPY.runner.switchToScroll,
+              )}
+            >
+              <ListBullets className="w-4 h-4 shrink-0" aria-hidden="true" />
+              <span className="hidden sm:inline">
+                {pickText(
+                  lang,
+                  viewMode === "scroll"
+                    ? PRACTICE_COPY.runner.switchToStepped
+                    : PRACTICE_COPY.runner.switchToScroll,
+                )}
+              </span>
+            </button>
+
+            <button
+              type="button"
               onClick={() => setPaletteOpen(true)}
               className="lg:hidden min-h-[44px] min-w-[44px] inline-flex items-center justify-center gap-1.5 rounded-xl border px-3 text-xs font-semibold"
               style={{
@@ -874,259 +1272,15 @@ export default function LiveExamRunner({ attempt, onSubmitted, onExit }: Props) 
 
       {/* Main Content Area: Question Canvas Left + OMR Rail Right */}
       <div className="flex-1 min-h-0 overflow-hidden max-w-7xl w-full mx-auto lg:grid lg:grid-cols-[minmax(0,1fr)_340px] lg:gap-6 lg:px-5 lg:py-5">
-        <main className="h-full overflow-y-auto overscroll-contain p-4 sm:p-6 lg:p-0 space-y-4">
-          {currentQuestion && (
-            <div
-              className="rounded-2xl border p-4 sm:p-6 space-y-5 min-w-0"
-              style={{
-                background: "var(--dashboard-surface-solid)",
-                borderColor: "var(--dashboard-border-muted)",
-              }}
-            >
-              {/* Metadata Header */}
-              <div className="flex flex-wrap items-center justify-between gap-2">
-                <div className="flex flex-wrap items-center gap-2 min-w-0">
-                  <span
-                    className="rounded-full px-3 py-1 text-xs font-semibold"
-                    style={{
-                      background: "var(--dashboard-primary-subtle)",
-                      color: "var(--dashboard-primary)",
-                    }}
-                  >
-                    {lang === "bn" ? currentQuestion.subjectBn : currentQuestion.subjectEn}
-                  </span>
-                  {currentQuestion.topicEn && (
-                    <span
-                      className="rounded-full px-2.5 py-1 text-xs border break-words"
-                      style={{
-                        borderColor: "var(--dashboard-border-muted)",
-                        color: "var(--dashboard-text-secondary)",
-                      }}
-                    >
-                      {lang === "bn" ? currentQuestion.topicBn : currentQuestion.topicEn}
-                      {currentQuestion.subtopicEn
-                        ? ` · ${lang === "bn" ? currentQuestion.subtopicBn : currentQuestion.subtopicEn}`
-                        : ""}
-                    </span>
-                  )}
-                </div>
-
-                {currentQuestion.sourceExam && (
-                  <span
-                    className="text-xs font-mono"
-                    style={{ color: "var(--dashboard-text-muted)" }}
-                  >
-                    {currentQuestion.sourceExam}
-                    {currentQuestion.year ? ` (${currentQuestion.year})` : ""}
-                  </span>
-                )}
-              </div>
-
-              {/* Question Stem */}
-              <div className="min-w-0">
-                <div
-                  className="text-base sm:text-[17px] font-semibold leading-relaxed break-words [overflow-wrap:anywhere]"
-                  style={{ color: "var(--dashboard-text-primary)", lineHeight: "1.75" }}
-                >
-                  <RichText text={currentQuestion.question} />
-                </div>
-                {currentQuestion.statements && currentQuestion.statements.length > 0 && (
-                  <ul className="mt-3 space-y-1.5 pl-4 list-disc text-sm" style={{ color: "var(--dashboard-text-secondary)" }}>
-                    {currentQuestion.statements.map((st, idx) => (
-                      <li key={idx} className="break-words [overflow-wrap:anywhere]">
-                        <RichText text={st} />
-                      </li>
-                    ))}
-                  </ul>
-                )}
-              </div>
-
-              {/* Options A/B/C/D */}
-              <div role="radiogroup" aria-label={currentQuestion.question} className="space-y-2.5">
-                {currentQuestion.options.map((opt, idx) => {
-                  const selected = selectedAnswer === opt;
-                  const letter = String.fromCharCode(65 + idx);
-                  const isInstantRevealed = Boolean(instantFb);
-                  const isInstantRight = instantFb && instantFb.correctOption === opt;
-                  const isInstantWrongPick =
-                    instantFb && selected && !instantFb.isCorrect;
-
-                  let borderColor = "var(--dashboard-border-strong)";
-                  let background = "var(--dashboard-surface)";
-                  let textColor = "var(--dashboard-text-primary)";
-
-                  if (isInstantRight) {
-                    borderColor = "var(--dashboard-success)";
-                    background = "var(--dashboard-success-subtle)";
-                  } else if (isInstantWrongPick) {
-                    borderColor = "var(--dashboard-danger)";
-                    background = "var(--dashboard-danger-subtle)";
-                  } else if (selected) {
-                    borderColor = "var(--dashboard-primary)";
-                    background = "var(--dashboard-primary-subtle)";
-                    textColor = "var(--dashboard-primary)";
-                  }
-
-                  return (
-                    <button
-                      key={`${currentQuestion.id}-opt-${idx}`}
-                      type="button"
-                      role="radio"
-                      aria-checked={selected}
-                      disabled={isPaused || isInstantRevealed}
-                      onClick={() => selectOption(currentQuestion.id, opt)}
-                      className="w-full min-h-[52px] rounded-xl border p-3.5 text-left transition-colors flex items-start gap-3 [touch-action:manipulation] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dashboard-focus-ring)] disabled:cursor-default"
-                      style={{ borderColor, background, color: textColor }}
-                    >
-                      <span
-                        className="w-7 h-7 rounded-lg border flex items-center justify-center font-mono text-xs font-bold shrink-0 mt-0.5"
-                        style={
-                          selected
-                            ? {
-                                background: "var(--dashboard-primary)",
-                                borderColor: "var(--dashboard-primary)",
-                                color: "var(--dashboard-text-inverse)",
-                              }
-                            : {
-                                background: "var(--dashboard-surface-muted)",
-                                borderColor: "var(--dashboard-border-strong)",
-                                color: "var(--dashboard-text-secondary)",
-                              }
-                        }
-                        aria-hidden="true"
-                      >
-                        {letter}
-                      </span>
-                      <span className="flex-1 min-w-0 text-sm sm:text-[15px] font-medium break-words [overflow-wrap:anywhere]">
-                        <RichText text={opt} />
-                      </span>
-                    </button>
-                  );
-                })}
-              </div>
-
-              {/* Quick Drill Instant Feedback Reveal */}
-              {instantFb && (
-                <div
-                  role="status"
-                  className="rounded-xl border p-4 space-y-2"
-                  style={{
-                    background: instantFb.isCorrect
-                      ? "var(--dashboard-success-subtle)"
-                      : "var(--dashboard-danger-subtle)",
-                    borderColor: instantFb.isCorrect
-                      ? "var(--dashboard-success)"
-                      : "var(--dashboard-danger)",
-                  }}
-                >
-                  <p
-                    className="text-sm font-bold flex items-center gap-2"
-                    style={{
-                      color: instantFb.isCorrect
-                        ? "var(--dashboard-success)"
-                        : "var(--dashboard-danger)",
-                    }}
-                  >
-                    {instantFb.isCorrect ? (
-                      <CheckCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
-                    ) : (
-                      <XCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
-                    )}
-                    {instantFb.isCorrect
-                      ? pickText(lang, PRACTICE_COPY.runner.instantCheck.correct)
-                      : pickText(lang, PRACTICE_COPY.runner.instantCheck.wrong)}
-                  </p>
-                  <p className="text-xs font-semibold" style={{ color: "var(--dashboard-text-primary)" }}>
-                    {pickText(lang, PRACTICE_COPY.runner.instantCheck.correctOptionIs)}{" "}
-                    <RichText text={instantFb.correctOption} />
-                  </p>
-                  {instantFb.explanation && (
-                    <div className="text-xs leading-relaxed break-words" style={{ color: "var(--dashboard-text-secondary)" }}>
-                      <RichText text={instantFb.explanation} />
-                    </div>
-                  )}
-                </div>
-              )}
-
-              {/* Action Row: Clear Selection, Mark for Review, Desktop Prev/Next */}
-              <div
-                className="pt-3 border-t flex flex-wrap items-center justify-between gap-2"
-                style={{ borderColor: "var(--dashboard-border-muted)" }}
-              >
-                <div className="flex flex-wrap items-center gap-2">
-                  <button
-                    type="button"
-                    disabled={!selectedAnswer || Boolean(instantFb)}
-                    onClick={() => clearSelection(currentQuestion.id)}
-                    className="min-h-[44px] inline-flex items-center gap-1.5 rounded-xl border px-3.5 text-xs font-semibold transition-colors hover:bg-[var(--dashboard-surface-hover)] disabled:opacity-40 disabled:cursor-not-allowed [touch-action:manipulation]"
-                    style={{
-                      borderColor: "var(--dashboard-border-muted)",
-                      color: "var(--dashboard-danger)",
-                    }}
-                  >
-                    <Eraser className="w-4 h-4 shrink-0" aria-hidden="true" />
-                    <span>{pickText(lang, PRACTICE_COPY.runner.clearSelection)}</span>
-                  </button>
-
-                  <button
-                    type="button"
-                    aria-pressed={isCurrentFlagged}
-                    onClick={() => toggleFlag(currentQuestion.id)}
-                    className="hidden lg:inline-flex min-h-[44px] items-center gap-1.5 rounded-xl border px-3.5 text-xs font-semibold transition-colors [touch-action:manipulation]"
-                    style={
-                      isCurrentFlagged
-                        ? {
-                            background: "var(--dashboard-warning-subtle)",
-                            borderColor: "var(--dashboard-warning)",
-                            color: "var(--dashboard-warning)",
-                          }
-                        : {
-                            borderColor: "var(--dashboard-border-muted)",
-                            color: "var(--dashboard-text-primary)",
-                          }
-                    }
-                  >
-                    <Flag className="w-4 h-4 shrink-0" weight={isCurrentFlagged ? "fill" : "regular"} aria-hidden="true" />
-                    <span>
-                      {isCurrentFlagged
-                        ? pickText(lang, PRACTICE_COPY.runner.markedReview)
-                        : pickText(lang, PRACTICE_COPY.runner.markReview)}
-                    </span>
-                  </button>
-                </div>
-
-                {/* Desktop Prev / Next */}
-                <div className="hidden lg:flex items-center gap-2">
-                  <button
-                    type="button"
-                    disabled={currentIndex === 0}
-                    onClick={() => jumpToIndex(currentIndex - 1)}
-                    className="min-h-[44px] inline-flex items-center gap-1.5 rounded-xl border px-4 text-xs font-semibold disabled:opacity-40 disabled:cursor-not-allowed"
-                    style={{
-                      borderColor: "var(--dashboard-border-muted)",
-                      color: "var(--dashboard-text-primary)",
-                    }}
-                  >
-                    <ArrowLeft className="w-4 h-4" aria-hidden="true" />
-                    <span>{pickText(lang, PRACTICE_COPY.runner.previous)}</span>
-                  </button>
-                  <button
-                    type="button"
-                    disabled={currentIndex >= total - 1}
-                    onClick={() => jumpToIndex(currentIndex + 1)}
-                    className="min-h-[44px] inline-flex items-center gap-1.5 rounded-xl px-4 text-xs font-bold disabled:opacity-40 disabled:cursor-not-allowed"
-                    style={{
-                      background: "var(--dashboard-primary)",
-                      color: "var(--dashboard-text-inverse)",
-                    }}
-                  >
-                    <span>{pickText(lang, PRACTICE_COPY.runner.next)}</span>
-                    <ArrowRight className="w-4 h-4" aria-hidden="true" />
-                  </button>
-                </div>
-              </div>
-            </div>
-          )}
+        <main
+          ref={scrollMainRef}
+          className="h-full overflow-y-auto overscroll-contain p-4 sm:p-6 lg:p-0 space-y-4"
+        >
+          {viewMode === "scroll"
+            ? questions.map((q, idx) => renderQuestionCard(q, idx))
+            : currentQuestion
+              ? renderQuestionCard(currentQuestion, currentIndex)
+              : null}
         </main>
 
         {/* Desktop Right Rail OMR Palette */}

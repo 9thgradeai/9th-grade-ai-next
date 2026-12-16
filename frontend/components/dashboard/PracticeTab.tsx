@@ -55,6 +55,7 @@ export default function PracticeTab() {
     untimed: false,
     negativeMarks: 0.25,
     instantFeedback: true,
+    viewMode: "stepped",
   });
 
   const [briefingOpen, setBriefingOpen] = useState(false);
@@ -132,6 +133,7 @@ export default function PracticeTab() {
         durationSec: bp.durationSec,
         negativeMarks: bp.negativeMarks as 0 | 0.25 | 0.5,
         instantFeedback: false,
+        viewMode: config.viewMode,
         scopeSummaryEn: bp.subtitleEn,
         scopeSummaryBn: bp.subtitleBn,
       };
@@ -147,6 +149,7 @@ export default function PracticeTab() {
       durationSec: config.untimed ? 0 : config.durationSec,
       negativeMarks: config.negativeMarks,
       instantFeedback: config.mode === "quick" && config.instantFeedback,
+      viewMode: config.viewMode,
       scopeSummaryEn: `${actualCount} MCQs`,
       scopeSummaryBn: `${actualCount}টি প্রশ্ন`,
     };
@@ -175,6 +178,7 @@ export default function PracticeTab() {
         unseenOnly: filters.unseenOnly,
         weakOnly: filters.weakOnly,
         instantFeedback: briefing.instantFeedback,
+        viewMode: briefing.viewMode,
       });
 
       setBriefingOpen(false);

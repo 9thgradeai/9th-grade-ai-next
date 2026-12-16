@@ -39,6 +39,7 @@ function validateCreateAttemptBody(body: unknown): CreateExamAttemptInput {
     "unseenOnly",
     "weakOnly",
     "instantFeedback",
+    "viewMode",
     "idempotencyKey",
   ]);
   for (const k of Object.keys(b)) {
@@ -120,6 +121,14 @@ function validateCreateAttemptBody(body: unknown): CreateExamAttemptInput {
     difficulty = b.difficulty.toUpperCase() as CreateExamAttemptInput["difficulty"];
   }
 
+  let viewMode: CreateExamAttemptInput["viewMode"] = "stepped";
+  if (b.viewMode !== undefined && b.viewMode !== null) {
+    if (b.viewMode !== "stepped" && b.viewMode !== "scroll") {
+      throw new AppError(400, "Invalid viewMode.", "VALIDATION_ERROR");
+    }
+    viewMode = b.viewMode;
+  }
+
   return {
     mode,
     ecosystem,
@@ -133,6 +142,7 @@ function validateCreateAttemptBody(body: unknown): CreateExamAttemptInput {
     unseenOnly: Boolean(b.unseenOnly),
     weakOnly: Boolean(b.weakOnly),
     instantFeedback: Boolean(b.instantFeedback),
+    viewMode,
     idempotencyKey: typeof b.idempotencyKey === "string" ? b.idempotencyKey : undefined,
   };
 }
