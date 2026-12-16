@@ -164,7 +164,6 @@ export default function PdfExportButton({
       });
 
       const html = result.html;
-      const filename = result.filename || `${title.replace(/[^\w\u0980-\u09FF]+/g, "_").slice(0, 80) || "question-paper"}.pdf`;
 
       // Create a hidden iframe, inject the print HTML, wait for fonts, then print.
       const iframe = document.createElement("iframe");
@@ -191,7 +190,7 @@ export default function PdfExportButton({
         const check = () => {
           try {
             const fonts = (iframeDoc as unknown as { fonts?: { ready: Promise<unknown> } }).fonts;
-            if (fonts && fonts.ready) {
+            if (fonts) {
               fonts.ready.then(() => {
                 clearTimeout(timer);
                 resolve();
