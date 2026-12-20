@@ -183,7 +183,7 @@ export default function PreExamBriefingModal({
                   {pickText(lang, briefing.viewMode === "scroll" ? PRACTICE_COPY.blueprint.viewScroll : PRACTICE_COPY.blueprint.viewStepped)}
                 </p>
               </div>
-              <p className="text-[10px] font-mono text-right" style={{ color: "var(--dashboard-text-muted)" }}>{pickText(lang, PRACTICE_COPY.briefing.sessionSafety)}</p>
+              <p className="text-[11px] font-mono text-right" style={{ color: "var(--dashboard-text-muted)" }}>{pickText(lang, PRACTICE_COPY.briefing.sessionSafety)}</p>
             </div>
           </div>
 

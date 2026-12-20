@@ -306,7 +306,7 @@ export default function HierarchicalConfigurator({
       {/* Enterprise trust strip — always visible in blueprint rail */}
       <div className="flex flex-wrap gap-1.5">
         {[PRACTICE_COPY.blueprint.trustVerified, PRACTICE_COPY.blueprint.trustAutosave, PRACTICE_COPY.blueprint.trustResume].map((t, i) => (
-          <span key={i} className="inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[10px] font-semibold" style={{ background: "var(--dashboard-success-subtle)", color: "var(--dashboard-success)" }}>
+          <span key={i} className="inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-semibold" style={{ background: "var(--dashboard-success-subtle)", color: "var(--dashboard-success)" }}>
             <Check className="w-3 h-3" weight="bold" aria-hidden="true" />{pickText(lang, t)}
           </span>
         ))}
@@ -891,12 +891,12 @@ export default function HierarchicalConfigurator({
                     <p className="text-sm font-bold truncate" style={{ color: "var(--dashboard-text-primary)" }}>
                       {pickText(lang, PRACTICE_COPY.modes[id].title)}
                     </p>
-                    {id === "quick" && <span className="rounded-full px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-wide" style={{ background: "var(--dashboard-success-subtle)", color: "var(--dashboard-success)" }}>{pickText(lang, PRACTICE_COPY.workspace.recommended)}</span>}
+                    {id === "quick" && <span className="rounded-full px-1.5 py-0.5 text-[11px] font-bold uppercase tracking-wide" style={{ background: "var(--dashboard-success-subtle)", color: "var(--dashboard-success)" }}>{pickText(lang, PRACTICE_COPY.workspace.recommended)}</span>}
                   </div>
                   <p className="text-xs truncate" style={{ color: "var(--dashboard-text-secondary)" }}>
                     {pickText(lang, PRACTICE_COPY.modes[id].subtitle)}
                   </p>
-                  <p className="text-[10px] truncate mt-0.5" style={{ color: "var(--dashboard-text-muted)" }}>
+                  <p className="text-[11px] truncate mt-0.5" style={{ color: "var(--dashboard-text-muted)" }}>
                     {pickText(lang, PRACTICE_COPY.modes[id].bestFor)}
                   </p>
                 </div>
