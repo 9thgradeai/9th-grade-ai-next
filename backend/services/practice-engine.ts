@@ -1,5 +1,8 @@
 import "server-only";
 
+import fs from "node:fs";
+import path from "node:path";
+
 import { prisma } from "~backend/db";
 import { InternalServerError } from "~backend/errors";
 import { resolveEcosystemId } from "~backend/services/ecosystem";
@@ -90,6 +93,78 @@ function computeAccuracy(attempted: number, correct: number): number | null {
   return Math.round((correct / attempted) * 100);
 }
 
+type TaxNode = { name: string; children?: TaxNode[] };
+
+function normalizeKey(value: string): string {
+  return value
+    .normalize("NFKC")
+    .replace(/[_\-]+/g, " ")
+    .replace(/\s+/g, " ")
+    .trim()
+    .toLowerCase();
+}
+
+function loadCanonicalTaxonomy(ecosystemCode: string | null): TaxNode | null {
+  const file =
+    ecosystemCode === "BANGLADESH_BANK"
+      ? "bb-taxonomy.json"
+      : ecosystemCode === "BCS"
+        ? "taxonomy.json"
+        : null;
+  if (!file) return null;
+  try {
+    const raw = fs.readFileSync(path.join(process.cwd(), "database", "data", file), "utf8");
+    return JSON.parse(raw) as TaxNode;
+  } catch {
+    return null;
+  }
+}
+
+function canonicalSubjectNode(root: TaxNode | null, subjectName: string): TaxNode | null {
+  if (!root?.children) return null;
+  const target = canonicalSubjectId(subjectName);
+  return (
+    root.children.find((c) => canonicalSubjectId(c.name) === target) ??
+    root.children.find((c) => normalizeKey(c.name) === normalizeKey(subjectName)) ??
+    null
+  );
+}
+
+function buildAllowedPathIndex(subjectNode: TaxNode): Set<string> {
+  // Keys are normalized display/topic names by depth path (level1/level2/...)
+  const allowed = new Set<string>();
+  const walk = (node: TaxNode, parts: string[]) => {
+    if (parts.length > 0) allowed.add(parts.map(normalizeKey).join("/"));
+    for (const child of node.children ?? []) {
+      walk(child, [...parts, child.name]);
+    }
+  };
+  for (const top of subjectNode.children ?? []) walk(top, [top.name]);
+  return allowed;
+}
+
+function topicPathMatchesCanonical(topicPath: string, subjectName: string, allowed: Set<string>): boolean {
+  // Topic.path in DB is usually "Subject/..."; also tolerate paths without subject prefix.
+  const raw = topicPath.split("/").map((p) => p.trim()).filter(Boolean);
+  if (raw.length === 0) return false;
+  const candidates: string[][] = [raw];
+  if (raw.length > 1 && (canonicalSubjectId(raw[0]) === canonicalSubjectId(subjectName) || normalizeKey(raw[0]) === normalizeKey(subjectName))) {
+    candidates.push(raw.slice(1));
+  }
+  // Also tolerate numeric-prefixless subject match as first segment.
+  if (raw.length > 1) candidates.push(raw.slice(1));
+
+  for (const parts of candidates) {
+    const key = parts.map(normalizeKey).join("/");
+    if (allowed.has(key)) return true;
+    // allow DB nodes that are ancestors of canonical leaves (topic level present)
+    for (const a of allowed) {
+      if (a === key || a.startsWith(key + "/") || key.startsWith(a + "/")) return true;
+    }
+  }
+  return false;
+}
+
 /**
  * Returns the canonical Subject -> Topic -> Subtopic tree with exact
  * filtered question counts (matching Question Bank 1:1 when pyqOnly=true)
@@ -111,11 +186,18 @@ export async function getPracticeConfigTree(
   try {
     const ecosystemId = ecosystemCode ? await resolveEcosystemId(ecosystemCode) : undefined;
     const subjectWhere = ecosystemId ? { ecosystemId } : {};
+    const canonicalRoot = loadCanonicalTaxonomy(ecosystemCode);
 
-    const subjects = await prisma.subject.findMany({
+    const subjectsRaw = await prisma.subject.findMany({
       where: subjectWhere,
       orderBy: [{ sortOrder: "asc" }, { id: "asc" }],
     });
+
+    // Keep only canonical subjects for the selected ecosystem to prevent
+    // duplicate/legacy DB rows from polluting the Practice taxonomy.
+    const subjects = canonicalRoot
+      ? subjectsRaw.filter((s) => canonicalSubjectNode(canonicalRoot, s.nameBn || s.nameEn) !== null)
+      : subjectsRaw;
 
     const subjectIds = subjects.map((s) => s.id);
     const topicRows = await prisma.topic.findMany({
