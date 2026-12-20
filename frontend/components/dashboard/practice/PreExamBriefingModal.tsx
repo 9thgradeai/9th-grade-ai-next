@@ -169,24 +169,22 @@ export default function PreExamBriefingModal({
             </div>
           </div>
 
-          <div
-            className="rounded-xl border p-3.5 mb-4 flex items-center justify-between gap-3"
-            style={{
-              background: "var(--dashboard-surface)",
-              borderColor: "var(--dashboard-border-muted)",
-            }}
-          >
-            <p className="text-xs font-semibold" style={{ color: "var(--dashboard-text-primary)" }}>
-              {pickText(lang, PRACTICE_COPY.blueprint.viewMode)}
-            </p>
-            <p className="text-xs font-bold" style={{ color: "var(--dashboard-primary)" }}>
-              {pickText(
-                lang,
-                briefing.viewMode === "scroll"
-                  ? PRACTICE_COPY.blueprint.viewScroll
-                  : PRACTICE_COPY.blueprint.viewStepped,
-              )}
-            </p>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mb-4">
+            <div className="rounded-xl border p-3.5" style={{ background: "var(--dashboard-surface)", borderColor: "var(--dashboard-border-muted)" }}>
+              <p className="text-[11px] font-mono" style={{ color: "var(--dashboard-text-muted)" }}>{pickText(lang, PRACTICE_COPY.briefing.scope)}</p>
+              <p className="text-xs font-semibold mt-1 break-words" style={{ color: "var(--dashboard-text-primary)" }}>
+                {lang === "bn" ? briefing.scopeSummaryBn : briefing.scopeSummaryEn}
+              </p>
+            </div>
+            <div className="rounded-xl border p-3.5 flex items-center justify-between gap-3" style={{ background: "var(--dashboard-surface)", borderColor: "var(--dashboard-border-muted)" }}>
+              <div>
+                <p className="text-[11px] font-mono" style={{ color: "var(--dashboard-text-muted)" }}>{pickText(lang, PRACTICE_COPY.blueprint.viewMode)}</p>
+                <p className="text-xs font-bold mt-1" style={{ color: "var(--dashboard-primary)" }}>
+                  {pickText(lang, briefing.viewMode === "scroll" ? PRACTICE_COPY.blueprint.viewScroll : PRACTICE_COPY.blueprint.viewStepped)}
+                </p>
+              </div>
+              <p className="text-[10px] font-mono text-right" style={{ color: "var(--dashboard-text-muted)" }}>{pickText(lang, PRACTICE_COPY.briefing.sessionSafety)}</p>
+            </div>
           </div>
 
           <div

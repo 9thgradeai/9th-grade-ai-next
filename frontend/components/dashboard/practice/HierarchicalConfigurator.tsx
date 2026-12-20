@@ -102,23 +102,30 @@ function TriStateCheckbox({
         className="flex h-5 w-5 items-center justify-center rounded-md border transition-colors"
         style={
           state === "unchecked"
-            ? {
-                borderColor: "var(--dashboard-border-strong)",
-                background: "var(--dashboard-surface)",
-              }
-            : {
-                borderColor: "var(--dashboard-primary)",
-                background: "var(--dashboard-primary)",
-                color: "var(--dashboard-text-inverse)",
-              }
+            ? { borderColor: "var(--dashboard-border-strong)", background: "var(--dashboard-surface)" }
+            : { borderColor: "var(--dashboard-primary)", background: "var(--dashboard-primary)", color: "var(--dashboard-text-inverse)" }
         }
       >
         {state === "checked" && <Check className="h-3.5 w-3.5" weight="bold" aria-hidden="true" />}
-        {state === "indeterminate" && (
-          <Minus className="h-3.5 w-3.5" weight="bold" aria-hidden="true" />
-        )}
+        {state === "indeterminate" && <Minus className="h-3.5 w-3.5" weight="bold" aria-hidden="true" />}
       </span>
     </button>
+  );
+}
+
+function SkeletonTree() {
+  return (
+    <div className="space-y-2.5 animate-pulse" aria-hidden="true">
+      {[1,2,3,4].map((i) => (
+        <div key={i} className="rounded-xl border p-3" style={{ borderColor: "var(--dashboard-border-muted)", background: "var(--dashboard-surface-raised)" }}>
+          <div className="flex items-center gap-3">
+            <div className="h-5 w-5 rounded-md" style={{ background: "var(--dashboard-surface-muted)" }} />
+            <div className="h-4 rounded-md flex-1 max-w-[220px]" style={{ background: "var(--dashboard-surface-muted)" }} />
+            <div className="h-4 w-12 rounded-md ml-auto" style={{ background: "var(--dashboard-surface-muted)" }} />
+          </div>
+        </div>
+      ))}
+    </div>
   );
 }
 
@@ -288,21 +295,21 @@ export default function HierarchicalConfigurator({
   const BlueprintSummaryBody = (
     <div className="space-y-4">
       <div className="flex items-center justify-between gap-2">
-        <h2
-          className="text-sm font-bold tracking-tight"
-          style={{ color: "var(--dashboard-text-primary)" }}
-        >
+        <h2 className="text-sm font-bold tracking-tight" style={{ color: "var(--dashboard-text-primary)" }}>
           {pickText(lang, PRACTICE_COPY.blueprint.title)}
         </h2>
-        <span
-          className="rounded-full px-2.5 py-0.5 text-[11px] font-mono font-semibold"
-          style={{
-            background: "var(--dashboard-primary-subtle)",
-            color: "var(--dashboard-primary)",
-          }}
-        >
+        <span className="rounded-full px-2.5 py-0.5 text-[11px] font-mono font-semibold" style={{ background: "var(--dashboard-primary-subtle)", color: "var(--dashboard-primary)" }}>
           {pickText(lang, PRACTICE_COPY.modes[config.mode].title)}
         </span>
+      </div>
+
+      {/* Enterprise trust strip — always visible in blueprint rail */}
+      <div className="flex flex-wrap gap-1.5">
+        {[PRACTICE_COPY.blueprint.trustVerified, PRACTICE_COPY.blueprint.trustAutosave, PRACTICE_COPY.blueprint.trustResume].map((t, i) => (
+          <span key={i} className="inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[10px] font-semibold" style={{ background: "var(--dashboard-success-subtle)", color: "var(--dashboard-success)" }}>
+            <Check className="w-3 h-3" weight="bold" aria-hidden="true" />{pickText(lang, t)}
+          </span>
+        ))}
       </div>
 
       {/* Live pool stats */}
@@ -873,30 +880,24 @@ export default function HierarchicalConfigurator({
                   className="w-9 h-9 rounded-xl flex items-center justify-center shrink-0"
                   style={
                     active
-                      ? {
-                          background: "var(--dashboard-primary)",
-                          color: "var(--dashboard-text-inverse)",
-                        }
-                      : {
-                          background: "var(--dashboard-surface-muted)",
-                          color: "var(--dashboard-primary)",
-                        }
+                      ? { background: "var(--dashboard-primary)", color: "var(--dashboard-text-inverse)" }
+                      : { background: "var(--dashboard-surface-muted)", color: "var(--dashboard-primary)" }
                   }
                 >
                   <Icon className="w-5 h-5" aria-hidden="true" />
                 </span>
                 <div className="min-w-0">
-                  <p
-                    className="text-sm font-bold truncate"
-                    style={{ color: "var(--dashboard-text-primary)" }}
-                  >
-                    {pickText(lang, PRACTICE_COPY.modes[id].title)}
-                  </p>
-                  <p
-                    className="text-xs truncate"
-                    style={{ color: "var(--dashboard-text-secondary)" }}
-                  >
+                  <div className="flex items-center gap-1.5">
+                    <p className="text-sm font-bold truncate" style={{ color: "var(--dashboard-text-primary)" }}>
+                      {pickText(lang, PRACTICE_COPY.modes[id].title)}
+                    </p>
+                    {id === "quick" && <span className="rounded-full px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-wide" style={{ background: "var(--dashboard-success-subtle)", color: "var(--dashboard-success)" }}>{pickText(lang, PRACTICE_COPY.workspace.recommended)}</span>}
+                  </div>
+                  <p className="text-xs truncate" style={{ color: "var(--dashboard-text-secondary)" }}>
                     {pickText(lang, PRACTICE_COPY.modes[id].subtitle)}
+                  </p>
+                  <p className="text-[10px] truncate mt-0.5" style={{ color: "var(--dashboard-text-muted)" }}>
+                    {pickText(lang, PRACTICE_COPY.modes[id].bestFor)}
                   </p>
                 </div>
               </div>
@@ -1141,8 +1142,9 @@ export default function HierarchicalConfigurator({
                 </div>
 
                 {loading ? (
-                  <div className="py-10 text-center text-sm" style={{ color: "var(--dashboard-text-secondary)" }}>
-                    {pickText(lang, PRACTICE_COPY.tree.loadingTree)}
+                  <div className="space-y-3">
+                    <p className="text-center text-xs font-mono" style={{ color: "var(--dashboard-text-secondary)" }}>{pickText(lang, PRACTICE_COPY.tree.loadingTree)}</p>
+                    <SkeletonTree />
                   </div>
                 ) : error ? (
                   <div className="py-8 text-center space-y-3">

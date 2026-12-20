@@ -45,18 +45,41 @@ export const PRACTICE_COPY = {
     en: "Build targeted drills, custom papers, or full official mock exams from verified questions.",
     bn: "বিষয় ও টপিক বেছে কুইক ড্রিল, কাস্টম পরীক্ষা অথবা পূর্ণাঙ্গ অফিশিয়াল মক টেস্ট দিন।",
   },
+  workspace: {
+    verifiedPool: { en: "Verified question pool", bn: "ভেরিফাইড প্রশ্ন পুল" },
+    autosave: { en: "Answers autosave during exam", bn: "পরীক্ষার সময় উত্তর অটো-সেভ হয়" },
+    resume: { en: "Resume session", bn: "সেশন চালিয়ে যান" },
+    resumeHint: { en: "An in-progress attempt was found on this device.", bn: "এই ডিভাইসে একটি অসমাপ্ত সেশন পাওয়া গেছে।" },
+    recommended: { en: "Recommended", bn: "সুপারিশকৃত" },
+    recommendedAction: { en: "Run weak-topic drill", bn: "দুর্বল টপিক ড্রিল চালান" },
+    recommendedHint: {
+      en: "A short timed drill focused on low-accuracy topics.",
+      bn: "কম সঠিকতার টপিকে ফোকাস করা ছোট সময়বদ্ধ ড্রিল।",
+    },
+    lastUsed: { en: "Last used setup", bn: "শেষ ব্যবহৃত সেটআপ" },
+    recentSessions: { en: "Recent sessions", bn: "সাম্প্রতিক সেশন" },
+    noRecent: { en: "No recent practice sessions yet.", bn: "এখনো কোনো সাম্প্রতিক প্র্যাকটিস সেশন নেই।" },
+    presets: { en: "Presets", bn: "প্রিসেট" },
+    savePreset: { en: "Save preset", bn: "প্রিসেট সেভ করুন" },
+    presetName: { en: "Preset name", bn: "প্রিসেট নাম" },
+    load: { en: "Load", bn: "লোড" },
+    saved: { en: "Saved", bn: "সেভ হয়েছে" },
+  },
   modes: {
     quick: {
       title: { en: "Quick Drill", bn: "কুইক ড্রিল" },
       subtitle: { en: "10–25 MCQs · Instant or End Review", bn: "১০–২৫ প্রশ্ন · তাৎক্ষণিক বা শেষে উত্তর" },
+      bestFor: { en: "Best for weak-topic repair and speed", bn: "দুর্বল টপিক ঠিক করা ও গতি বাড়ানোর জন্য" },
     },
     custom: {
       title: { en: "Custom Exam", bn: "কাস্টম পরীক্ষা" },
       subtitle: { en: "Full Tree · Custom Time & Negative Mark", bn: "সম্পূর্ণ ট্রি · কাস্টম সময় ও নেগেটিভ মার্ক" },
+      bestFor: { en: "Best for targeted mixed practice", bn: "টার্গেটেড মিক্সড প্র্যাকটিসের জন্য" },
     },
     official: {
       title: { en: "Official Mock", bn: "অফিশিয়াল মক" },
       subtitle: { en: "Real BCS / Bank / NTRCA Blueprints", bn: "আসল বিসিএস / ব্যাংক / এনটিআরসিএ ব্লুপ্রিন্ট" },
+      bestFor: { en: "Best for real exam simulation", bn: "আসল পরীক্ষার সিমুলেশনের জন্য" },
     },
   },
   filters: {
@@ -91,7 +114,10 @@ export const PRACTICE_COPY = {
   },
   blueprint: {
     title: { en: "Exam Blueprint Summary", bn: "পরীক্ষার ব্লুপ্রিন্ট সারসংক্ষেপ" },
+    readiness: { en: "Readiness & rules", bn: "প্রস্তুতি ও নিয়ম" },
     selectedTopics: { en: "Selected Scope", bn: "নির্বাচিত পরিসর" },
+    selectedSubjects: { en: "Subjects", bn: "বিষয়" },
+    selectedLeaves: { en: "Selections", bn: "নির্বাচন" },
     availablePool: { en: "Available Questions", bn: "উপলব্ধ প্রশ্ন" },
     questionCount: { en: "Question Count", bn: "প্রশ্ন সংখ্যা" },
     duration: { en: "Duration", bn: "সময়সীমা" },
@@ -117,6 +143,7 @@ export const PRACTICE_COPY = {
     estimatedPace: { en: "Target Pace", bn: "লক্ষ্য গতি" },
     secPerQ: { en: "s / Q", bn: "সে. / প্রশ্ন" },
     startButton: { en: "Start Exam", bn: "পরীক্ষা শুরু করুন" },
+    reviewAndStart: { en: "Review & Start", bn: "রিভিউ করে শুরু করুন" },
     selectPrompt: { en: "Select at least one topic or blueprint", bn: "কমপক্ষে একটি টপিক বা মক নির্বাচন করুন" },
     insufficientPool: {
       en: "Available pool is smaller than requested count; exam will use all available questions.",
@@ -128,6 +155,9 @@ export const PRACTICE_COPY = {
       en: "Locked to official syllabus quotas & marking.",
       bn: "অফিশিয়াল সিলেবাস কোটা ও নম্বর অনুযায়ী নির্ধারিত।",
     },
+    trustVerified: { en: "Verified question pool only", bn: "শুধুমাত্র ভেরিফাইড প্রশ্ন" },
+    trustAutosave: { en: "Progress autosaves during the exam", bn: "পরীক্ষার সময় অগ্রগতি অটো-সেভ হয়" },
+    trustResume: { en: "You can resume if interrupted", bn: "বাধাপ্রাপ্ত হলে আবার চালিয়ে যেতে পারবেন" },
   },
   briefing: {
     title: { en: "Pre-Exam Briefing", bn: "পরীক্ষা-পূর্ব নির্দেশনা" },
@@ -141,6 +171,8 @@ export const PRACTICE_COPY = {
     correctMark: { en: "+1 per correct", bn: "সঠিক +১" },
     wrongPenalty: { en: "wrong", bn: "ভুলে" },
     rulesTitle: { en: "Exam Rules & Resilience", bn: "পরীক্ষার নিয়মাবলি" },
+    scope: { en: "Scope", bn: "পরিসর" },
+    sessionSafety: { en: "Timer starts after confirmation. Answers autosave during the session.", bn: "নিশ্চিত করার পর টাইমার শুরু হবে। সেশনে উত্তর অটো-সেভ হবে।" },
     rules: [
       {
         en: "Your answers, review flags, and time per question auto-save locally and sync to the server.",
