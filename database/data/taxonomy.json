@@ -8,44 +8,226 @@
           "name": "ভাষা",
           "children": [
             {
-              "name": "প্রয়োগ-অপপ্রয়োগ",
-              "children": [],
-              "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/প্রয়োগ-অপপ্রয়োগ",
-              "depth": 3,
-              "leaf": true
+              "name": "শব্দতত্ত্ব",
+              "children": [
+                {
+                  "name": "পদ_ও_পদ_পরিবর্তন",
+                  "children": [],
+                  "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/শব্দতত্ত্ব/পদ_ও_পদ_পরিবর্তন",
+                  "depth": 4,
+                  "leaf": true
+                },
+                {
+                  "name": "কারক_ও_বিভক্তি",
+                  "children": [],
+                  "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/শব্দতত্ত্ব/কারক_ও_বিভক্তি",
+                  "depth": 4,
+                  "leaf": true
+                },
+                {
+                  "name": "সমাস",
+                  "children": [],
+                  "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/শব্দতত্ত্ব/সমাস",
+                  "depth": 4,
+                  "leaf": true
+                },
+                {
+                  "name": "প্রকৃতি_ও_প্রত্যয়",
+                  "children": [],
+                  "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/শব্দতত্ত্ব/প্রকৃতি_ও_প্রত্যয়",
+                  "depth": 4,
+                  "leaf": true
+                },
+                {
+                  "name": "উপসর্গ_ও_অনুসর্গ",
+                  "children": [],
+                  "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/শব্দতত্ত্ব/উপসর্গ_ও_অনুসর্গ",
+                  "depth": 4,
+                  "leaf": true
+                },
+                {
+                  "name": "বচন_ও_লিঙ্গ",
+                  "children": [],
+                  "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/শব্দতত্ত্ব/বচন_ও_লিঙ্গ",
+                  "depth": 4,
+                  "leaf": true
+                },
+                {
+                  "name": "শব্দরূপ_ও_শব্দদ্বৈত",
+                  "children": [],
+                  "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/শব্দতত্ত্ব/শব্দরূপ_ও_শব্দদ্বৈত",
+                  "depth": 4,
+                  "leaf": true
+                }
+              ],
+              "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/শব্দতত্ত্ব",
+              "depth": 3
             },
             {
-              "name": "বানান_ও_বাক্য_শুদ্ধি",
-              "children": [],
-              "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/বানান_ও_বাক্য_শুদ্ধি",
-              "depth": 3,
-              "leaf": true
+              "name": "ধ্বনিতত্ত্ব",
+              "children": [
+                {
+                  "name": "সন্ধি_বা_ধ্বনিসংযোগ",
+                  "children": [],
+                  "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/ধ্বনিতত্ত্ব/সন্ধি_বা_ধ্বনিসংযোগ",
+                  "depth": 4,
+                  "leaf": true
+                },
+                {
+                  "name": "ণ-ত্ব_ও_ষ-ত্ব_বিধি",
+                  "children": [],
+                  "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/ধ্বনিতত্ত্ব/ণ-ত্ব_ও_ষ-ত্ব_বিধি",
+                  "depth": 4,
+                  "leaf": true
+                },
+                {
+                  "name": "ধ্বনি_উচ্চারণপ্রণালী_ও_উচ্চারণের_স্থান",
+                  "children": [],
+                  "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/ধ্বনিতত্ত্ব/ধ্বনি_উচ্চারণপ্রণালী_ও_উচ্চারণের_স্থান",
+                  "depth": 4,
+                  "leaf": true
+                },
+                {
+                  "name": "ধ্বনির_পরিবর্তন_ও_লোপ",
+                  "children": [],
+                  "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/ধ্বনিতত্ত্ব/ধ্বনির_পরিবর্তন_ও_লোপ",
+                  "depth": 4,
+                  "leaf": true
+                },
+                {
+                  "name": "ধ্বনির_প্রতীক_বা_বর্ণের_বিন্যাস",
+                  "children": [],
+                  "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/ধ্বনিতত্ত্ব/ধ্বনির_প্রতীক_বা_বর্ণের_বিন্যাস",
+                  "depth": 4,
+                  "leaf": true
+                }
+              ],
+              "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/ধ্বনিতত্ত্ব",
+              "depth": 3
+            },
+            {
+              "name": "বাক্যতত্ত্ব",
+              "children": [
+                {
+                  "name": "বাক্য_ও_বাক্যবিন্যাস",
+                  "children": [],
+                  "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/বাক্যতত্ত্ব/বাক্য_ও_বাক্যবিন্যাস",
+                  "depth": 4,
+                  "leaf": true
+                },
+                {
+                  "name": "পদবিন্যাস",
+                  "children": [],
+                  "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/বাক্যতত্ত্ব/পদবিন্যাস",
+                  "depth": 4,
+                  "leaf": true
+                },
+                {
+                  "name": "বাচ্য",
+                  "children": [],
+                  "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/বাক্যতত্ত্ব/বাচ্য",
+                  "depth": 4,
+                  "leaf": true
+                },
+                {
+                  "name": "ছেদচিহ্ন_বা_বিরামচিহ্ন",
+                  "children": [],
+                  "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/বাক্যতত্ত্ব/ছেদচিহ্ন_বা_বিরামচিহ্ন",
+                  "depth": 4,
+                  "leaf": true
+                }
+              ],
+              "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/বাক্যতত্ত্ব",
+              "depth": 3
+            },
+            {
+              "name": "অর্থতত্ত্ব_ও_শব্দভাণ্ডার",
+              "children": [
+                {
+                  "name": "সমার্থক_শব্দ",
+                  "children": [],
+                  "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/অর্থতত্ত্ব_ও_শব্দভাণ্ডার/সমার্থক_শব্দ",
+                  "depth": 4,
+                  "leaf": true
+                },
+                {
+                  "name": "বিপরীতার্থক_শব্দ",
+                  "children": [],
+                  "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/অর্থতত্ত্ব_ও_শব্দভাণ্ডার/বিপরীতার্থক_শব্দ",
+                  "depth": 4,
+                  "leaf": true
+                },
+                {
+                  "name": "এককথায়_প্রকাশ",
+                  "children": [],
+                  "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/অর্থতত্ত্ব_ও_শব্দভাণ্ডার/এককথায়_প্রকাশ",
+                  "depth": 4,
+                  "leaf": true
+                },
+                {
+                  "name": "বাগধারা_ও_প্রবাদ_প্রবচন",
+                  "children": [],
+                  "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/অর্থতত্ত্ব_ও_শব্দভাণ্ডার/বাগধারা_ও_প্রবাদ_প্রবচন",
+                  "depth": 4,
+                  "leaf": true
+                },
+                {
+                  "name": "প্রয়োগ-অপপ্রয়োগ",
+                  "children": [],
+                  "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/অর্থতত্ত্ব_ও_শব্দভাণ্ডার/প্রয়োগ-অপপ্রয়োগ",
+                  "depth": 4,
+                  "leaf": true
+                },
+                {
+                  "name": "পরিভাষা",
+                  "children": [],
+                  "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/অর্থতত্ত্ব_ও_শব্দভাণ্ডার/পরিভাষা",
+                  "depth": 4,
+                  "leaf": true
+                },
+                {
+                  "name": "শব্দের_অর্থবিচার_ও_বাক্যের_অর্থবিচার",
+                  "children": [],
+                  "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/অর্থতত্ত্ব_ও_শব্দভাণ্ডার/শব্দের_অর্থবিচার_ও_বাক্যের_অর্থবিচার",
+                  "depth": 4,
+                  "leaf": true
+                },
+                {
+                  "name": "অর্থের_প্রকারভেদ_মুখ্যার্থ_ও_গৌণার্থ",
+                  "children": [],
+                  "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/অর্থতত্ত্ব_ও_শব্দভাণ্ডার/অর্থের_প্রকারভেদ_মুখ্যার্থ_ও_গৌণার্থ",
+                  "depth": 4,
+                  "leaf": true
+                }
+              ],
+              "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/অর্থতত্ত্ব_ও_শব্দভাণ্ডার",
+              "depth": 3
+            },
+            {
+              "name": "অন্যান্য_আলোচ্য_বিষয়",
+              "children": [
+                {
+                  "name": "অভিধান",
+                  "children": [],
+                  "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/অন্যান্য_আলোচ্য_বিষয়/অভিধান",
+                  "depth": 4,
+                  "leaf": true
+                },
+                {
+                  "name": "ছন্দ_ও_অলংকার",
+                  "children": [],
+                  "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/অন্যান্য_আলোচ্য_বিষয়/ছন্দ_ও_অলংকার",
+                  "depth": 4,
+                  "leaf": true
+                }
+              ],
+              "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/অন্যান্য_আলোচ্য_বিষয়",
+              "depth": 3
             },
             {
               "name": "ণত্ব-ষত্ব_বিধান",
               "children": [],
               "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/ণত্ব-ষত্ব_বিধান",
-              "depth": 3,
-              "leaf": true
-            },
-            {
-              "name": "পরিভাষা",
-              "children": [],
-              "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/পরিভাষা",
-              "depth": 3,
-              "leaf": true
-            },
-            {
-              "name": "সমার্থক_শব্দ",
-              "children": [],
-              "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/সমার্থক_শব্দ",
-              "depth": 3,
-              "leaf": true
-            },
-            {
-              "name": "বিপরীতার্থক_শব্দ",
-              "children": [],
-              "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/বিপরীতার্থক_শব্দ",
               "depth": 3,
               "leaf": true
             },
@@ -60,41 +242,6 @@
               "name": "এক_কথায়_প্রকাশ",
               "children": [],
               "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/এক_কথায়_প্রকাশ",
-              "depth": 3,
-              "leaf": true
-            },
-            {
-              "name": "ধ্বনি",
-              "children": [],
-              "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/ধ্বনি",
-              "depth": 3,
-              "leaf": true
-            },
-            {
-              "name": "বর্ণ",
-              "children": [],
-              "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/বর্ণ",
-              "depth": 3,
-              "leaf": true
-            },
-            {
-              "name": "শব্দ",
-              "children": [],
-              "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/শব্দ",
-              "depth": 3,
-              "leaf": true
-            },
-            {
-              "name": "পদ",
-              "children": [],
-              "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/পদ",
-              "depth": 3,
-              "leaf": true
-            },
-            {
-              "name": "বাক্য",
-              "children": [],
-              "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/বাক্য",
               "depth": 3,
               "leaf": true
             },
@@ -123,27 +270,6 @@
               "name": "উপসর্গ",
               "children": [],
               "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/উপসর্গ",
-              "depth": 3,
-              "leaf": true
-            },
-            {
-              "name": "প্রত্যয়",
-              "children": [],
-              "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/প্রত্যয়",
-              "depth": 3,
-              "leaf": true
-            },
-            {
-              "name": "সন্ধি",
-              "children": [],
-              "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/সন্ধি",
-              "depth": 3,
-              "leaf": true
-            },
-            {
-              "name": "সমাস",
-              "children": [],
-              "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/ভাষা/সমাস",
               "depth": 3,
               "leaf": true
             }
@@ -259,9 +385,9 @@
                   "name": "অনুবাদ_সাহিত্য",
                   "children": [
                     {
-                      "name": "রামায়ণী_সাহিত্য_কৃত্তিবাসী",
+                      "name": "রামায়ণী_সাহিত্য_কর্ত্তিবাসী",
                       "children": [],
-                      "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/সাহিত্য/মধ্যযুগ/অনুবাদ_সাহিত্য/রামায়ণী_সাহিত্য_কৃত্তিবাসী",
+                      "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/সাহিত্য/মধ্যযুগ/অনুবাদ_সাহিত্য/রামায়ণী_সাহিত্য_কর্ত্তিবাসী",
                       "depth": 5,
                       "leaf": true
                     },
@@ -336,6 +462,20 @@
                   "name": "বাংলা_নাটক",
                   "children": [],
                   "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/সাহিত্য/আধুনিক_যুগ_১৮০০_হতে_বর্তমান/বাংলা_নাটক",
+                  "depth": 4,
+                  "leaf": true
+                },
+                {
+                  "name": "সাহিত্যিকদের_উপাধি",
+                  "children": [],
+                  "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/সাহিত্য/আধুনিক_যুগ_১৮০০_হতে_বর্তমান/সাহিত্যিকদের_উপাধি",
+                  "depth": 4,
+                  "leaf": true
+                },
+                {
+                  "name": "লেখকের_ছদ্মনাম",
+                  "children": [],
+                  "path": "/BCS_Question_Bank_Detailed/01_বাংলা_ভাষা_ও_সাহিত্য/সাহিত্য/আধুনিক_যুগ_১৮০০_হতে_বর্তমান/লেখকের_ছদ্মনাম",
                   "depth": 4,
                   "leaf": true
                 },
@@ -760,6 +900,13 @@
                   "leaf": true
                 },
                 {
+                  "name": "Right_Form_of_Verbs",
+                  "children": [],
+                  "path": "/BCS_Question_Bank_Detailed/02_English_Language_and_Literature/PART-I_Language/Corrections/Right_Form_of_Verbs",
+                  "depth": 4,
+                  "leaf": true
+                },
+                {
                   "name": "Conditionals_and_Subjunctive",
                   "children": [],
                   "path": "/BCS_Question_Bank_Detailed/02_English_Language_and_Literature/PART-I_Language/Corrections/Conditionals_and_Subjunctive",
@@ -809,13 +956,6 @@
                   "leaf": true
                 },
                 {
-                  "name": "Narration_Direct_and_Indirect",
-                  "children": [],
-                  "path": "/BCS_Question_Bank_Detailed/02_English_Language_and_Literature/PART-I_Language/Sentences_and_Transformations/Narration_Direct_and_Indirect",
-                  "depth": 4,
-                  "leaf": true
-                },
-                {
                   "name": "Positive_Degree",
                   "children": [],
                   "path": "/BCS_Question_Bank_Detailed/02_English_Language_and_Literature/PART-I_Language/Sentences_and_Transformations/Positive_Degree",
@@ -833,6 +973,13 @@
                   "name": "Superlative_Degree",
                   "children": [],
                   "path": "/BCS_Question_Bank_Detailed/02_English_Language_and_Literature/PART-I_Language/Sentences_and_Transformations/Superlative_Degree",
+                  "depth": 4,
+                  "leaf": true
+                },
+                {
+                  "name": "Narration_Direct_and_Indirect",
+                  "children": [],
+                  "path": "/BCS_Question_Bank_Detailed/02_English_Language_and_Literature/PART-I_Language/Sentences_and_Transformations/Narration_Direct_and_Indirect",
                   "depth": 4,
                   "leaf": true
                 }
@@ -865,20 +1012,6 @@
                   "leaf": true
                 },
                 {
-                  "name": "Analogy",
-                  "children": [],
-                  "path": "/BCS_Question_Bank_Detailed/02_English_Language_and_Literature/PART-I_Language/Words/Analogy",
-                  "depth": 4,
-                  "leaf": true
-                },
-                {
-                  "name": "One-Word_Substitution",
-                  "children": [],
-                  "path": "/BCS_Question_Bank_Detailed/02_English_Language_and_Literature/PART-I_Language/Words/One-Word_Substitution",
-                  "depth": 4,
-                  "leaf": true
-                },
-                {
                   "name": "Spellings",
                   "children": [],
                   "path": "/BCS_Question_Bank_Detailed/02_English_Language_and_Literature/PART-I_Language/Words/Spellings",
@@ -903,6 +1036,20 @@
                   "name": "Suffixes",
                   "children": [],
                   "path": "/BCS_Question_Bank_Detailed/02_English_Language_and_Literature/PART-I_Language/Words/Suffixes",
+                  "depth": 4,
+                  "leaf": true
+                },
+                {
+                  "name": "Analogy",
+                  "children": [],
+                  "path": "/BCS_Question_Bank_Detailed/02_English_Language_and_Literature/PART-I_Language/Words/Analogy",
+                  "depth": 4,
+                  "leaf": true
+                },
+                {
+                  "name": "One-Word_Substitution",
+                  "children": [],
+                  "path": "/BCS_Question_Bank_Detailed/02_English_Language_and_Literature/PART-I_Language/Words/One-Word_Substitution",
                   "depth": 4,
                   "leaf": true
                 }
@@ -1009,23 +1156,9 @@
               "leaf": true
             },
             {
-              "name": "৬_দফা_আন্দোলন_১৯৬৬",
-              "children": [],
-              "path": "/BCS_Question_Bank_Detailed/03_বাংলাদেশ_বিষয়াবলি/০১_জাতীয়_বিষয়াবলি/৬_দফা_আন্দোলন_১৯৬৬",
-              "depth": 3,
-              "leaf": true
-            },
-            {
               "name": "গণ_অভ্যুত্থান_১৯৬৯",
               "children": [],
               "path": "/BCS_Question_Bank_Detailed/03_বাংলাদেশ_বিষয়াবলি/০১_জাতীয়_বিষয়াবলি/গণ_অভ্যুত্থান_১৯৬৯",
-              "depth": 3,
-              "leaf": true
-            },
-            {
-              "name": "১৯৭০_সালের_নির্বাচন",
-              "children": [],
-              "path": "/BCS_Question_Bank_Detailed/03_বাংলাদেশ_বিষয়াবলি/০১_জাতীয়_বিষয়াবলি/১৯৭০_সালের_নির্বাচন",
               "depth": 3,
               "leaf": true
             },
@@ -1068,6 +1201,20 @@
               "name": "বাংলাদেশের_অভ্যুদয়",
               "children": [],
               "path": "/BCS_Question_Bank_Detailed/03_বাংলাদেশ_বিষয়াবলি/০১_জাতীয়_বিষয়াবলি/বাংলাদেশের_অভ্যুদয়",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "৬_দফা_আন্দোলন_১৯৬৬",
+              "children": [],
+              "path": "/BCS_Question_Bank_Detailed/03_বাংলাদেশ_বিষয়াবলি/০১_জাতীয়_বিষয়াবলি/৬_দফা_আন্দোলন_১৯৬৬",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "১৯৭০_সালের_নির্বাচন",
+              "children": [],
+              "path": "/BCS_Question_Bank_Detailed/03_বাংলাদেশ_বিষয়াবলি/০১_জাতীয়_বিষয়াবলি/১৯৭০_সালের_নির্বাচন",
               "depth": 3,
               "leaf": true
             }
@@ -1366,20 +1513,6 @@
               "leaf": true
             },
             {
-              "name": "ভৌগোলিক_নির্দেশক_GI_পণ্য",
-              "children": [],
-              "path": "/BCS_Question_Bank_Detailed/03_বাংলাদেশ_বিষয়াবলি/০৯_জাতীয়_বিষয়াদি/ভৌগোলিক_নির্দেশক_GI_পণ্য",
-              "depth": 3,
-              "leaf": true
-            },
-            {
-              "name": "মেগা_প্রকল্প_ও_যোগাযোগ",
-              "children": [],
-              "path": "/BCS_Question_Bank_Detailed/03_বাংলাদেশ_বিষয়াবলি/০৯_জাতীয়_বিষয়াদি/মেগা_প্রকল্প_ও_যোগাযোগ",
-              "depth": 3,
-              "leaf": true
-            },
-            {
               "name": "বিশিষ্ট_ব্যক্তিত্ব",
               "children": [],
               "path": "/BCS_Question_Bank_Detailed/03_বাংলাদেশ_বিষয়াবলি/০৯_জাতীয়_বিষয়াদি/বিশিষ্ট_ব্যক্তিত্ব",
@@ -1418,6 +1551,20 @@
               "name": "গণমাধ্যম",
               "children": [],
               "path": "/BCS_Question_Bank_Detailed/03_বাংলাদেশ_বিষয়াবলি/০৯_জাতীয়_বিষয়াদি/গণমাধ্যম",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "ভৌগোলিক_নির্দেশক_GI_পণ্য",
+              "children": [],
+              "path": "/BCS_Question_Bank_Detailed/03_বাংলাদেশ_বিষয়াবলি/০৯_জাতীয়_বিষয়াদি/ভৌগোলিক_নির্দেশক_GI_পণ্য",
+              "depth": 3,
+              "leaf": true
+            },
+            {
+              "name": "মেগা_প্রকল্প_ও_যোগাযোগ",
+              "children": [],
+              "path": "/BCS_Question_Bank_Detailed/03_বাংলাদেশ_বিষয়াবলি/০৯_জাতীয়_বিষয়াদি/মেগা_প্রকল্প_ও_যোগাযোগ",
               "depth": 3,
               "leaf": true
             }
@@ -2570,9 +2717,9 @@
               "depth": 3
             },
             {
-              "name": "ক্লায়েন্ট-সার্ভার_ম্যানেজমেন্ট",
+              "name": "ক্লায়ন্ট-সার্ভার_ম্যানেজমেন্ট",
               "children": [],
-              "path": "/BCS_Question_Bank_Detailed/07_কম্পিউটার_ও_তথ্য_প্রযুক্তি/তথ্যপ্রযুক্তি/ক্লায়েন্ট-সার্ভার_ম্যানেজমেন্ট",
+              "path": "/BCS_Question_Bank_Detailed/07_কম্পিউটার_ও_তথ্য_প্রযুক্তি/তথ্যপ্রযুক্তি/ক্লায়ন্ট-সার্ভার_ম্যানেজমেন্ট",
               "depth": 3,
               "leaf": true
             },
