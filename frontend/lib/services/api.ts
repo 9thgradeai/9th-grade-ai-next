@@ -200,7 +200,7 @@ export function authGateway<T>(url: string, options: RequestOptions = {}): Promi
 // low-end devices cannot grow it without limit. In-flight GETs are deduped so
 // rapid remounts/tab switches join one request instead of stampeding.
 
-const CACHE_TTL_MS = 15_000;
+const CACHE_TTL_MS = 30_000;
 const MAX_CACHE_ENTRIES = 100;
 const cache = new Map<string, { ts: number; ttlMs: number; data: unknown }>();
 // In-flight GET dedupe (notifications + rapid remounts join one request).

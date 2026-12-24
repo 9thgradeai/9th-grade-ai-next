@@ -385,7 +385,7 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
                 }
                 style={{ background: "transparent" }}
               >
-                <div className={examFocusMode ? "h-full w-full min-w-0" : "max-w-[1360px] mx-auto p-4 sm:p-6 lg:p-8 min-w-0"}>
+                <div className={examFocusMode ? "h-full w-full min-w-0" : "max-w-full md:max-w-[1140px] lg:max-w-[1360px] mx-auto p-4 sm:p-6 lg:p-8 min-w-0"}>
                   {children}
                 </div>
               </main>

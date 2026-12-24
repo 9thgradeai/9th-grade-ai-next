@@ -386,7 +386,7 @@ export default function ExamLibraryView() {
                         : "bg-subtle border-[var(--accent)]/20 text-[var(--dashboard-text-muted)] hover:border-[var(--accent)]/40 hover:text-[var(--text-primary)]"
                     }`}
                   >
-                    {exam.nameBn} ({exam.papers.length})
+                    {exam.nameBn}{exam.papers.length > 1 ? ` (${exam.papers.length})` : ""}
                   </button>
                 ))}
               </div>
