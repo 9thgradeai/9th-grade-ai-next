@@ -21,7 +21,8 @@ import {
 import ModalPortal from "@/components/ui/ModalPortal";
 import { useDialogA11y } from "@/lib/use-dialog-a11y";
 import { useScrollLock } from "@/lib/use-scroll-lock";
-import { useLanguageSafe } from "@/lib/lang-ctx";
+import { useLanguageSafe,
+  onConfigChange, } from "@/lib/lang-ctx";
 import {
   PRACTICE_COPY,
   formatMinutesLabel,
@@ -57,6 +58,7 @@ export type ConfiguratorFilters = {
 export type ExamConfigSnapshot = {
   mode: PracticeExamMode;
   blueprintId: OfficialMockBlueprintDTO["id"] | null;
+  subjectCounts: Record<number, number>;
   questionCount: number;
   durationSec: number;
   untimed: boolean;
@@ -171,7 +173,8 @@ export default function HierarchicalConfigurator({
   onRetryLoad,
   onStart,
 }: Props) {
-  const { lang } = useLanguageSafe();
+  const { lang } = useLanguageSafe,
+  onConfigChange,();
   const [searchQuery, setSearchQuery] = useState("");
   const [expandedSubjects, setExpandedSubjects] = useState<Record<number, boolean>>({});
   const [expandedTopics, setExpandedTopics] = useState<Record<string, boolean>>({});
@@ -196,12 +199,20 @@ export default function HierarchicalConfigurator({
 
   const selectedLeafCount = useMemo(() => countSelectedLeafCount(selection), [selection]);
 
+  const totalCustomSubjectQuestions = useMemo(() => {
+    if (!config.subjectCounts) return 0;
+    return Object.values(config.subjectCounts).reduce((acc, curr) => acc + (curr || 0), 0);
+  }, [config.subjectCounts]);
+
   const effectiveQuestionCount = useMemo(() => {
     if (config.mode === "official") {
       return selectedBlueprint?.totalQuestions ?? 200;
     }
+    if (totalCustomSubjectQuestions > 0) {
+      return totalCustomSubjectQuestions;
+    }
     return config.questionCount;
-  }, [config.mode, config.questionCount, selectedBlueprint]);
+  }, [config.mode, config.questionCount, selectedBlueprint, totalCustomSubjectQuestions]);
 
   const effectiveDurationSec = useMemo(() => {
     if (config.mode === "official") {
@@ -219,7 +230,7 @@ export default function HierarchicalConfigurator({
     !loading &&
     (config.mode === "official"
       ? (selectedBlueprint?.availableCount ?? 0) > 0
-      : selectedLeafCount > 0 && availablePool > 0 && config.questionCount > 0);
+      : selectedLeafCount > 0 && availablePool > 0 && effectiveQuestionCount > 0);
 
   const filteredTree = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
@@ -841,12 +852,12 @@ export default function HierarchicalConfigurator({
   );
 
   return (
-    <div className="overflow-x-hidden pb-32 lg:pb-6 pb-[calc(8rem+env(safe-area-inset-bottom,0px))]">
+    <div className="overflow-x-hidden pb-4 lg:pb-4 pb-[calc(4rem+env(safe-area-inset-bottom,0px))]">
       {/* Mode Switcher */}
       <div
         role="group"
         aria-label={pickText(lang, PRACTICE_COPY.pageTitle)}
-        className="grid grid-cols-1 sm:grid-cols-3 gap-2.5 mb-5"
+        className="grid grid-cols-1 sm:grid-cols-3 gap-2 mb-4"
       >
         {(
           [
@@ -862,7 +873,7 @@ export default function HierarchicalConfigurator({
               type="button"
               onClick={() => handleModeSelect(id)}
               aria-pressed={active}
-              className="min-h-[60px] rounded-2xl border p-3.5 text-left transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dashboard-focus-ring)] [touch-action:manipulation]"
+              className="min-h-[52px] rounded-2xl border p-2.5 text-left transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dashboard-focus-ring)] [touch-action:manipulation]"
               style={
                 active
                   ? {
@@ -1187,53 +1198,128 @@ export default function HierarchicalConfigurator({
                           }}
                         >
                           {/* Level 1: Subject Row */}
-                          <div className="flex items-center gap-1.5 p-1.5 sm:p-2">
-                            <TriStateCheckbox
-                              state={subState}
-                              label={subName}
-                              onToggle={() =>
-                                onSelectionChange(toggleSubjectInMap(selection, subject))
-                              }
-                            />
-                            <button
-                              type="button"
-                              aria-expanded={subExpanded}
-                              onClick={() =>
-                                setExpandedSubjects((prev) => ({
-                                  ...prev,
-                                  [subject.id]: !subExpanded,
-                                }))
-                              }
-                              className="flex-1 min-w-0 min-h-[44px] flex items-center justify-between gap-2 px-2 py-1.5 text-left rounded-lg hover:bg-[var(--dashboard-surface-hover)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dashboard-focus-ring)] [touch-action:manipulation]"
-                            >
-                              <div className="min-w-0 flex items-center gap-2">
-                                <span className="text-base shrink-0" aria-hidden="true">
-                                  {subject.icon}
-                                </span>
-                                <span
-                                  className="text-sm font-bold break-words"
-                                  style={{ color: "var(--dashboard-text-primary)" }}
+                          <div className="flex items-center justify-between gap-1 p-1 sm:p-1">
+                            <div className="flex items-center gap-1 flex-1 min-w-0">
+                              <TriStateCheckbox
+                                state={subState}
+                                label={subName}
+                                onToggle={() =>
+                                  onSelectionChange(toggleSubjectInMap(selection, subject))
+                                }
+                              />
+                              <button
+                                type="button"
+                                aria-expanded={subExpanded}
+                                onClick={() =>
+                                  setExpandedSubjects((prev) => ({
+                                    ...prev,
+                                    [subject.id]: !subExpanded,
+                                  }))
+                                }
+                                className="flex-1 min-w-0 min-h-[44px] flex items-center justify-between gap-2 px-2 py-1.5 text-left rounded-lg hover:bg-[var(--dashboard-surface-hover)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dashboard-focus-ring)] [touch-action:manipulation]"
+                              >
+                                <div className="min-w-0 flex items-center gap-2">
+                                  <span className="text-base shrink-0" aria-hidden="true">
+                                    {subject.icon}
+                                  </span>
+                                  <span
+                                    className="text-sm font-bold break-words"
+                                    style={{ color: "var(--dashboard-text-primary)" }}
+                                  >
+                                    {subName}
+                                  </span>
+                                </div>
+                                <div className="flex items-center gap-2 shrink-0">
+                                  <AccuracyBadge accuracyPct={subject.accuracyPct} lang={lang} />
+                                  <span
+                                    className="text-xs font-mono font-semibold tabular-nums"
+                                    style={{ color: "var(--dashboard-text-secondary)" }}
+                                  >
+                                    {formatNumberLocale(subject.questionCount, lang)}{" "}
+                                    {pickText(lang, PRACTICE_COPY.tree.questionsUnit)}
+                                  </span>
+                                  {subject.children.length > 0 &&
+                                    (subExpanded ? (
+                                      <CaretDown className="w-4 h-4 shrink-0" aria-hidden="true" />
+                                    ) : (
+                                      <CaretRight className="w-4 h-4 shrink-0" aria-hidden="true" />
+                                    ))}
+                                </div>
+                              </button>
+                            </div>
+
+                            {/* Independent Question Count Control per Subject */}
+                            {subState !== "unchecked" && (
+                              <div className="flex items-center gap-1 shrink-0 ml-2 border-l pl-2" style={{ borderColor: "var(--dashboard-border-muted)" }}>
+                                <button
+                                  type="button"
+                                  onClick={() => {
+                                    const currentCount = config.subjectCounts?.[subject.id] ?? 10;
+                                    const newCount = Math.max(1, currentCount - 5);
+                                    onConfigChange({
+                                      ...config,
+                                      subjectCounts: {
+                                        ...(config.subjectCounts || {}),
+                                        [subject.id]: newCount,
+                                      },
+                                    });
+                                  }}
+                                  className="h-8 w-8 min-h-[32px] min-w-[32px] rounded-lg border flex items-center justify-center transition-colors hover:bg-[var(--dashboard-surface-hover)]"
+                                  style={{
+                                    borderColor: "var(--dashboard-border-muted)",
+                                    color: "var(--dashboard-text-primary)",
+                                  }}
+                                  aria-label={`Decrease question count for ${subName}`}
                                 >
-                                  {subName}
-                                </span>
-                              </div>
-                              <div className="flex items-center gap-2 shrink-0">
-                                <AccuracyBadge accuracyPct={subject.accuracyPct} lang={lang} />
-                                <span
-                                  className="text-xs font-mono font-semibold tabular-nums"
-                                  style={{ color: "var(--dashboard-text-secondary)" }}
+                                  <Minus className="w-3.5 h-3.5" />
+                                </button>
+                                <input
+                                  type="number"
+                                  inputMode="numeric"
+                                  min={1}
+                                  max={200}
+                                  value={config.subjectCounts?.[subject.id] ?? 10}
+                                  onChange={(e) => {
+                                    const val = Math.max(1, Math.min(200, Math.floor(Number(e.target.value) || 1)));
+                                    onConfigChange({
+                                      ...config,
+                                      subjectCounts: {
+                                        ...(config.subjectCounts || {}),
+                                        [subject.id]: val,
+                                      },
+                                    });
+                                  }}
+                                  className="h-8 w-14 rounded-lg border px-1 text-center font-mono text-xs font-bold"
+                                  style={{
+                                    background: "var(--dashboard-input-bg)",
+                                    borderColor: "var(--dashboard-input-border)",
+                                    color: "var(--dashboard-text-primary)",
+                                  }}
+                                />
+                                <button
+                                  type="button"
+                                  onClick={() => {
+                                    const currentCount = config.subjectCounts?.[subject.id] ?? 10;
+                                    const newCount = Math.min(200, currentCount + 5);
+                                    onConfigChange({
+                                      ...config,
+                                      subjectCounts: {
+                                        ...(config.subjectCounts || {}),
+                                        [subject.id]: newCount,
+                                      },
+                                    });
+                                  }}
+                                  className="h-8 w-8 min-h-[32px] min-w-[32px] rounded-lg border flex items-center justify-center transition-colors hover:bg-[var(--dashboard-surface-hover)]"
+                                  style={{
+                                    borderColor: "var(--dashboard-border-muted)",
+                                    color: "var(--dashboard-text-primary)",
+                                  }}
+                                  aria-label={`Increase question count for ${subName}`}
                                 >
-                                  {formatNumberLocale(subject.questionCount, lang)}{" "}
-                                  {pickText(lang, PRACTICE_COPY.tree.questionsUnit)}
-                                </span>
-                                {subject.children.length > 0 &&
-                                  (subExpanded ? (
-                                    <CaretDown className="w-4 h-4 shrink-0" aria-hidden="true" />
-                                  ) : (
-                                    <CaretRight className="w-4 h-4 shrink-0" aria-hidden="true" />
-                                  ))}
+                                  <Plus className="w-3.5 h-3.5" />
+                                </button>
                               </div>
-                            </button>
+                            )}
                           </div>
 
                           {/* Level 2: Topic Rows */}
