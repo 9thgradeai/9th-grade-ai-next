@@ -324,6 +324,24 @@ async function main() {
     });
     const best = sorted[0] as {questionId: number; paperId: number};
     bestQuestionPerNorm.set(Number(norm), best.questionId);
+    const sorted = typedEntries.sort((a, b) => {
+      const aExplanation = a.explanation as string;
+      const bExplanation = b.explanation as string;
+      const aHasEx = aExplanation.trim().length > 0;
+      const bHasEx = bExplanation.trim().length > 0;
+      if (aHasEx !== bHasEx) return aHasEx ? -1 : 1;
+      const aCorrectAnswer = a.correctAnswer as string;
+      const bCorrectAnswer = b.correctAnswer as string;
+      const aHasAnswer = aCorrectAnswer.trim().length > 0;
+      const bHasAnswer = bCorrectAnswer.trim().length > 0;
+      if (aHasAnswer !== bHasAnswer) return aHasAnswer ? -1 : 1;
+      const aExLen = aExplanation.trim().length;
+      const bExLen = bExplanation.trim().length;
+      if (aExLen !== bExLen) return aExLen < bExLen ? -1 : 1;
+      return 0;
+    });
+    const best = sorted[0] as {questionId: number; paperId: number};
+    bestQuestionPerNorm.set(Number(norm), best.questionId);
     for (let i = 1; i < sorted.length; i++) {
       const q = sorted[i] as {questionId: number};
       questionsToRemap.push({ sourceQuestionId: q.questionId, targetQuestionId: best.questionId, newPaperId: best.paperId });
