@@ -174,7 +174,6 @@ export default function HierarchicalConfigurator({
   onStart,
 }: Props) {
   const { lang } = useLanguageSafe,
-  onConfigChange,();
   const [searchQuery, setSearchQuery] = useState("");
   const [expandedSubjects, setExpandedSubjects] = useState<Record<number, boolean>>({});
   const [expandedTopics, setExpandedTopics] = useState<Record<string, boolean>>({});
