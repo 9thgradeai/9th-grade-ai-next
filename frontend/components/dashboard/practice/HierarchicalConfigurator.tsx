@@ -21,8 +21,7 @@ import {
 import ModalPortal from "@/components/ui/ModalPortal";
 import { useDialogA11y } from "@/lib/use-dialog-a11y";
 import { useScrollLock } from "@/lib/use-scroll-lock";
-import { useLanguageSafe,
-  onConfigChange, } from "@/lib/lang-ctx";
+import { useLanguageSafe } from "@/lib/lang-ctx";
 import {
   PRACTICE_COPY,
   formatMinutesLabel,
@@ -173,7 +172,7 @@ export default function HierarchicalConfigurator({
   onRetryLoad,
   onStart,
 }: Props) {
-  const { lang } = useLanguageSafe,
+  const { lang } = useLanguageSafe()
   const [searchQuery, setSearchQuery] = useState("");
   const [expandedSubjects, setExpandedSubjects] = useState<Record<number, boolean>>({});
   const [expandedTopics, setExpandedTopics] = useState<Record<string, boolean>>({});

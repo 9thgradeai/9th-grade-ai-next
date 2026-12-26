@@ -71,6 +71,7 @@ export default function PracticeTab() {
     negativeMarks: 0.25,
     instantFeedback: true,
     viewMode: "stepped",
+    subjectCounts: {},
   });
   const [presetName, setPresetName] = useState("");
   const [presets, setPresets] = useState<SavedPreset[]>([]);
