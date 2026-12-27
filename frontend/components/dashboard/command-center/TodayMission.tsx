@@ -289,6 +289,7 @@ export default function TodayMission({
                 cy={60 + 54 * Math.sin((2 * Math.PI * Math.max(0, Math.min(100, orbitPct))) / 100 - Math.PI / 2)}
                 r="4"
                 fill="var(--dashboard-primary)"
+                style={{ boxShadow: "0 0 15px var(--dashboard-focus-ring)" }}
               />
             ) : null}
           </svg>
@@ -298,7 +299,7 @@ export default function TodayMission({
           </div>
         </div>
 
-        <div className="min-w-0 flex-1">
+        <div className="min-w-0 flex-1 flex-col items-start gap-4">
           {!hasMission ? (
             <EmptyState
               eyebrow={t(lang, "আজকের মিশন", "Today's Mission")}
@@ -337,10 +338,14 @@ export default function TodayMission({
               {mission!.estimateMin != null && (
                 <p
                   className="text-xs mt-2 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full border"
-                  style={{ color: "var(--dashboard-text-muted)", borderColor: "var(--dashboard-border-muted)", background: "var(--dashboard-surface-muted)" }}
+                  style={{
+                    color: "var(--dashboard-text-muted)",
+                    borderColor: "var(--dashboard-border-muted)",
+                    background: "var(--dashboard-surface)",
+                  }}
                 >
                   <Clock className="w-3 h-3" aria-hidden="true" />
-                  {t(lang, `আনুমানিক ${mission!.estimateMin} মিনিট`, `Est. ${mission!.estimateMin} minutes`)}
+                  {t(lang, `Est. ${mission!.estimateMin} minutes`, `Est. ${mission!.estimateMin} minutes`)}
                 </p>
               )}
               </div>

@@ -30,9 +30,9 @@ export default function StreakEngine({ streak, activeDays, labels, solved, accur
     <span
       className="inline-flex flex-wrap items-center gap-x-2.5 gap-y-1.5 px-3 py-1.5 rounded-full border text-xs font-bold"
       style={{
-        background: "var(--dashboard-warning-subtle)",
-        borderColor: "color-mix(in srgb, var(--dashboard-warning) 20%, transparent)",
-        color: "var(--dashboard-warning)",
+        background: "var(--dashboard-surface)",
+        borderColor: "color-mix(in srgb, var(--dashboard-primary) 20%, transparent)",
+        color: "var(--dashboard-primary)",
       }}
       role="status"
       aria-label={t(
@@ -50,8 +50,8 @@ export default function StreakEngine({ streak, activeDays, labels, solved, accur
       </span>
       <span
         className="hidden sm:inline-flex items-center gap-1 font-mono text-[11px]"
-        style={{ color: "var(--dashboard-primary)" }}
-        title={t(lang, "পরের লেভেল পর্যন্ত XP", "XP to next level")}
+        style={{ color: "var(--dashboard-text-primary)" }}
+        title={t(lang, "XP to next level", "XP to next level")}
       >
         Lv {level} · {intoLevel}/{forNext} XP
       </span>

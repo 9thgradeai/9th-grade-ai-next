@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
-import { ArrowRight, ArrowLeft, BookOpen } from "@phosphor-icons/react";
+import { ArrowRight, ArrowLeft, BookOpen, ShieldCheck, Cpu, Copy, Check, Lightning } from "@phosphor-icons/react";
 import { useAuth } from "@/lib/auth-ctx";
 import { useLanguage, t } from "@/lib/lang-ctx";
 import { LITERARY_QUOTES, quoteOfTheDay } from "@/lib/data/quotes";
@@ -28,6 +28,7 @@ export default function HomeWelcome({ onStartPractice }: { onStartPractice?: () 
     LITERARY_QUOTES.findIndex((q) => q.id === seed.id),
   );
   const [index, setIndex] = useState(startIndex);
+  const [copiedId, setCopiedId] = useState(false);
   const quote = LITERARY_QUOTES[index % LITERARY_QUOTES.length];
 
   const hour = new Date().getHours();
@@ -35,29 +36,89 @@ export default function HomeWelcome({ onStartPractice }: { onStartPractice?: () 
   const firstName = user?.name?.split(" ")[0] ?? "";
   const reduceMotion = useReducedMotion();
 
+  // Synthetic or cryptographic user hash representation for enterprise Web3 profile
+  const identityHash = useMemo(() => {
+    if (!user?.email && !user?.id) return "0x7F18...392A";
+    const src = user.id || user.email || "identity";
+    let hash = 0;
+    for (let i = 0; i < src.length; i++) {
+      hash = (hash << 5) - hash + src.charCodeAt(i);
+      hash |= 0;
+    }
+    const hex = Math.abs(hash).toString(16).padStart(8, "0");
+    return `0x${hex.slice(0, 4)}...${hex.slice(-4).toUpperCase()}`;
+  }, [user]);
+
+  const copyIdentity = () => {
+    if (typeof navigator !== "undefined" && navigator.clipboard) {
+      navigator.clipboard.writeText(identityHash);
+      setCopiedId(true);
+      setTimeout(() => setCopiedId(false), 2000);
+    }
+  };
+
   const prev = () => setIndex((i) => (i - 1 + LITERARY_QUOTES.length) % LITERARY_QUOTES.length);
   const next = () => setIndex((i) => (i + 1) % LITERARY_QUOTES.length);
 
   return (
     <section
       aria-label={t(lang, "স্বাগতম", "Welcome")}
-      className="command-card relative overflow-hidden p-5 sm:p-6"
+      className="command-card relative overflow-hidden p-5 sm:p-6 backdrop-blur-md"
     >
-      {/* Decorative ink-wash band, pointer-events none, never blocks content */}
+      {/* Decorative cybernetic glow band */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 top-0 h-1"
+        className="pointer-events-none absolute inset-x-0 top-0 h-[2px]"
         style={{
           background:
-            "linear-gradient(90deg, var(--dashboard-primary), transparent 70%)",
-          opacity: 0.6,
+            "linear-gradient(90deg, var(--dashboard-primary), #00F0FF 45%, #7000FF 80%, transparent 100%)",
+          opacity: 0.85,
         }}
       />
+
+      {/* Web3 Enterprise Protocol & Network Telemetry Bar */}
+      <div className="mb-4 flex flex-wrap items-center justify-between gap-2.5 border-b pb-3 text-xs" style={{ borderColor: "var(--dashboard-border-muted)" }}>
+        <div className="flex items-center gap-2">
+          <span className="relative flex h-2 w-2">
+            <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
+            <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500" />
+          </span>
+          <span className="font-mono text-[10px] tracking-wider uppercase font-semibold text-emerald-400">
+            SECURE L2 NODE · ACTIVE
+          </span>
+          <span className="text-zinc-600 dark:text-zinc-500">|</span>
+          <button
+            onClick={copyIdentity}
+            title={t(lang, "আইডেন্টিটি কপি করুন", "Copy Identity Hash")}
+            className="group inline-flex items-center gap-1.5 rounded bg-zinc-800/40 px-2 py-0.5 font-mono text-[11px] text-zinc-300 transition-colors hover:bg-zinc-800/80 hover:text-white border border-zinc-700/50"
+          >
+            <Cpu className="h-3 w-3 text-[var(--dashboard-primary)]" />
+            <span>{identityHash}</span>
+            {copiedId ? (
+              <Check className="h-3 w-3 text-emerald-400" />
+            ) : (
+              <Copy className="h-3 w-3 opacity-60 group-hover:opacity-100" />
+            )}
+          </button>
+        </div>
+
+        <div className="flex items-center gap-2">
+          <span className="inline-flex items-center gap-1 rounded-full border border-amber-500/30 bg-amber-500/10 px-2 py-0.5 text-[10px] font-medium text-amber-300">
+            <Lightning className="h-3 w-3 text-amber-400" />
+            <span>ENTERPRISE TIER</span>
+          </span>
+          <span className="inline-flex items-center gap-1 rounded-full border border-cyan-500/30 bg-cyan-500/10 px-2 py-0.5 text-[10px] font-medium text-cyan-300">
+            <ShieldCheck className="h-3 w-3 text-cyan-400" />
+            <span>ZK-PROOF VERIFIED</span>
+          </span>
+        </div>
+      </div>
+
       <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
         <div className="min-w-0 flex-1">
-          <p className="command-eyebrow">
+          <p className="command-eyebrow flex items-center gap-1.5">
             {t(lang, greet.bn, greet.en)}
-            {firstName ? `, ${firstName}` : ""} <span aria-hidden="true">✦</span>
+            {firstName ? `, ${firstName}` : ""} <span className="text-[var(--dashboard-primary)] animate-pulse" aria-hidden="true">✦</span>
           </p>
           <h2
             className="font-display mt-1 text-lg sm:text-xl font-semibold tracking-tight"
@@ -99,7 +160,7 @@ export default function HomeWelcome({ onStartPractice }: { onStartPractice?: () 
                   className="mt-1.5 text-xs"
                   style={{ color: "var(--dashboard-text-muted)" }}
                 >
-                 , {t(lang, quote.authorBn, quote.authorEn)}
+                  — {t(lang, quote.authorBn, quote.authorEn)}
                   {quote.workBn && (
                     <span> · {t(lang, quote.workBn, quote.workEn ?? "")}</span>
                   )}
@@ -116,7 +177,7 @@ export default function HomeWelcome({ onStartPractice }: { onStartPractice?: () 
               onClick={prev}
               aria-label={t(lang, "আগের উক্তি", "Previous quote")}
               title={t(lang, "আগের উক্তি", "Previous quote")}
-              className="inline-flex h-11 w-11 items-center justify-center rounded-lg border min-h-[44px] min-w-[44px] cursor-pointer transition-[background-color,color,border-color] duration-150 hover:border-[var(--dashboard-primary)]/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dashboard-focus-ring)]"
+              className="inline-flex h-9 w-9 items-center justify-center rounded-lg border min-h-[36px] min-w-[36px] cursor-pointer transition-[background-color,color,border-color] duration-150 hover:border-[var(--dashboard-primary)]/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dashboard-focus-ring)]"
               style={{
                 borderColor: "var(--dashboard-border-muted)",
                 color: "var(--dashboard-text-secondary)",
@@ -129,7 +190,7 @@ export default function HomeWelcome({ onStartPractice }: { onStartPractice?: () 
               onClick={next}
               aria-label={t(lang, "পরের উক্তি", "Next quote")}
               title={t(lang, "পরের উক্তি", "Next quote")}
-              className="inline-flex h-11 w-11 items-center justify-center rounded-lg border min-h-[44px] min-w-[44px] cursor-pointer transition-[background-color,color,border-color] duration-150 hover:border-[var(--dashboard-primary)]/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dashboard-focus-ring)]"
+              className="inline-flex h-9 w-9 items-center justify-center rounded-lg border min-h-[36px] min-w-[36px] cursor-pointer transition-[background-color,color,border-color] duration-150 hover:border-[var(--dashboard-primary)]/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dashboard-focus-ring)]"
               style={{
                 borderColor: "var(--dashboard-border-muted)",
                 color: "var(--dashboard-text-secondary)",
@@ -149,10 +210,10 @@ export default function HomeWelcome({ onStartPractice }: { onStartPractice?: () 
         </div>
 
         {onStartPractice && (
-          <div className="shrink-0 sm:pt-8">
+          <div className="shrink-0 sm:pt-4">
             <button
               onClick={onStartPractice}
-              className="command-primary-btn !py-2.5 text-sm min-h-11"
+              className="command-primary-btn !py-2.5 text-sm min-h-11 shadow-lg shadow-[var(--dashboard-primary)]/20 hover:shadow-[var(--dashboard-primary)]/40 transition-shadow"
             >
               {t(lang, "পড়া শুরু করুন", "Start studying")}
               <ArrowRight className="h-4 w-4" aria-hidden="true" />

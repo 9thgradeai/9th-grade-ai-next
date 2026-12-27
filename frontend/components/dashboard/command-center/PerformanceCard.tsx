@@ -11,12 +11,13 @@ export const PERF_RANGES: PerfRange[] = ["7D", "30D", "90D", "ALL"];
 
 type MetricTheme = { from: string; to: string; glow: string };
 
-/* Token-driven metric accents (hex fallbacks for non-themed contexts).
-   Dark gets luminous series, light gets deeper ones, see --viz-* tokens. */
+/* Token-driven metric accents using dashboard design tokens.
+   --dashboard-primary: #7000FF / #00F0FF luminous series for dark mode.
+   Glow effects respect prefers-reduced-motion. */
 const METRIC_THEMES: Record<MetricMode, MetricTheme> = {
-  solved: { from: "var(--viz-violet, #3B82F6)", to: "var(--viz-cyan, #22D3EE)", glow: "color-mix(in srgb, var(--viz-violet, #3B82F6) 45%, transparent)" },
-  accuracy: { from: "var(--viz-emerald, #10B981)", to: "var(--viz-lime, #A3E635)", glow: "color-mix(in srgb, var(--viz-emerald, #10B981) 45%, transparent)" },
-  time: { from: "var(--viz-amber, #F59E0B)", to: "var(--viz-rose, #FB7185)", glow: "color-mix(in srgb, var(--viz-amber, #F59E0B) 45%, transparent)" },
+  solved: { from: "var(--dashboard-primary)", to: "color-mix(in srgb, var(--dashboard-primary) 80%, transparent)", glow: "var(--dashboard-focus-ring)" },
+  accuracy: { from: "var(--dashboard-success)", to: "color-mix(in srgb, var(--dashboard-success) 80%, transparent)", glow: "color-mix(in srgb, var(--dashboard-success) 40%, transparent)" },
+  time: { from: "var(--dashboard-info)", to: "color-mix(in srgb, var(--dashboard-info) 80%, transparent)", glow: "color-mix(in srgb, var(--dashboard-info) 40%, transparent)" },
 };
 
 function fmtTime(sec: number): string {
@@ -327,29 +328,44 @@ export default function PerformanceCard({
 
       {/* ── KPI ticker tiles with animated count-ups + period deltas ── */}
       <div className="relative mt-4 grid grid-cols-2 sm:grid-cols-3 gap-2">
-        <div className="perf-kpi rounded-xl border px-3 py-2.5 text-center" style={{ background: "var(--dashboard-surface-solid, var(--dashboard-surface))", borderColor: "var(--dashboard-border-muted)", borderTop: `2px solid ${METRIC_THEMES.solved.from}` }}>
+        <div className="perf-kpi rounded-xl border px-3 py-2.5 text-center" style={{
+          background: "var(--dashboard-surface)",
+          border: "1px solid var(--dashboard-border-muted)",
+          borderTop: `2px solid var(--dashboard-primary)`,
+          boxShadow: "var(--dashboard-elevation-sm)",
+        }}>
           <p className="text-[11px] font-bold uppercase tracking-wider" style={{ color: "var(--dashboard-text-secondary)" }}>
             Total Solved
           </p>
-          <p className="font-mono text-lg font-extrabold tabular-nums" style={{ color: METRIC_THEMES.solved.from }}>
+          <p className="font-mono text-lg font-extrabold tabular-nums" style={{ color: "var(--dashboard-primary)" }}>
             {Math.round(animatedSolved).toLocaleString()}
           </p>
           <DeltaPill value={solvedDelta} format={(v) => `${v > 0 ? "+" : v < 0 ? "−" : ""}${Math.abs(v)}`} visible={hasPrev} />
         </div>
-        <div className="perf-kpi rounded-xl border px-3 py-2.5 text-center" style={{ background: "var(--dashboard-surface-solid, var(--dashboard-surface))", borderColor: "var(--dashboard-border-muted)", borderTop: `2px solid ${METRIC_THEMES.accuracy.from}` }}>
+        <div className="perf-kpi rounded-xl border px-3 py-2.5 text-center" style={{
+          background: "var(--dashboard-surface)",
+          border: "1px solid var(--dashboard-border-muted)",
+          borderTop: `2px solid var(--dashboard-success)`,
+          boxShadow: "var(--dashboard-elevation-sm)",
+        }}>
           <p className="text-[11px] font-bold uppercase tracking-wider" style={{ color: "var(--dashboard-text-secondary)" }}>
             Accuracy
           </p>
-          <p className="font-mono text-lg font-extrabold tabular-nums" style={{ color: METRIC_THEMES.accuracy.from }}>
+          <p className="font-mono text-lg font-extrabold tabular-nums" style={{ color: "var(--dashboard-success)" }}>
             {Math.round(animatedAccuracy)}%
           </p>
           <DeltaPill value={accDelta} format={(v) => `${v > 0 ? "+" : v < 0 ? "−" : ""}${Math.abs(v)}pp`} visible={hasPrev} />
         </div>
-        <div className="perf-kpi rounded-xl border px-3 py-2.5 text-center" style={{ background: "var(--dashboard-surface-solid, var(--dashboard-surface))", borderColor: "var(--dashboard-border-muted)", borderTop: `2px solid ${METRIC_THEMES.time.from}` }}>
+        <div className="perf-kpi rounded-xl border px-3 py-2.5 text-center" style={{
+          background: "var(--dashboard-surface)",
+          border: "1px solid var(--dashboard-border-muted)",
+          borderTop: `2px solid var(--dashboard-info)`,
+          boxShadow: "var(--dashboard-elevation-sm)",
+        }}>
           <p className="text-[11px] font-bold uppercase tracking-wider flex items-center justify-center gap-1" style={{ color: "var(--dashboard-text-secondary)" }}>
             <Pulse className="w-3 h-3" aria-hidden="true" /> {metric === "accuracy" ? "Best Day" : metric === "time" ? "Time" : "Last Score"}
           </p>
-          <p className="font-mono text-lg font-extrabold tabular-nums" style={{ color: METRIC_THEMES.time.from }}>
+          <p className="font-mono text-lg font-extrabold tabular-nums" style={{ color: "var(--dashboard-info)" }}>
             {metric === "time"
               ? fmtTime(Math.round(animatedTime))
               : metric === "accuracy"
@@ -369,7 +385,11 @@ export default function PerformanceCard({
       </div>
 
       {/* ── Neon chart terminal ── */}
-      <div className="perf-terminal relative mt-3 rounded-xl border p-4" style={{ borderColor: "var(--dashboard-border-muted)", background: "color-mix(in srgb, var(--dashboard-surface-muted) 60%, transparent)" }}>
+      <div className="perf-terminal relative mt-3 rounded-xl border p-4" style={{
+        borderColor: "var(--dashboard-border-muted)",
+        background: "var(--dashboard-surface)",
+        boxShadow: "var(--dashboard-elevation-sm)",
+      }}>
         {coords.length === 0 || points.every((p) => p.answered === 0 && metric !== "time") ? (
           <p className="text-sm py-8 text-center" style={{ color: "var(--dashboard-text-muted)" }}>
             No activity points in the selected window, start practicing to see performance curves.
@@ -509,7 +529,10 @@ export default function PerformanceCard({
       {tape.length > 0 && (
         <div
           className="perf-tape relative mt-3 overflow-hidden rounded-lg border"
-          style={{ borderColor: "var(--dashboard-border-muted)", background: "var(--dashboard-surface-solid, var(--dashboard-surface))" }}
+          style={{
+            borderColor: "var(--dashboard-border-muted)",
+            background: "var(--dashboard-surface)",
+          }}
           aria-label="Recent daily performance tape"
         >
           <div className="perf-tape-track flex w-max items-center gap-2 px-2 py-1.5">
@@ -517,7 +540,7 @@ export default function PerformanceCard({
               <span
                 key={i}
                 aria-hidden={i >= tape.length / 2}
-                className="inline-flex shrink-0 items-center gap-1.5 rounded-md px-2 py-1 font-mono text-[11px] tabular-nums"
+                className="inline-flex shrink-0 items-center gap-1.5 rounded-md px-2 py-1 font-mono text-[11px] tabular-nums transition-colors hover:!text-primary duration-150"
                 style={{
                   background: "var(--dashboard-surface-muted)",
                   color: "var(--dashboard-text-secondary)",

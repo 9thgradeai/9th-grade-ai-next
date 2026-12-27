@@ -55,8 +55,12 @@ export default function HeaderActions({ onOpenShortcuts }: HeaderActionsProps) {
         onClick={onOpenShortcuts}
         aria-label={pickLang(lang, "কীবোর্ড শর্টকাট", "Keyboard shortcuts")}
         title={pickLang(lang, "কীবোর্ড শর্টকাট (?)", "Keyboard shortcuts (?)")}
-        className="hidden md:inline-flex items-center justify-center w-11 h-11 min-h-[44px] min-w-[44px] rounded-xl border focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dashboard-focus-ring)]"
-        style={{ borderColor: "var(--dashboard-border-muted)", color: "var(--dashboard-text-secondary)", background: "var(--dashboard-surface-muted)" }}
+        className="hidden md:inline-flex items-center justify-center w-12 h-12 rounded-xl border focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dashboard-focus-ring)]"
+        style={{
+          borderColor: "var(--dashboard-border-muted)",
+          color: "var(--dashboard-text-secondary)",
+          background: "var(--dashboard-surface)",
+        }}
       >
         <Question className="w-4 h-4" />
       </button>

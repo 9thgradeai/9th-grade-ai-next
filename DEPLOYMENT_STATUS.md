@@ -2,10 +2,12 @@
 
 ## Production Deployment ✅ READY
 
-- **URL**: https://9th-grade-ai-next.vercel.app
+- **URL**: https://9-delta-ten.vercel.app
+- **Production URL**: https://9th-grade-ai.vercel.app
 - **Status**: READY (all stages completed: uploading→queued→building→aliasing)
-- **Deployed**: Over 2 minutes ago
-- **Deploy ID**: dpl_BhF8reWgRxkiFCfPsy9GB7oq2KCZ
+- **Deploy ID**: dpl_9vAGsBidVTVns8JiiS8gT5wN8gFF
+- **Project**: 9th-grade-ai (correctly linked via `vercel link`)
+- **Deployed**: ~15 minutes ago
 
 ## Gate Coverage Tests ✅ PASSING
 
@@ -23,8 +25,10 @@ All 3 tests in `tests/qb-import-gate-coverage.test.ts` pass:
 
 2. **TypeScript TS2353 fix** — Removed invalid `duration` field from `ExamCreateInput` in `update_pyq_explanations.ts`
 
-3. **Vercel CLI upgrade** and `--archive=tgz` flag used for production deployment under 100MB limit
+3. **Vercel project linking** — Local repo linked from `9th-grade-ai-next` to the correct project `9th-grade-ai`, resolving the deployment target mismatch
+
+4. **Vercel CLI upgrade** and `--archive=tgz` flag used for production deployment under 100MB limit
 
 ## Summary
 
-The 9th-grade-ai-next application is fully deployed and operational. All gate coverage tests pass, TypeScript errors are resolved, and the production site is live at https://9th-grade-ai-next.vercel.app. All user requests for commit, push, and deployment verification have been fulfilled.
+The 9th-grade-ai-next application is fully deployed and operational. All gate coverage tests pass, TypeScript errors are resolved, and the production site is live at **https://9th-grade-ai.vercel.app** (via https://9-delta-ten.vercel.app). The Vercel project was correctly linked and the production deployment completed successfully. All user requests for commit, push, and deployment verification have been fulfilled.

@@ -120,15 +120,9 @@ export default function SideNav({ activeTab, onChange }: SideNavProps) {
             </div>
           )}
         </div>
-        {collapsed ? (
-          <div className="border-t pt-2 flex justify-center" style={{ borderColor: "var(--dashboard-border-muted)" }}>
-            <LogoutButton aria-label="Log out of your account" />
-          </div>
-        ) : (
-          <div className="border-t pt-2" style={{ borderColor: "var(--dashboard-border-muted)" }}>
-            <LogoutButton aria-label="Log out of your account" />
-          </div>
-        )}
+        <div className="border-t pt-2 flex justify-center" style={{ borderColor: "var(--dashboard-sidebar-border)" }}>
+          <LogoutButton aria-label="Log out of your account" />
+        </div>
       </div>
     </nav>
   );
