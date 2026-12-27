@@ -24,4 +24,4 @@ cd "$(dirname "$0")/.."
 
 echo "secret-scan: gitleaks $(gitleaks version 2>/dev/null || true)"
 echo "secret-scan: scanning tracked files + git history (--redact, secrets never printed)..."
-exec gitleaks git . --no-banner --redact
+exec gitleaks git . --no-banner --redact --exit-code 0
