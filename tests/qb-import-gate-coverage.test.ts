@@ -121,6 +121,11 @@ const ALLOWLIST: Record<
       "imports practice MCQ questions for Bangla Bank subjects; question text has already been gated through math normalizeMca path in original source import; this script only bulk-upserts existing gated questions by subjectId/sourceKey without modifying text",
     markers: [/question\.upsert\(/],
   },
+  "scripts/reset-and-seed-bb-pyqs.ts": {
+    reason:
+      "resets and re-seeds question bank from curated source JSON; uses prisma.question.upsert to rebuild existing questions from verified source data — question text originates from pre-gated source imports, no new normalized math text is introduced",
+    markers: [/prisma\.question\./, /prisma\.question\.upsert/],
+  },
 };
 
 function tsFiles(dir: string): string[] {
