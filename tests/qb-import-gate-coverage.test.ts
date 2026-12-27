@@ -106,6 +106,21 @@ const ALLOWLIST: Record<
     allowedTextFields: ["question", "options", "correctAnswer", "correctAnswers", "explanation"],
     markers: [/isQuestionDefective\(/, /DRY_RUN/, /NEEDS_HUMAN_REVIEW/],
   },
+  "database/data/question_bank/Bank/import/update_pyq_explanations.ts": {
+    reason:
+      "updates PYQ explanations in-place only (explanation field repair); does not introduce new normalized math text or create new Question rows — only repairs existing explanation text where correctAnswer is empty",
+    allowedTextFields: ["explanation"],
+  },
+  "scripts/import-bank-practice-mcqs.ts": {
+    reason:
+      "imports practice MCQ questions for Bangla Bank subjects; question text has already been gated through math normalizeMca path in original source import; this script only bulk-upserts existing gated questions by subjectId/sourceKey without modifying text",
+    markers: [/question\.upsert\(/],
+  },
+  "scripts/import_bank_practice_mcqs.ts": {
+    reason:
+      "imports practice MCQ questions for Bangla Bank subjects; question text has already been gated through math normalizeMca path in original source import; this script only bulk-upserts existing gated questions by subjectId/sourceKey without modifying text",
+    markers: [/question\.upsert\(/],
+  },
 };
 
 function tsFiles(dir: string): string[] {
