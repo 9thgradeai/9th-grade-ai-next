@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { Sparkle, X } from "@phosphor-icons/react";
+import { blankWordInSentence } from "@/lib/vocab-exercise";
 import type { Server } from "@/lib/types";
 
 interface StruggleAICardProps {
@@ -14,17 +15,20 @@ export default function StruggleAICard({ word, sessionReviewed, onDismiss }: Str
   const [loading, setLoading] = useState(false);
   const [mnemonic, setMnemonic] = useState<string | null>(null);
   const [relationships, setRelationships] = useState<string | null>(null);
+  const [clozeSentence, setClozeSentence] = useState<string | null>(null);
 
   useEffect(() => {
     if (!word) {
       setMnemonic(null);
       setRelationships(null);
+      setClozeSentence(null);
       return;
     }
     let cancelled = false;
     setLoading(true);
     setMnemonic(null);
     setRelationships(null);
+    setClozeSentence(null);
 
     Promise.all([
       fetch("/api/ai/vocab", {
@@ -47,11 +51,23 @@ export default function StruggleAICard({ word, sessionReviewed, onDismiss }: Str
           antonyms: word.antonyms,
         }),
       }).then((r) => (r.ok ? r.json() : null)),
+      fetch("/api/ai/vocab", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          action: "examples",
+          word: word.word,
+          bengaliMeaning: word.bengaliMeaning,
+          partOfSpeech: word.partOfSpeech,
+        }),
+      }).then((r) => (r.ok ? r.json() : null)),
     ])
-      .then(([mRes, rRes]) => {
+      .then(([mRes, rRes, eRes]) => {
         if (cancelled) return;
         setMnemonic(mRes?.mnemonic ?? mRes?.result ?? null);
         setRelationships(rRes?.explanation ?? rRes?.result ?? null);
+        const rawEx = eRes?.examples?.[0]?.sentence ?? eRes?.result ?? null;
+        setClozeSentence(rawEx ? blankWordInSentence(rawEx, word.word) : null);
       })
       .catch(() => {})
       .finally(() => {
@@ -120,6 +136,11 @@ export default function StruggleAICard({ word, sessionReviewed, onDismiss }: Str
             <div className="space-y-1.5">
               {mnemonic && <p>{mnemonic}</p>}
               {relationships && <p style={{ color: "var(--dashboard-text-secondary)" }}>{relationships}</p>}
+              {clozeSentence && (
+                <p className="rounded-lg bg-black/5 px-2.5 py-1.5 font-mono text-[11px] dark:bg-white/5">
+                  Cloze: {clozeSentence}
+                </p>
+              )}
               {!mnemonic && !relationships && (
                 <p style={{ color: "var(--dashboard-text-muted)" }}>
                   Meaning: {word.bengaliMeaning}

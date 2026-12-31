@@ -362,6 +362,8 @@ export default function VocabTab() {
     setSessionReviewed((p) => p + 1);
     if (rating === "again" || rating === "hard") {
       setStruggleWord(current);
+      invalidateCache("/api/ai/student-model");
+      invalidateCache("/api/preparation-intelligence");
     } else {
       setStruggleWord(null);
     }
