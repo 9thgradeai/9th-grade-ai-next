@@ -115,7 +115,7 @@ function TabSwitcher({ tab }: { tab: TabId }) {
   return (
     <AnimatePresence mode="wait" initial={false}>
       <motion.div
-        key={activeTab}
+        key={tab}
         initial={{ opacity: 0, y: shouldReduceMotion ? 0 : 12 }}
         animate={{ opacity: 1, y: 0 }}
         exit={{ opacity: 0, y: shouldReduceMotion ? 0 : -12 }}

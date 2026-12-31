@@ -147,7 +147,7 @@ function ShortcutsSheet({ open, onClose }: { open: boolean; onClose: () => void 
   if (!open) return null;
   return (
     <div className="fixed inset-0 z-[var(--z-modal)] flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-label={t("shell.shortcuts")}>
-      <div className="absolute inset-0 backdrop-blur-sm" style={{ background: "var(--dashboard-overlay)" }} onClick={onClose} />
+      <button type="button" aria-label={t("common.close")} className="absolute inset-0 backdrop-blur-sm" style={{ background: "var(--dashboard-overlay)" }} onClick={onClose} />
       <div ref={ref} tabIndex={-1} className="relative w-full max-w-md rounded-2xl border shadow-xl p-5" style={{ background: "var(--dashboard-surface-solid)", borderColor: "var(--dashboard-border-muted)" }}>
         <div className="flex items-center justify-between">
           <h2 className="text-sm font-bold" style={{ color: "var(--dashboard-text-primary)" }}>{t("shell.shortcuts")}</h2>
