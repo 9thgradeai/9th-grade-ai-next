@@ -1,5 +1,7 @@
 "use client";
 
+import Link from "next/link";
+
 import type { ReactNode } from "react";
 import { API_ERRORS, type ApiErrorCode } from "@/lib/ui-states";
 
@@ -100,9 +102,9 @@ export default function ErrorState({
       {code === "AUTH_ERROR" && (
         <p className="mt-4 max-w-sm text-[11px] leading-relaxed" style={{ color: "var(--text-muted)" }}>
           Your session may have expired.{" "}
-          <a href="/login" className="underline" style={{ color: "var(--accent)" }}>
+          <Link href="/login" className="underline" style={{ color: "var(--accent)" }}>
             Sign in again
-          </a>{" "}
+          </Link>{" "}
           to continue.
         </p>
       )}
