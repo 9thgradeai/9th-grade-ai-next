@@ -209,11 +209,13 @@ export const AuthProvider = ({ children }: { children: React.ReactNode }) => {
 const DEFAULT_AUTH_CONTEXT: AuthContextType = {
   user: null,
   isLoading: false,
-  login: async () => false,
-  register: async () => false,
+  login: async () => {},
+  register: async () => {},
   logout: async () => {},
-  updateProfile: async () => false,
-  refreshToken: async () => false,
+  updateProfile: async () => {
+    throw new Error("AuthProvider is not mounted");
+  },
+  refreshToken: async () => {},
   tokenExpiry: null,
 };
 
