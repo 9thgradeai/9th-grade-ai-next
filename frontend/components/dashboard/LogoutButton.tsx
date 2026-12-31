@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { SignOut, Spinner } from "@phosphor-icons/react";
-import { useUser } from "@clerk/nextjs";
+import { useAuth } from "@/lib/auth-ctx";
 import { useT } from "@/lib/i18n";
 
 interface LogoutButtonProps {
@@ -17,11 +17,7 @@ export default function LogoutButton({
   "aria-label": ariaLabel,
 }: LogoutButtonProps) {
   const t = useT();
-  const { user, isLoaded } = useUser();
-  const logout = async () => {
-    if (!user) return;
-    await user.signOut();
-  };
+  const { logout } = useAuth();
   const label = ariaLabel ?? t("auth.logoutLabel");
   const [pending, setPending] = useState(false);
 

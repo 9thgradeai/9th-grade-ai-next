@@ -252,7 +252,7 @@ export default function VocabAlphabeticalView() {
           {/* Progress info */}
           {currentWord && (
             <div className="mt-4 text-xs text-[var(--dashboard-text-muted)]">
-              {t(lang, "শুভклিষ্ট", "Progress")}
+              {t(lang, "অগ্রগতি", "Progress")}
               : {currentIndex + 1} {t(lang, "এর মধ্যে", "of")}
               {totalWords} {t(lang, "শব্দ", "words")}
               {currentLetterIndex === 0 ? ` (${t(lang, "আমেগুলো", "All")})` : ` (${t(lang, "অক্ষর", "Letter")} ${ALPHABET[currentLetterIndex]})`}

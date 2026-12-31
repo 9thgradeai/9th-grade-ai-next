@@ -35,7 +35,7 @@ type AvatarShape = 'circle' | 'square' | 'rounded';
 type AvatarStatusPosition = 'bottom-right' | 'bottom-left' | 'top-right' | 'top-left';
 
 const sizeStyles: Record<AvatarSize, { container: string; text: string }> = {
-  xs: { container: 'w-6 h-6', text: 'text-[10px]' },
+  xs: { container: 'w-6 h-6', text: 'text-xs' },
   sm: { container: 'w-8 h-8', text: 'text-[11px]' },
   md: { container: 'w-10 h-10', text: 'text-sm' },
   lg: { container: 'w-12 h-12', text: 'text-base' },

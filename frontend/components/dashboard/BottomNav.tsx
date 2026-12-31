@@ -135,7 +135,7 @@ export default function BottomNav({ activeTab, onChange }: BottomNavProps) {
             aria-modal="true"
             aria-label={t(lang, "আরও নেভিগেশন", "More navigation")}
           >
-            <div className="absolute inset-0 backdrop-blur-sm" style={{ background: "var(--dashboard-overlay)" }} onClick={closeMore} />
+            <button type="button" aria-label={t(lang, "বন্ধ করুন", "Close")} className="absolute inset-0 backdrop-blur-sm" style={{ background: "var(--dashboard-overlay)" }} onClick={closeMore} />
             <motion.div
               ref={sheetRef}
               tabIndex={-1}

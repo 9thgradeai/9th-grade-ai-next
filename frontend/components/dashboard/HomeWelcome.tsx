@@ -83,7 +83,7 @@ export default function HomeWelcome({ onStartPractice }: { onStartPractice?: () 
             <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
             <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500" />
           </span>
-          <span className="font-mono text-[10px] tracking-wider uppercase font-semibold text-emerald-400">
+          <span className="font-mono text-xs tracking-wider uppercase font-semibold text-emerald-400">
             SECURE L2 NODE · ACTIVE
           </span>
           <span className="text-zinc-600 dark:text-zinc-500">|</span>
@@ -103,11 +103,11 @@ export default function HomeWelcome({ onStartPractice }: { onStartPractice?: () 
         </div>
 
         <div className="flex items-center gap-2">
-          <span className="inline-flex items-center gap-1 rounded-full border border-amber-500/30 bg-amber-500/10 px-2 py-0.5 text-[10px] font-medium text-amber-300">
+          <span className="inline-flex items-center gap-1 rounded-full border border-amber-500/30 bg-amber-500/10 px-2 py-0.5 text-xs font-medium text-amber-300">
             <Lightning className="h-3 w-3 text-amber-400" />
             <span>ENTERPRISE TIER</span>
           </span>
-          <span className="inline-flex items-center gap-1 rounded-full border border-cyan-500/30 bg-cyan-500/10 px-2 py-0.5 text-[10px] font-medium text-cyan-300">
+          <span className="inline-flex items-center gap-1 rounded-full border border-cyan-500/30 bg-cyan-500/10 px-2 py-0.5 text-xs font-medium text-cyan-300">
             <ShieldCheck className="h-3 w-3 text-cyan-400" />
             <span>ZK-PROOF VERIFIED</span>
           </span>
