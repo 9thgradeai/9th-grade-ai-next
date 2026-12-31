@@ -47,6 +47,8 @@ export async function POST(request: Request) {
         "X-AI-Model": model,
         "X-Request-Id": requestId,
         "X-Response-Time": getTime() + "ms",
+        "Deprecation": "true",
+        "X-AI-Deprecated-By": "/api/ai/agent",
       },
     });
     applySecurityHeaders(res);
