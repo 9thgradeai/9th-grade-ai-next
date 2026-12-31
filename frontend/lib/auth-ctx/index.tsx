@@ -206,10 +206,18 @@ export const AuthProvider = ({ children }: { children: React.ReactNode }) => {
   );
 };
 
+const DEFAULT_AUTH_CONTEXT: AuthContextType = {
+  user: null,
+  isLoading: false,
+  login: async () => false,
+  register: async () => false,
+  logout: async () => {},
+  updateProfile: async () => false,
+  refreshToken: async () => false,
+  tokenExpiry: null,
+};
+
 export const useAuth = () => {
   const context = useContext(AuthContext);
-  if (context === undefined) {
-    throw new Error("useAuth must be used within an AuthProvider");
-  }
-  return context;
+  return context ?? DEFAULT_AUTH_CONTEXT;
 };
