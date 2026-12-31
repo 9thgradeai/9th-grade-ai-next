@@ -62,7 +62,7 @@ export default function AskAICopilotButton({
     } finally {
       setLoading(false);
     }
-  }, [loading, question, context, intent, answer]);
+  }, [loading, question, context, intent]);
 
   const handleClose = () => {
     abortRef.current?.abort();
@@ -73,7 +73,7 @@ export default function AskAICopilotButton({
     <div className={className}>
       <button
         type="button"
-        onClick={handleAsk}
+        onClick={() => { void handleAsk(); }}
         disabled={loading}
         className="inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-medium transition-colors hover:opacity-90 disabled:opacity-60"
         style={{
