@@ -1,7 +1,7 @@
 import { Suspense } from "react";
 import { pageMeta } from "@/lib/seo";
 import type { Metadata } from "next";
-import { SignIn } from "@clerk/nextjs";
+import LoginEntry from "@/components/auth/LoginEntry";
 
 export const metadata: Metadata = pageMeta({
   path: "/login",
@@ -14,7 +14,7 @@ export const metadata: Metadata = pageMeta({
 export default function LoginPage() {
   return (
     <Suspense fallback={null}>
-      <SignIn />
+      <LoginEntry />
     </Suspense>
   );
 }

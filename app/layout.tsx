@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Geist, Space_Grotesk, Hind_Siliguri, Bricolage_Grotesque } from "next/font/google";
-import { ClerkProvider } from "@clerk/nextjs";
+import { AuthProvider } from "@/lib/auth-ctx";
 import { ToastProvider } from "@/lib/toast-ctx";
 import { LanguageProvider } from "@/lib/lang-ctx";
 import { LANGUAGE_KEY } from "@/lib/lang-key";
@@ -146,8 +146,15 @@ export default function RootLayout({
         <OfflineBanner />
         <div className="cosmic-bg" aria-hidden="true" />
         <ScrollProgress />
-        <ClerkProvider>{children}</ClerkProvider>
-        <Toaster />
+        <ToastProvider>
+          <LanguageProvider>
+            <AuthProvider>
+              <SentryClientProvider>{children}</SentryClientProvider>
+              <CommandPalette />
+            </AuthProvider>
+          </LanguageProvider>
+          <Toaster />
+        </ToastProvider>
       </body>
     </html>
   );

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { pageMeta } from "@/lib/seo";
 import { Suspense } from "react";
-import { SignUp } from "@clerk/nextjs";
+import VerifyEmailClient from "./VerifyEmailClient";
 
 export const metadata: Metadata = pageMeta({
   path: "/verify-email",
@@ -12,5 +12,10 @@ export const metadata: Metadata = pageMeta({
 });
 
 export default function VerifyEmailPage() {
-  return <SignUp />;
+  // useSearchParams in the client requires a Suspense boundary for prerendering.
+  return (
+    <Suspense>
+      <VerifyEmailClient />
+    </Suspense>
+  );
 }
