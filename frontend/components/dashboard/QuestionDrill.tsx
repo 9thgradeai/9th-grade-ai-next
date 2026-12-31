@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 import { CheckCircle, XCircle, ArrowRight, ArrowCounterClockwise, TrendUp, Timer } from "@phosphor-icons/react";
 import { api } from "@/lib/services/api";
 import RichText, { truncateMathSafe } from "@/components/ui/RichText";
+import AskAICopilotButton from "@/components/dashboard/ai/AskAICopilotButton";
 import type { QuestionDTO } from "@/lib/types";
 
 export type DrillAnswered = {
@@ -310,6 +311,14 @@ export default function QuestionDrill({
           <p className="mt-4 text-sm text-[var(--dashboard-text-muted)] border-t border-terminal-border pt-3" style={{ lineHeight: "1.7" }}>
             💡 <RichText text={current.explanation} />
           </p>
+        )}
+        {revealed && (
+          <AskAICopilotButton
+            className="mt-3"
+            question={`Explain this question and give a quick memory tip: ${current.question}`}
+            context={{ questionId: current.id }}
+            intent="explain_question"
+          />
         )}
       </div>
 

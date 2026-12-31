@@ -5,6 +5,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Book, Play, ArrowCounterClockwise, Funnel, Target, TrendUp, Medal, Warning, CaretDown, CaretRight, MagnifyingGlass, X, Brain, Clock, ChartBar, CheckCircle, XCircle, Trophy, Sun } from "@phosphor-icons/react";
 import { api } from "@/lib/services/api";
 import RichText from "@/components/ui/RichText";
+import AskAICopilotButton from "@/components/dashboard/ai/AskAICopilotButton";
 import type { MistakeItemDTO, MistakeStatsDTO, SubjectMistakeCountDTO, ExamBuildResultDTO } from "@/lib/types";
 import QuestionDrill, { type DrillAnswered } from "./QuestionDrill";
 import { useToastSafe } from "@/lib/toast-ctx";
@@ -869,6 +870,11 @@ export default function WrongAnswerNotebookTab() {
                             💡 <RichText text={q.explanation} />
                           </p>
                         )}
+                        <AskAICopilotButton
+                          question={`Why is the answer "${q.correctAnswer}" for: ${q.question}? Give a concise Bangla + English explanation.`}
+                          context={{ questionId: q.id }}
+                          intent="mistake_review"
+                        />
 
                         <div className="flex items-center gap-3 text-[11px] text-[var(--dashboard-text-muted)] font-mono">
                           {m.firstIncorrectAt && (

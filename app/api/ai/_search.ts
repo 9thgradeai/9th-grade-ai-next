@@ -34,3 +34,23 @@ export async function searchWeb(query: string): Promise<WebSearchBlock> {
 
   return { query, block, results: results.length };
 }
+
+/** Ground AI explanations/mock questions in verified Postgres PYQs. */
+export async function searchQuestionBankPyqs(query: string, limit = 3): Promise<WebSearchBlock> {
+  const q = query.trim().slice(0, 120);
+  if (!q) return { query, block: "", results: 0 };
+  const { prisma } = await import("~backend/db");
+  const rows = await prisma.question.findMany({
+    where: { question: { contains: q, mode: "insensitive" } },
+    take: limit,
+    select: { id: true, question: true, correctAnswer: true, topic: true, year: true },
+  });
+  if (rows.length === 0) return { query, block: "", results: 0 };
+  const block = rows
+    .map(
+      (r, i) =>
+        `[PYQ ${i + 1}] (${r.topic ?? "Exam"} ${r.year ?? ""}) ${r.question.slice(0, 200)} — Ans: ${r.correctAnswer}`,
+    )
+    .join("\n");
+  return { query, block, results: rows.length };
+}

@@ -8,6 +8,7 @@ import type { Server } from "@/lib/types";
 import Button from "@/components/ui/Button";
 import { SkeletonTable } from "@/components/ui/Skeleton";
 import { useT } from "@/lib/i18n";
+import AskAICopilotButton from "@/components/dashboard/ai/AskAICopilotButton";
 
 type HistoryFilter = "all" | "custom" | "mock" | "daily";
 type SortOrder = "newest" | "oldest" | "score-high" | "score-low";
@@ -389,6 +390,14 @@ export default function ExamHistoryTab() {
                 {/* Expanded Details */}
                 <AnimatePresence>
                   {expandedId === `${item.id}-${item.type}` && (
+                    <>
+                    <div className="px-4 pb-4">
+                      <AskAICopilotButton
+                        label="Analyze Exam with AI Copilot"
+                        question={`Analyze my ${item.type} exam (${item.title ?? "Practice"}) where I scored ${item.finalScore}%. What should I focus on next?`}
+                        intent="exam_review"
+                      />
+                    </div>
                     <motion.div
                       initial={{ opacity: 0, height: 0 }}
                       animate={{ opacity: 1, height: "auto" }}
@@ -414,6 +423,7 @@ export default function ExamHistoryTab() {
                         </div>
                       </div>
                     </motion.div>
+                    </>
                   )}
                 </AnimatePresence>
               </motion.div>
