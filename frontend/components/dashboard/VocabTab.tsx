@@ -26,6 +26,7 @@ import { useSwipeGesture } from "@/lib/hooks/useSwipeGesture";
 import QuizMode from "./vocab/QuizMode";
 import VocabSessionRunner from "./vocab/VocabSessionRunner";
 import WordOfDayCard from "./vocab/WordOfDayCard";
+import StruggleAICard from "./vocab/StruggleAICard";
 import VocabEnrichment, { speakVocab } from "./vocab/VocabEnrichment";
 import IdiomsTab from "./vocab/IdiomsTab";
 import AIMnemonicButton from "./vocab/AIMnemonicButton";
@@ -92,6 +93,7 @@ export default function VocabTab() {
   const searchRef = useRef<HTMLInputElement>(null);
 
   const [sessionReviewed, setSessionReviewed] = useState(0);
+  const [struggleWord, setStruggleWord] = useState<Server.VocabWordDTO | null>(null);
   const [sessionCorrect, setSessionCorrect] = useState(0);
   // The goal is server-owned (adaptive from due count + exam date, or a
   // persisted user override). localStorage is no longer authoritative.
@@ -358,6 +360,11 @@ export default function VocabTab() {
     }
     setRevealed(false);
     setSessionReviewed((p) => p + 1);
+    if (rating === "again" || rating === "hard") {
+      setStruggleWord(current);
+    } else {
+      setStruggleWord(null);
+    }
     if (rating !== "again") setSessionCorrect((p) => p + 1);
 
     // Advance against the current list, then restore the cursor by word id
@@ -690,6 +697,7 @@ export default function VocabTab() {
           )}
 
           <WordOfDayCard />
+          <StruggleAICard word={struggleWord} sessionReviewed={sessionReviewed} onDismiss={() => setStruggleWord(null)} />
 
           {/* ─── Toolbar: search + status + quiz ─── */}
           <div className="flex flex-wrap items-center gap-2">
