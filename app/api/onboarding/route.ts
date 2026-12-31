@@ -3,10 +3,11 @@ import { AppError, UnauthorizedError, toHttpResponse } from "~backend/errors";
 import { getUserIdFromRequest, completeOnboarding } from "~backend/services/user";
 import { getRequestId, startTiming, applySecurityHeaders, applyCorsHeaders, assertSameOrigin } from "../_middleware";
 import { validateOnboardingInput } from "~backend/validation";
+import { metric } from "@vercel/functions";
 
 export async function POST(request: Request) {
   const requestId = getRequestId(request);
-  const getTime = startTiming();
+  const startedAt = performance.now();
 
   try {
     assertSameOrigin(request);
@@ -23,16 +24,19 @@ export async function POST(request: Request) {
 
     const user = await completeOnboarding(userId, onboardingInput);
 
+    metric("onboarding.completed", 1, { outcome: "success" });
+
     const res = NextResponse.json({ ok: true, user });
     res.headers.set("X-Request-Id", requestId);
-    res.headers.set("X-Response-Time", getTime() + "ms");
+    res.headers.set("X-Response-Time", `${performance.now() - startedAt}ms`);
     applyCorsHeaders(res, request);
     applySecurityHeaders(res);
     return res;
   } catch (err) {
+    metric("onboarding.completed", 1, { outcome: "error" });
     const res = toHttpResponse(err);
     res.headers.set("X-Request-Id", requestId);
-    res.headers.set("X-Response-Time", getTime() + "ms");
+    res.headers.set("X-Response-Time", `${performance.now() - startedAt}ms`);
     applyCorsHeaders(res, request);
     applySecurityHeaders(res);
     return res;

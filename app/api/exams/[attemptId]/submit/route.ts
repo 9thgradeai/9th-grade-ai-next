@@ -10,6 +10,7 @@ import {
   validateExamQuestionIds,
 } from "~backend/validation";
 import { QueryCache } from "~backend/infrastructure/cache/query-cache";
+import { metric } from "@vercel/functions";
 import {
   getRequestId,
   startTiming,
@@ -88,6 +89,7 @@ export async function POST(
       });
 
       await QueryCache.invalidateIntelligence(userId);
+      metric('exam.submitted', 1, { outcome: 'success', type: 'practice', engine: 'practice-engine' });
       const res = NextResponse.json({
         ...submitted,
         success: true,
@@ -121,6 +123,7 @@ export async function POST(
     });
 
     await QueryCache.invalidateIntelligence(userId);
+    metric('exam.submitted', 1, { outcome: 'success', type: 'legacy', engine: 'exam-engine' });
     const resultId =
       (result as unknown as { resultId?: string }).resultId ?? result.attemptId;
     const res = NextResponse.json({
@@ -137,6 +140,7 @@ export async function POST(
     applySecurityHeaders(res);
     return res;
   } catch (err) {
+    metric('exam.submitted', 1, { outcome: 'error', type: 'legacy', engine: 'exam-engine' });
     const res = toHttpResponse(err);
     res.headers.set("X-Request-Id", requestId);
     res.headers.set("X-Response-Time", getTime() + "ms");

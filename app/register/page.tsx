@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { pageMeta } from "@/lib/seo";
-import AuthExperience from "@/components/auth/AuthExperience";
+import { SignUp } from "@clerk/nextjs";
 
 export const metadata: Metadata = pageMeta({
   path: "/register",
@@ -12,9 +12,8 @@ export const metadata: Metadata = pageMeta({
 
 /**
  * Signup is its own URL so the register flow is shareable, linkable, and
- * indexable-safe (noindex above). It renders the same AuthExperience the
- * /login page uses, pinned to the signup stage.
+ * indexable-safe (noindex above). It renders the Clerk SignUp component.
  */
 export default function RegisterPage() {
-  return <AuthExperience initialStage="signup" />;
+  return <SignUp />;
 }
