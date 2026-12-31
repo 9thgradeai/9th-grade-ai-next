@@ -9,11 +9,12 @@ import type { NextConfig } from "next";
 // form/action exfiltration. Tighten to nonces when moving headers to proxy.
 const cspDirectives = [
   "default-src 'self'",
-  `script-src 'self' 'unsafe-inline'${process.env.NODE_ENV === "production" ? "" : " 'unsafe-eval'"}`,
+  `script-src 'self' 'unsafe-inline' https://*.clerk.accounts.dev https://*.clerk.com${process.env.NODE_ENV === "production" ? "" : " 'unsafe-eval'"}`,
   "style-src 'self' 'unsafe-inline'",
-  "img-src 'self' data: blob:",
+  "img-src 'self' data: blob: https://img.clerk.com",
   "font-src 'self' data: https://fonts.gstatic.com",
-  `connect-src 'self' blob: data: https://*.sentry.io https://api.groq.com https://api.anthropic.com https://api.resend.com https://api.sendgrid.com https://api.pwnedpasswords.com`,
+  `connect-src 'self' blob: data: https://*.clerk.accounts.dev https://*.accounts.dev https://*.clerk.com https://clerk-telemetry.com https://*.sentry.io https://api.groq.com https://api.anthropic.com https://api.resend.com https://api.sendgrid.com https://api.pwnedpasswords.com`,
+  "frame-src 'self' https://*.clerk.accounts.dev https://*.accounts.dev https://*.clerk.com",
   "media-src 'self' blob: data:",
   "worker-src 'self' blob:",
   "object-src 'none'",

@@ -44,19 +44,16 @@ export function ToastProvider({ children }: { children: React.ReactNode }) {
 
 export function useToast() {
   const ctx = useContext(ToastContext);
-  if (!ctx) {
-    throw new Error("useToast must be used within a ToastProvider");
-  }
-  return useMemo(
-    () => ({
+  return useMemo(() => {
+    if (!ctx) return SAFE_FALLBACK;
+    return {
       toasts: ctx.toasts,
       dismiss: ctx.dismiss,
       success: (message: string) => ctx.push("success", message),
       error: (message: string) => ctx.push("error", message),
       info: (message: string) => ctx.push("info", message),
-    }),
-    [ctx],
-  );
+    };
+  }, [ctx]);
 }
 
 /** Optional access, lets components degrade to silent no-ops when no
