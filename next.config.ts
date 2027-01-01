@@ -54,6 +54,7 @@ const baseConfig: NextConfig = {
   // isn't defeated by a single giant icon/motion chunk.
   experimental: {
     optimizePackageImports: ["@phosphor-icons/react", "framer-motion"],
+    agentUpgrade: "security",
   },
   images: {
     remotePatterns: [
