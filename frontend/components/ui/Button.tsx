@@ -58,7 +58,7 @@ export default function Button({
     .join(" ");
 
   const iconWrapper = trailingIcon ? (
-    <span className="inline-flex items-center justify-center w-7 h-7 rounded-full bg-white/10 group-hover:scale-105 group-hover:translate-x-[2px] group-hover:-translate-y-[1px] transition-transform duration-200">
+    <span className="inline-flex items-center justify-center w-7 h-7 rounded-full bg-current/10 group-hover:scale-105 group-hover:translate-x-[2px] group-hover:-translate-y-[1px] transition-transform duration-200">
       {trailingIcon}
     </span>
   ) : null;

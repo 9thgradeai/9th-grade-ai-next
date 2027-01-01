@@ -98,14 +98,20 @@ export default function GlobalBootLoader() {
           initial={{ opacity: 1 }}
           exit={{ opacity: 0, filter: "blur(8px)", scale: 1.02 }}
           transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
-          className="fixed inset-0 z-[var(--z-tooltip)] flex flex-col items-center justify-center overflow-hidden bg-[#050507] px-4"
+          className="fixed inset-0 z-[var(--z-tooltip)] flex flex-col items-center justify-center overflow-hidden bg-[var(--background)] px-4"
           aria-label="System boot"
           role="status"
           onClick={() => allowedToDismissRef.current && setVisible(false)}
         >
           {/* ambient aurora */}
           <div aria-hidden="true" className="absolute inset-0">
-            <div className="absolute inset-0 bg-[radial-gradient(ellipse_70%_50%_at_50%_-10%,rgba(255,106,61,0.18),transparent_60%),radial-gradient(ellipse_55%_45%_at_85%_85%,rgba(240,201,135,0.14),transparent_55%)]" />
+            <div
+              className="absolute inset-0"
+              style={{
+                background:
+                  "radial-gradient(ellipse 70% 50% at 50% -10%, color-mix(in srgb, var(--primary) 18%, transparent), transparent 60%), radial-gradient(ellipse 55% 45% at 85% 85%, color-mix(in srgb, var(--primary-hover) 14%, transparent), transparent 55%)",
+              }}
+            />
           </div>
 
           <div className="relative flex w-full max-w-[300px] flex-col items-center">
@@ -114,7 +120,7 @@ export default function GlobalBootLoader() {
               initial={{ opacity: 0, y: 6 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.15, duration: 0.5 }}
-              className="font-mono text-[11px] tracking-[0.32em] text-[#ff8a5c]/80"
+              className="font-mono text-[11px] tracking-[0.32em] text-[var(--primary)]/85"
             >
               9TH-GRADE AI
             </motion.p>
@@ -129,9 +135,11 @@ export default function GlobalBootLoader() {
               {/* outer counter-rotating ring */}
               <motion.div
                 aria-hidden="true"
-                className="absolute inset-0 rounded-full border border-[#ff6a3d]/20"
+                className="absolute inset-0 rounded-full"
                 style={{
-                  background: "conic-gradient(from 0deg, transparent 0deg, rgba(255,106,61,0.55) 42deg, rgba(240,201,135,0.45) 160deg, transparent 240deg, transparent 360deg)",
+                  border: "1px solid color-mix(in srgb, var(--primary) 24%, transparent)",
+                  background:
+                    "conic-gradient(from 0deg, transparent 0deg, color-mix(in srgb, var(--primary) 60%, transparent) 42deg, color-mix(in srgb, var(--primary-hover) 45%, transparent) 160deg, transparent 240deg, transparent 360deg)",
                   mask: "radial-gradient(circle, transparent 62%, black 63%)",
                 }}
                 animate={{ rotate: 360 }}
@@ -142,7 +150,8 @@ export default function GlobalBootLoader() {
                 aria-hidden="true"
                 className="absolute inset-[14%] rounded-full"
                 style={{
-                  background: "conic-gradient(from 180deg, transparent 0deg, rgba(240,201,135,0.5) 60deg, transparent 200deg)",
+                  background:
+                    "conic-gradient(from 180deg, transparent 0deg, color-mix(in srgb, var(--primary-hover) 50%, transparent) 60deg, transparent 200deg)",
                   mask: "radial-gradient(circle, transparent 72%, black 73%)",
                 }}
                 animate={{ rotate: -360 }}
@@ -151,22 +160,41 @@ export default function GlobalBootLoader() {
               {/* core glow */}
               <motion.div
                 aria-hidden="true"
-                className="absolute inset-[28%] rounded-full bg-gradient-to-br from-[#ff6a3d] via-[#f0c987] to-[#ff8259] blur-[1px]"
+                className="absolute inset-[28%] rounded-full blur-[1px]"
+                style={{
+                  background:
+                    "linear-gradient(135deg, var(--primary), var(--primary-hover), var(--primary))",
+                }}
                 animate={{ scale: [1, 1.06, 1], opacity: [0.95, 1, 0.95] }}
                 transition={{ duration: 1.6, repeat: Infinity, ease: "easeInOut" }}
               />
-              <div className="absolute inset-[28%] rounded-full bg-[#12100e] shadow-[0_0_32px_rgba(255,106,61,0.6)]" />
+              <div
+                className="absolute inset-[28%] rounded-full bg-[var(--surface)]"
+                style={{
+                  boxShadow: "0 0 32px color-mix(in srgb, var(--primary) 50%, transparent)",
+                }}
+              />
               {/* satellites */}
               <motion.div aria-hidden="true" className="absolute inset-0" animate={{ rotate: 360 }} transition={{ duration: 5, repeat: Infinity, ease: "linear" }}>
                 {[0, 120, 240].map((deg, i) => (
                   <span
                     key={deg}
-                    className="absolute left-1/2 top-1/2 h-2 w-2 rounded-full bg-white shadow-[0_0_10px_rgba(255,255,255,0.9)]"
-                    style={{ transform: `rotate(${deg}deg) translateX(54px) translate(-50%, -50%)`, opacity: 0.9 - i * 0.15 }}
+                    className="absolute left-1/2 top-1/2 h-2 w-2 rounded-full"
+                    style={{
+                      backgroundColor: "var(--text-primary)",
+                      boxShadow: "0 0 10px color-mix(in srgb, var(--primary) 80%, transparent)",
+                      transform: `rotate(${deg}deg) translateX(54px) translate(-50%, -50%)`,
+                      opacity: 0.9 - i * 0.15,
+                    }}
                   />
                 ))}
               </motion.div>
-              <span className="relative font-display text-[34px] font-bold tracking-tight text-white drop-shadow-[0_0_16px_rgba(255,106,61,0.55)]">
+              <span
+                className="relative font-display text-[34px] font-bold tracking-tight text-[var(--text-primary)]"
+                style={{
+                  filter: "drop-shadow(0 0 16px color-mix(in srgb, var(--primary) 45%, transparent))",
+                }}
+              >
                 9G
               </span>
             </motion.div>
@@ -183,13 +211,16 @@ export default function GlobalBootLoader() {
               aria-valuemax={100}
               aria-valuenow={Math.round(progress)}
             >
-              <div className="flex items-center justify-between font-mono text-[11px] tracking-[0.18em] text-[#918a80]">
+              <div className="flex items-center justify-between font-mono text-[11px] tracking-[0.18em] text-[var(--text-muted)]">
                 <span>LOADING</span>
-                <span className="tabular-nums text-[#ff8a5c]">{Math.round(progress)}%</span>
+                <span className="tabular-nums text-[var(--primary)]">{Math.round(progress)}%</span>
               </div>
-              <div className="mt-2 h-1 overflow-hidden rounded-full bg-white/10">
+              <div className="mt-2 h-1 overflow-hidden rounded-full bg-[var(--border-subtle)]">
                 <motion.div
-                  className="h-full rounded-full bg-gradient-to-r from-[#ff6a3d] via-[#f0c987] to-[#ff8259]"
+                  className="h-full rounded-full"
+                  style={{
+                    background: "linear-gradient(90deg, var(--primary), var(--primary-hover))",
+                  }}
                   initial={{ width: "0%" }}
                   animate={{ width: `${progress}%` }}
                   transition={{ ease: [0.22, 1, 0.36, 1], duration: 0.18 }}

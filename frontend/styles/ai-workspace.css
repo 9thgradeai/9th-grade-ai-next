@@ -525,11 +525,11 @@
 .text-aurora-iris {
   background: linear-gradient(
     90deg,
-    #FF6A3D,
-    #F0C987,
-    #FF8259,
-    #E8B07A,
-    #FF6A3D
+    var(--primary),
+    var(--primary-hover),
+    var(--primary-active),
+    var(--primary-hover),
+    var(--primary)
   );
   background-size: 200% auto;
   -webkit-background-clip: text;
@@ -539,8 +539,8 @@
 }
 .aurora-glow {
   box-shadow:
-    0 0 0 1px color-mix(in srgb, #FF6A3D 22%, transparent),
-    0 0 24px color-mix(in srgb, #F0C987 16%, transparent);
+    0 0 0 1px color-mix(in srgb, var(--primary) 24%, transparent),
+    0 0 24px color-mix(in srgb, var(--primary-hover) 18%, transparent);
 }
 @media (prefers-reduced-motion: reduce) {
   .text-aurora-iris {
@@ -550,7 +550,7 @@
 
 /* Streaming caret during an AI coach (agent) turn — tinted Aurora Iris. */
 .ai-stream-caret--aurora::after {
-  background: linear-gradient(180deg, #F0C987, #FF6A3D, #FF8259);
+  background: linear-gradient(180deg, var(--primary-hover), var(--primary), var(--primary-active));
   animation: aurora-caret-blink 1s steps(2) infinite;
 }
 @keyframes aurora-caret-blink {
@@ -624,20 +624,20 @@
   --text-disabled: oklch(0.68 0.02 80);
   --border: oklch(0.815 0.032 80);
   --border-strong: oklch(0.735 0.038 78);
-  --primary: #C2410C;
-  --primary-hover: #9A3412;
-  --primary-active: #7C2D12;
-  --primary-soft: rgb(194 65 12 / 0.08);
-  --primary-muted: rgb(194 65 12 / 0.05);
+  --primary: #0F766E;
+  --primary-hover: #115E59;
+  --primary-active: #134E4A;
+  --primary-soft: rgb(15 118 110 / 0.10);
+  --primary-muted: rgb(15 118 110 / 0.06);
   --sidebar-bg: #E3D8C4;
-  --sidebar-bg-active: #C2410C;
+  --sidebar-bg-active: #0F766E;
   --sidebar-text-active: #FFFFFF;
   --sidebar-text: #5B5348;
   --sidebar-border: #D2C4AD;
   --input-focus: var(--primary);
-  --chart-1: #C2410C;
-  --focus-ring: rgb(194 65 12 / 0.4);
-  --border-focus: rgb(194 65 12 / 0.5);
+  --chart-1: #0F766E;
+  --focus-ring: rgb(15 118 110 / 0.45);
+  --border-focus: rgb(15 118 110 / 0.5);
   --shadow-sm: 0 1px 2px oklch(0.4 0.03 80 / 0.06), 0 2px 8px oklch(0.4 0.03 80 / 0.05), inset 0 1px 0 oklch(1 0 0 / 0.9);
   --shadow-md: 0 4px 16px oklch(0.4 0.03 80 / 0.08), 0 1px 3px oklch(0.4 0.03 80 / 0.06);
   --shadow-lg: 0 12px 32px oklch(0.4 0.03 80 / 0.11), 0 4px 12px oklch(0.4 0.03 80 / 0.07);
@@ -654,23 +654,23 @@
   --surface-active: #2A231D;
   --input-bg: #12100E;
   --sidebar-bg: #0F0D0B;
-  --sidebar-bg-active: #2A1710;
-  --sidebar-text-active: #FF9A78;
+  --sidebar-bg-active: #0D2622;
+  --sidebar-text-active: #5EEAD4;
   --sidebar-text: #C3BBB1;
   --sidebar-border: #2A241E;
-  --chart-1: #FF6A3D;
-  --focus-ring: rgb(255 106 61 / 0.55);
-  --border-focus: rgb(255 106 61 / 0.55);
+  --chart-1: #2DD4BF;
+  --focus-ring: rgb(45 212 191 / 0.55);
+  --border-focus: rgb(45 212 191 / 0.55);
   --text-primary: #F5F1EA;
   --text-secondary: #C3BBB1;
   --text-muted: #918A80;
   --border: #2A241E;
   --border-strong: #3A322A;
-  --primary: #FF6A3D;
-  --primary-hover: #FF8259;
-  --primary-active: #FF9A78;
-  --primary-soft: rgb(255 106 61 / 0.18);
-  --primary-muted: rgb(255 106 61 / 0.10);
+  --primary: #2DD4BF;
+  --primary-hover: #5EEAD4;
+  --primary-active: #99F6E4;
+  --primary-soft: #0D2622;
+  --primary-muted: #081A17;
   --shadow-sm: 0 1px 2px oklch(0 0 0 / 0.5), 0 2px 8px oklch(0 0 0 / 0.4), inset 0 1px 0 oklch(1 0 0 / 0.06);
   --shadow-md: 0 8px 24px oklch(0 0 0 / 0.5), 0 2px 6px oklch(0 0 0 / 0.4);
   --shadow-lg: 0 16px 40px oklch(0 0 0 / 0.6), 0 4px 12px oklch(0 0 0 / 0.45);

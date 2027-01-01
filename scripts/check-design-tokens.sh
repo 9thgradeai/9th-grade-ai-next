@@ -38,6 +38,11 @@ grep -rnE 'text-\[10px\] font-mono (font-bold )?uppercase tracking-widest text-\
 grep -rnE 'text-\[10px\] font-mono uppercase tracking-widest mb-' "$ROOT/frontend/components/dashboard" \
   --include="*.tsx" | while read -r line; do hit "$line"; done
 
+# 7. Prevent Tailwind `dark:` utility drift inside theme-scoped components
+#    (dark: follows OS preference rather than data-dashboard-theme).
+grep -rnE 'className="[^"]*\bdark:' "$ROOT/frontend/components/dashboard" "$ROOT/frontend/components/ai-workspace" \
+  --include="*.tsx" | while read -r line; do hit "$line"; done
+
 if [ ! -s "$tmp" ]; then echo "token lint: clean"; exit 0; fi
 cat "$tmp"
 exit 1

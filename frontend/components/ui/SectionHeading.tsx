@@ -31,7 +31,7 @@ export default function SectionHeading({
           {eyebrow}
         </p>
       ) : null}
-      <h2 className="font-display mt-3 text-3xl sm:text-4xl md:text-5xl font-semibold text-white leading-tight tracking-tight">
+      <h2 className="font-display mt-3 text-3xl sm:text-4xl md:text-5xl font-semibold text-[var(--text-primary)] leading-tight tracking-tight">
         {title}
         <br />
         <span className="text-gradient">{highlight}</span>

@@ -71,7 +71,7 @@ export function AdmitCard({
       animate={{ opacity: 1, rotateY: 0, y: 0 }}
       transition={reduced ? { duration: 0.25 } : { type: "spring", stiffness: 210, damping: 22 }}
       style={{ transformStyle: "preserve-3d" }}
-      className="relative w-full overflow-hidden rounded-2xl border border-emerald-400/30 bg-gradient-to-br from-[#17130f]/95 via-[#17130f]/95 to-[#2a1710]/95 shadow-[0_20px_60px_rgba(2,6,12,0.55),0_0_40px_rgba(255,106,61,0.10)]"
+      className="relative w-full overflow-hidden rounded-2xl border border-[var(--border-focus)] bg-gradient-to-br from-[var(--surface-elevated)]/95 via-[var(--surface-elevated)]/95 to-[var(--primary-soft)]/95 shadow-[0_20px_60px_rgba(2,6,12,0.55),0_0_40px_color-mix(in_srgb,var(--primary)_14%,transparent)]"
     >
       {/* Paper grain + top sheen */}
       <div

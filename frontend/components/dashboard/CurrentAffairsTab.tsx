@@ -73,7 +73,7 @@ function EmptyState({ onToday, onGenerate, generating }: { onToday: () => void; 
           type="button"
           onClick={onGenerate}
           disabled={generating}
-          className="inline-flex min-h-[44px] items-center rounded-xl px-5 text-sm font-semibold text-white transition-colors hover:opacity-90 disabled:opacity-50"
+          className="inline-flex min-h-[44px] items-center rounded-xl px-5 text-sm font-semibold text-[var(--dashboard-text-inverse)] transition-colors hover:opacity-90 disabled:opacity-50"
           style={{ background: "var(--dashboard-primary)" }}
         >
           {generating
@@ -83,7 +83,7 @@ function EmptyState({ onToday, onGenerate, generating }: { onToday: () => void; 
         <button
           type="button"
           onClick={onToday}
-          className="inline-flex min-h-[44px] items-center rounded-xl border px-5 text-sm font-semibold transition-colors hover:bg-white/5"
+          className="inline-flex min-h-[44px] items-center rounded-xl border px-5 text-sm font-semibold transition-colors hover:bg-[var(--dashboard-surface-hover)]"
           style={{ borderColor: "var(--dashboard-border-muted)", color: "var(--dashboard-text-primary)" }}
         >
           {t(lang, "আজকের সমাচার", "Today's note")}
@@ -297,7 +297,7 @@ export default function CurrentAffairsTab() {
                   type="button"
                   onClick={() => void downloadPdf()}
                   disabled={exportingPdf}
-                  className="inline-flex min-h-[40px] items-center gap-1.5 rounded-xl border px-3 text-xs font-semibold transition-colors hover:bg-white/5 disabled:opacity-50"
+                  className="inline-flex min-h-[40px] items-center gap-1.5 rounded-xl border px-3 text-xs font-semibold transition-colors hover:bg-[var(--dashboard-surface-hover)] disabled:opacity-50"
                   style={{ borderColor: "var(--dashboard-border-muted)", color: "var(--dashboard-text-secondary)" }}
                 >
                   <FilePdf className="h-4 w-4" style={{ color: "var(--dashboard-danger)" }} aria-hidden="true" />
@@ -307,7 +307,7 @@ export default function CurrentAffairsTab() {
                   type="button"
                   onClick={() => void downloadDocx()}
                   disabled={exportingDocx}
-                  className="inline-flex min-h-[40px] items-center gap-1.5 rounded-xl border px-3 text-xs font-semibold transition-colors hover:bg-white/5 disabled:opacity-50"
+                  className="inline-flex min-h-[40px] items-center gap-1.5 rounded-xl border px-3 text-xs font-semibold transition-colors hover:bg-[var(--dashboard-surface-hover)] disabled:opacity-50"
                   style={{ borderColor: "var(--dashboard-border-muted)", color: "var(--dashboard-text-secondary)" }}
                 >
                   <FileDoc className="h-4 w-4" style={{ color: "var(--dashboard-primary)" }} aria-hidden="true" />
@@ -316,7 +316,7 @@ export default function CurrentAffairsTab() {
                 <button
                   type="button"
                   onClick={() => void copyMarkdown()}
-                  className="inline-flex min-h-[40px] items-center gap-1.5 rounded-xl border px-3 text-xs font-semibold transition-colors hover:bg-white/5"
+                  className="inline-flex min-h-[40px] items-center gap-1.5 rounded-xl border px-3 text-xs font-semibold transition-colors hover:bg-[var(--dashboard-surface-hover)]"
                   style={{ borderColor: "var(--dashboard-border-muted)", color: "var(--dashboard-text-secondary)" }}
                 >
                   <Copy className="h-4 w-4" aria-hidden="true" />

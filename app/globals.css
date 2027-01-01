@@ -76,7 +76,7 @@
   --color-text-primary: var(--text-primary);
   --color-text-secondary: var(--text-secondary);
   --color-text-muted: var(--text-muted);
-  --shadow-neon-glow: 0 2px 12px rgb(255 106 61 / 0.28), 0 0 0 1px rgb(255 106 61 / 0.35);
+  --shadow-neon-glow: 0 2px 12px rgb(45 212 191 / 0.28), 0 0 0 1px rgb(45 212 191 / 0.35);
 }
 
 /* ══════════════════════════════════════════════════════════════════════════════
@@ -114,21 +114,21 @@
   --text-secondary: #C3BBB1;
   --text-muted: #918A80;
   --text-disabled: #6B655D;
-  --text-inverse: #120D0A;
+  --text-inverse: #042F2E;
 
   /* ── Borders (12%) ─────────────────────────────────────────────────────────── */
   --border: #2A241E;
   --border-strong: #3A322A;
   --border-subtle: var(--border);
   --border-default: var(--border-strong);
-  --border-focus: rgb(255 106 61 / 0.55);
+  --border-focus: rgb(45 212 191 / 0.55);
 
-  /* ── Primary (5%) — Ember Coral ──────────────────────────────────────────── */
-  --primary: #FF6A3D;
-  --primary-hover: #FF8259;
-  --primary-active: #FF9A78;
-  --primary-soft: #2A1710;
-  --primary-muted: #1D110C;
+  /* ── Primary (5%) — Muted Teal ─────────────────────────────────────────────── */
+  --primary: #2DD4BF;
+  --primary-hover: #5EEAD4;
+  --primary-active: #99F6E4;
+  --primary-soft: #0D2622;
+  --primary-muted: #081A17;
 
   /* ── Accent (legacy alias) ─────────────────────────────────────────────────── */
   --accent: var(--primary);
@@ -170,7 +170,7 @@
   --disabled-text: #5C554D;
 
   /* ── Chart ─────────────────────────────────────────────────────────────────── */
-  --chart-1: #FF6A3D;
+  --chart-1: #2DD4BF;
   --chart-2: #F0C987;
   --chart-3: #7BD88F;
   --chart-4: #8FB8E8;
@@ -178,7 +178,7 @@
   --chart-axis: #918A80;
 
   /* ── Focus Ring ────────────────────────────────────────────────────────────── */
-  --focus-ring: rgb(255 106 61 / 0.55);
+  --focus-ring: rgb(45 212 191 / 0.55);
   --focus-ring-offset: 2px;
 
   /* ── Sidebar ───────────────────────────────────────────────────────────────── */
@@ -250,14 +250,14 @@
   --border-strong: #C9BCA6;
   --border-subtle: var(--border);
   --border-default: var(--border-strong);
-  --border-focus: rgb(194 65 12 / 0.5);
+  --border-focus: rgb(15 118 110 / 0.5);
 
-  /* ── Primary — Ember Rust (matches the warm studio voice) ─────────────────── */
-  --primary: #C2410C;
-  --primary-hover: #9A3412;
-  --primary-active: #7C2D12;
-  --primary-soft: rgb(194 65 12 / 0.12);
-  --primary-muted: rgb(194 65 12 / 0.06);
+  /* ── Primary — Deep Forest Emerald ─────────────────────────────────────────── */
+  --primary: #0F766E;
+  --primary-hover: #115E59;
+  --primary-active: #134E4A;
+  --primary-soft: rgb(15 118 110 / 0.10);
+  --primary-muted: rgb(15 118 110 / 0.06);
 
   /* ── Accent (legacy alias) ─────────────────────────────────────────────────── */
   --accent: var(--primary);
@@ -293,7 +293,7 @@
      then gray); the gray block won. Winners kept, dead first block removed. */
   --input-bg: #FAF5EA;
   --input-border: #D6C9B4;
-  --input-focus: #C2410C;
+  --input-focus: #0F766E;
   --input-placeholder: #A89F94;
 
   /* ── Disabled ──────────────────────────────────────────────────────────────── */
@@ -301,7 +301,7 @@
   --disabled-text: #A89C86;
 
   /* ── Chart ─────────────────────────────────────────────────────────────────── */
-  --chart-1: #C2410C;
+  --chart-1: #0F766E;
   --chart-2: #B45309;
   --chart-3: #15803D;
   --chart-4: #1D4ED8;
@@ -309,15 +309,15 @@
   --chart-axis: #6B6257;
 
   /* ── Focus Ring ────────────────────────────────────────────────────────────── */
-  --focus-ring: rgb(194 65 12 / 0.4);
+  --focus-ring: rgb(15 118 110 / 0.45);
   --focus-ring-offset: 2px;
 
   /* ── Sidebar ───────────────────────────────────────────────────────────────── */
   --sidebar-bg: #E3D8C4;
   --sidebar-border: #D2C4AD;
   --sidebar-text: #5B5348;
-  --sidebar-text-active: #C2410C;
-  --sidebar-bg-active: rgb(194 65 12 / 0.10);
+  --sidebar-text-active: #0F766E;
+  --sidebar-bg-active: rgb(15 118 110 / 0.10);
 
   /* ── Card ──────────────────────────────────────────────────────────────────── */
   --card-bg: #F4EDE1;
@@ -458,7 +458,7 @@
   --color-cyan-400: var(--info);
   --color-sky-500: var(--info);
   --color-sky-600: #6FA3D8;
-  --color-indigo-400: #FF8259;
+  --color-indigo-400: var(--primary-hover);
   --color-zinc-50: #0F0D0B;
   --color-zinc-100: #17140F;
   --color-zinc-200: #2A241E;
@@ -475,9 +475,9 @@
   --color-amber-500: #F0C987;
   --color-red-400: #F87171;
   --color-red-500: #F87171;
-  --color-orange-400: #FF8259;
+  --color-orange-400: var(--primary-hover);
   --color-yellow-400: #F0C987;
-  --color-violet-400: #FF9A78;
+  --color-violet-400: var(--primary-active);
   --color-purple-400: #E8B07A;
   --color-rose-400: #F87171;
   --color-blue-400: #8FB8E8;
@@ -493,7 +493,7 @@
   --color-cyan-400: #1D4ED8;
   --color-sky-500: #1D4ED8;
   --color-sky-600: #1D4ED8;
-  --color-indigo-400: #C2410C;
+  --color-indigo-400: var(--primary);
   --color-zinc-50: #FDF9F0;
   --color-zinc-100: #FAF5EA;
   --color-zinc-200: #EFE6D7;
@@ -510,9 +510,9 @@
   --color-amber-500: #B45309;
   --color-red-400: #B91C1C;
   --color-red-500: #B91C1C;
-  --color-orange-400: #C2410C;
+  --color-orange-400: var(--primary);
   --color-yellow-400: #B45309;
-  --color-violet-400: #C2410C;
+  --color-violet-400: var(--primary);
   --color-purple-400: #9A3412;
   --color-rose-400: #B91C1C;
   --color-blue-400: #1D4ED8;
@@ -1275,23 +1275,20 @@ hr {
   color: var(--dashboard-primary);
 }
 
-/* ── Enhanced Color Depth — Dark: ember-coral aurora (warm studio) ───── */
+/* ── Enhanced Color Depth — Dark: Muted Teal ───────────────────────────── */
 :root {
-  --primary: #FF6A3D;
-  --primary-hover: #FF8259;
-  --primary-active: #FF9A78;
-  --primary-soft: rgb(255 106 61 / 0.18);
-  --primary-muted: rgb(255 106 61 / 0.10);
+  --primary: #2DD4BF;
+  --primary-hover: #5EEAD4;
+  --primary-active: #99F6E4;
+  --primary-soft: #0D2622;
+  --primary-muted: #081A17;
   --info: #8FB8E8;
   --success: #7BD88F;
   --warning: #F0C987;
   --danger: #F87171;
   --teal: #7FD8C8;
   --surface-sunken: #0D0B09;
-  /* Dark-first data-viz palette — warm studio series, tuned for dark
-     surfaces so series stay distinguishable without screaming. Used by
-     PerformanceCard metric themes. */
-  --viz-violet: #FF6A3D;
+  --viz-violet: #2DD4BF;
   --viz-cyan: #F0C987;
   --viz-emerald: #7BD88F;
   --viz-lime: #B6D98F;
@@ -1299,10 +1296,10 @@ hr {
   --viz-rose: #F87171;
 }
 .dashboard-theme-scope[data-dashboard-theme="light"] {
-  --primary: #C2410C;
-  --primary-hover: #9A3412;
-  --primary-soft: rgb(194 65 12 / 0.12);
-  --primary-muted: rgb(194 65 12 / 0.06);
+  --primary: #0F766E;
+  --primary-hover: #115E59;
+  --primary-soft: rgb(15 118 110 / 0.10);
+  --primary-muted: rgb(15 118 110 / 0.06);
   --teal: #0F766E;
   --teal-soft: rgb(15 118 110 / 0.08);
   --background: oklch(0.905 0.030 85);
@@ -1312,9 +1309,7 @@ hr {
   --surface-sunken: oklch(0.875 0.035 85);
   --border: oklch(0.815 0.032 80);
   --border-strong: oklch(0.735 0.038 78);
-  /* Light-mode chart colors run deeper than dark so series hold contrast on
-     warm paper without going neon. Pairs with the dark --viz-* set above. */
-  --viz-violet: #C2410C;
+  --viz-violet: #0F766E;
   --viz-cyan: #B45309;
   --viz-emerald: #15803D;
   --viz-lime: #4D7C0F;
@@ -2986,9 +2981,9 @@ html.light .skeleton-shimmer {
   --om-dim: #7c766f;
   --om-line: rgb(255 255 255 / 0.09);
   --om-line-strong: rgb(255 255 255 / 0.16);
-  --om-accent: #ff6a3d;
-  --om-accent-hover: #ff8259;
-  --om-accent-soft: rgb(255 106 61 / 0.12);
+  --om-accent: #2dd4bf;
+  --om-accent-hover: #5eead4;
+  --om-accent-soft: rgb(45 212 191 / 0.12);
   --om-sand: #f0c987;
   --om-radius: 18px;
   --om-shell: 1200px;
@@ -3214,7 +3209,7 @@ html.light .skeleton-shimmer {
 .om-orb-a {
   width: 44rem; height: 44rem;
   top: -22rem; right: -12rem;
-  background: radial-gradient(circle, rgb(255 106 61 / 0.32), transparent 66%);
+  background: radial-gradient(circle, color-mix(in srgb, var(--om-accent) 32%, transparent), transparent 66%);
 }
 .om-orb-b {
   width: 34rem; height: 34rem;
@@ -3259,13 +3254,13 @@ html.light .skeleton-shimmer {
 .om-pulse {
   width: 7px; height: 7px; border-radius: 50%;
   background: var(--om-accent);
-  box-shadow: 0 0 0 0 rgb(255 106 61 / 0.5);
+  box-shadow: 0 0 0 0 color-mix(in srgb, var(--om-accent) 50%, transparent);
   animation: om-pulse 2.2s ease-out infinite;
 }
 @keyframes om-pulse {
-  0% { box-shadow: 0 0 0 0 rgb(255 106 61 / 0.45); }
-  70% { box-shadow: 0 0 0 8px rgb(255 106 61 / 0); }
-  100% { box-shadow: 0 0 0 0 rgb(255 106 61 / 0); }
+  0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--om-accent) 45%, transparent); }
+  70% { box-shadow: 0 0 0 8px color-mix(in srgb, var(--om-accent) 0%, transparent); }
+  100% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--om-accent) 0%, transparent); }
 }
 .om-cta-row { margin-top: 2rem; display: flex; flex-wrap: wrap; gap: 0.75rem; }
 .om-cta-row-center { justify-content: center; }
@@ -3404,7 +3399,7 @@ html.light .skeleton-shimmer {
 .om-status-done { color: #9ad9a8; border-color: rgb(154 217 168 / 0.3); background: rgb(154 217 168 / 0.08); }
 .om-status-ready { color: var(--om-sand); border-color: rgb(240 201 135 / 0.3); background: rgb(240 201 135 / 0.08); }
 .om-status-mixed { color: #9fc4e8; border-color: rgb(159 196 232 / 0.3); background: rgb(159 196 232 / 0.08); }
-.om-status-waiting { color: var(--om-accent); border-color: rgb(255 106 61 / 0.3); background: var(--om-accent-soft); }
+.om-status-waiting { color: var(--om-accent); border-color: color-mix(in srgb, var(--om-accent) 30%, transparent); background: var(--om-accent-soft); }
 .om-step-title { margin-top: 0.7rem; font-size: clamp(1.15rem, 2vw, 1.45rem); font-weight: 600; letter-spacing: -0.02em; }
 .om-step-body { margin-top: 0.9rem; display: grid; gap: 0.6rem; font-size: 0.92rem; line-height: 1.65; color: var(--om-muted); max-width: 46rem; }
 .om-step-body strong { color: var(--om-fg); font-weight: 600; }
@@ -3506,7 +3501,7 @@ html.light .skeleton-shimmer {
   border: 1px solid var(--om-line);
   border-radius: 26px;
   background:
-    radial-gradient(60% 120% at 50% 0%, rgb(255 106 61 / 0.14), transparent 70%),
+    radial-gradient(60% 120% at 50% 0%, color-mix(in srgb, var(--om-accent) 14%, transparent), transparent 70%),
     linear-gradient(180deg, #17130f, #0f0d0b);
 }
 .om-cta-card .om-h2 { max-width: 40rem; margin-inline: auto; }
@@ -3546,15 +3541,15 @@ html.light .skeleton-shimmer {
 
 .auth-scope {
   --color-emerald-300: #ffb08f;
-  --color-emerald-400: #ff8a5c;
-  --color-emerald-500: #ff6a3d;
-  --color-emerald-600: #e8552c;
-  --color-emerald-700: #c2410c;
+  --color-emerald-400: var(--primary-hover);
+  --color-emerald-500: var(--primary);
+  --color-emerald-600: var(--primary-hover);
+  --color-emerald-700: var(--primary-active);
   --color-emerald-950: #2a1710;
   --color-teal-400: #f0c987;
   --color-teal-500: #f0c987;
   --color-teal-600: #d9ad64;
-  --auth-accent: #ff6a3d;
+  --auth-accent: #2dd4bf;
   --auth-accent-2: #f0c987;
   background-color: #0b0a09;
   color: var(--foreground);
@@ -3584,4 +3579,130 @@ html.light .skeleton-shimmer {
 .auth-scope ::selection {
   background: color-mix(in srgb, var(--primary) 75%, transparent);
   color: #120d0a;
+}
+
+/* ══════════════════════════════════════════════════════════════════════════════
+   USER-SELECTABLE ACCENT PALETTES (Teal / Indigo / Brass / Ember)
+   Applied via data-dashboard-accent on .dashboard-theme-scope.
+   Placed at end of stylesheet so selections always win the cascade cleanly.
+   ══════════════════════════════════════════════════════════════════════════════ */
+
+.dashboard-theme-scope[data-dashboard-theme="dark"][data-dashboard-accent="teal"] {
+  --primary: #2DD4BF;
+  --primary-hover: #5EEAD4;
+  --primary-active: #99F6E4;
+  --primary-soft: #0D2622;
+  --primary-muted: #081A17;
+  --text-inverse: #042F2E;
+  --border-focus: rgb(45 212 191 / 0.55);
+  --focus-ring: rgb(45 212 191 / 0.55);
+  --chart-1: #2DD4BF;
+  --viz-violet: #2DD4BF;
+  --sidebar-bg-active: #0D2622;
+  --sidebar-text-active: #5EEAD4;
+}
+.dashboard-theme-scope[data-dashboard-theme="light"][data-dashboard-accent="teal"] {
+  --primary: #0F766E;
+  --primary-hover: #115E59;
+  --primary-active: #134E4A;
+  --primary-soft: rgb(15 118 110 / 0.10);
+  --primary-muted: rgb(15 118 110 / 0.06);
+  --text-inverse: #FFFFFF;
+  --border-focus: rgb(15 118 110 / 0.5);
+  --focus-ring: rgb(15 118 110 / 0.45);
+  --input-focus: #0F766E;
+  --chart-1: #0F766E;
+  --viz-violet: #0F766E;
+  --sidebar-bg-active: #0F766E;
+  --sidebar-text-active: #FFFFFF;
+}
+
+.dashboard-theme-scope[data-dashboard-theme="dark"][data-dashboard-accent="indigo"] {
+  --primary: #818CF8;
+  --primary-hover: #A5B4FC;
+  --primary-active: #C7D2FE;
+  --primary-soft: #181A33;
+  --primary-muted: #111326;
+  --text-inverse: #0F1021;
+  --border-focus: rgb(129 140 248 / 0.55);
+  --focus-ring: rgb(129 140 248 / 0.55);
+  --chart-1: #818CF8;
+  --viz-violet: #818CF8;
+  --sidebar-bg-active: #181A33;
+  --sidebar-text-active: #A5B4FC;
+}
+.dashboard-theme-scope[data-dashboard-theme="light"][data-dashboard-accent="indigo"] {
+  --primary: #4338CA;
+  --primary-hover: #3730A3;
+  --primary-active: #312E81;
+  --primary-soft: rgb(67 56 202 / 0.10);
+  --primary-muted: rgb(67 56 202 / 0.06);
+  --text-inverse: #FFFFFF;
+  --border-focus: rgb(67 56 202 / 0.5);
+  --focus-ring: rgb(67 56 202 / 0.45);
+  --input-focus: #4338CA;
+  --chart-1: #4338CA;
+  --viz-violet: #4338CA;
+  --sidebar-bg-active: #4338CA;
+  --sidebar-text-active: #FFFFFF;
+}
+
+.dashboard-theme-scope[data-dashboard-theme="dark"][data-dashboard-accent="brass"] {
+  --primary: #E5C07B;
+  --primary-hover: #F0D39A;
+  --primary-active: #F7E4BA;
+  --primary-soft: #241E12;
+  --primary-muted: #1A150C;
+  --text-inverse: #1A1408;
+  --border-focus: rgb(229 192 123 / 0.55);
+  --focus-ring: rgb(229 192 123 / 0.55);
+  --chart-1: #E5C07B;
+  --viz-violet: #E5C07B;
+  --sidebar-bg-active: #241E12;
+  --sidebar-text-active: #F0D39A;
+}
+.dashboard-theme-scope[data-dashboard-theme="light"][data-dashboard-accent="brass"] {
+  --primary: #9A6B16;
+  --primary-hover: #7C550E;
+  --primary-active: #63420A;
+  --primary-soft: rgb(154 107 22 / 0.10);
+  --primary-muted: rgb(154 107 22 / 0.06);
+  --text-inverse: #FFFFFF;
+  --border-focus: rgb(154 107 22 / 0.5);
+  --focus-ring: rgb(154 107 22 / 0.45);
+  --input-focus: #9A6B16;
+  --chart-1: #9A6B16;
+  --viz-violet: #9A6B16;
+  --sidebar-bg-active: #9A6B16;
+  --sidebar-text-active: #FFFFFF;
+}
+
+.dashboard-theme-scope[data-dashboard-theme="dark"][data-dashboard-accent="ember"] {
+  --primary: #FF6A3D;
+  --primary-hover: #FF8259;
+  --primary-active: #FF9A78;
+  --primary-soft: #2A1710;
+  --primary-muted: #1D110C;
+  --text-inverse: #120D0A;
+  --border-focus: rgb(255 106 61 / 0.55);
+  --focus-ring: rgb(255 106 61 / 0.55);
+  --chart-1: #FF6A3D;
+  --viz-violet: #FF6A3D;
+  --sidebar-bg-active: #2A1710;
+  --sidebar-text-active: #FF9A78;
+}
+.dashboard-theme-scope[data-dashboard-theme="light"][data-dashboard-accent="ember"] {
+  --primary: #C2410C;
+  --primary-hover: #9A3412;
+  --primary-active: #7C2D12;
+  --primary-soft: rgb(194 65 12 / 0.10);
+  --primary-muted: rgb(194 65 12 / 0.06);
+  --text-inverse: #FFFFFF;
+  --border-focus: rgb(194 65 12 / 0.5);
+  --focus-ring: rgb(194 65 12 / 0.45);
+  --input-focus: #C2410C;
+  --chart-1: #C2410C;
+  --viz-violet: #C2410C;
+  --sidebar-bg-active: #C2410C;
+  --sidebar-text-active: #FFFFFF;
 }

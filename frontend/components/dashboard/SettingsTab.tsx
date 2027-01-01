@@ -6,7 +6,7 @@ import { useRouter } from "next/navigation";
 import { User, Envelope, At, Calendar, Key, ShieldCheck, Bell, Sun, Moon, Download, Trash, Database, Info, CheckCircle, Warning, X, Pencil, Spinner, DeviceMobile, ArrowCounterClockwise, PencilSimple } from "@phosphor-icons/react";
 import DataStorageCard from "./DataStorageCard";
 import { useAuth } from "@/lib/auth-ctx";
-import { useDashboardTheme } from "@/lib/dashboard-theme-ctx";
+import { useDashboardTheme, ACCENT_PALETTES } from "@/lib/dashboard-theme-ctx";
 import { useDashboardStore } from "@/lib/store-ctx/dashboard";
 import { useDialogA11y } from "@/lib/use-dialog-a11y";
 import { useScrollLock } from "@/lib/use-scroll-lock";
@@ -109,7 +109,7 @@ export default function SettingsTab() {
   const router = useRouter();
   const shouldReduceMotion = useReducedMotion();
   const { user, updateProfile, logout, tokenExpiry, refreshToken } = useAuth();
-  const { theme, preference, setPreference } = useDashboardTheme();
+  const { theme, preference, setPreference, accent, setAccent } = useDashboardTheme();
   const { resetStore } = useDashboardStore();
 
   // ── Profile edit ──
@@ -523,6 +523,45 @@ export default function SettingsTab() {
                     }`}
                   >
                     {opt.label}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-3.5 rounded-xl bg-subtle border border-[var(--dashboard-border-muted)]">
+            <div>
+              <p className="text-sm text-[var(--dashboard-text-primary)] font-medium">Accent Palette</p>
+              <p className="text-[11px] text-[var(--dashboard-text-muted)] font-mono">
+                {ACCENT_PALETTES.find((p) => p.id === accent)?.label ?? "Teal"} theme accent
+              </p>
+            </div>
+            <div
+              className="flex flex-wrap items-center gap-1.5"
+              role="group"
+              aria-label="Accent color palette"
+            >
+              {ACCENT_PALETTES.map((p) => {
+                const active = accent === p.id;
+                const swatch = theme === "dark" ? p.swatchDark : p.swatchLight;
+                return (
+                  <button
+                    key={p.id}
+                    type="button"
+                    onClick={() => setAccent(p.id)}
+                    aria-pressed={active}
+                    className={`inline-flex min-h-[40px] items-center gap-2 rounded-xl border px-3 text-xs font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dashboard-focus-ring)] ${
+                      active
+                        ? "border-[var(--dashboard-primary)] bg-[var(--dashboard-primary-subtle)] text-[var(--dashboard-text-primary)]"
+                        : "border-[var(--dashboard-border-muted)] bg-[var(--dashboard-surface-muted)] text-[var(--dashboard-text-secondary)] hover:text-[var(--dashboard-text-primary)]"
+                    }`}
+                  >
+                    <span
+                      className="h-3.5 w-3.5 rounded-full shrink-0 border border-black/15"
+                      style={{ backgroundColor: swatch }}
+                      aria-hidden="true"
+                    />
+                    {p.label}
                   </button>
                 );
               })}

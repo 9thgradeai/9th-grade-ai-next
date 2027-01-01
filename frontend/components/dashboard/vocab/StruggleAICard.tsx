@@ -97,7 +97,7 @@ export default function StruggleAICard({ word, sessionReviewed, onDismiss }: Str
             {Math.min(sessionReviewed, 10)} / 10
           </span>
         </div>
-        <div className="h-1.5 w-full overflow-hidden rounded-full bg-black/10 dark:bg-white/10">
+        <div className="h-1.5 w-full overflow-hidden rounded-full bg-[var(--dashboard-border-muted)]">
           <div
             className="h-full rounded-full transition-all duration-300"
             style={{ width: `${dailyPct}%`, background: "var(--dashboard-primary)" }}
@@ -137,7 +137,7 @@ export default function StruggleAICard({ word, sessionReviewed, onDismiss }: Str
               {mnemonic && <p>{mnemonic}</p>}
               {relationships && <p style={{ color: "var(--dashboard-text-secondary)" }}>{relationships}</p>}
               {clozeSentence && (
-                <p className="rounded-lg bg-black/5 px-2.5 py-1.5 font-mono text-[11px] dark:bg-white/5">
+                <p className="rounded-lg bg-[var(--dashboard-surface-muted)] px-2.5 py-1.5 font-mono text-[11px] text-[var(--dashboard-text-secondary)]">
                   Cloze: {clozeSentence}
                 </p>
               )}

@@ -111,7 +111,7 @@ export function AuthEnvironment({
         transition={{ duration: 0.9, ease: "easeInOut" }}
         style={{
           background:
-            "linear-gradient(180deg, rgba(255,106,61,0.18), rgba(255,106,61,0.05) 55%, transparent 80%)",
+            "linear-gradient(180deg, color-mix(in srgb, var(--primary) 18%, transparent), color-mix(in srgb, var(--primary) 5%, transparent) 55%, transparent 80%)",
           maskImage: "linear-gradient(180deg, black 40%, transparent)",
           WebkitMaskImage: "linear-gradient(180deg, black 40%, transparent)",
           filter: "blur(6px)",
@@ -153,8 +153,8 @@ export function AuthEnvironment({
               left: e.left,
               width: e.size,
               height: e.size,
-              backgroundColor: "#ff8a5c",
-              boxShadow: `0 0 ${e.size * 3}px #ff8a5c`,
+              backgroundColor: "var(--primary-hover)",
+              boxShadow: `0 0 ${e.size * 3}px var(--primary-hover)`,
               ["--ember-duration" as string]: `${e.duration}s`,
               ["--ember-delay" as string]: `${e.delay}s`,
               ["--ember-drift" as string]: `${e.drift}px`,

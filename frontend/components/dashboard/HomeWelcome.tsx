@@ -83,32 +83,46 @@ export default function HomeWelcome({ onStartPractice }: { onStartPractice?: () 
             <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
             <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500" />
           </span>
-          <span className="font-mono text-xs tracking-wider uppercase font-semibold text-emerald-400">
+          <span className="font-mono text-xs tracking-wider uppercase font-semibold text-[var(--dashboard-success)]">
             SECURE L2 NODE · ACTIVE
           </span>
-          <span className="text-zinc-600 dark:text-zinc-500">|</span>
+          <span className="text-[var(--dashboard-border-strong)]" aria-hidden="true">|</span>
           <button
             onClick={copyIdentity}
             title={t(lang, "আইডেন্টিটি কপি করুন", "Copy Identity Hash")}
-            className="group inline-flex items-center gap-1.5 rounded bg-zinc-800/40 px-2 py-0.5 font-mono text-[11px] text-zinc-300 transition-colors hover:bg-zinc-800/80 hover:text-white border border-zinc-700/50"
+            className="group inline-flex items-center gap-1.5 rounded border border-[var(--dashboard-border-muted)] bg-[var(--dashboard-surface-muted)] px-2 py-0.5 font-mono text-[11px] text-[var(--dashboard-text-secondary)] transition-colors hover:border-[var(--dashboard-border-strong)] hover:bg-[var(--dashboard-surface-hover)] hover:text-[var(--dashboard-text-primary)]"
           >
             <Cpu className="h-3 w-3 text-[var(--dashboard-primary)]" />
             <span>{identityHash}</span>
             {copiedId ? (
-              <Check className="h-3 w-3 text-emerald-400" />
+              <Check className="h-3 w-3 text-[var(--dashboard-success)]" />
             ) : (
               <Copy className="h-3 w-3 opacity-60 group-hover:opacity-100" />
             )}
           </button>
         </div>
 
-        <div className="flex items-center gap-2">
-          <span className="inline-flex items-center gap-1 rounded-full border border-amber-500/30 bg-amber-500/10 px-2 py-0.5 text-xs font-medium text-amber-300">
-            <Lightning className="h-3 w-3 text-amber-400" />
+        <div className="flex flex-wrap items-center gap-2">
+          <span
+            className="inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-xs font-medium"
+            style={{
+              borderColor: "color-mix(in srgb, var(--dashboard-warning) 35%, transparent)",
+              background: "var(--dashboard-warning-subtle)",
+              color: "var(--dashboard-warning)",
+            }}
+          >
+            <Lightning className="h-3 w-3" />
             <span>ENTERPRISE TIER</span>
           </span>
-          <span className="inline-flex items-center gap-1 rounded-full border border-cyan-500/30 bg-cyan-500/10 px-2 py-0.5 text-xs font-medium text-cyan-300">
-            <ShieldCheck className="h-3 w-3 text-cyan-400" />
+          <span
+            className="inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-xs font-medium"
+            style={{
+              borderColor: "color-mix(in srgb, var(--dashboard-info) 35%, transparent)",
+              background: "var(--dashboard-info-subtle)",
+              color: "var(--dashboard-info)",
+            }}
+          >
+            <ShieldCheck className="h-3 w-3" />
             <span>ZK-PROOF VERIFIED</span>
           </span>
         </div>
