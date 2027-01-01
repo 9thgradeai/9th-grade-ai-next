@@ -4,6 +4,26 @@
 import { PrismaClient } from "@prisma/client";
 import { VOCAB_SEED_DATA } from "../../database/data/vocab-seed";
 import { VOCAB_PDF_200_DATA } from "../../database/data/vocab-pdf-200";
+import IMPORT_DATA from "../../database/data/Vocab/9TH_GRADE_VOCAB_AND_IDIOMS_IMPORT.json";
+
+type ImportVocabItem = {
+  word: string;
+  bengaliMeaning: string;
+  partOfSpeech: string;
+  pronunciation?: string;
+  definition: string;
+  exampleSentence: string;
+  synonyms?: string[];
+  antonyms?: string[];
+  difficulty: string;
+  category: string;
+};
+
+function normalizePos(pos: string): string {
+  const s = (pos || "").trim();
+  if (!s) return "Other";
+  return s.charAt(0).toUpperCase() + s.slice(1).toLowerCase();
+}
 
 const ORIGINAL_SEED_WORDS = [
   { word: "Abandon", bengaliMeaning: "পরিত্যাগ করা", partOfSpeech: "Verb", verbForms: ["abandon", "abandoned", "abandoning", "abandonment"], synonyms: ["desert", "forsake", "leave"], antonyms: ["retain", "keep", "maintain"], exampleSentence: "The government decided to abandon the outdated policy after mass protests.", exampleSentenceBn: "গণবিক্ষোভের পর সরকার সেকেলে নীতিটি পরিত্যাগ করার সিদ্ধান্ত নেয়।", context: "Used for policies, plans, or places left completely.", mnemonic: "Ab + abandon = 'a band' leaves the stage.", examRelevance: ["BCS", "Bank", "9th Grade"], frequency: 95, difficulty: "EASY" },
@@ -86,6 +106,45 @@ export async function seedVocabWords(prisma: PrismaClient) {
         examRelevance: w.examRelevance ?? undefined,
         frequency: w.frequency,
         difficulty: w.difficulty,
+      },
+    });
+    count++;
+  }
+  for (const raw of IMPORT_DATA as ImportVocabItem[]) {
+    const word = raw.word.trim();
+    if (!word) continue;
+    const partOfSpeech = normalizePos(raw.partOfSpeech);
+    const difficulty = (raw.difficulty || "medium").toUpperCase();
+    const frequency =
+      raw.category === "BCS & Bank PYQ" ? 90 : raw.category === "Idioms & Phrases" ? 85 : 70;
+    const context = raw.definition ? `${raw.category}: ${raw.definition}` : raw.category;
+    await prisma.vocabWord.upsert({
+      where: { word },
+      update: {
+        bengaliMeaning: raw.bengaliMeaning,
+        partOfSpeech,
+        synonyms: raw.synonyms ?? undefined,
+        antonyms: raw.antonyms ?? undefined,
+        exampleSentence: raw.exampleSentence,
+        context,
+        ipa: raw.pronunciation ?? undefined,
+        examRelevance: ["BCS", "Bank", "9th Grade"],
+        frequency,
+        difficulty,
+      },
+      create: {
+        word,
+        bengaliMeaning: raw.bengaliMeaning,
+        partOfSpeech,
+        synonyms: raw.synonyms ?? undefined,
+        antonyms: raw.antonyms ?? undefined,
+        exampleSentence: raw.exampleSentence,
+        context,
+        mnemonic: "",
+        ipa: raw.pronunciation ?? undefined,
+        examRelevance: ["BCS", "Bank", "9th Grade"],
+        frequency,
+        difficulty,
       },
     });
     count++;
